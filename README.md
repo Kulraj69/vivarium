@@ -1,0 +1,63 @@
+# Vivarium
+
+A small artificial-life experiment for one settlement. All code and assets are included. The built-in simulation works offline.
+
+## Run locally
+
+1. Unzip the archive and open a terminal in the folder containing server.py.
+2. Run `python3 server.py` with Python 3.9 or newer. It uses only the standard library.
+3. Open [Vivarium on this computer](http://127.0.0.1:8787). Stop the server with Ctrl+C.
+
+### Ollama
+
+Start Ollama on the same computer. Use an installed model from `ollama list`. For example, if you want to use llama3.2 and have space to download it, run `ollama pull llama3.2`. Open Built-in AI in Vivarium, select Ollama, enter the exact model name and click Test and connect. The local bridge uses the [Ollama chat API](https://docs.ollama.com/api/chat) at 127.0.0.1 on port 11434 with structured output. No changes to Ollama's allowed origins are needed.
+
+### OpenAI-compatible provider
+
+Set VIVARIUM_API_URL to your full chat completions endpoint before starting the server. Use HTTPS for a remote provider. If the provider requires a token, set VIVARIUM_API_KEY in the server's environment. For example, in Bash or zsh on macOS or Linux, after stopping any running server, run the following commands.
+
+```sh
+export VIVARIUM_API_URL='https://api.openai.com/v1/chat/completions'
+printf 'API key (hidden) '
+read -rs VIVARIUM_API_KEY
+export VIVARIUM_API_KEY
+echo
+python3 server.py
+```
+
+Select OpenAI-compatible API and enter a chat model available from that provider. The model must support system and user messages, max_tokens and JSON responses. Keep keys outside the source files. Only use a provider you trust with agent names and simulation state. Requests may incur charges.
+
+Each request sends an agent's goal, recent memories, resources, needs, skills and available actions. A valid response suggests one action for that agent's next decision. Hunger and exhaustion can override it. The simulation continues between requests. The app rotates through agents, waiting at least eight seconds between requests. A test call counts against the selected session budget. Errors or an exhausted budget return control to the built-in policy. A reload requires reconnecting. The provider does not train or fine-tune a model here.
+
+## Explore
+
+- The default world begins at 09:20 on day one, after 112 five-minute simulation ticks with seed 42. Start a new world for a midnight start. World data autosaves in this browser. Keep one running tab per save. The simulation pauses in a background tab or an open dialog.
+- Use the Earth menu to rotate the globe and choose a new region. Six presets affect season offset, growth and rainfall. The Earth silhouette is geographic. Two connected districts illustrate every region. It simulates one settlement at a time with up to 24 residents.
+- Click a resident to see its goal, activity, energy, fullness, recent memories, skill points, action scores and learning partners. Adjust a goal or locate the resident. Agent names and landmarks can be toggled in Layers.
+- Open Insights and select Experiment. Each three-day forecast advances two copies of the same state with built-in decisions. One receives the selected change. Both copies begin with the same random seed, but actions can diverge and consume random draws in a different order. This is a sandbox, not a prediction of actual ecology.
+- Use Settings to export or restore JSON. To transfer a hosted world to the local edition, export on the hosted site and import locally. Insights exports daily observations and current values as CSV. The last 366 daily records, 400 events and 36 memories per living resident are retained.
+
+## Learning and evolution
+
+The built-in policy combines survival rules with contextual action values. Each agent updates estimated rewards for actions under mild, wet, dry and cold conditions. It favors its current goal, tries alternatives, avoids depleted supplies and responds to low stocks. Successful actions improve skills. More experience and shared knowledge increase yields. The mentor action transfers a skill to a peer. All residents share resources and can exchange lessons across the settlement.
+
+Every third day, sufficient shelter, food and adult health permit a birth. A parent is sampled from the higher-performing half of eligible residents. The descendant receives a fraction of the parent's skills, a perturbed exploration rate and often the same goal. Life spans are deliberately compressed to 24–41 simulated days.
+
+## Source and tests
+
+- dist/engine.js contains state updates, learning, life cycles, movement paths and experiments.
+- dist/app.js contains the controls, persistence, charts and model scheduling.
+- dist/map.js and dist/pixels.js render the environment, globe and residents.
+- server.py provides the optional loopback model bridge and the static files.
+- Run `node test.cjs` with Node 18+ for deterministic runs, save continuity, agent decisions, six 120-day simulations and a drought comparison. Run `python3 -B -m unittest -v` to test both adapters with mock responses. Live models are optional.
+- See dist/licenses.txt for third-party notices.
+
+## Resources update
+
+Open Resources to manage supplies and build permanent improvements. Agents automatically seek low stocks and can craft tools and remedies. Manual crafting spends the same materials. Residents consume two water each morning, or three during drought. An unmet water requirement costs each resident 15 health. The well and rain refill the supply before consumption. Irrigation depends on available water. Older saves receive starter supplies and zeroes for unavailable historical resource measurements. The CSV includes these new resources.
+
+## Expanded world
+
+Click the Village / Mill switch to change districts. Both areas run at the same time. The counters show current residents on each side. The East pass links the districts. Click Locate on a resident to follow them across the pass. The additional travel time is offset by a 0.35 bonus to the yield multiplier at eastern sites. New worlds support 2–20 starting agents and a population of 24.
+
+Run `node simulate.cjs` to recreate the included demonstration data with 14 agents and seed 42. The data folder includes a complete event stream in events.jsonl, history.csv and a world.json save to import through Settings. These are simulated data. For your own live session, use Export save and Export CSV.
