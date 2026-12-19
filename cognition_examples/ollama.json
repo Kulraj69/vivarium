@@ -1,0 +1,1 @@
+{"mode":"ollama","model":"qwen2.5:3b","calls_per_day":2,"total_calls":12,"memory_limit":40,"relation_limit":20,"exploration_pct":15,"timeout":20}

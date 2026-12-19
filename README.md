@@ -97,3 +97,25 @@ python -m uvicorn vivarium_core.api:app --host 127.0.0.1 --port 8790
 ```
 
 Open http://127.0.0.1:8790. Mesa is an optional external integration with a CI test; it could not be executed locally because its package was unavailable. The current engine is synthetic and empirical forecasting remains unvalidated.
+
+## Cognitive society — Ollama, memory, learning and social interactions
+
+Vivarium now runs cognitive households inside the counterfactual economic world. Agents have persistent bounded episodic memories, goals, contextual reward learning and social relationships. Their decisions can be guided by a budgeted local Ollama model, with typed actions, strict validation and fallback. The kernel retains authority over jobs, food, money and skill gains. Mutual peer conversations, teaching and capped credit transfers generate actual simulated outcomes and trust. The one-way life-save import connects original synthetic residents' goals, skill and memory categories to the economic world; the original visual village is not yet synchronized bidirectionally.
+
+- [Cognition implementation, architecture, Ollama setup and next milestones](docs/COGNITION_IMPLEMENTATION.md)
+- [Cognition source](vivarium_core/cognition.py) · [Provider](vivarium_core/cognition_provider.py) · [Tests](core_tests/test_cognition.py)
+- [Offline reference run and summaries](cognition_examples/) · [Cognitive counterfactual branches](cognition_examples/paired-branches.json)
+
+```sh
+python -m pip install -r requirements-core.txt
+python -m uvicorn vivarium_core.api:app --host 127.0.0.1 --port 8790
+```
+
+Visit http://127.0.0.1:8790/cognition for the agent network and inspector. Offline mode runs without models. For local Ollama mode, install local weights (for example `ollama pull qwen2.5:3b`), start Ollama, then select the local model option or use:
+
+```sh
+python -m vivarium_core.cognition_cli run cognition_examples/town.json --cognition cognition_examples/ollama.json --out runs/cognition-ollama
+python -m vivarium_core.cognition_cli verify runs/cognition-ollama
+```
+
+The local daemon was absent during implementation; structured transport and replay were tested with fixtures, and real loopback attempts correctly fell back. No live model output is claimed. Reference results are synthetic offline runs.

@@ -15,3 +15,5 @@ jobs:
       - run: python -m vivarium_core.cli run core_examples/wage.json --out /tmp/vivarium-ci-run
       - run: python -m vivarium_core.cli verify /tmp/vivarium-ci-run
       - run: python -m vivarium_core.evaluation --train 80 --test 40 > /tmp/vivarium-evaluation.json
+      - run: python -m vivarium_core.cognition_cli run cognition_examples/town.json --cognition cognition_examples/offline.json --out /tmp/vivarium-cognition-ci
+      - run: python -m vivarium_core.cognition_cli verify /tmp/vivarium-cognition-ci

@@ -181,6 +181,10 @@ class World:
         self.memory[training] = np.maximum(0,self.memory[training]-1)
         return int(hired.sum()),int(rejected.sum()),int(training.sum())
 
+    def before_market(self, price):
+        """Extension hook: called after wages/support and before food purchases."""
+        pass
+
     def step(self):
         if self.day >= self.config.days:
             raise ValueError("run complete")
@@ -227,6 +231,7 @@ class World:
             amount=np.minimum(requests,np.maximum(0,self.cash[self.gov]-prefix))
             self.support_paid += self._transfer(self.gov,order,amount,"support")
 
+        self.before_market(price)
         hungry=np.ones(self.n,dtype=bool)
         for d in range(c.districts):
             f=2*d+1

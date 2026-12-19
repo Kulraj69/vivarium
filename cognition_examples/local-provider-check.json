@@ -1,0 +1,88 @@
+{
+  "experiment": "actual local endpoint attempt; no Ollama service running in this environment",
+  "transcript": [
+    {
+      "day": 1,
+      "agent": 0,
+      "observation_sha256": "5d2804fd8cbfaf64ff319de4da06f2a0e4fc3a36cf6e6feb9de9d8ebb10ca3ff",
+      "prompt_version": "vivarium.cognition.prompt.v1",
+      "model": "qwen2.5:3b",
+      "sampling_seed": 1481592102,
+      "status": "fallback",
+      "decision": {
+        "goal": "career",
+        "economic": "search_food",
+        "social": "learn",
+        "reason": "Seeded adaptive policy using needs and learned outcomes.",
+        "message": "I would like to learn from you."
+      },
+      "tokens": {},
+      "error": "URLError"
+    },
+    {
+      "day": 2,
+      "agent": 1,
+      "observation_sha256": "81c571d0b0b93edee50ad37adbf2992a67d5c1c6ee125b1f0852660dcb6524b7",
+      "prompt_version": "vivarium.cognition.prompt.v1",
+      "model": "qwen2.5:3b",
+      "sampling_seed": 229253008,
+      "status": "fallback",
+      "decision": {
+        "goal": "learn",
+        "economic": "work",
+        "social": "chat",
+        "reason": "Seeded adaptive policy using needs and learned outcomes.",
+        "message": "How are things going?"
+      },
+      "tokens": {},
+      "error": "URLError"
+    }
+  ],
+  "cognitive_history": [
+    {
+      "day": 1,
+      "goals": {
+        "survive": 0,
+        "career": 3,
+        "learn": 3,
+        "cooperate": 0
+      },
+      "goal_changes": 6,
+      "agents_gaining_skill": 1,
+      "reward_total": 19,
+      "social": {
+        "chat": 2,
+        "teach": 1,
+        "help": 0,
+        "unmatched": 0,
+        "help_credits": 0
+      },
+      "model_attempts": 1,
+      "model_accepted": 0,
+      "model_fallbacks": 1
+    },
+    {
+      "day": 2,
+      "goals": {
+        "survive": 0,
+        "career": 3,
+        "learn": 3,
+        "cooperate": 0
+      },
+      "goal_changes": 0,
+      "agents_gaining_skill": 1,
+      "reward_total": 19,
+      "social": {
+        "chat": 2,
+        "teach": 1,
+        "help": 0,
+        "unmatched": 0,
+        "help_credits": 0
+      },
+      "model_attempts": 1,
+      "model_accepted": 0,
+      "model_fallbacks": 1
+    }
+  ],
+  "model_successes": 0
+}

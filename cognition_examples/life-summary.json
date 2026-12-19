@@ -1,0 +1,44 @@
+{
+  "synthetic": true,
+  "mode": "offline",
+  "population": 11,
+  "days": 21,
+  "social_events": 95,
+  "social": {
+    "chat": 12,
+    "teach": 59,
+    "help": 24,
+    "unmatched": 10,
+    "help_credits": 432
+  },
+  "goal_changes": 24,
+  "agent_days_with_skill_gain": 63,
+  "final_goals": {
+    "career": 7,
+    "cooperate": 2,
+    "learn": 0,
+    "survive": 2
+  },
+  "household_days_short": 31,
+  "model_calls": 0,
+  "snapshot_sha256": "924cf9b6b56910c77c3c1b5a6b055debc69445dce3c0b89d9af7db7eefe3950e",
+  "source": {
+    "mapping": "one source agent to one household; max integer skill divided by 4, capped at 20; goal category and known memory type counts; no raw texts/names; economy independently seeded",
+    "population": 11,
+    "schema": "vivarium.cognition.life-import.v1",
+    "source_ids": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "source_sha256": "1ee21bf0630f08295dd823b9957ebe0db38e9e7e80863cb52a26f39f1f806173"
+  }
+}

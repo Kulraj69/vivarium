@@ -1,5 +1,7 @@
 # Research and engineering backlog
 
+**Cognition update (2026-12-19):** [Cognitive society implementation and next engineering milestones](../../docs/COGNITION_IMPLEMENTATION.md) now covers the first bounded local Ollama policy, persistent synthetic memory/goal/learning state, social interactions and one-way import of resident traits. The validated reference experiments are offline and live-model inference remains pending.
+
 **Implementation update (2026-12-19):** the first executable roadmap increment is now in the independent Python [Vivarium Core](../../docs/CORE_IMPLEMENTATION.md). Follow that document for completed work, tested evidence, current limitations and next engineering tasks; this document preserves the original roadmap and Divergence Lab reference fixtures.
 
 These are proposed releases. The current version is the local simulation and classifier described in the README.

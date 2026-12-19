@@ -31,3 +31,7 @@ def branches(body:dict):
         return run_branches(c)
     finally:
         slot.release()
+
+# Same local service, shared run slot; the original API remains unchanged.
+from .cognition_api import register
+register(app,slot)
