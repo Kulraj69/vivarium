@@ -65,3 +65,7 @@ Run `node simulate.cjs` to recreate the included demonstration data with 14 agen
 ## Living Systems
 
 The default renderer now draws topographic terrain, wireframe structures, geometric bots and animated paths from the current task. The Village and Mill maps share a persistent world. The previous pixel backgrounds are preserved in GitHub for reference and excluded from the new runtime ZIP. This visual update leaves simulation behavior and old saves intact.
+
+## Divergence Lab
+
+Explore [Divergence Lab](divergence-lab/README.md), an independent synthetic city experiment with paired counterfactual runs, a local browser console, and a synthetic early-warning classifier. Open `divergence-lab/index.html` or run `cd divergence-lab && node --test`. The two engines are separate. No real-world predictive accuracy is claimed.

@@ -1,0 +1,105 @@
+<!doctype html>
+<!--
+MIT License
+
+Copyright (c) 2026 Vivarium Divergence contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vivarium · Divergence observatory</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<div id="shell">
+<header>
+ <div class="brand"><svg viewBox="0 0 36 36" width="33" height="33" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="18" r="16"/><ellipse cx="18" cy="18" rx="10" ry="16" transform="rotate(-33 18 18)"/><ellipse cx="18" cy="18" rx="4" ry="16" transform="rotate(-33 18 18)"/></svg>VIVARIUM</div>
+ <nav><button class="nav active" data-page="lab">Observatory</button><button class="nav" data-page="test">Experiments</button><button class="nav" data-page="model">Model notes</button></nav>
+ <div class="right"><span class="status"><i></i>Synthetic city</span><button id="download" class="box"><svg width="15" height="15" viewBox="0 0 18 18" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M9 1v10m-4-4 4 4 4-4M2 11v5h14v-5"/></svg>Export run</button></div>
+</header>
+<main id="lab">
+<div class="title">
+ <div><div class="eyebrow">SCENARIO 01 &nbsp; / &nbsp; LABOUR MARKET</div><h1>What if the paychecks stop?</h1></div>
+ <div class="meta"><span>2,400 households</span><span>6 districts</span><span>90 days</span></div>
+</div>
+<div class="workspace">
+ <aside class="controls">
+  <div class="row"><h2>Scenario</h2><button class="text" id="reset">Reset</button></div>
+  <p>On day 15, a share of call-centre households stop receiving wages.</p>
+  <div id="levers"></div>
+  <div class="row seed"><label for="seed">World seed</label><input type="number" id="seed" min="1" max="1000000000" value="42"></div>
+  <button class="primary" id="run">Run three futures <span>↗</span></button>
+  <div id="changed" role="status"></div>
+ </aside>
+ <section class="scope">
+  <div class="switch" id="arms"><button data-arm="baseline">Baseline</button><button class="chosen" data-arm="shock">Shock</button><button data-arm="response">With support</button></div>
+  <div id="radial"><canvas id="ring" aria-label="Households by district, arranged clockwise"></canvas>
+    <div id="core"><div class="eyebrow" id="coreday"></div><div id="rate"></div><div class="caption">short on essentials</div><div id="count"></div></div>
+  </div>
+  <div class="legend"><span><i class="stable"></i>Full pay</span><span><i class="reduced"></i>Pay cut</span><span><i class="short"></i>Shortfall</span></div>
+ </section>
+ <aside class="insights">
+  <div class="row"><h2>Districts</h2><div class="eyebrow">SHORT / 400</div></div>
+  <div id="districts"></div>
+  <div class="rule"></div>
+  <div id="explain"></div>
+  <button class="text" id="inspect">Inspect a household ↗</button>
+ </aside>
+</div>
+<section class="timeline">
+ <div class="row charthead">
+  <h2>Households short on essentials</h2><div id="keys"></div>
+  <div class="row playback"><button id="play" class="round" aria-label="Play timeline">▶</button><span id="date"></span></div>
+ </div>
+ <div id="plot"><canvas id="chart" aria-label="Daily shortfalls for the three branches"></canvas><input aria-label="Day of simulation" type="range" min="1" max="90" id="time" value="45"></div>
+</section>
+<div class="footer"><span>01 / 01 &nbsp;·&nbsp; SYNTHETIC DATA ONLY</span><span>VIVARIUM &nbsp;·&nbsp; LOCAL ENGINE 0.1.0</span></div>
+</main>
+<main id="test" hidden>
+ <div class="title"><div><div class="eyebrow">EXPERIMENTS &nbsp; / &nbsp; ALL 90 DAYS</div><h1>Does the effect survive a new city?</h1></div><button class="box back">← Observatory</button></div>
+ <p id="settings"></p>
+ <div class="cards" id="snap"></div>
+ <div class="columns">
+  <section class="panel"><div class="eyebrow">01 &nbsp; / &nbsp; PAIRED TRIALS</div><h2>Repeat across 20 worlds</h2><p>Change the households and daily expenses. Keep the same world in each set of three branches. The range covers simulation variability only.</p>
+   <button id="repeat" class="primary">Run 20 seeds <span>↗</span></button><div id="trials" aria-live="polite"></div>
+  </section>
+  <section class="panel"><div class="eyebrow">02 &nbsp; / &nbsp; MECHANISM TEST</div><h2>Disconnect local spending</h2><p>Hold service wages fixed in every district. How much of the shock’s excess burden disappears?</p><div id="ablation"></div></section>
+ </div>
+ <section class="panel"><div class="eyebrow">03 &nbsp; / &nbsp; MACHINE LEARNING</div><h2>Could we see it coming on day 21?</h2><div id="forecast"></div></section>
+</main>
+<main id="model" hidden>
+ <div class="title"><div><div class="eyebrow">MODEL NOTES &nbsp; / &nbsp; 0.1.0</div><h1>How this city works</h1></div><button class="box back">← Observatory</button></div>
+ <section class="panel">
+ <h2>One city, three possible histories</h2><p>Each simulated household has one earner, one job, a cash reserve and a daily essential bill. A common seed keeps the same household characteristics and surprise expenses in each branch. The baseline continues normally. In the shock, selected call-centre workers lose their entire wage for the specified duration. The third branch adds temporary income support, with no back pay.</p>
+ <h2>Reading the ring</h2><p>Each sector is one district. Each of the 2,400 fine marks is one household, in ID order clockwise from the top. Red takes priority if cash and income cannot cover today's bill. Gold means reduced or suspended earned pay but no shortfall, even when support replaces that wage. Grey means full earned pay and no shortfall. The outer red line follows the local fraction short in blocks of 10. Select a district on the right to see its households.</p>
+ <h2>How losses spread</h2><p>Households pay essential bills first. They trim other spending when reserves or income fall. Local service jobs depend on a moving average of spending, 80% local and 20% citywide. At the default sensitivity, each percentage point of demand below 90% of normal cuts the next service wage by 1.1 percentage points, down to a 35% floor. Set feedback to zero to break this link. The exact equations and limitations are in the repository.</p>
+ <h2>What the units mean</h2><p>One household missing part of its bill on three separate days counts as three household-days. A shortfall is unpaid need for that day. It does not become debt. Support is an external transfer in fictional credits. Firms, taxes, prices, migration, borrowing, retraining and funding limits are outside this model.</p>
+ <h2>Scope of the forecasts</h2><p>The early-warning classifier learned from simulated cities. It estimates one event in the no-support shock branch. It has never been tested on observed households. Neither its score nor the simulated effects establish what would happen to a real city or individual.</p>
+ </section>
+</main>
+</div>
+<dialog id="detail"><div class="row"><div class="eyebrow">SYNTHETIC LEDGER</div><button class="box" id="close">Close ×</button></div>
+ <h2 id="who"></h2><div class="row"><label for="hid">Household ID &nbsp; 1–2400</label><input type="number" id="hid" min="1" max="2400"></div>
+ <p id="facts"></p><div id="trace"></div><p>Values in fictional credits for the selected day. Closing cash carries into the next day. Unpaid expenses do not carry over.</p>
+</dialog>
+<script>/*ENGINE*/</script><script>/*FORECAST*/</script><script>const learned=/*WEIGHTS*/;</script><script>/*APP*/</script>
+</body></html>
