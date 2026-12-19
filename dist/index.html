@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vivarium · Earth simulation</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="valley.png" as="image">
+<link rel="icon" href="data:,">
+</head><body>
+<header>
+ <div class="brand" id="brand"></div>
+ <nav id="nav"></nav>
+ <div class="tools">
+  <button id="model" data-do="model"></button>
+  <span class="divider"></span>
+  <button class="icon" id="audio" data-do="audio" aria-label="Enable sound"></button>
+  <button class="icon" data-do="settings" aria-label="Settings" title="Settings"><i data-icon="Settings"></i></button>
+ </div>
+</header>
+<main>
+<section id="world">
+ <div id="stage">
+  <div id="terrain"><img src="valley.png" id="artwork" draggable="false" alt="Woodland settlement with orchards, bridges and a river"><canvas width="1536" height="1024" id="effects"></canvas></div>
+  <div id="light"></div><div id="characters"></div>
+  <div class="toplane">
+    <button class="glass worldbtn" data-do="earth" id="worldbtn"></button>
+    <div class="glass calendar" id="calendar"></div>
+  </div>
+  <button id="district" class="glass" data-do="district" title="Switch between the village and the mill"></button><div class="controls">
+   <div class="glass pair"><button class="icon" title="Map layers" aria-label="Map layers" data-do="layers"><i data-icon="Layers"></i></button><button class="icon" title="Expand map" aria-label="Expand map" data-do="expand" id="expand"><i data-icon="Maximize"></i></button></div>
+   <div class="glass playback" id="playback"></div>
+   <div class="glass pair vertical">
+    <button class="icon" title="Zoom in" aria-label="Zoom in" data-do="in"><i data-icon="Plus"></i></button>
+    <button class="icon" title="Reset view" aria-label="Reset view" data-do="center"><i data-icon="Scan"></i></button>
+    <button class="icon" title="Zoom out" aria-label="Zoom out" data-do="out"><i data-icon="Minus"></i></button>
+   </div>
+  </div>
+  <div id="layerbox" class="pop" hidden></div>
+ </div>
+ <aside>
+  <section class="panel overview">
+    <div class="row"><h2>World overview</h2><button aria-label="View insights" title="View insights" class="icon small" data-do="insights"><i data-icon="ChartSpline"></i></button></div>
+    <div class="metrics" id="metrics"></div>
+  </section>
+  <section class="panel activity">
+   <div class="row feedheader"><h2>Activity feed</h2><button class="icon small" data-do="filter" id="filter" title="Filter events" aria-label="Filter events"><i data-icon="ListFilter"></i></button></div>
+   <div class="pop" id="filters" hidden></div>
+   <div id="feed"></div>
+   <button class="historybtn" data-do="history"><i data-icon="History"></i>View full history</button>
+  </section>
+ </aside>
+</section>
+<section id="page" hidden></section>
+</main>
+<dialog id="dialog"><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="engine.js"></script><script src="icons.js"></script><script src="pixels.js"></script>
+<script src="map.js"></script><script src="app.js"></script>
+</body></html>
