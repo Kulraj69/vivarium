@@ -3,7 +3,6 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vivarium · Earth simulation</title>
 <link rel="stylesheet" href="style.css">
-<link rel="preload" href="valley.png" as="image">
 <link rel="icon" href="data:,">
 </head><body>
 <header>
@@ -19,7 +18,7 @@
 <main>
 <section id="world">
  <div id="stage">
-  <div id="terrain"><img src="valley.png" id="artwork" draggable="false" alt="Woodland settlement with orchards, bridges and a river"><canvas width="1536" height="1024" id="effects"></canvas></div>
+  <div id="terrain"><canvas id="artwork" width="2304" height="1536" aria-label="Topographic terrain"></canvas><canvas width="1536" height="1024" id="effects"></canvas></div>
   <div id="light"></div><div id="characters"></div>
   <div class="toplane">
     <button class="glass worldbtn" data-do="earth" id="worldbtn"></button>

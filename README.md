@@ -61,3 +61,7 @@ Open Resources to manage supplies and build permanent improvements. Agents autom
 Click the Village / Mill switch to change districts. Both areas run at the same time. The counters show current residents on each side. The East pass links the districts. Click Locate on a resident to follow them across the pass. The additional travel time is offset by a 0.35 bonus to the yield multiplier at eastern sites. New worlds support 2–20 starting agents and a population of 24.
 
 Run `node simulate.cjs` to recreate the included demonstration data with 14 agents and seed 42. The data folder includes a complete event stream in events.jsonl, history.csv and a world.json save to import through Settings. These are simulated data. For your own live session, use Export save and Export CSV.
+
+## Living Systems
+
+The default renderer now draws topographic terrain, wireframe structures, geometric bots and animated paths from the current task. The Village and Mill maps share a persistent world. The previous pixel backgrounds are preserved in GitHub for reference and excluded from the new runtime ZIP. This visual update leaves simulation behavior and old saves intact.
