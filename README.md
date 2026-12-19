@@ -80,3 +80,20 @@ Explore [Divergence Lab](divergence-lab/README.md), an independent synthetic cit
 - [Divergence Lab model](divergence-lab/docs/MODEL.md) and [12-week roadmap](divergence-lab/docs/ROADMAP.md).
 
 Vivarium is a synthetic experimental system. Real-world aggregate prediction and large-scale performance have not yet been validated. This repository remains private; external outreach material and access require owner approval.
+
+## Vivarium Core 0.2 — advanced economy and experiment engine
+
+The original visual town and Divergence Lab remain available unchanged. The new Python core adds vectorized firms and households, a conserved integer-credit ledger, resource markets, job competition, memory and training, transport shocks, deterministic snapshot replay, verified immutable experiment archives, an interactive local FastAPI observatory, an optional Mesa Model/DataCollector integration and a synthetic scikit-learn evaluation. A preliminary 30-day CPU benchmark reached 100,000 synthetic households without LLM calls; this is not a real-world digital twin or a measured 100,000-LLM-agent workload.
+
+- [Core implementation, architecture, installation and updated execution roadmap](docs/CORE_IMPLEMENTATION.md)
+- [Core source](vivarium_core/) · [Tests](core_tests/) · [Reference results and reproducible archive](core_examples/)
+- [20-seed sweep](core_examples/sweep.json) · [CPU benchmark](core_examples/benchmark.json) · [Synthetic evaluation (including distribution-shift failure)](core_examples/evaluation.json)
+
+```sh
+python -m pip install -r requirements-core.txt
+python -m unittest discover -s core_tests -v
+python -m vivarium_core.cli run core_examples/wage.json --out runs/wage-42
+python -m uvicorn vivarium_core.api:app --host 127.0.0.1 --port 8790
+```
+
+Open http://127.0.0.1:8790. Mesa is an optional external integration with a CI test; it could not be executed locally because its package was unavailable. The current engine is synthetic and empirical forecasting remains unvalidated.

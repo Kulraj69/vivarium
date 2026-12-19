@@ -1,5 +1,7 @@
 # Research and engineering backlog
 
+**Implementation update (2026-12-19):** the first executable roadmap increment is now in the independent Python [Vivarium Core](../../docs/CORE_IMPLEMENTATION.md). Follow that document for completed work, tested evidence, current limitations and next engineering tasks; this document preserves the original roadmap and Divergence Lab reference fixtures.
+
 These are proposed releases. The current version is the local simulation and classifier described in the README.
 
 ## Week 1 · Publish a reproducible experiment
