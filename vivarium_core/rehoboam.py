@@ -151,7 +151,8 @@ class Civilization:
     def alive(self):return [a for a in self.agents.values() if a["alive"]]
     def active(self):return self.cfg.shock!="none" and self.cfg.shock_start<=self.tick<self.cfg.shock_end
     def _order(self,ids,stream):
-        return sorted(ids,key=lambda i:(rand(self.cfg.seed,self.tick,stream,i).random(),i))
+        seed = getattr(self, "projection", {}).get("order_seed", self.cfg.seed)
+        return sorted(ids,key=lambda i:(rand(seed,self.tick,stream,i).random(),i))
 
     def check(self):
         if self.money_total()!=self.initial_cash or self.public<0 or self.outside<0:raise AssertionError("money conservation")
@@ -327,6 +328,29 @@ class Civilization:
                 self._pay(("agent",a["id"]),("firm",f["id"]),n*price,"retail_"+k)
                 self._move(f["stock"],a["stock"],k,n);f["sales"]+=n;qty-=n
             if not qty:break
+    def emergency_supply(self, resident):
+        """Purchase actual surplus for unmet needs, including one credit for freight."""
+        if not self.active() or getattr(self, "projection", {}).get("policy") != "supply":
+            return
+        limit = self.projection["per_person"]
+        for good in ("water", "food"):
+            if resident["stock"][good]:
+                continue
+            suppliers = [f for f in self.firms.values()
+                         if f["sector"] == good and f["stock"][good] > 3]
+            if not suppliers:
+                continue
+            firm = min(suppliers, key=lambda f: (f["price"], -f["stock"][good], f["id"]))
+            cost = firm["price"] + 1
+            if cost > min(limit, self.public):
+                continue
+            limit -= cost
+            self._pay(("public", 0), ("firm", firm["id"]), firm["price"], "supply_purchase")
+            self._pay(("public", 0), ("outside", 0), 1, "delivery")
+            self._move(firm["stock"], resident["stock"], good, 1)
+            firm["sales"] += 1
+            self._event("delivery", agent=resident["id"], firm=firm["id"], good=good, credits=cost)
+
     def step(self,capture=False):
         if self.tick>=self.cfg.ticks:raise ValueError("run complete")
         self.tick+=1;people=self.alive();before={a["id"]:(a["skill"],a["cash"],a["health"]) for a in people}
@@ -397,6 +421,7 @@ class Civilization:
             for k in ("food","water"):
                 if not a["stock"][k] and a["energy"]>=10 and district[k]:
                     self._move(district,a["stock"],k,1);a["energy"]-=2;emergency_gather+=1
+            self.emergency_supply(a)
             fed=a["stock"]["food"]>0;hydrated=a["stock"]["water"]>0
             if fed:self._consume(a["stock"],"food",1)
             if hydrated:self._consume(a["stock"],"water",1)
@@ -443,6 +468,8 @@ class Civilization:
         payload={"schema":SCHEMA,"config":asdict(self.cfg),"tick":self.tick,"agents":self.agents,"firms":self.firms,"communities":self.communities,"districts":self.districts,
                  "next_agent":self.next_agent,"next_firm":self.next_firm,"next_community":self.next_community,"public":self.public,"outside":self.outside,
                  "initial_cash":self.initial_cash,"initial_goods":self.initial_goods,"sources":self.sources,"sinks":self.sinks,"history":self.history,"events":self.events,"event_hash":self.event_hash,"transcript":self.transcript,"source":self.source}
+        if hasattr(self, "projection"):
+            payload["projection"] = dict(self.projection)
         return {"payload":json.loads(canonical(payload)),"sha256":digest(payload)}
     @classmethod
     def restore(cls,snapshot,provider=None):
@@ -453,6 +480,13 @@ class Civilization:
             if k not in ("config","schema"):setattr(w,k,deepcopy(v))
         for name in ("agents","firms","communities","districts"):
             group=getattr(w,name);setattr(w,name,{k:group[k] for k in sorted(group,key=int)})
+        if hasattr(w, "projection"):
+            plan = w.projection
+            if (set(plan) != {"policy", "order_seed", "per_person"}
+                    or plan["policy"] not in ("baseline", "shock", "cash", "supply")
+                    or type(plan["order_seed"]) is not int or not 0 <= plan["order_seed"] < 2**32
+                    or type(plan["per_person"]) is not int or not 0 <= plan["per_person"] <= 200):
+                raise ValueError("invalid projection metadata")
         if len(w.history)!=w.tick:raise ValueError("history mismatch")
         h="0"*64
         for e in w.events:h=digest([h,e])

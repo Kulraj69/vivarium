@@ -9,13 +9,17 @@ python -m pip install -r requirements-core.txt
 python -m uvicorn vivarium_core.api:app --host 127.0.0.1 --port 8790
 ```
 
-Open http://127.0.0.1:8790/ — the main Rehoboam observatory. Configure a resource or trade disruption, checkpoint, response budget and simulation seed; compare baseline, disruption and response; explore the living world, timeline, companies, communities, generations and agent identities.
+Open [Rehoboam](http://127.0.0.1:8790/). Start with one question. When a drought hits the same civilization, does cash or a delivery of scarce goods prevent more missed meals and water shortages?
+
+The observatory opens with a saved comparison. Scrub through 72 epochs, inspect a single draw, or compare the range across all five. Change the event, severity, budget or seed and run a new experiment locally. The [world inspector](http://127.0.0.1:8790/world) still lets you explore individual residents, families, companies, communities and the original three branches.
+
+**First result.** Under the example assumptions, deliveries prevented a median of 45 resident-epochs of shortage across five matched comparisons with no aid. Cash resulted in a median of three extra resident-epochs of shortage. These five runs vary only peer and labor order. [Read the methods, assumptions and reproduction steps](docs/REHOBOAM_COMPARISON.md).
 
 ## Main project resources
 
 - [Rehoboam implementation, architecture, experiments, and centered roadmap](docs/REHOBOAM_IMPLEMENTATION.md)
 - [Main simulation / counterfactual engine](vivarium_core/rehoboam.py)
-- [Rehoboam observatory](vivarium_core/rehoboam_dashboard.html)
+- [Rehoboam observatory](vivarium_core/projection.html) · [Paired simulations](vivarium_core/projections.py) · [World inspector](vivarium_core/rehoboam_dashboard.html)
 - [Forecasts, five-seed ensemble, summary and reference archive](rehoboam_examples/)
 - [Rehoboam CLI](vivarium_core/rehoboam_cli.py) · [Tests](core_tests/test_rehoboam.py)
 - [Passion-project X/blog draft (not published)](docs/REHOBOAM_BUILD_IN_PUBLIC.md)
@@ -24,7 +28,7 @@ Open http://127.0.0.1:8790/ — the main Rehoboam observatory. Configure a resou
 
 One authoritative state and epoch clock now combine finite ecology, residents' health, shelter and resources, persistent cognition and optional local Ollama proposals, reproduction, parent/child lineage, inheritance, mortality and estates, autonomous company founding, labor, goods production and trading, community membership and treasuries. The legacy original life save can be migrated one-way into this new world. The old village and Python benchmark do not update each other continuously; the unified kernel owns the new experiments instead.
 
-The 48-founder, 72-epoch offline reference run reached generation 5. Its modeled response had three more cumulative resident-epoch shortfalls than the matched disruption world. A small five-seed ensemble showed both favorable and adverse modeled response results. These experiments are synthetic, not forecasts of actual human societies. Real local Ollama inference and full browser visual QA remain pending. The previous CPU benchmark of 100,000 households is for the much simpler economic kernel, not this dynamic population.
+The original single 48-founder, 72-epoch offline reference run reached generation 5. Its modeled response had three more cumulative resident-epoch shortfalls than the matched disruption world. A small five-seed ensemble showed both favorable and adverse modeled response results. These experiments are synthetic, not forecasts of actual human societies. Real local Ollama inference and full browser visual QA remain pending. The previous CPU benchmark of 100,000 households is for the much simpler economic kernel, not this dynamic population.
 
 ## Earlier Vivarium experiments (research substrate)
 

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-portable="__STANDALONE__">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rehoboam · Futures</title>
+<style>
+:root{color-scheme:dark;--ink:#f1f0e9;--dim:#a0a8ad;--edge:#2b3035;--bg:#0c1013;--accent:#c8ea92;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}main,header{max-width:1380px;margin:auto;padding:0 clamp(16px,4vw,64px)}
+header,.row,nav,.tools,.key{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header,.row{justify-content:space-between}header{min-height:74px;border-bottom:1px solid var(--edge);padding-block:13px}
+.logo{font-size:18px;font-weight:650;letter-spacing:.12em;display:flex;gap:12px;align-items:center}
+.logo i{display:block;width:25px;height:25px;border-radius:50%;border:1px solid var(--ink);box-shadow:inset 0 0 0 4px var(--bg),inset 0 0 0 5px var(--ink);position:relative}
+.logo i:before{content:'';position:absolute;top:-4px;left:11px;height:31px;width:1px;background:var(--ink);transform:rotate(32deg)}
+a{color:var(--dim);text-decoration:none}a:hover,nav b{color:var(--ink)}nav{font-size:13px}button,select,input{font:inherit;background:#151a1f;border:1px solid #394149;color:inherit;border-radius:6px;padding:8px 12px;max-width:100%}button,select{cursor:pointer}button:hover{border-color:var(--ink)}button:disabled{opacity:.55;cursor:wait}button.primary{background:var(--accent);color:#172212;font-weight:600;border-color:transparent}h1,h2,p{margin:0}h1{font-size:clamp(26px,3.3vw,43px);font-weight:490;letter-spacing:-.045em;line-height:1.15;margin:8px 0 10px}h2{font-weight:550;font-size:17px;letter-spacing:-.015em}
+small,.dim,footer,summary{color:var(--dim)}.eyebrow{font:11px var(--mono);text-transform:uppercase;letter-spacing:.13em;color:var(--accent)}.hero{padding:34px 0 24px}.tools{gap:8px}.tools label{font-size:13px;color:var(--dim)}#controls{border-bottom:1px solid var(--edge);padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:end;gap:10px}#controls label{display:grid;gap:4px;color:var(--dim);font-size:12px}#controls input,#controls select{color:var(--ink);font-size:14px}#controls input{width:95px}#controls select{min-width:130px}#controls button{padding:9px 18px}#status{font-size:12px;color:var(--accent);line-height:1.5;flex-basis:100%}#status:empty{display:none}
+.dashboard{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,31%);border-bottom:1px solid var(--edge)}
+.visual{padding:22px 26px 18px 0;min-width:0}.insight{border-left:1px solid var(--edge);padding:24px 0 22px 26px;min-width:0}.insight p{margin:10px 0;color:#c4cbcd}.insight strong{font-weight:500;font-size:32px;letter-spacing:-1px;display:block;margin:7px 0 2px}
+#chart{display:block;width:100%;height:285px;touch-action:pan-y}.legend{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:12px;margin:14px 0 6px}.key{gap:6px}.key i{background:var(--color);width:8px;height:8px;border-radius:50%;display:inline-block;flex-shrink:0}
+#values{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:12px 0;font-size:13px}#values b{font:500 20px var(--mono);display:block;margin-top:4px}.timeline{display:flex;align-items:center;gap:14px;font:12px var(--mono);color:var(--dim)}#epoch{flex:1;accent-color:var(--accent);padding:0;min-width:0}
+#pairs{padding-top:14px;margin-top:18px;border-top:1px solid var(--edge)}.pair{display:grid;grid-template-columns:54px 1fr 44px;align-items:center;gap:7px;margin:10px 0;font:12px var(--mono)}.pair .bar{height:9px;background:linear-gradient(to right,transparent 49.7%,#677279 49.7% 50.3%,transparent 50.3%);position:relative}.bar i{position:absolute;top:1px;height:7px;border-radius:1px}
+.section{padding:23px 0}.scroll{overflow-x:auto;margin-top:12px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}th,td{padding:12px 10px;border-bottom:1px solid var(--edge)}th{color:var(--dim);font-size:12px;font-weight:400}th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}td{font:13px var(--mono)}td:first-child{font:14px system-ui}summary{cursor:pointer}details p,.note{font-size:13px;color:var(--dim);margin-top:10px;max-width:900px}footer{font:11px var(--mono);padding:20px 0 32px;margin-top:24px;border-top:1px solid var(--edge);overflow-wrap:anywhere}.portable{display:none}
+html[data-portable=true] .live,html[data-portable=true] #controls{display:none}html[data-portable=true] .portable{display:block}
+@media(max-width:900px){.dashboard{grid-template-columns:1fr}.visual{padding-right:0}.insight{border-left:none;border-top:1px solid var(--edge);padding-left:0}.hero{padding-top:22px}.logo{font-size:16px}nav{gap:12px}#chart{height:240px}}
+@media(max-width:560px){.row{gap:10px}#values{grid-template-columns:repeat(2,1fr)}#controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#controls label{min-width:0}#controls input,#controls select{min-width:0;width:100%}#status{grid-column:1/-1}.tools select{font-size:13px;padding:7px}nav{font-size:12px}#chart{height:220px}}
+</style></head>
+<body>
+<header><div class="logo"><i></i>REHOBOAM</div><nav class="live"><b>Futures</b><a href="/world">World replay</a><a href="/cognition">Agents</a><a href="/economy">Economy</a></nav><button id="export">Export data ↓</button></header>
+<main>
+<section class="hero"><div class="eyebrow" id="context"></div><h1 id="headline">One world, four futures</h1><p class="dim" id="intro"></p></section>
+<form id="controls" class="live">
+<label>Event<select id="shock"><option value="drought">Drought</option><option value="trade">Trade disruption</option></select></label>
+<label>Severity (%)<input id="severity" type="number" min="0" max="100" required></label>
+<label>Budget<input id="budget" type="number" min="0" max="1000000" required></label>
+<label>Seed<input id="seed" type="number" min="0" max="4294967295" required></label>
+<label>Paired draws<input id="draws" type="number" min="1" max="8" required></label>
+<button class="primary" id="run">Run comparison</button><button type="button" id="reset">Reference run</button><span id="status" role="status"></span>
+</form>
+<div class="dashboard">
+<section class="visual">
+<div class="row"><h2>Trajectories</h2><div class="tools">
+<select id="metric" aria-label="Outcome"><option value="shortfall">Unmet needs</option><option value="population">Population</option><option value="mean_health">Mean health</option><option value="employment">Employment</option><option value="trade_units">Trade volume</option></select>
+<select id="sample" aria-label="Paired run"></select></div></div>
+<div class="legend" id="legend"></div>
+<canvas id="chart" role="img" aria-label="Four trajectories over time, with shaded ranges across draws"></canvas>
+<div class="timeline"><span id="tick">Epoch</span><input id="epoch" type="range" min="1" aria-label="Inspect epoch"></div>
+<div id="values"></div><p class="note" id="range"></p>
+</section>
+<aside class="insight"><div class="row"><h2>Policy effect</h2><select id="policy" aria-label="Compare policy with no aid"><option value="supply">Deliveries</option><option value="cash">Cash aid</option></select></div>
+<strong id="impact"></strong><small id="unit"></small><p id="finding"></p>
+<div id="pairs"></div><small>Each bar compares a policy with no aid in the same draw. Positive values mean fewer shortfalls.</small>
+</aside></div>
+<section class="section"><div class="row"><h2 id="summaryTitle">Outcomes</h2><small>After the checkpoint</small></div>
+<div class="scroll"><table><thead><tr><th>Scenario</th><th>Shortfalls</th><th>Rate</th><th>Final residents</th><th>Credits spent</th><th>Units delivered</th><th>Avoided vs no aid</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="note">One shortfall counts one resident missing food, water or both in one epoch. Rates divide by all resident-epochs exposed. Population can change in every branch.</p></section>
+<details><summary>How the experiment works</summary>
+<p>Each draw starts at the same saved checkpoint. Future labor order and social pairing vary across draws. All four policies share those random inputs within a draw. The no-event scenario is a reference. The other three experience the same disruption.</p>
+<p>Cash tops up low balances before purchases. Deliveries buy existing food and water from firms with spare inventory after residents have attempted to buy and gather. Both policies have the same credit ceiling. Actual spending varies.</p>
+<p>In the combined view, each column shows its own median. Avoided shortfalls are calculated in pairs before taking the median, so the value may differ from subtracting the two displayed medians. These synthetic experiments have no demonstrated real-world predictive accuracy.</p>
+</details>
+<footer><span class="portable">Saved interactive experiment · offline</span><span id="footer"></span></footer></main>
+<script type="application/json" id="reference">__PROJECTION__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),ref=JSON.parse($('reference').textContent);
+let data=ref;
+const arms=['baseline','shock','cash','supply'],names={baseline:'No event',shock:'No aid',cash:'Cash aid',supply:'Deliveries'},colors={baseline:'#a8b3c7',shock:'#ff8974',cash:'#9db7ff',supply:'#c8ea92'};
+const fmt=n=>n==null?'—':n.toLocaleString('en-US',{maximumFractionDigits:2}),signed=n=>n>0?'+'+fmt(n):fmt(n);
+function node(tag,s,cl){const e=document.createElement(tag);if(s!=null)e.textContent=s;if(cl)e.className=cl;return e}
+function key(a){const e=node('span',null,'key');e.style.setProperty('--color',colors[a]);e.append(node('i'),document.createTextNode(names[a]));return e}
+function median(values){const v=values.filter(x=>x!=null).sort((a,b)=>a-b),m=v.length>>1;return v.length?(v.length%2?v[m]:(v[m-1]+v[m])/2):null}
+function chosen(){return $('sample').value==='all'?null:data.samples[Number($('sample').value)]}
+function update(){
+ const c=data.config;
+ $('shock').value=c.shock;$('severity').value=c.shock_pct;$('seed').value=c.seed;$('budget').value=c.support_budget;$('draws').value=data.draws;
+ $('context').textContent='Synthetic projection  /  Seed '+c.seed+'  /  '+data.draws+' paired draws';
+ $('headline').textContent=c.shock==='drought'?'What happens during a drought?':c.shock==='trade'?'What happens when trade slows?':'One world, four futures';
+ $('intro').textContent=c.population+' founders · '+c.districts+' districts · checkpoint at epoch '+c.checkpoint+' · '+c.shock_pct+'% disruption in epochs '+c.shock_start+'–'+Math.min(c.ticks,c.shock_end-1)+' · '+fmt(c.support_budget)+' credits available per policy';
+ $('sample').replaceChildren(new Option('All draws','all'),...data.samples.map(x=>new Option('Draw '+(x.draw+1),String(x.draw))));
+ $('legend').replaceChildren(...arms.map(key));$('epoch').max=c.ticks;
+ const misses=data.summary.shock.bands.shortfall.map(b=>b[1]);
+ $('epoch').value=misses.some(Boolean)?misses.indexOf(Math.max(...misses))+1:c.shock_start;
+ $('footer').textContent='Vivarium engine  /  Checkpoint '+data.checkpoint_sha256.slice(0,16)+'  /  '+c.ticks+' epochs';
+ refresh()
+}
+function graph(){
+ const canvas=$('chart'),rect=canvas.getBoundingClientRect(),w=rect.width,h=rect.height;
+ if(!w||!h)return;
+ const ratio=window.devicePixelRatio||1;canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);
+ const ctx=canvas.getContext('2d');ctx.scale(ratio,ratio);
+ const c=data.config,m=$('metric').value,s=chosen(),t=Number($('epoch').value);
+ const bands=Object.fromEntries(arms.map(a=>[a,s?s.arms[a].series[m].map(v=>[v,v,v]):data.summary[a].bands[m]]));
+ const max=Math.max(1,...arms.flatMap(a=>bands[a].map(r=>r[2]))),top=Math.ceil(max/4)*4;
+ const X=i=>35+(w-48)*(i-1)/(c.ticks-1),Y=n=>30+(h-60)*(1-n/top);
+ ctx.font='11px system-ui';ctx.fillStyle='#ff89740e';ctx.fillRect(X(c.shock_start),25,X(Math.min(c.shock_end,c.ticks))-X(c.shock_start),h-55);
+ ctx.strokeStyle='#283139';ctx.fillStyle='#a0a8ad';ctx.textAlign='right';
+ for(let j=0;j<=4;j++){let v=j*top/4;ctx.beginPath();ctx.moveTo(35,Y(v));ctx.lineTo(w-13,Y(v));ctx.stroke();ctx.fillText(fmt(v),29,Y(v)+4)}
+ ctx.textAlign='center';for(let j=0;j<=4;j++){const i=Math.round(1+j*(c.ticks-1)/4);ctx.fillText(String(i),X(i),h-8)}
+ ctx.textAlign='left';ctx.fillStyle='#f7a392';ctx.fillText('Disruption',Math.min(X(c.shock_start)+4,w-74),16);
+ for(const a of arms){
+   const values=bands[a];ctx.fillStyle=colors[a]+'18';ctx.beginPath();values.forEach((b,i)=>ctx.lineTo(X(i+1),Y(b[2])));for(let i=values.length-1;i>=0;i--)ctx.lineTo(X(i+1),Y(values[i][0]));ctx.closePath();ctx.fill()
+ }
+ for(const a of arms){
+   ctx.strokeStyle=colors[a];ctx.lineWidth=a===$('policy').value?2.6:1.6;ctx.setLineDash(a==='baseline'?[5,4]:[]);ctx.beginPath();bands[a].forEach((b,i)=>ctx.lineTo(X(i+1),Y(b[1])));ctx.stroke()
+ }
+ ctx.setLineDash([]);ctx.lineWidth=1;ctx.strokeStyle='#b5bcc2';ctx.beginPath();ctx.moveTo(X(t),25);ctx.lineTo(X(t),h-28);ctx.stroke();
+ $('values').replaceChildren(...arms.map(a=>{const val=bands[a][t-1][1],e=node('div');e.append(key(a),node('b',fmt(val)));ctx.fillStyle=colors[a];ctx.beginPath();ctx.arc(X(t),Y(val),3.2,0,Math.PI*2);ctx.fill();return e}));
+ $('tick').textContent='Epoch '+t;
+ $('range').textContent=s?'Showing one paired continuation.':'Lines show medians. Shading spans the smallest to largest result at each epoch.'
+}
+function refresh(){
+ graph();const a=$('policy').value,s=chosen(),stats=data.summary[a],v=s?s.arms[a].avoided:stats.avoided[1];
+ $('impact').textContent=signed(v);$('impact').style.color=v<0?colors.shock:colors.supply;
+ $('unit').textContent=(s?'':'Median ')+'shortfalls avoided vs no aid';
+ $('finding').textContent=names[a]+' reduced shortfalls in '+stats.improved+' of '+data.draws+' draws, increased them in '+stats.worse+' and tied in '+stats.ties+'.';
+ const bound=Math.max(1,...data.samples.map(x=>Math.abs(x.arms[a].avoided)));
+ $('pairs').replaceChildren(...data.samples.map(x=>{const v=x.arms[a].avoided,e=node('div',null,'pair'),track=node('div',null,'bar'),b=node('i');b.style.width=Math.abs(v)/bound*50+'%';b.style.left=(v<0?50+v/bound*50:50)+'%';b.style.background=v<0?colors.shock:colors.supply;track.append(b);e.append(node('span','Draw '+(x.draw+1)),track,node('span',signed(v)));return e}));
+ $('summaryTitle').textContent=s?'Draw '+(s.draw+1)+' outcomes':'Median outcomes';
+ $('results').replaceChildren(...arms.map(a=>{const r=node('tr'),first=node('td');first.append(key(a));r.append(first);
+ const val=k=>s?s.arms[a][k]:median(data.samples.map(x=>x.arms[a][k]));
+ for(const value of [fmt(val('shortfalls')),val('rate')==null?'—':fmt(val('rate'))+'%',fmt(val('end')),fmt(val('spent')),fmt(val('deliveries')),['cash','supply'].includes(a)?signed(val('avoided')):'—'])r.append(node('td',value));return r}))
+}
+$('chart').addEventListener('pointermove',e=>{const r=e.currentTarget.getBoundingClientRect();$('epoch').value=1+Math.round((data.config.ticks-1)*(e.clientX-r.left-35)/(r.width-48));graph()});
+$('epoch').oninput=graph;for(const k of ['metric','policy','sample'])$(k).onchange=refresh;
+window.addEventListener('resize',graph);
+$('reset').onclick=()=>{data=ref;update();$('status').textContent='Reference comparison restored.'};
+$('controls').onsubmit=async e=>{
+ e.preventDefault();const config={...data.config,shock:$('shock').value,shock_pct:Number($('severity').value),support_budget:Number($('budget').value),seed:Number($('seed').value)};
+ const draws=Number($('draws').value),fields=Array.from(e.currentTarget.elements);fields.forEach(x=>x.disabled=true);
+ $('status').textContent='Running '+draws*4+' continuations. The previous comparison remains visible.';
+ try{
+ const res=await fetch('/api/rehoboam/compare',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({config,draws})});
+ const json=await res.json();if(!res.ok)throw Error(json.detail||'Run failed');data=json;update();$('status').textContent='Comparison complete.'
+ }catch(err){$('status').textContent=err.message+' Previous results retained.'}finally{fields.forEach(x=>x.disabled=false)}
+};
+$('export').onclick=()=>{const uri=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=node('a');a.href=uri;a.download='rehoboam-'+data.config.seed+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(uri),2000)};
+update();
+</script></body></html>
