@@ -1,5 +1,7 @@
 # Vivarium cognition phase — living agents inside the counterfactual economy
 
+**Project-direction update (2026-12-20):** Rehoboam is now the primary application and Vivarium its synthetic world engine. See the [Rehoboam architecture, executed experiments and current roadmap](REHOBOAM_IMPLEMENTATION.md). The earlier modules, experiments and collaboration research below remain available as the substrate and historical context. The repository remains private; the updated public-facing draft is in the new Rehoboam documentation.
+
 This increment connects two parts of Vivarium without pretending they are already a global digital twin. The original browser village remains the visual artificial-life simulator, Core 0.2 remains the fast synthetic economic kernel, and CognitiveWorld subclasses that kernel. A one-way import carries original synthetic residents' IDs, skill and goal categories and coarse memory event counts into the economic model. It does not synchronize the two engines in real time, reuse the original map coordinates, or transfer original food/wood into monetary credits.
 
 ## Quick start

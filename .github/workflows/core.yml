@@ -17,3 +17,5 @@ jobs:
       - run: python -m vivarium_core.evaluation --train 80 --test 40 > /tmp/vivarium-evaluation.json
       - run: python -m vivarium_core.cognition_cli run cognition_examples/town.json --cognition cognition_examples/offline.json --out /tmp/vivarium-cognition-ci
       - run: python -m vivarium_core.cognition_cli verify /tmp/vivarium-cognition-ci
+      - run: python -m vivarium_core.rehoboam_cli run rehoboam_examples/scenario.json --until 12 --out /tmp/rehoboam-ci
+      - run: python -m vivarium_core.rehoboam_cli verify /tmp/rehoboam-ci

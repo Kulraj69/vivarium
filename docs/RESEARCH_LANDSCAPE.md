@@ -1,5 +1,7 @@
 # Vivarium — research landscape and engineering decisions
 
+**Project-direction update (2026-12-20):** Rehoboam is now the primary application and Vivarium its synthetic world engine. See the [Rehoboam architecture, executed experiments and current roadmap](REHOBOAM_IMPLEMENTATION.md). The earlier modules, experiments and collaboration research below remain available as the substrate and historical context. The repository remains private; the updated public-facing draft is in the new Rehoboam documentation.
+
 Last checked: 2026-12-19. This is an implementation and collaboration shortlist, not a claim that these projects validate Vivarium's forecasts. External repositories are references, not vendored dependencies.
 
 ## Research thesis

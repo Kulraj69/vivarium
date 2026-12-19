@@ -1,5 +1,7 @@
 # Vivarium Core 0.2 — implementation and engineering plan
 
+**Project-direction update (2026-12-20):** Rehoboam is now the primary application and Vivarium its synthetic world engine. See the [Rehoboam architecture, executed experiments and current roadmap](REHOBOAM_IMPLEMENTATION.md). The earlier modules, experiments and collaboration research below remain available as the substrate and historical context. The repository remains private; the updated public-facing draft is in the new Rehoboam documentation.
+
 **Cognition-phase update (2026-12-19):** [Cognitive agents and social world](COGNITION_IMPLEMENTATION.md) are now implemented as an extension of this kernel, with optional local Ollama decisions, memory, goals, contextual learning, mutual peer interaction, offline matched branches and an actual one-way life-save trait import. The original fast core remains unchanged in behavior. Live model validation and bidirectional synchronization remain pending; read the new document for current progress.
 
 This is the first executable roadmap increment. It is an independent synthetic economy kernel, alongside the original Living Systems town and the JavaScript Divergence Lab. Existing engines, assets and reference data remain unchanged. The core is not a faithful model of a real economy, is not a personal profiling system, and contains no real persons or individual traces.

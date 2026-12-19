@@ -1,0 +1,1 @@
+{"seed":42,"population":12,"districts":3,"ticks":30,"population_cap":60,"checkpoint":6,"shock":"drought","shock_start":10,"shock_end":20,"model_mode":"ollama","model":"qwen2.5:3b","calls_per_tick":1,"total_calls":8,"timeout":15}

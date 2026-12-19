@@ -6,11 +6,15 @@ from fastapi.responses import HTMLResponse
 from threading import BoundedSemaphore
 from .engine import Config, run_branches
 
-app=FastAPI(title="Vivarium Core",version="0.2.0")
+app=FastAPI(title="Rehoboam — Vivarium engine",version="0.3.0")
 slot=BoundedSemaphore(1)
 
 @app.get("/",response_class=HTMLResponse,include_in_schema=False)
 def home():
+    return Path(__file__).with_name("rehoboam_dashboard.html").read_text()
+
+@app.get("/economy",response_class=HTMLResponse,include_in_schema=False)
+def economy_home():
     return Path(__file__).with_name("dashboard.html").read_text()
 
 @app.get("/api/config")
@@ -35,3 +39,6 @@ def branches(body:dict):
 # Same local service, shared run slot; the original API remains unchanged.
 from .cognition_api import register
 register(app,slot)
+
+from .rehoboam_api import register as register_rehoboam
+register_rehoboam(app,slot)

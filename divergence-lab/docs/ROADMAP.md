@@ -1,5 +1,7 @@
 # Research and engineering backlog
 
+**Project-direction update (2026-12-20):** Rehoboam is now the primary application and Vivarium its synthetic world engine. See the [Rehoboam architecture, executed experiments and current roadmap](../../docs/REHOBOAM_IMPLEMENTATION.md). The earlier modules, experiments and collaboration research below remain available as the substrate and historical context. The repository remains private; the updated public-facing draft is in the new Rehoboam documentation.
+
 **Cognition update (2026-12-19):** [Cognitive society implementation and next engineering milestones](../../docs/COGNITION_IMPLEMENTATION.md) now covers the first bounded local Ollama policy, persistent synthetic memory/goal/learning state, social interactions and one-way import of resident traits. The validated reference experiments are offline and live-model inference remains pending.
 
 **Implementation update (2026-12-19):** the first executable roadmap increment is now in the independent Python [Vivarium Core](../../docs/CORE_IMPLEMENTATION.md). Follow that document for completed work, tested evidence, current limitations and next engineering tasks; this document preserves the original roadmap and Divergence Lab reference fixtures.
