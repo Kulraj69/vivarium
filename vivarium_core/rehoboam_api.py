@@ -4,12 +4,41 @@ from fastapi import HTTPException,Request
 from fastapi.responses import HTMLResponse
 from .rehoboam import RehoboamConfig,futures
 from .rehoboam_io import import_life,forecast
-def register(app,slot):
-    @app.get("/world",response_class=HTMLResponse,include_in_schema=False)
-    def observatory():return Path(__file__).with_name("rehoboam_dashboard.html").read_text()
+def register(app,slot,legacy=True):
+    if legacy:
+        @app.get("/world",response_class=HTMLResponse,include_in_schema=False)
+        def observatory():return Path(__file__).with_name("rehoboam_dashboard.html").read_text()
 
-    from .projection_ui import home_page
-    app.add_api_route("/rehoboam", home_page, response_class=HTMLResponse, include_in_schema=False)
+    from .projection_ui import home_page, watch_page
+    app.add_api_route("/rehoboam", watch_page, response_class=HTMLResponse, include_in_schema=False)
+    app.add_api_route("/futures", home_page, response_class=HTMLResponse, include_in_schema=False)
+
+    @app.post("/api/rehoboam/watch")
+    def monitor(request: Request, body: dict):
+        from .watch import watch
+        host, origin = request.headers.get("host"), request.headers.get("origin")
+        if host not in ("127.0.0.1:8790", "localhost:8790") or (origin is not None and origin != "http://" + host):
+            raise HTTPException(403, "Use the local observatory on port 8790")
+        try:
+            if set(body) - {"config", "draws", "checks", "horizon"}:
+                raise ValueError("Unexpected request fields")
+            cfg = RehoboamConfig(**body["config"])
+            opts = {k: body.get(k, n) for k, n in (("draws", 5), ("checks", 10), ("horizon", 28))}
+            if (cfg.population > 80 or cfg.population_cap > 180 or cfg.ticks > 96 or
+                    cfg.districts > 8 or cfg.firm_cap > 72 or cfg.community_cap > 36 or
+                    any(type(opts[k]) is not int or opts[k] > n
+                        for k,n in (("draws", 6), ("checks", 12), ("horizon", 32)))):
+                raise ValueError("Interactive limit exceeded. Use the CLI for larger trials.")
+        except (KeyError, ValueError, TypeError) as exc:
+            raise HTTPException(422, str(exc))
+        if not slot.acquire(blocking=False):
+            raise HTTPException(429, "Another experiment is running")
+        try:
+            return watch(cfg, **opts)
+        except ValueError as exc:
+            raise HTTPException(422, str(exc))
+        finally:
+            slot.release()
 
     @app.post("/api/rehoboam/compare")
     def compare_futures(request: Request, body: dict):
@@ -37,6 +66,9 @@ def register(app,slot):
             raise HTTPException(422, str(exc))
         finally:
             slot.release()
+
+    if not legacy:
+        return
 
     @app.post("/api/rehoboam/forecast")
     def projection(request:Request,body:dict):

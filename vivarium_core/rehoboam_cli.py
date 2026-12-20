@@ -14,6 +14,11 @@ def main():
         if name in ("forecast","import-life"):s.add_argument("--life-save",required=name=="import-life")
         if name=="forecast":s.add_argument("--frames",action="store_true")
         if name=="ensemble":s.add_argument("--seeds",type=int,default=5)
+    s=sub.add_parser("watch", help="watch for shortages and validate a response")
+    s.add_argument("config")
+    s.add_argument("--draws",type=int,default=5)
+    s.add_argument("--checks",type=int,default=10)
+    s.add_argument("--horizon",type=int,default=28)
     s=sub.add_parser("compare", help="matched policy experiments from one history")
     s.add_argument("config")
     s.add_argument("--draws",type=int,default=5)
@@ -30,7 +35,10 @@ def main():
         w=Civilization.restore(snap,provider);w.run(a.until);result=write_run(w,a.out) if a.out else w.snapshot()
     else:
         cfg=RehoboamConfig(**read(a.config))
-        if a.command=="compare":
+        if a.command=="watch":
+            from .watch import watch
+            result=watch(cfg,a.draws,a.checks,a.horizon)
+        elif a.command=="compare":
             from .projections import compare
             result=compare(cfg,a.draws,import_life(a.life_save,cfg) if a.life_save else None)
             if a.report:

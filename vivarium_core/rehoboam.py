@@ -396,6 +396,9 @@ class Civilization:
                     s=max(timber,key=lambda x:x["stock"]["wood"]);n=min(5,s["stock"]["wood"]-3,f["cash"]//7)
                     if n:self._pay(("firm",f["id"]),("firm",s["id"]),7*n,"timber_input");self._move(s["stock"],f["stock"],"wood",n)
             k=f["sector"];n=min(3,max(0,f["stock"][k]-9),self.outside//max(1,PRICES[k]-2))
+            # The reserve policy keeps essentials in the local market. Firms forgo export income.
+            if k in ("food", "water") and getattr(self, "projection", {}).get("policy") == "reserve" and self.active():
+                n = 0
             if n:
                 self._pay(("outside",0),("firm",f["id"]),n*max(1,PRICES[k]-2),"export");self._consume(f["stock"],k,n)
             target=PRICES[k]
@@ -483,7 +486,7 @@ class Civilization:
         if hasattr(w, "projection"):
             plan = w.projection
             if (set(plan) != {"policy", "order_seed", "per_person"}
-                    or plan["policy"] not in ("baseline", "shock", "cash", "supply")
+                    or plan["policy"] not in ("baseline", "shock", "cash", "supply", "reserve")
                     or type(plan["order_seed"]) is not int or not 0 <= plan["order_seed"] < 2**32
                     or type(plan["per_person"]) is not int or not 0 <= plan["per_person"] <= 200):
                 raise ValueError("invalid projection metadata")

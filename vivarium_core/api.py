@@ -6,13 +6,13 @@ from fastapi.responses import HTMLResponse
 from threading import BoundedSemaphore
 from .engine import Config, run_branches
 
-app=FastAPI(title="Rehoboam — Vivarium engine",version="0.4.0")
+app=FastAPI(title="Rehoboam (compatibility service)",version="0.5.0")
 slot=BoundedSemaphore(1)
 
 @app.get("/",response_class=HTMLResponse,include_in_schema=False)
 def home():
-    from .projection_ui import home_page
-    return home_page()
+    from .projection_ui import watch_page
+    return watch_page()
 
 @app.get("/economy",response_class=HTMLResponse,include_in_schema=False)
 def economy_home():

@@ -15,3 +15,17 @@ def render(result, standalone=False):
 def home_page():
     reference = ROOT.parent / "rehoboam_examples" / "comparison.json"
     return render(json.loads(reference.read_text(encoding="utf-8")))
+
+
+def watch_page():
+    return render_watch(False)
+
+
+def render_watch(offline):
+    docs = ROOT.parent / "docs" / "KNOWLEDGE.md"
+    case = ROOT.parent / "rehoboam_examples" / "watch.json"
+    controls = case.with_name("controls.json")
+    payload = {"controls": json.loads(controls.read_text(encoding="utf-8")), "case": json.loads(case.read_text(encoding="utf-8")),
+               "guide": docs.read_text(encoding="utf-8"), "offline": offline}
+    raw = json.dumps(payload, separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
+    return (ROOT / "watch.html").read_text(encoding="utf-8").replace("__WATCH__", raw)

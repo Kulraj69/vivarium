@@ -24,7 +24,7 @@ html[data-portable=true] .live,html[data-portable=true] #controls{display:none}h
 @media(max-width:560px){.row{gap:10px}#values{grid-template-columns:repeat(2,1fr)}#controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#controls label{min-width:0}#controls input,#controls select{min-width:0;width:100%}#status{grid-column:1/-1}.tools select{font-size:13px;padding:7px}nav{font-size:12px}#chart{height:220px}}
 </style></head>
 <body>
-<header><div class="logo"><i></i>REHOBOAM</div><nav class="live"><b>Futures</b><a href="/world">World replay</a><a href="/cognition">Agents</a><a href="/economy">Economy</a></nav><button id="export">Export data ↓</button></header>
+<header><div class="logo"><i></i>REHOBOAM</div><nav class="live"><a href="/">Crisis watch</a><b>Futures</b><a href="/#guide">Knowledge base</a></nav><button id="export">Export data ↓</button></header>
 <main>
 <section class="hero"><div class="eyebrow" id="context"></div><h1 id="headline">One world, four futures</h1><p class="dim" id="intro"></p></section>
 <form id="controls" class="live">
@@ -79,7 +79,7 @@ function update(){
  $('legend').replaceChildren(...arms.map(key));$('epoch').max=c.ticks;
  const misses=data.summary.shock.bands.shortfall.map(b=>b[1]);
  $('epoch').value=misses.some(Boolean)?misses.indexOf(Math.max(...misses))+1:c.shock_start;
- $('footer').textContent='Vivarium engine  /  Checkpoint '+data.checkpoint_sha256.slice(0,16)+'  /  '+c.ticks+' epochs';
+ $('footer').textContent='Rehoboam  /  Checkpoint '+data.checkpoint_sha256.slice(0,16)+'  /  '+c.ticks+' epochs';
  refresh()
 }
 function graph(){

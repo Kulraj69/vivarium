@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-label="Rehoboam crisis watch. Food reserves fell 6.71 percent before a single shortage. What would you do?">
+<defs>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#344044"/></pattern>
+ <path id="wave" d="M0 -116 C38 -99 78 -178 102 -109 S117 -33 148 0 S117 33 102 109 S38 99 0 116 S-78 178 -102 109 S-117 33 -148 0 S-117 -33 -102 -109 S-38 -99 0 -116 Z"/>
+ <g id="group"><use href="#wave"/><use href="#wave" transform="rotate(3)"/><use href="#wave" transform="rotate(6)"/><use href="#wave" transform="rotate(9)"/><use href="#wave" transform="rotate(12)"/></g>
+ <g id="field"><use href="#group"/><use href="#group" transform="rotate(15)"/><use href="#group" transform="rotate(30)"/><use href="#group" transform="rotate(45)"/><use href="#group" transform="rotate(60)"/><use href="#group" transform="rotate(75)"/></g>
+</defs>
+<rect width="1200" height="450" fill="#0c1012" rx="14"/>
+<rect width="1200" height="450" fill="url(#grid)" opacity=".5"/>
+<g font-family="monospace" font-size="18" letter-spacing="2">
+<text x="58" y="67" fill="#c3f19e">REHOBOAM   /   CRISIS WATCH</text>
+<text x="58" y="362" fill="#ff9978">EPOCH 16    /    FOOD STOCKS −6.71%</text>
+<path d="M58 392H696" stroke="#465257"/>
+</g>
+<g font-family="sans-serif" font-size="65" letter-spacing="-2" fill="#f1f2eb">
+<text x="54" y="170">Nobody’s hungry.</text><text x="54" y="246">Would you intervene?</text>
+</g>
+<g transform="translate(953 224)" fill="none">
+<circle r="193" stroke="#516165" stroke-width="6" stroke-dasharray="1 9.1"/>
+<circle r="183" stroke="#ff9978" stroke-width="1.6" stroke-dasharray="863 287" transform="rotate(-90)"/>
+<use href="#field" stroke="#9db2b5" stroke-width=".85" opacity=".71"/>
+<circle r="99" stroke="#374447"/>
+<g text-anchor="middle"><text y="-12" font-family="monospace" font-size="15" letter-spacing="2" fill="#a6b0b2">SHORTFALLS</text><text y="43" font-family="sans-serif" font-size="52" fill="#f1f2eb">0</text></g>
+</g></svg>
