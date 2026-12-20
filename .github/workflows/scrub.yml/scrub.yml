@@ -1,0 +1,26 @@
+name: one-off history scrub
+on: push
+permissions:
+  contents: write
+jobs:
+  scrub:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Drop internal planning docs from every commit
+        env:
+          FILTER_BRANCH_SQUELCH_WARNING: "1"
+        run: |
+          set -e
+          git config user.name "Kulraj69"
+          git config user.email "kulsingh609@gmail.com"
+          git filter-branch -f --index-filter "git rm -q --cached --ignore-unmatch docs/PROJECT_BRIEF.md docs/OUTREACH_PLAN.md docs/OUTREACH_TRACKER.csv" --prune-empty -- --all
+          sed -i -E "/PROJECT_BRIEF|OUTREACH_PLAN|OUTREACH_TRACKER/d" README.md docs/CORE_IMPLEMENTATION.md docs/RESEARCH_LANDSCAPE.md
+          if ! git diff --quiet; then git commit -am "Drop links to internal planning docs"; fi
+          echo "--- remaining history for the three paths ---"
+          git log --all --oneline -- docs/PROJECT_BRIEF.md docs/OUTREACH_PLAN.md docs/OUTREACH_TRACKER.csv || true
+          echo "--- end ---"
+          git push --force origin HEAD:main
