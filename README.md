@@ -1,3 +1,11 @@
+# Vivarium
+
+A synthetic world engine for counterfactual experiments. Simulate a small civilisation, branch one shared history, apply an intervention, and measure how far the outcomes diverge.
+
+Three layers live here: a NumPy economy kernel with verified snapshots and exact replay (`vivarium_core/`), a browser observatory and CLI on top of it, and a standalone JavaScript divergence lab (`divergence-lab/`). Agents can run on rule-based policies or on a local model through Ollama. Every world here is synthetic: no real people, no personal data, and no claim to predict a real society.
+
+---
+
 # Rehoboam — future observatory
 
 **A personal passion project exploring alternate futures of synthetic civilizations.** Inspired by the fictional Rehoboam computer in Westworld, this research sandbox maintains a transparent artificial world, branches a shared historical state, simulates interventions and measures how outcomes diverge. Vivarium is the world engine underneath Rehoboam, not a separate primary product. This does not predict or control real people.
