@@ -118,4 +118,3 @@ Reference branches initialize identical budgets and agents, use the same labeled
 5. **Evidence:** choose an aggregate public series with licensed access, exact labels and preregistered horizon; hold back a final temporal block; record base rates, Brier/calibration, MAE, sensitivity, failure cases and source versions.
 6. **Deployment:** move from local synchronous FastAPI to queued jobs and explicit auth, quotas, cancellation, storage limits, sandboxed optional model inference and versioned APIs. Do not expose the current local server publicly.
 
-Track actual collaboration proposals in [research landscape](RESEARCH_LANDSCAPE.md) and [outreach tracker](OUTREACH_TRACKER.csv). Existing [12-week roadmap](../divergence-lab/docs/ROADMAP.md) remains the research direction. The above statuses distinguish executable results from planned work.

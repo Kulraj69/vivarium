@@ -90,4 +90,3 @@ flowchart LR
 | 6 | Communication and social experiment, inspired by OASIS/MiroFish | Explicit network topology, synthetic messages and controlled intervention; compare message reach against a non-LLM diffusion baseline |
 | 7 | External evaluation | Pre-register outcome, horizon, train/holdout split, baseline, Brier/MAE as appropriate and uncertainty calibration. Only use permitted aggregate datasets; publish failure cases |
 
-See [outreach plan](OUTREACH_PLAN.md), [tracked contacts](OUTREACH_TRACKER.csv), [project brief](PROJECT_BRIEF.md), and the [existing 12-week roadmap](../divergence-lab/docs/ROADMAP.md).

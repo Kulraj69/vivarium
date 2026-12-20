@@ -116,9 +116,6 @@ Explore [Divergence Lab](divergence-lab/README.md), an independent synthetic cit
 
 - [Engineering blueprint (PDF)](divergence-lab/docs/Vivarium_Blueprint.pdf) — full design and visual blueprint.
 - [Research landscape](docs/RESEARCH_LANDSCAPE.md) — 15 code references, teams, architecture decisions and experiment priorities.
-- [Project brief](docs/PROJECT_BRIEF.md) — current implementation, research thesis, proposed evaluation and limitations.
-- [30-day outreach plan](docs/OUTREACH_PLAN.md) — prioritized collaborators, professional contact sources and tailored draft messages.
-- [Outreach tracker](docs/OUTREACH_TRACKER.csv) — 18 potential contacts, proposed asks and preparation; no outreach sent.
 - [Divergence Lab model](divergence-lab/docs/MODEL.md) and [12-week roadmap](divergence-lab/docs/ROADMAP.md).
 
 Vivarium is a synthetic experimental system. Real-world aggregate prediction and large-scale performance have not yet been validated. This repository remains private; external outreach material and access require owner approval.
