@@ -1,2 +1,0 @@
--r requirements-core.txt
-mesa>=3.3,<4

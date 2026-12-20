@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-
-# Vivarium Core local environments and experiments
-.venv/
-runs/
