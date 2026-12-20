@@ -4,9 +4,11 @@ An open-source experiment in catching a crisis early, testing responses and find
 
 ![Rehoboam decision challenge. Food stocks have fallen 6.71% and nobody has gone hungry. Would you intervene?](docs/cover.svg)
 
-**[Download the interactive challenge](https://github.com/Kulraj69/vivarium/raw/refs/heads/main/demo/Rehoboam.html)** · [Field guide](docs/KNOWLEDGE.md) · [Engineering notes](docs/ARCHITECTURE.md) · [Contribute a case](CONTRIBUTING.md)
+**[Play Can you beat Rehoboam?](https://kulraj69.github.io/vivarium/)** · [Download for offline play](https://github.com/Kulraj69/vivarium/raw/refs/heads/main/demo/Rehoboam.html) · [Field guide](docs/KNOWLEDGE.md) · [Engineering notes](docs/ARCHITECTURE.md) · [Contribute a case](CONTRIBUTING.md)
 
-Open the downloaded HTML in your browser. Pick a response before revealing the result. Try the second ending. The challenge works offline with a saved case, no accounts, models or API keys.
+Pick a response before the hidden trial is revealed. The response with fewer food and water shortfalls wins. Compare your result, try the alternate ending and copy your score to challenge a friend. Each set of ten rounds shuffles ten saved simulations without replacement. No account or API key required.
+
+The game scores one draw. The monitor chooses a policy using paired median improvement and safety checks across multiple draws. A single win does not establish that your policy is better overall. The live site uses saved data. Use the local app to generate fresh forecasts.
 
 ## What can you do with it?
 
