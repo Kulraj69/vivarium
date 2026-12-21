@@ -1,23 +1,16 @@
-# Rehoboam research roadmap
+# Rehoboam engineering roadmap
 
-## 0.5 · A decision with an audit trail
+The [computer architecture](ARCHITECTURE.md) sets the target. The [runtime reference](FORECAST_LAB.md) covers the current Python system. Keep the reference simulations as reproducible regression tests.
 
-The current release can detect degrading food or water supply, forecast a sustained shortage, pair four responses, withhold weak recommendations and compare the warning with an independent continuation of the original scenario. The four published test cases include a false alarm.
+| Order | Deliverable | Evidence required to advance |
+| --- | --- | --- |
+| Built | Synthetic monitor, paired interventions and audit | Reproduce the saved alert, the identical-prefix false alarm and the export constraint tests. |
+| Built | Offline feedback experiment | Forecast before observing each outcome. Publish the raw error, corrected error and simple baseline together. |
+| 1 | Versioned observation archive | Use one aggregate public series. Re-ingest a batch twice and prove counts stay fixed. Replay a correction and show the earlier snapshot is unchanged. |
+| 2 | Forecast ledger and scheduler | Simulate restart during each write. Exactly one issued prediction must survive per target, cutoff, horizon and model revision. Label missing data separately. |
+| 3 | Historical evaluation | Freeze a chronological test range and baseline before tuning. Publish all eligible cutoffs, misses, false alarms and coverage, including failures. |
+| 4 | Divergence monitoring | Inject stale data, a unit change and a genuine sustained forecast error. Only the last should trigger model review. |
+| 5 | Shadow deployment | Run alongside the baseline without external actions. Test rollback and compare held-out performance with uncertainty before promotion. |
+| 6 | Scenario research | Vary recovery dates, budget and delivery lags. Report district harms and export trade-offs. Keep counterfactual outputs separate from observed outcomes. |
 
-## 0.6 · Predict recovery as well as failure
-
-The two reference endings have identical observations. No detector can distinguish them at epoch 16 without more information. Generate multiple recovery dates per observed state. Keep a persistent stress branch for comparison. Explicitly score a short intervention followed by a fresh check, including the income lost before recovery.
-
-Publish the rate of unnecessary interventions, missed crises, lead time and avoided shortfalls on held-out seeds. Preserve an untouched scenario set and a simple last-observation baseline. Report inconclusive and censored episodes separately.
-
-## 0.7 · Show who pays
-
-Report shortages, peak demand, deaths and changes in income by district. Expose objectives that prioritize revenue, scarce public funds or the worst affected district. Display trade-offs instead of hiding them in one weighted score. Test finite freight routes and time to delivery.
-
-Acceptance requires a scenario where the overall winner fails a district-level check and a visible explanation of that failure.
-
-## 0.8 · A challenge anyone can submit
-
-Define a versioned input for stock, demand and replenishment time series so a new case can be studied independently of the original generator. Add a benchmark runner that evaluates forecast timing and scoring against hidden endings, with deterministic replay. Validate on held-out synthetic cases before considering external data.
-
-A useful first submission is a small case that changes a decision. See the [contribution guide](../CONTRIBUTING.md).
+Defer distributed workers and accelerators until profiling identifies a bottleneck. Record peak memory, disk growth, throughput and end-to-end delay on a named machine.

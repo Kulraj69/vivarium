@@ -1,16 +1,23 @@
 # Rehoboam
 
-An open-source experiment in catching a crisis early, testing responses and finding out when a confident recommendation fails. Inspired by the computer in *Westworld*. Built for the fun of it.
+An open-source forecasting computer inspired by *Westworld*. The engineering question is how early a system can detect a disruption, explore responses and learn from its forecasting errors.
 
-![Rehoboam decision challenge. Food stocks have fallen 6.71% and nobody has gone hungry. Would you intervene?](docs/cover.svg)
+**[Explore the architecture](https://kulraj69.github.io/vivarium/)** · [Computer blueprint](docs/ARCHITECTURE.md) · [Forecast lab](https://kulraj69.github.io/vivarium/#watch) · [Calibration results](https://kulraj69.github.io/vivarium/#learning) · [Field guide](docs/KNOWLEDGE.md)
 
-**[Play Can you beat Rehoboam?](https://kulraj69.github.io/vivarium/)** · [Download for offline play](https://github.com/Kulraj69/vivarium/raw/refs/heads/main/demo/Rehoboam.html) · [Field guide](docs/KNOWLEDGE.md) · [Engineering notes](docs/ARCHITECTURE.md) · [Contribute a case](CONTRIBUTING.md)
+The prototype runs on a CPU. It monitors a synthetic supply system, saves a checkpoint, projects several futures and compares the warning with a separate replay. The public site contains saved results. The local Python service runs new experiments. Continuous data collection and production deployment are proposed.
 
-Pick a response before the hidden trial is revealed. The response with fewer food and water shortfalls wins. Compare your result, try the alternate ending and copy your score to challenge a friend. Play 30 rounds across three crises. Both sides must keep exports open in two of the cases. The first attempt at each trial counts for this session. A rematch link gives a friend the exact same draw. No account or API key required.
-
-The game scores one draw. The monitor chooses a policy using paired median improvement and safety checks across multiple draws. A single win does not establish that your policy is better overall. The live site uses saved data. Use the local app to generate fresh forecasts.
-
-[Try a shared round](https://kulraj69.github.io/vivarium/#challenge/19/4) · [How scoring works](docs/KNOWLEDGE.md#13--thirty-rounds-and-same-trial-links)
+```mermaid
+flowchart TD
+    A[Observed stocks and flows] --> B[State at warning time]
+    B --> C[No-aid forecast]
+    B --> D[Matched interventions]
+    C --> E[Validation and harm checks]
+    D --> E
+    E --> F[Recommendation or abstention]
+    A --> G[Later observations]
+    F --> H[Forecast audit]
+    G --> H
+```
 
 ## What can you do with it?
 
@@ -29,7 +36,7 @@ python -m pip install -r requirements-core.txt
 python -m rehoboam
 ```
 
-Open [Crisis watch](http://127.0.0.1:8790), select **New run**, change severity or seed and run the watch. The initial case is saved. A fresh watch runs locally and can take a minute or more. The [knowledge base](http://127.0.0.1:8790/#guide) is searchable. [Futures](http://127.0.0.1:8790/futures) supports manual scenario comparisons.
+Open [Forecast lab](http://127.0.0.1:8790/#watch), select **New run**, change severity or seed and run the watch. The initial case is saved. A fresh watch runs locally and can take a minute or more. The [knowledge base](http://127.0.0.1:8790/#guide) is searchable. [Futures](http://127.0.0.1:8790/futures) supports manual scenario comparisons.
 
 For a reproducible JSON result, run the same monitor without the UI.
 
@@ -38,27 +45,31 @@ python -m rehoboam watch rehoboam_examples/scenario.json --draws 5 --checks 10 -
 ```
 
 <details>
-<summary><strong>Spoilers · The first warning and the case that fooled it</strong></summary>
+<summary><strong>Reference experiment and false alarm</strong></summary>
 
 The monitor alerted at epoch 16. The no-aid replay experienced its first shortage at 35 and crossed the sustained crisis threshold at 42. Forecast onset was 37. The timing estimate was five steps early.
 
-| Response | Median shortfalls prevented | Wins against no aid | Median public spend | Median export revenue lost |
+| Response | Median shortfalls prevented | Improvements over no aid | Median public spend | Median export revenue lost |
 | --- | ---: | ---: | ---: | ---: |
 | Retain essentials | 99.5 | 10/10 | 0 | 1,445 |
 | Deliveries | 32 | 10/10 | 838 | 108 |
 | Cash aid | −11 | 3/10 | 809 | 14 |
 | No aid | 0 | — | 0 | 0 |
 
-The leading response kept food and water in local markets. It sacrificed income. The 95% Wilson interval for improvement over no aid was 72.2–100% under simulated persistence. Each draw varies replenishment loss and decision ordering. The two top options won equally often against no aid. The size of the improvement decided the ranking.
+The leading response kept food and water in local markets. It sacrificed income. The 95% Wilson interval for improvement over no aid was 72.2–100% under simulated persistence. Each draw varies replenishment loss and decision ordering. The two top options improved on no aid equally often. The size of the improvement decided the ranking.
 
 Change just one input, ending the drought at 18 instead of 45, and the monitor issues the same alert but no one ever goes short. **The false alarm is part of the demo.** See [recorded trials](rehoboam_examples/watch.json) and [controls](rehoboam_examples/controls.json).
 
 </details>
 
-## Help break the forecast
+## Learning from forecast errors
 
-Find a missed crisis, report a policy that wins on average but hurts a district, or add uncertainty about recovery time. [Start with the case protocol](CONTRIBUTING.md). Star the project if you want to follow the next experiment.
+Run `python -m rehoboam.calibration` to replay the saved observations. After 20 warm-up episodes, the mean squared probability error over 75 further episodes was 0.4756 for raw stress projections, 0.2523 after correction and 0.2532 for a simple frequency baseline. The corrected estimate closely tracks that baseline. The experiment has yet to demonstrate a reliable advantage over it.
 
-[Architecture and API](docs/ARCHITECTURE.md) · [Research roadmap](docs/ROADMAP.md) · [Case submission guide](CONTRIBUTING.md) · [Earlier project notes](https://github.com/Kulraj69/vivarium/blob/0e376cd8d2bb64dc5dfc43b767b68d0ff5dc50c0/README.md)
+## Test the model
+
+Find a missed crisis, report a policy that helps on average but hurts a district, or add uncertainty about recovery time. [Start with the case protocol](CONTRIBUTING.md).
+
+[Runtime and API](docs/FORECAST_LAB.md) · [Research roadmap](docs/ROADMAP.md) · [Case submission guide](CONTRIBUTING.md) · [Earlier project notes](https://github.com/Kulraj69/vivarium/blob/0e376cd8d2bb64dc5dfc43b767b68d0ff5dc50c0/README.md)
 
 Rehoboam uses synthetic data throughout. It has no validated predictive accuracy for real populations. Recommendations are advisory. No action is automatically applied. The repository URL and internal Python engine retain the historical Vivarium name for compatibility.

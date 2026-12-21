@@ -108,7 +108,7 @@ The API and node syntax were tested. A real browser rendering attempt was blocke
 | P0 | Unified evolving world | Birth/death, lineage, stocks, companies, communities and trade in one tick loop; run many seeds, add explicit reproduction demographics and institution budgets. Primitive version implemented. |
 | P0 | Forecast observability | Branch trajectory, divergence indices, time scrubber, inspection, archive and ensemble. Implemented; browser visual verification pending. |
 | P1 | Behavior and institutions | Improve learned state/action policy, heterogeneous prices, vacancy creation, firm exits, workforce budgets, family aid and trade network. Compare to transparent null models. |
-| P1 | Scenario planner | Arbitrary future intervention constraints, fixed common checkpoint, alternative policies under equal budgets, interval calibration and sensitivity to parameters, not leaderboard-style single seed. |
+| P1 | Scenario planner | Arbitrary future intervention constraints, fixed common checkpoint, alternative policies under equal budgets, interval calibration and sensitivity to parameters. |
 | P1 | Live model experiments | Pin installed Ollama weights; evaluate actual token spend, latency, coercion-resistant structured proposals, action validity and outcome differences under matched model-call budgets. |
 | P2 | Evidence | Add permitted public aggregate data with source/version, no real-person profiles, rolling-origin forecast baselines and reliability checks. |
 | P2 | Infrastructure | Background worker queue, immutable artifacts, cancellation, database metadata, exact state/ledger transitions before speed optimization. |

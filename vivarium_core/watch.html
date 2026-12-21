@@ -1,52 +1,65 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Can you beat Rehoboam?</title>
-<meta name="description" content="Food is running out. Pick a response, play a hidden simulation, and compare your result with Rehoboam.">
-<meta name="theme-color" content="#090e11">
-<meta property="og:title" content="Can you beat Rehoboam?">
-<meta property="og:description" content="Three crises. Thirty futures. Can you make the better call?">
+<title>Rehoboam · Computer architecture</title>
+<meta name="description" content="Explore the architecture of an open-source forecasting computer, its synthetic experiments and the limits of its predictions.">
+<meta name="theme-color" content="#0c1012">
+<meta property="og:title" content="Rehoboam · Forecasting computer">
 <style>
 :root{color-scheme:dark;--bg:#0c1012;--line:#293235;--fog:#a6b0b2;--lime:#c3f19e;--hot:#ff9978;--ink:#f1f2eb;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}header,main,footer{width:min(1200px,92%);margin:auto}header,.row,nav,.tools,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap}header,.row,footer{justify-content:space-between}header{min-height:80px;border-bottom:1px solid var(--line);padding-block:14px}nav{gap:22px}.brand{display:flex;align-items:center;gap:13px;letter-spacing:3px;font-size:17px;font-weight:650;color:var(--ink)}.logo{height:29px;width:29px;border-radius:50%;border:1px solid currentColor;box-shadow:inset 0 0 0 4px var(--bg),inset 0 0 0 5px currentColor;position:relative;transform:rotate(30deg)}.logo:after{content:"";position:absolute;top:-5px;height:37px;background:currentColor;left:13px;width:1px}
 a{color:var(--fog);text-decoration:none}a:hover,a[aria-current=page]{color:var(--lime)}button,select,input,.button{color:var(--ink);background:#171d1f;border:1px solid #394345;font:inherit;font-size:14px;cursor:pointer;border-radius:7px;padding:9px 14px;max-width:100%}button:hover,.button:hover,select:hover{border-color:var(--lime)}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--lime);outline-offset:3px}input{cursor:text;min-width:0}button:disabled{opacity:.6;cursor:wait}.primary{background:var(--lime);color:#12200f;border-color:transparent;font-weight:600}.kicker,small,footer,.stat span,.caption{font:12px/1.65 var(--mono);letter-spacing:.055em;color:var(--fog)}.kicker{text-transform:uppercase;letter-spacing:.12em;color:var(--lime)}.alarm{color:var(--hot)}.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,1fr);align-items:center;gap:20px;padding:34px 0}
 h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-spacing:-.055em;font-weight:480;margin:17px 0 20px;text-wrap:balance}h2{font-size:24px;letter-spacing:-.03em;font-weight:520}h3{font-size:18px;font-weight:540}p{color:#b8c1c1;max-width:70ch;margin:9px 0 18px}.lead{font-size:17px;max-width:55ch}.orb{position:relative;max-width:390px;justify-self:center;width:100%;aspect-ratio:1}.orb svg{width:100%;display:block}.center{display:grid;align-content:center;justify-items:center;position:absolute;inset:0;pointer-events:none}.center b{font-weight:450;font-size:clamp(32px,4.5vw,56px);line-height:1.1;letter-spacing:-.05em}.center small{font-size:11px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding:23px 0}.stat{padding:0 26px;border-left:1px solid var(--line)}.stat:first-child{border:0;padding-left:0}.stat b{font-weight:500;font-size:clamp(22px,2.5vw,32px);letter-spacing:-.04em;display:block}.stat span{display:block;letter-spacing:0}.block{padding:34px 0;border-bottom:1px solid var(--line)}.panel{padding:23px;background:#12181a;border:1px solid var(--line);border-radius:12px}.split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(270px,1fr);gap:28px;margin-top:20px}.green{color:var(--lime)}#chart svg{width:100%;display:block}#chart{min-width:0}.scale{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--fog);margin:20px 0 6px}
-.scroll{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{border-bottom:1px solid var(--line);padding:14px 10px}th{font-size:13px;color:var(--fog);font-weight:450}td:first-child,th:first-child{text-align:left;padding-left:0}tr.best td{color:var(--lime)}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}.choices button{text-align:left;padding:17px}.choices b,.choices span{display:block}.choices span{color:var(--fog);font-size:13px;margin-top:5px}
+.scroll{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{border-bottom:1px solid var(--line);padding:14px 10px}th{font-size:13px;color:var(--fog);font-weight:450}td:first-child,th:first-child{text-align:left;padding-left:0}tr.best td{color:var(--lime)}
 #kb{display:grid;grid-template-columns:minmax(215px,1fr) 2.5fr;gap:40px;padding:28px 0}aside button{display:block;border-radius:0;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;width:100%;padding:13px 4px}aside button.active{color:var(--lime)}article{max-width:68ch}article p{font-size:17px;line-height:1.72;overflow-wrap:anywhere}.form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}label{display:block;font-size:13px;color:var(--fog)}label input,label select{display:block;width:100%;margin-top:6px}footer{padding:24px 0 38px}summary{cursor:pointer;color:var(--lime)}#notice{color:var(--hot)}[hidden]{display:none!important}.note{font-size:13px}
 @media(max-width:850px){.hero{grid-template-columns:1fr 260px}.split{grid-template-columns:1fr}.stat{padding:0 12px}nav{order:3;width:100%}.center small{font-size:10px}}
-@media(max-width:650px){.hero,#kb{grid-template-columns:1fr}.hero{padding:26px 0;gap:4px}.orb{max-width:255px}.stats,.form{grid-template-columns:1fr 1fr;row-gap:18px}.stat:nth-child(odd){border:none;padding-left:0}nav{font-size:13px;gap:15px}.brand{font-size:14px}.panel{padding:16px}.choices{grid-template-columns:1fr}.tools{gap:8px}.block{padding:24px 0}.lead,article p{font-size:15px}#topics{max-height:200px;overflow:auto}#kb{gap:25px}header{gap:12px}.stat span{font-size:11px}.stat b{font-size:22px}}
-body:has(#challenge:not([hidden])){background:radial-gradient(ellipse at 74% 26%,#162b29 0,transparent 43%),#090e11}
-#challenge{padding-bottom:18px}
-.pitch{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:18px;padding:28px 0 36px}
-.pitch h1{font-size:clamp(52px,6.9vw,96px);line-height:.99;letter-spacing:-.067em;margin:22px 0 24px;font-weight:510}
-.pitch em{font-style:normal;color:var(--lime)}.pitch .lead{max-width:43ch;font-size:clamp(17px,1.55vw,21px);color:#dee5df}.pitch .note{max-width:57ch;font-size:15px}
-.dot{width:7px;height:7px;background:var(--lime);display:inline-block;border-radius:50%;box-shadow:0 0 14px #b1fe97;margin:0 7px 1px 1px}
-.dial{width:min(100%,445px);position:relative;aspect-ratio:1;justify-self:center}.dial canvas{width:100%;display:block}.dial b{color:#ffad90;font-size:clamp(32px,4.3vw,59px);margin:4px 0}.dial small{letter-spacing:.14em;color:#c3d0ca}
-#choices{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:16px}
-#choices button{background:linear-gradient(125deg,#192224,#101619);border-color:#344143;padding:21px;transition:background .18s,transform .18s,border-color .18s;border-radius:13px}
-#choices button:hover,#choices button:focus-visible{border-color:var(--lime);background:#1a2926;transform:translateY(-3px)}
-#choices button b{font-size:19px;letter-spacing:-.02em;font-weight:540}
-#choices button span{font-size:14px;color:#acb8b9}#choices .icon{display:flex;justify-content:space-between;align-items:center;color:#c3f19e;margin:0 0 25px;font:13px var(--mono)}
-.support{margin-top:28px;border-top:1px solid var(--line);padding:24px 0 0}.meter{height:8px;border-radius:12px;background:#253033;margin:9px 0 24px}.meter i{display:block;height:100%;border-radius:10px}
-#score{outline:none}#share{color:#112011}#copied{overflow-wrap:anywhere}
-@media(max-width:940px){#choices{grid-template-columns:1fr 1fr}.pitch{padding:28px 0}.dial small{font-size:9px}}
-@media(max-width:650px){.pitch{grid-template-columns:1fr minmax(112px,35%);gap:7px;padding:26px 0 16px}.pitch>div:first-child{display:contents}.pitch .kicker,.pitch p{grid-column:1/-1}.pitch .kicker{font-size:10px}.pitch h1{font-size:clamp(30px,8.4vw,51px);grid-row:2;grid-column:1;margin:12px 0}.dial{grid-row:2;grid-column:2}.dial b{font-size:clamp(14px,4vw,23px)}.dial small{display:none}.pitch p{margin:2px 0}.pitch .lead{font-size:16px}.pitch .note{font-size:13px}#choices button{padding:14px 12px;align-self:stretch}#choices button b{font-size:16px}#choices button span{font-size:12px}#choices .icon{margin-bottom:12px}#choices{gap:10px}#challenge h2{font-size:20px}#challenge .row{gap:4px}#challenge .support{gap:12px}#challenge .note{font-size:13px}header .brand{letter-spacing:.12em}}
-@media(max-width:355px){#choices{grid-template-columns:1fr}#choices button .icon{display:none}.pitch{grid-template-columns:1fr}.dial{display:none}}
-.season{padding-top:16px;gap:8px}.season b{font:13px var(--mono);color:var(--lime)}.season small{font-size:11px}
-.rail{height:3px;background:#233033;margin:10px 0 0}.rail div{height:100%;background:var(--lime);transition:width .3s}
-#choices button:disabled{opacity:.46;cursor:not-allowed;transform:none;border-color:#354543;background:#111719}
-.rankrow{padding:12px 0;border-top:1px solid var(--line)}.rankrow b{font:14px var(--mono)}#alternatePanel{padding-top:16px;margin-top:10px;border-top:1px solid var(--line)}
-#reserveRule{color:var(--lime)}#resultInfo h3{margin-bottom:12px}
-@media(max-width:650px){.season b{font-size:12px}.season small{font-size:10px}.pitch{padding-block:15px}.season{padding-top:12px}}
+@media(max-width:650px){.hero,#kb{grid-template-columns:1fr}.hero{padding:26px 0;gap:4px}.orb{max-width:255px}.stats,.form{grid-template-columns:1fr 1fr;row-gap:18px}.stat:nth-child(odd){border:none;padding-left:0}nav{font-size:13px;gap:15px}.brand{font-size:14px}.panel{padding:16px}.tools{gap:8px}.block{padding:24px 0}.lead,article p{font-size:15px}#topics{max-height:200px;overflow:auto}#kb{gap:25px}header{gap:12px}.stat span{font-size:11px}.stat b{font-size:22px}}
+
+#architecture .hero{grid-template-columns:1.05fr 1fr;gap:4%;padding:42px 0}
+#architecture h1{font-size:clamp(48px,6.2vw,88px);line-height:1.01}
+#architecture .lead{max-width:43ch;margin:24px 0}
+#board{display:block;width:100%;background:radial-gradient(ellipse at 38% 50%,#14231f,transparent 70%)}
+#layers{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px;margin:12px 0 24px}
+#layers button{border-radius:0;border-width:0 0 1px;background:none;padding:14px 0;text-align:left;font-size:16px}
+#layers button[aria-pressed=true],#layers button:hover{color:var(--lime);border-color:var(--lime)}
+#detail p{margin-bottom:0}
+#losses{grid-template-columns:repeat(3,minmax(0,1fr))}#learning .stat b{font-family:var(--mono)}
+#learning .scroll{max-width:780px}
+@media(max-width:790px){#losses{grid-template-columns:1fr}#losses .stat{border:none;padding:0}#architecture h1{font-size:clamp(36px,10vw,60px)}#architecture .hero{grid-template-columns:1fr;gap:12px;padding:28px 0 0}#board{max-width:480px;margin:auto}#layers{grid-template-columns:repeat(2,1fr);gap:0 12px}#layers button{font-size:14px}}
 </style></head><body>
-<header><a href="#watch" class="brand"><i class="logo"></i>REHOBOAM</a>
-<nav><a href="#watch">Crisis watch</a><a href="#challenge">Challenge</a><a href="#guide">Knowledge base</a><a id="futures" href="/futures">Futures</a></nav>
-<button id="export">Export JSON ↓</button><a class="button" id="star" href="https://github.com/Kulraj69/vivarium" target="_blank" rel="noopener">☆ Star on GitHub</a></header>
+<header><a href="#architecture" class="brand"><i class="logo"></i>REHOBOAM</a>
+<nav><a href="#architecture">Architecture</a><a href="#watch">Forecast lab</a><a href="#learning">Calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a></nav>
+<button id="export" hidden>Export JSON ↓</button></header>
 <main>
-<section id="watch">
+<section id="architecture">
+<div class="hero"><div>
+<div class="kicker">System design &nbsp; / &nbsp; Research prototype</div>
+<h1>Rehoboam<br><span class="green">forecasting computer</span></h1>
+<p class="lead">How early can we detect a crisis? Rehoboam reconstructs a system from observations, projects possible futures and checks its predictions against what happens next.</p>
+<div class="tools"><a class="button primary" href="#watch">Inspect a forecast →</a>
+<a class="button" href="https://github.com/Kulraj69/vivarium/blob/main/docs/ARCHITECTURE.md">Read the blueprint ↗</a></div>
+<p class="note">The working prototype uses synthetic data. Live feeds and continuous operation are planned.</p></div>
+<svg id="board" viewBox="0 0 500 408" role="img" aria-label="Proposed stack from persistent storage through state and forecast computation to human review"></svg>
+</div>
+<div class="block" style="border-top:1px solid var(--line)">
+<div class="row"><h2>Inside the machine</h2><small>SELECT A SUBSYSTEM</small></div>
+<div id="layers"></div><div class="panel" id="detail" aria-live="polite"></div>
+</div>
+<div class="block"><div class="kicker">Hardware proposal &nbsp; / &nbsp; Single workstation</div>
+<h2>8 CPU cores · 32 GB RAM · 1 TB NVMe</h2>
+<p>Keep the observation log and snapshots on disk. Use memory for the active state and distribute independent projections across CPU workers. The current engine runs on a CPU. These capacity targets still need load testing.</p></div></section>
+<section id="learning" hidden><div class="block">
+<div class="kicker">Offline experiment / Synthetic episodes</div><h1>Learning from errors</h1>
+<p class="lead" id="sample"></p><p>Each forecast estimates the chance of a sustained shortage in the next 28 steps. After each replay, the computer updates the estimate for similar forecasts. Lower mean squared probability error is better.</p>
+<div class="stats" id="losses"></div>
+<p id="finding"></p></div><section class="block"><h2>When the model expects a crisis</h2>
+<p>Each episode has three forecasts that assume the disruption persists. Actual supply can recover earlier. The table includes the warm-up episodes.</p>
+<div class="scroll"><table><thead><tr><th>Stress draws with crisis</th><th>Episodes</th><th>Observed crises</th><th>Frequency</th></tr></thead><tbody id="bins"></tbody></table></div>
+<p>This experiment runs in seed order. It leaves the forecast lab’s policy decisions unchanged.</p><a class="green" href="#guide/13">Read the method →</a></section></section>
+<section id="watch" hidden><div class="kicker" style="padding-top:22px">Forecast lab / Synthetic scenario</div>
 <div class="hero"><div><div class="kicker alarm" id="flag"></div><h1 id="action"></h1><p class="lead" id="why"></p>
-<div class="tools"><a href="#evidence" class="button">Inspect evidence ↓</a><button class="primary" id="new">New run</button><a href="#challenge" class="button" id="play">Try the challenge →</a></div></div>
+<div class="tools"><a href="#evidence" class="button">Inspect evidence ↓</a><button class="primary" id="new">New run</button></div></div>
 <div class="orb"><svg viewBox="-190 -190 380 380" aria-hidden="true" id="orb"></svg><div class="center"><small>NO-AID RISK</small><b id="risk"></b><small id="count"></small></div></div></div>
 <div class="stats" id="stats"></div>
 <form id="form" class="block" hidden>
@@ -68,43 +81,13 @@ body:has(#challenge:not([hidden])){background:radial-gradient(ellipse at 74% 26%
 <div id="chart"><div class="scale"><span class="alarm">━ No aid</span><span id="seriesLabel" class="green"></span><span>Shortfalls per epoch</span></div><div id="plot"></div><small id="chartnote"></small></div>
 <div class="panel"><div class="kicker" id="selected"></div><h2 id="wins"></h2><p id="bounds"></p><p id="cost"></p><a href="#guide/07" class="green">How confidence works →</a></div>
 </div>
-<div class="scroll"><table><thead><tr><th>Response</th><th>Shortfalls avoided</th><th>Wins vs no aid</th><th>Peak need</th><th>Public spend</th><th>Export loss</th><th>Eligible</th></tr></thead><tbody id="rows"></tbody></table></div>
-<p class="note">Validation medians except for wins and eligibility. Peak need counts people missing essentials in the worst epoch. The ranking prioritizes shortages and checks health deaths and shortfall rates. Export income is reported separately.</p>
+<div class="scroll"><table><thead><tr><th>Response</th><th>Shortfalls avoided</th><th>Improved vs no aid</th><th>Peak need</th><th>Public spend</th><th>Export loss</th><th>Eligible</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">Validation medians except for improvement counts and eligibility. Peak need counts people missing essentials in the worst epoch. The ranking prioritizes shortages and checks health deaths and shortfall rates. Export income is reported separately.</p>
 </div>
 <details><summary>Investigation history and replay audit</summary><p id="audit"></p><div id="scans"></div></details>
 </section></section>
-<section id="challenge" hidden>
-<div class="row season"><b id="tally" aria-live="polite"></b><small>3 cases &nbsp; / &nbsp; <span id="progress"></span> &nbsp; / &nbsp; this session</small><button id="resetSession" hidden>New session</button></div>
-<div class="rail"><div id="progressbar"></div></div>
-<div id="brief">
-<div class="pitch">
-<div><div class="kicker"><span class="dot"></span> <span id="caseName"></span></div>
-<h1>Can you beat<br><em>Rehoboam?</em></h1>
-<p class="lead" id="briefing"></p>
-<p class="note" id="rules"></p></div>
-<div class="dial"><canvas id="pulse" width="820" height="820" aria-hidden="true"></canvas>
-<div class="center"><small>FOOD RESERVES</small><b id="drop"></b><small>IN THREE EPOCHS</small></div></div>
-</div>
-<div class="row"><h2>Choose your response</h2><small>One hidden trial · Lowest total wins</small></div>
-<div id="choices" class="choices"></div>
-<p class="note">One shortfall means one person missed food or water for one epoch. Lowest total wins. Public spending and lost export income are shown separately.</p>
-</div>
-<section class="block" id="reveal" aria-live="polite" hidden>
-<div class="kicker" id="caseNo"></div><h1 id="score" tabindex="-1"></h1>
-<div class="split">
-<div><div class="panel" id="versus"></div><p id="answer"></p><p class="note" id="tradeoff"></p>
-<div class="tools"><button id="retry" class="primary">Next round ↻</button><button id="invite">Copy rematch link</button><button id="share">Copy result</button><button id="review">See evidence</button></div>
-<p class="note" id="copied" role="status"></p></div>
-<div class="panel" id="resultInfo"><h3>All options in this trial</h3><div id="allScores"></div>
-<div id="alternatePanel"><div class="kicker alarm">An alternate ending</div>
-<h2>What if supply recovers early?</h2>
-<p id="twist"></p><div class="tools"><button id="alternate">Reveal the second replay</button><a href="#guide/12" class="green">Read the audit →</a></div></div></div>
-</div>
-<div class="row support"><div><h3>Want to see the next crisis?</h3><span class="note">Follow the open-source experiment or bring a case that fools it.</span></div>
-<a class="button" href="https://github.com/Kulraj69/vivarium" target="_blank" rel="noopener">☆ Star on GitHub ↗</a></div>
-</section></section>
-<section id="guide" hidden><div class="block"><div class="kicker">Field guide / v0.6</div><div class="row"><h1>Knowledge base</h1><input id="search" type="search" placeholder="Search topics or terms" aria-label="Search the knowledge base"></div><div id="kb"><aside id="topics"></aside><article id="article"></article></div></div></section>
-</main><footer><span id="mode"></span><span>Rehoboam 0.6 · Synthetic research only</span><a href="https://github.com/Kulraj69/vivarium" rel="noreferrer">Source on GitHub ↗</a></footer>
+<section id="guide" hidden><div class="block"><div class="kicker">Field guide / Methods</div><div class="row"><h1>Knowledge base</h1><input id="search" type="search" placeholder="Search topics or terms" aria-label="Search the knowledge base"></div><div id="kb"><aside id="topics"></aside><article id="article"></article></div></div></section>
+</main><footer><span id="mode"></span><span>Rehoboam · Synthetic research only</span><a href="https://github.com/Kulraj69/vivarium" rel="noreferrer">Source on GitHub ↗</a></footer>
 <script type="application/json" id="data">__WATCH__</script><script>
 'use strict';
 const $=id=>document.getElementById(id), put=(id,value)=>$(id).textContent=value;
@@ -116,18 +99,56 @@ const describe={cash:'Give cash to those with the lowest balances.',supply:'Buy 
 let state=saved, scan, busy=false;
 function el(tag,text){const n=document.createElement(tag);n.textContent=text;return n}
 function median(values){const x=values.slice().sort((a,b)=>a-b),n=x.length;return (x[Math.floor(n/2)]+x[Math.floor((n-1)/2)])/2}
-function go(id){location.hash=id;route()}
 function route(){
- const key=location.hash.slice(1).split('/')[0]||(offline?'challenge':'watch');
- $('export').hidden=key==='challenge'||key==='guide';
- $('star').hidden=!$('export').hidden;
- if(key==='challenge')routeTrial();
- const panel=['guide','challenge'].includes(key)?key:'watch';
- for(const id of ['watch','challenge','guide'])$(id).hidden=id!==panel;
+ const key=location.hash.slice(1).split('/')[0];
+ const pages=['architecture','watch','learning','guide'];
+ const panel=key==='evidence'?'watch':pages.includes(key)?key:'architecture';
+ $('export').hidden=panel!=='watch';
+ for(const id of pages)$(id).hidden=id!==panel;
  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+panel?'page':'false'));
  if(panel==='guide'){$('search').value='';guide(location.hash.split('/')[1])}
  if(key==='evidence')$('evidence').scrollIntoView();else window.scrollTo(0,0)
 }
+const layers=[
+ ['Observation','Prototype','The detector reads inventory and replenishment changes at each step. A proposed feed adapter would also record when each public observation became available and retain later corrections.'],
+ ['State memory','Prototype','A checkpoint freezes balances, resources and event history at the alert. Each branch starts from a copy. A future time-indexed store would support replay at any historical cutoff.'],
+ ['Forecasting','Implemented for synthetic data','The engine estimates supply loss and runs a group of no-aid projections. It investigates interventions when at least half of the projections reach the crisis threshold.'],
+ ['Interventions','Implemented for synthetic data','The engine tests cash, delivery and export restrictions with matched disturbances. It checks the preferred policy on separate draws and can withhold a recommendation. No action is executed.'],
+ ['Divergence','Replay audit','In the reference case, crisis onset was projected at step 37 and observed at step 42. A second episode with identical early observations recovered without a crisis. Continuous detection on external feeds is proposed.'],
+ ['Feedback','Offline experiment','The calibration module learns how often earlier warnings led to a crisis. A future production service would compare candidate revisions with simple baselines on unseen time windows before promotion.']
+];
+function inspect(i){
+ const [title,status,copy]=layers[i],k=el('div',status);k.className='kicker';
+ $('detail').replaceChildren(k,el('h2',title),el('p',copy));
+ [...$('layers').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+}
+layers.forEach(([name],i)=>{const b=el('button','0'+(i+1)+'  /  '+name);b.onclick=()=>inspect(i);$('layers').append(b)});
+inspect(0);
+function stack(){
+ let svg='<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#43514e"/></pattern></defs><rect width="500" height="408" fill="url(#grid)"/>';
+ const names=['NVMe log','RAM state','CPU workers','Review'];
+ for(let j=0;j<4;j++){
+  const y=302-73*j,c=j===3?'#c3f19e':'#87a8a1';
+  svg+='<g transform="translate(183 '+y+')"><path d="M-150 0V11L0 85L150 11V0" fill="#172729" stroke="'+c+'"/>';
+  svg+='<g transform="matrix(1 .49 -1 .49 0 -74)"><rect width="150" height="150" fill="#102021" stroke="'+c+'"/>';
+  for(let i=8;i<145;i+=8)svg+='<path d="M'+i+' 0V150 M0 '+i+'H150" stroke="'+c+'" opacity=".2" stroke-width=".7"/>';
+  const n=[5,8,4,1][j],step=110/n;
+  for(let x=0;x<n;x++)for(let z=0;z<n;z++){
+   svg+='<rect x="'+(22+x*step)+'" y="'+(22+z*step)+'" width="'+(step-4)+'" height="'+(step-4)+'" rx="2" stroke="'+c+'" fill="'+c+'" fill-opacity="'+(.08+((x*3+z)%5)*.085)+'"/>';
+  }
+  if(j===3)for(let i=10;i<54;i+=4)svg+='<circle cx="75" cy="75" r="'+i+'" stroke="'+c+'" fill="none" stroke-width=".8"/>';
+  svg+='</g><path d="M142 0H182" stroke="'+c+'"/><circle cx="142" r="3" fill="'+c+'"/><text x="191" y="5" font-size="15" font-family="monospace" fill="'+c+'">'+names[j]+'</text></g>';
+ }
+ $('board').innerHTML=svg
+}
+stack();
+const {warmup,evaluated,losses,counts}=payload.calibration;
+put('sample',warmup+' episodes initialize the estimates. The next '+evaluated+' are evaluated before their outcomes enter memory.');
+for(const [name,key] of [['Raw estimate','raw'],['Corrected estimate','corrected'],['Historical frequency','base']]){
+ const box=el('div','');box.className='stat';box.append(el('span',name),el('b',losses[key].toFixed(4)));$('losses').append(box)
+}
+put('finding','The absolute difference between the corrected estimate and the historical baseline is '+Math.abs(losses.corrected-losses.base).toFixed(4)+'. This sample gives little evidence of an advantage over the baseline.');
+counts.forEach(([n,h],i)=>{const row=el('tr','');for(const v of [i+' of 3',n,h,n?(100*h/n).toFixed(1)+'%':'—'])row.append(el('td',v));$('bins').append(row)});
 function ring(risk){
  let html='<circle r="178" stroke="#303c40" fill="none"/><circle r="100" stroke="#303c40" fill="none"/>';
  for(let i=0;i<120;i++)html+='<path d="M0 -174v'+(i%10===0?10:4)+'" transform="rotate('+(i*3)+')" stroke="#556266"/>';
@@ -184,129 +205,11 @@ function chart(){
  for(const j of new Set([0,1,2,3,4].map(i=>Math.round((scan.horizon-1)*i/4))))svg+='<text fill="#abb7b8" text-anchor="middle" x="'+X(j)+'" y="233">'+(state.through+1+j)+'</text>';
  curves.forEach((values,k)=>{svg+='<polyline fill="none" stroke="'+(k?'#c3f19e':'#ff9978')+'" stroke-width="2.7" stroke-linejoin="round" points="'+values.map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>'});
  $('plot').innerHTML=svg+'</svg>';put('seriesLabel','━ '+row.label);
- put('chartnote','Epochs '+(state.through+1)+'–'+(state.through+scan.horizon)+' · '+(draws.length>1?'Median at each epoch':'One matched pair')+' · Table and win rates use all checks.');
- put('selected',row.label+' / validation');put('wins',w.wins+' of '+w.n+' wins vs no aid');
+ put('chartnote','Epochs '+(state.through+1)+'–'+(state.through+scan.horizon)+' · '+(draws.length>1?'Median at each epoch':'One matched pair')+' · Table and improvement rates use all checks.');
+ put('selected',row.label+' / validation');put('wins',w.wins+' of '+w.n+' improved vs no aid');
  put('bounds','95% Wilson interval '+w.wilson95_pct.join('–')+'%. '+(row.eligible?'Passed the aggregate harm checks.':'Failed an aggregate harm check.'));
  put('cost','Median public spend '+fmt(row.spent)+' credits. Median change in export income '+fmt(-row.exports_lost)+' credits. '+(row.policy===scan.decision.candidate?scan.decision.reason:''));
 }
-function orbit(ctx,size,t){
- const pi=Math.PI;
- ctx.clearRect(0,0,size,size);ctx.save();ctx.scale(size/420,size/420);ctx.translate(210,210);
- const circle=(r,color,weight=1)=>{ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=weight;ctx.arc(0,0,r,0,pi*2);ctx.stroke()};
- circle(197,'#3a5554');circle(97,'#3b5551');circle(88,'#2b413e');
- ctx.save();
- for(let j=0;j<120;j++){ctx.rotate(pi/60);ctx.strokeStyle=j%10?'#526c65':'#ceffd3';ctx.beginPath();ctx.moveTo(0,-192);ctx.lineTo(0,j%10?-188:-181);ctx.stroke()}
- ctx.restore();
- for(let k=0;k<36;k++){
-  ctx.beginPath();ctx.lineWidth=k%8===0?1.1:.7;
-  ctx.strokeStyle=k>29?'rgba(203,245,192,.76)':'rgba(140,208,192,.56)';
-  for(let j=0;j<=300;j++){
-   const a=j*pi/150,w=Math.sin(3*a+t*.31+k*.11)*7+Math.sin(a*11-k*.22+t*.57)*4;
-   const r=111+k*1.48+w+(9+6*Math.sin(t*.4))*Math.pow(Math.cos(a*2+t*.14),10)*Math.sin(a*27+t*.8+k*.06);
-   const x=r*Math.cos(a),y=r*Math.sin(a);if(!j)ctx.moveTo(x,y);else ctx.lineTo(x,y);
-  }ctx.closePath();ctx.stroke();
- }
- ctx.rotate(.15*t-.7);ctx.beginPath();ctx.strokeStyle='#ff9872';ctx.lineWidth=3;ctx.arc(0,0,197,-.42,0);ctx.stroke();
- ctx.fillStyle='#ffbc9e';ctx.beginPath();ctx.arc(197,0,5,0,2*pi);ctx.fill();ctx.restore();
-}
-const logoCanvas=$('pulse'),motion=matchMedia('(prefers-reduced-motion: reduce)');
-let lastFrame=-1000;
-function paint(time){
- if(!$('challenge').hidden&&!$('brief').hidden&&time-lastFrame>60){
-  orbit(logoCanvas.getContext('2d'),logoCanvas.width,time/1000);lastFrame=time;
- }
- if(!motion.matches)requestAnimationFrame(paint)
-}
-orbit(logoCanvas.getContext('2d'),logoCanvas.width,0);
-if(!motion.matches)requestAnimationFrame(paint);
-__SESSION_LOGIC__
-const session=challengeSession([saved,...payload.contracts]);
-const caseNames=['Open reserves','Trade pact','Dry season'];
-let checks,model,round,picked,shareText='',rematchURL='',trial,rematchMode=false;
-function updateBoard(){
- const s=session.stats();
- const count=(n,word,plural=word+'s')=>n+' '+(n===1?word:plural);
- put('tally',[count(s.wins,'win'),count(s.ties,'tie'),count(s.losses,'loss','losses')].join('  ·  '));
- put('progress',s.count+' / '+s.total+' scored');
- $('progressbar').style.width=100*s.count/s.total+'%';
- $('resetSession').hidden=s.count!==s.total;
-}
-function startCase(t,linked=false){
- trial=t;rematchMode=linked;checks=t.scan.checks;model=t.scan.decision.action;round=t.number-1;picked=null;
- const event=t.scan.signal,cfg=t.data.config;
- put('caseName',(linked?'Rematch · ':'')+caseNames[t.index]+'  /  Epoch '+event.epoch);
- put('drop','−'+fmt(event.declines_pct.food)+'%');
- const water=event.declines_pct.water;
- put('briefing','Food stocks fell '+fmt(event.declines_pct.food)+'%'+(water?' and water fell '+fmt(water)+'%':'')+' in three epochs. '+(event.current_shortfall?'Shortages have started.':'Nobody’s gone hungry yet.')+' You have '+fmt(cfg.support_budget)+' credits.');
- put('rules',(t.data.keep_exports?'Export contracts must be honored. Neither side can suspend shipments. ':'All four responses are available. ')+'Beat Rehoboam over the next '+t.data.horizon+' epochs.');
- $('reserve').disabled=!!t.data.keep_exports;
- $('reserve').querySelector('.description').textContent=t.data.keep_exports?'Locked by export contract.':describe.reserve;
- $('reveal').hidden=true;$('brief').hidden=false;put('copied','');updateBoard();
-}
-function routeTrial(){
- const id=location.hash.match(/^#challenge\/(\d{1,10}\/\d{1,2})$/)?.[1];
- if(id && trial?.id!==id){
-  const t=session.rematch(id);if(t){startCase(t,true);return}
- }
- if(!trial)startCase(session.next());
-}
-function pick(key){
- const result=session.choose(key);
- if(!result)return;
- picked=key;
- const arms=trial.arms,a=arms[key],b=arms[model],diff=result.difference;
- const outcome=diff>0?'I beat Rehoboam':diff===0?'I tied Rehoboam':'Rehoboam beat me';
- put('score',diff>0?'You beat Rehoboam.':diff===0?'It’s a tie.':'Rehoboam wins.');
- put('caseNo',caseNames[trial.index]+' / Trial '+String(round+1).padStart(2,'0')+' of '+checks.length+(result.replay?' · Practice, score unchanged':' · Fewer shortfalls wins'));
- updateBoard();
- const box=$('versus');box.replaceChildren();
- for(const [name,opt,color] of [['You',key,'#c3f19e'],['Rehoboam',model,'#ffa181']]){
-  const n=arms[opt].shortfalls,bar=el('div',''),fill=el('i',''),caption=el('div','');
-  caption.className='row';caption.append(el('b',name+' · '+labels[opt]),el('span',n+(n===1?' shortfall':' shortfalls')));bar.className='meter';
-  fill.style.background=color;fill.style.width=100*n/Math.max(1,a.shortfalls,b.shortfalls)+'%';bar.append(fill);box.append(caption,bar)
- }
- const why=model==='shock'?'Rehoboam withheld aid. '+trial.scan.decision.reason:'Rehoboam chose '+labels[model].toLowerCase()+' after validation.';
- put('answer',why+' Your choice beat it in '+checks.filter(x=>x.arms[key].shortfalls<x.arms[model].shortfalls).length+' of '+checks.length+' trials in this case.');
- put('tradeoff','Your response spent '+fmt(a.spent)+' public credits and changed export income by '+fmt(a.exports-arms.shock.exports)+' credits compared with no aid.');
- rematchURL='https://kulraj69.github.io/vivarium/#challenge/'+trial.id;
- shareText=outcome+' in '+caseNames[trial.index]+'. '+a.shortfalls+' to '+b.shortfalls+' shortfalls. Play the same round '+rematchURL;
- $('allScores').replaceChildren(...Object.entries(arms).sort((a,b)=>a[1].shortfalls-b[1].shortfalls).map(([policy,r])=>{
-   const row=el('div','');row.className='row rankrow';
-   row.append(el('span',labels[policy]),el('b',fmt(r.shortfalls)+(r.shortfalls===1?' shortfall':' shortfalls')));return row
- }));
- $('alternatePanel').hidden=trial.index!==0;
- $('alternate').hidden=false;put('twist','Identical observations through epoch 16. The same recommendation. This time, the drought ends at epoch 18 instead of 45.');
- $('brief').hidden=true;$('reveal').hidden=false;window.scrollTo(0,0);$('score').focus({preventScroll:true});
-}
-async function copy(value,message){
- try{await navigator.clipboard.writeText(value);put('copied',message)}catch{put('copied',value)}
-}
-$('share').onclick=()=>copy(shareText,'Score and rematch link copied.');
-$('invite').onclick=()=>copy(rematchURL,'Link copied. Your friend will face this exact trial without seeing your pick.');
-$('alternate').onclick=()=>{
- const b=payload.controls.brief;
- put('twist','Long drought • Crisis at epoch '+saved.audit.onset+'. Early recovery • '+(b.audit.first_shortfall===null?'No shortages at all.':'First shortage at '+b.audit.first_shortfall+'.')+' The forecast assumed a persistent disruption. The second replay was a false alarm.');$('alternate').hidden=true;
-};
-const icons=['M3 5H21V19H3Z M3 9H21 M7 15H12','M1 6H14V17H8 M14 10H19L23 14V17H21 M14 17H16 M1 17H3 M3 18a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M16 18a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0','M3 9L12 3L21 9V21H3Z M7 21V12H17V21 M7 16H17','M2 12H7L10 5L14 19L17 12H22'];
-Object.keys(labels).forEach((k,i)=>{
- const b=el('button',''),icon=el('span','');icon.className='icon';
- icon.innerHTML='<svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[i]+'"/></svg>0'+(i+1)+' ↗';
- const hint=el('span',describe[k]);hint.className='description';if(k==='reserve')b.id='reserve';b.append(icon,el('b',labels[k]),hint);b.onclick=()=>pick(k);$('choices').append(b)
-});
-function advance(reset){
- if(location.hash.startsWith('#challenge/'))location.hash='challenge';
- startCase(reset?session.reset():session.next());
- window.scrollTo(0,0);$('choices').querySelector('button').focus({preventScroll:true})
-}
-$('retry').onclick=()=>advance(false);
-$('resetSession').onclick=()=>advance(true);
-$('review').onclick=()=>{
- if(busy)return;
- show(trial.data);
- const compareWith=picked==='shock'?model:picked;
- if(compareWith!=='shock')$('policy').value=compareWith;
- $('draw').value=String(round);chart();go('evidence')
-};
 const articles=payload.guide.split(/^## /m).slice(1).map(s=>{const [title,...body]=s.trim().split('\n');return {title,body:body.join('\n').trim(),id:title.slice(0,2)}});
 function guide(id){
  const q=$('search').value.toLowerCase().trim(),hits=articles.filter(a=>(a.title+' '+a.body).toLowerCase().includes(q));
@@ -322,16 +225,16 @@ $('form').onsubmit=async e=>{
  e.preventDefault();if(busy||offline)return;
  const config={...state.config,seed:Number($('seed').value),shock:$('shock').value,shock_pct:Number($('severity').value),support_budget:Number($('budget').value)};
  const body={config,keep_exports:$('contract').value==='1',draws:5,checks:Number($('checks').value),horizon:Number($('ahead').value)};
- const fields=[...$('form').elements];busy=true;fields.forEach(x=>x.disabled=true);$('review').disabled=true;
+ const fields=[...$('form').elements];busy=true;fields.forEach(x=>x.disabled=true);
  put('notice','Monitoring the episode and testing any alerts. This can take a minute or more. Previous results remain visible.');
  try{
   const res=await fetch('/api/rehoboam/watch',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
   const next=await res.json();if(!res.ok)throw Error(next.detail||'Request failed');
   show(next);put('notice','Watch complete.');if(!$('watch').hidden)window.scrollTo(0,0);
  }catch(err){put('notice',err.message+' Previous results retained.')}
- finally{busy=false;fields.forEach(x=>x.disabled=false);$('review').disabled=false}
+ finally{busy=false;fields.forEach(x=>x.disabled=false)}
 };
-$('futures').hidden=$('new').hidden=offline;$('play').hidden=!offline;
-put('mode',offline?'Saved simulations · session scores reset on reload':'Local engine · watch on demand');
+$('futures').hidden=$('new').hidden=offline;
+put('mode',offline?'Published snapshot · synthetic data':'Local engine · synthetic data');
 window.addEventListener('hashchange',route);show(saved);route();
 </script></body></html>

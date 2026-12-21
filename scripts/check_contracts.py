@@ -1,4 +1,4 @@
-"""Regenerate or verify the two export-contract episodes on the published challenge."""
+"""Regenerate or verify the two export-contract episodes for forecast validation."""
 import argparse
 import json
 from pathlib import Path
@@ -22,7 +22,7 @@ def main():
     for name, changes in CASES.items():
         config = RehoboamConfig(**{**base, **changes})
         result = watch(config, keep_exports=True)
-        target = EXAMPLES / f'challenge-{name}.json'
+        target = EXAMPLES / f'contract-{name}.json'
         if args.write:
             target.write_text(json.dumps(result, separators=(',', ':')) + '\n')
         if json.loads(target.read_text()) != result:

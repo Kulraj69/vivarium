@@ -113,7 +113,7 @@ class WatchTests(unittest.TestCase):
 
     def test_export_contract(self):
         for key, action in [('trade', 'supply'), ('dry', 'shock')]:
-            case = json.loads((ROOT / f'rehoboam_examples/challenge-{key}.json').read_text())
+            case = json.loads((ROOT / f'rehoboam_examples/contract-{key}.json').read_text())
             scan = case["scans"][-1]
             self.assertTrue(case["keep_exports"])
             self.assertEqual(len(scan["checks"]), 10)
@@ -127,6 +127,10 @@ class WatchTests(unittest.TestCase):
 
     def test_static_copy(self):
         html = render_watch(True)
+        self.assertIn('id="architecture"', html)
+        self.assertIn('id="learning"', html)
+        for retired in ('#challenge', 'leaderboard', 'rematch', 'can you beat'):
+            self.assertNotIn(retired, html.lower())
         self.assertEqual(html,(ROOT / "demo/Rehoboam.html").read_text())
         raw = html.split('id="data">')[1].split('</script>')[0]
         self.assertEqual(json.loads(raw)["case"],self.example)

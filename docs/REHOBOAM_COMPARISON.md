@@ -15,7 +15,7 @@ python -m unittest discover -s core_tests -v
 
 Open Rehoboam.html locally to inspect trajectories without a server. The report embeds one experiment. The JSON contains the checkpoint hash, configuration, per-draw ordering seeds, branch event hashes, metrics and summaries. To initialize from a compatible legacy save, add `--life-save data/world.json`. The CLI accepts 1–30 draws.
 
-For fresh experiments, start the server from the [README](../README.md). Both `/` and `/rehoboam` load the [saved case](../rehoboam_examples/comparison.json). The previous three-way view remains at `/world`. The interactive endpoint accepts the same scenario wrapped as follows.
+For fresh experiments, start the server from the [README](../README.md). Open `/futures` for the [saved comparison](../rehoboam_examples/comparison.json) or `/#watch` for the automated monitor. The interactive endpoint accepts the same scenario wrapped as follows.
 
 ```sh
 python -c 'import json; print(json.dumps(dict(config=json.load(open("rehoboam_examples/scenario.json")), draws=5)))' | \
