@@ -137,7 +137,8 @@ def decide(search, validation):
                 reason="Led both rounds and passed the mortality, shortfall-rate and evidence checks.")
 
 
-def assess(world, evidence, horizon, draws, checks, allowance):
+def assess(world, evidence, horizon, draws, checks, allowance, keep_exports=False):
+    policies = tuple(p for p in POLICIES if not (keep_exports and p == "reserve"))
     # Rebuild the future schedule from observed replenishment alone. Never roll forward
     # the source world's configured drought, timing, duration or relief.
     root = Civilization.restore(world.snapshot())
@@ -154,16 +155,18 @@ def assess(world, evidence, horizon, draws, checks, allowance):
     if not report["alert"]:
         return report
     for i, s in enumerate(samples):
-        s["arms"].update(trial(root, i, "search", allowance, POLICIES[1:])["arms"])
+        s["arms"].update(trial(root, i, "search", allowance, policies[1:])["arms"])
     board = rank(samples)
-    fresh = [trial(root, i, "check", allowance, POLICIES) for i in range(checks)]
+    fresh = [trial(root, i, "check", allowance, policies) for i in range(checks)]
     held = rank(fresh)
     report.update(selection=board, validation=held, checks=fresh, decision=decide(board, held))
     return report
 
 
-def watch(cfg, draws=5, checks=10, horizon=28):
+def watch(cfg, draws=5, checks=10, horizon=28, keep_exports=False):
     """Monitor one unattended episode. Stop on a confirmed alert, then audit separately."""
+    if type(keep_exports) is not bool:
+        raise ValueError("keep_exports must be a boolean")
     if cfg.model_mode != "offline":
         raise ValueError("Watch requires an offline world")
     for key, value, lo, hi in (("draws", draws, 3, 30), ("checks", checks, 1, 60),
@@ -183,7 +186,7 @@ def watch(cfg, draws=5, checks=10, horizon=28):
         last = world.tick
         if last+horizon > 365:
             raise ValueError("Forecast extends beyond epoch 365. Shorten the episode or horizon.")
-        scan = assess(world, evidence, horizon, draws, checks, cfg.support_daily)
+        scan = assess(world, evidence, horizon, draws, checks, cfg.support_daily, keep_exports)
         scans.append(scan)
         if scan["alert"] or len(scans) == 3:
             break
@@ -193,7 +196,8 @@ def watch(cfg, draws=5, checks=10, horizon=28):
     world.run()
     actual = onset(world.history)
     first = next((row["tick"] for row in world.history if row["shortfall"]), None)
-    return {"schema": "rehoboam.watch.v1", "synthetic": True, "config": asdict(cfg),
+    return {**({"keep_exports": True} if keep_exports else {}),
+            "schema": "rehoboam.watch.v1", "synthetic": True, "config": asdict(cfg),
             "draws": draws, "checks": checks, "horizon": horizon, "scans": scans,
             "status": "alert" if alert else "limit" if stop < cfg.ticks else "clear",
             "through": stop, "history": [{"epoch": o["epoch"], "stocks": o["stocks"],

@@ -83,3 +83,11 @@ The early-recovery control changes only the first unaffected epoch from 45 to 18
 This is a false alarm. The win interval measures performance when supply loss persists. It does not include uncertainty over the recovery date. A strong next experiment would draw several recovery dates per observed state and score the price of unnecessary intervention.
 
 Two further controls replace the drought with ordinary conditions or a trade restriction. Neither produced an alert or a sustained shortage with seed 42. Four handpicked cases cannot establish accuracy across other seeds.
+
+## 13 / Thirty rounds and same-trial links
+
+The challenge shuffles three synthetic episodes with ten validation draws apiece. Each round uses the original response selected for the episode and scores it against your choice in a single draw. Fewer shortfalls wins. The comparison counts neither export income nor public spending toward the game score. The monitor also checks health deaths and shortage rates before making a recommendation. A game win alone cannot establish the better policy.
+
+Open reserves allows all four options. Trade pact requires exports to continue under a 760-credit budget. Dry season imposes the same constraint under a 360-credit budget and stresses both food and water. The contract removes the export suspension option from both selection and validation. It never guarantees a particular export volume.
+
+Copy rematch link gives someone the same case and trial without your answer. Copy result includes your score. Only the first decision on each case and trial counts during the current page session. Playing the same link again is practice. Reload to start fresh. These local scores are for friendly comparisons and have no public leaderboard.

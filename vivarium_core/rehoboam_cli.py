@@ -19,6 +19,7 @@ def main():
     s.add_argument("--draws",type=int,default=5)
     s.add_argument("--checks",type=int,default=10)
     s.add_argument("--horizon",type=int,default=28)
+    s.add_argument("--keep-exports", action="store_true", help="exclude the export suspension policy")
     s=sub.add_parser("compare", help="matched policy experiments from one history")
     s.add_argument("config")
     s.add_argument("--draws",type=int,default=5)
@@ -37,7 +38,7 @@ def main():
         cfg=RehoboamConfig(**read(a.config))
         if a.command=="watch":
             from .watch import watch
-            result=watch(cfg,a.draws,a.checks,a.horizon)
+            result=watch(cfg,a.draws,a.checks,a.horizon,keep_exports=a.keep_exports)
         elif a.command=="compare":
             from .projections import compare
             result=compare(cfg,a.draws,import_life(a.life_save,cfg) if a.life_save else None)

@@ -6,7 +6,7 @@ from fastapi.responses import HTMLResponse
 from threading import BoundedSemaphore
 from .engine import Config, run_branches
 
-app=FastAPI(title="Rehoboam (compatibility service)",version="0.5.0")
+app=FastAPI(title="Rehoboam (compatibility service)",version="0.6.0")
 slot=BoundedSemaphore(1)
 
 @app.get("/",response_class=HTMLResponse,include_in_schema=False)

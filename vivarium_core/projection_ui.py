@@ -25,7 +25,11 @@ def render_watch(offline):
     docs = ROOT.parent / "docs" / "KNOWLEDGE.md"
     case = ROOT.parent / "rehoboam_examples" / "watch.json"
     controls = case.with_name("controls.json")
-    payload = {"controls": json.loads(controls.read_text(encoding="utf-8")), "case": json.loads(case.read_text(encoding="utf-8")),
+    contracts = [json.loads(case.with_name(f"challenge-{name}.json").read_text(encoding="utf-8"))
+                 for name in ("trade", "dry")]
+    payload = {"contracts": contracts, "controls": json.loads(controls.read_text(encoding="utf-8")), "case": json.loads(case.read_text(encoding="utf-8")),
                "guide": docs.read_text(encoding="utf-8"), "offline": offline}
     raw = json.dumps(payload, separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
-    return (ROOT / "watch.html").read_text(encoding="utf-8").replace("__WATCH__", raw)
+    js = (ROOT / "challenge.js").read_text(encoding="utf-8")
+    return (ROOT / "watch.html").read_text(encoding="utf-8").replace(
+        "__SESSION_LOGIC__", js).replace("__WATCH__", raw)

@@ -20,7 +20,7 @@ def register(app,slot,legacy=True):
         if host not in ("127.0.0.1:8790", "localhost:8790") or (origin is not None and origin != "http://" + host):
             raise HTTPException(403, "Use the local observatory on port 8790")
         try:
-            if set(body) - {"config", "draws", "checks", "horizon"}:
+            if set(body) - {"config", "draws", "checks", "horizon", "keep_exports"}:
                 raise ValueError("Unexpected request fields")
             cfg = RehoboamConfig(**body["config"])
             opts = {k: body.get(k, n) for k, n in (("draws", 5), ("checks", 10), ("horizon", 28))}
@@ -34,7 +34,7 @@ def register(app,slot,legacy=True):
         if not slot.acquire(blocking=False):
             raise HTTPException(429, "Another experiment is running")
         try:
-            return watch(cfg, **opts)
+            return watch(cfg, keep_exports=body.get("keep_exports", False), **opts)
         except ValueError as exc:
             raise HTTPException(422, str(exc))
         finally:

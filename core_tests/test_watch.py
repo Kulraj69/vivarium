@@ -111,6 +111,20 @@ class WatchTests(unittest.TestCase):
             self.assertEqual(controls[k]["status"], "clear")
             self.assertIsNone(controls[k]["audit"]["onset"])
 
+    def test_export_contract(self):
+        for key, action in [('trade', 'supply'), ('dry', 'shock')]:
+            case = json.loads((ROOT / f'rehoboam_examples/challenge-{key}.json').read_text())
+            scan = case["scans"][-1]
+            self.assertTrue(case["keep_exports"])
+            self.assertEqual(len(scan["checks"]), 10)
+            for trial_data in scan["checks"] + scan["search"]:
+                self.assertEqual(set(trial_data["arms"]), {"cash", "supply", "shock"})
+            outcome = decide(rank(scan["search"]), rank(scan["checks"]))
+            self.assertEqual(outcome, scan["decision"])
+            self.assertEqual(outcome["action"], action)
+        with self.assertRaises(ValueError):
+            watch(self.config, keep_exports="false")
+
     def test_static_copy(self):
         html = render_watch(True)
         self.assertEqual(html,(ROOT / "demo/Rehoboam.html").read_text())

@@ -6,9 +6,11 @@ An open-source experiment in catching a crisis early, testing responses and find
 
 **[Play Can you beat Rehoboam?](https://kulraj69.github.io/vivarium/)** · [Download for offline play](https://github.com/Kulraj69/vivarium/raw/refs/heads/main/demo/Rehoboam.html) · [Field guide](docs/KNOWLEDGE.md) · [Engineering notes](docs/ARCHITECTURE.md) · [Contribute a case](CONTRIBUTING.md)
 
-Pick a response before the hidden trial is revealed. The response with fewer food and water shortfalls wins. Compare your result, try the alternate ending and copy your score to challenge a friend. Each set of ten rounds shuffles ten saved simulations without replacement. No account or API key required.
+Pick a response before the hidden trial is revealed. The response with fewer food and water shortfalls wins. Compare your result, try the alternate ending and copy your score to challenge a friend. Play 30 rounds across three crises. Both sides must keep exports open in two of the cases. The first attempt at each trial counts for this session. A rematch link gives a friend the exact same draw. No account or API key required.
 
 The game scores one draw. The monitor chooses a policy using paired median improvement and safety checks across multiple draws. A single win does not establish that your policy is better overall. The live site uses saved data. Use the local app to generate fresh forecasts.
+
+[Try a shared round](https://kulraj69.github.io/vivarium/#challenge/19/4) · [How scoring works](docs/KNOWLEDGE.md#13--thirty-rounds-and-same-trial-links)
 
 ## What can you do with it?
 
