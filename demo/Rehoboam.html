@@ -285,7 +285,8 @@ const caseNames=['Open reserves','Trade pact','Dry season'];
 let checks,model,round,picked,shareText='',rematchURL='',trial,rematchMode=false;
 function updateBoard(){
  const s=session.stats();
- put('tally',s.wins+' wins  ·  '+s.ties+' ties  ·  '+s.losses+' losses');
+ const count=(n,word,plural=word+'s')=>n+' '+(n===1?word:plural);
+ put('tally',[count(s.wins,'win'),count(s.ties,'tie'),count(s.losses,'loss','losses')].join('  ·  '));
  put('progress',s.count+' / '+s.total+' scored');
  $('progressbar').style.width=100*s.count/s.total+'%';
  $('resetSession').hidden=s.count!==s.total;
@@ -321,7 +322,7 @@ function pick(key){
  const box=$('versus');box.replaceChildren();
  for(const [name,opt,color] of [['You',key,'#c3f19e'],['Rehoboam',model,'#ffa181']]){
   const n=arms[opt].shortfalls,bar=el('div',''),fill=el('i',''),caption=el('div','');
-  caption.className='row';caption.append(el('b',name+' · '+labels[opt]),el('span',n+' shortfalls'));bar.className='meter';
+  caption.className='row';caption.append(el('b',name+' · '+labels[opt]),el('span',n+(n===1?' shortfall':' shortfalls')));bar.className='meter';
   fill.style.background=color;fill.style.width=100*n/Math.max(1,a.shortfalls,b.shortfalls)+'%';bar.append(fill);box.append(caption,bar)
  }
  const why=model==='shock'?'Rehoboam withheld aid. '+trial.scan.decision.reason:'Rehoboam chose '+labels[model].toLowerCase()+' after validation.';
@@ -331,7 +332,7 @@ function pick(key){
  shareText=outcome+' in '+caseNames[trial.index]+'. '+a.shortfalls+' to '+b.shortfalls+' shortfalls. Play the same round '+rematchURL;
  $('allScores').replaceChildren(...Object.entries(arms).sort((a,b)=>a[1].shortfalls-b[1].shortfalls).map(([policy,r])=>{
    const row=el('div','');row.className='row rankrow';
-   row.append(el('span',labels[policy]),el('b',fmt(r.shortfalls)+' shortfalls'));return row
+   row.append(el('span',labels[policy]),el('b',fmt(r.shortfalls)+(r.shortfalls===1?' shortfall':' shortfalls')));return row
  }));
  $('alternatePanel').hidden=trial.index!==0;
  $('alternate').hidden=false;put('twist','Identical observations through epoch 16. The same recommendation. This time, the drought ends at epoch 18 instead of 45.');
