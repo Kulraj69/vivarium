@@ -6,6 +6,9 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  p.setDefaultTimeout(12000);p.on('pageerror',e=>errors.push(e.message));
  const base='http://127.0.0.1:8790';
  await p.goto('file://'+process.cwd()+'/demo/Rehoboam.html');
+ await p.waitForSelector('#live');assert.match(await p.locator('#sync').textContent(),/Saved copy/);
+ assert.equal(await p.locator('.signal').count(),2);
+ await p.click('nav a[href="#architecture"]');
  await p.waitForSelector('#architecture');
  await p.locator('#layers button').nth(4).click();
  assert.match(await p.locator('#detail').textContent(),/step 42/);
@@ -24,7 +27,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  for(const width of [375,768,1366]){
  await p.setViewportSize({width,height:845});await p.goto(base);
  if(width===375)await p.screenshot({path:'/tmp/watchsmall.png',fullPage:true});
- for(const id of ['architecture','watch','learning','guide']){
+ for(const id of ['live','architecture','watch','learning','guide']){
  await p.click('nav a[href="#'+id+'"]');await p.waitForSelector('#'+id);
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'overflow '+id+' '+width);
  }}

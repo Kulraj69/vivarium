@@ -1,6 +1,6 @@
 # Give Rehoboam a case it gets wrong
 
-The most useful contribution is a small, reproducible forecasting mistake. Use synthetic inputs only.
+The most useful contribution is a small, reproducible forecasting mistake. For a live forecast, include the source name, UTC target window, ledger commit and expected behavior. Test changes to the engine with local fixtures. Keep production history intact. For the scenario lab, use synthetic inputs only.
 
 ## First experiment
 

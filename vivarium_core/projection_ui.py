@@ -26,6 +26,7 @@ def render_watch(offline):
     case = ROOT.parent / "rehoboam_examples" / "watch.json"
     from rehoboam.calibration import summary
     payload = {"case": json.loads(case.read_text(encoding="utf-8")),
+               "snapshot": json.loads(case.with_name("first-live.json").read_text(encoding="utf-8")),
                "guide": docs.read_text(encoding="utf-8"),
                "calibration": summary(), "offline": offline}
     raw = json.dumps(payload, separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")

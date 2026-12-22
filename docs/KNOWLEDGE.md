@@ -2,7 +2,7 @@
 
 ## 01 / Trace a forecast
 
-Open Forecast lab to inspect the saved run. At epoch 16, no one has gone without food or water, but food stocks have fallen 6.71% in three steps. Inspect the no-aid path and the intervention paths. Look for changes in unmet needs, public cost and export revenue.
+Open Scenario lab to inspect the saved run. At epoch 16, no one has gone without food or water, but food stocks have fallen 6.71% in three steps. Inspect the no-aid path and the intervention paths. Look for changes in unmet needs, public cost and export revenue.
 
 An epoch is one model step. No conversion to calendar time is implied. A shortfall means one person missed food, water or both in one epoch. Five people missing both essentials in one epoch counts as five shortfalls.
 
@@ -94,4 +94,24 @@ Only episodes that trigger an investigation are included. Seed order stands in f
 
 ## 14 / System boundary
 
-The architecture diagram shows a proposed single-machine deployment. The local engine runs a synthetic case on request. The public page displays saved results. Continuous public feeds, an event store, scheduled forecasting and automatic model updates are future work.
+The observatory reads a public ledger maintained by a scheduled GitHub Actions job. It uses the NOAA estimated planetary Kp index and USGS earthquake catalog. The scenario lab and offline calibration use synthetic data. Interventions in that lab have no effect on real observations or actions.
+
+## 15 / How the live computer learns
+
+Each forecast targets one UTC block of six hours. For NOAA, a positive outcome means at least one of two three-hour Kp readings reached 3. For USGS, it means at least four distinct earthquakes of magnitude 4.5 or higher were recorded worldwide in the block.
+
+The model blends three estimates from the last 20 completed blocks. It uses the full five days, the most recent day, and earlier cases where the outcome two blocks before matched the latest completed block. All frequencies include one positive and one negative example for smoothing. The block in progress is excluded.
+
+The service waits two hours after a block ends before accepting an observation. It compares the issued probability with the binary result. If an estimate was 10% and the event happened, the residual is +0.90 and the squared error is 0.81. The next forecast gives lower weight to estimates with greater total error over the last 60 resolved predictions. Each feed learns independently.
+
+## 16 / Reading divergence
+
+An absolute residual of at least 0.75 marks a surprising outcome. A separate review flag appears when the last 12 forecasts have a mean squared probability error more than 0.05 worse than the five-day frequency baseline. These thresholds are research choices. Neither flag is a hazard warning.
+
+Missing observations remain unscored. A window expires if it falls outside the available history without a resolution. Source revisions after the first valid resolution do not rewrite the model’s record. The public ledger preserves the original estimate.
+
+## 17 / Data freshness
+
+The scheduler checks every hour, subject to delays. The public dashboard checks the ledger every five minutes while visible. All times are UTC. A saved copy or a delay warning means the current data could not be confirmed. The offline HTML opens with the initial dated snapshot.
+
+The global catalog count cannot identify where or when a particular earthquake will happen. These predictions are unvalidated research outputs. Refer to official monitoring services for alerts.

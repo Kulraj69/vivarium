@@ -1,25 +1,55 @@
 # Rehoboam
 
-An open-source forecasting computer inspired by *Westworld*. The engineering question is how early a system can detect a disruption, explore responses and learn from its forecasting errors.
+**An open-source forecasting computer that keeps a public record of its mistakes.**
 
-**[Explore the architecture](https://kulraj69.github.io/vivarium/)** · [Computer blueprint](docs/ARCHITECTURE.md) · [Forecast lab](https://kulraj69.github.io/vivarium/#watch) · [Calibration results](https://kulraj69.github.io/vivarium/#learning) · [Field guide](docs/KNOWLEDGE.md)
+[Live observatory](https://kulraj69.github.io/vivarium/) · [Forecast ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/LIVE.md) · [Roadmap](docs/ROADMAP.md)
 
-The prototype runs on a CPU. It monitors a synthetic supply system, saves a checkpoint, projects several futures and compares the warning with a separate replay. The public site contains saved results. The local Python service runs new experiments. Continuous data collection and production deployment are proposed.
+[![Observation workflow](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml/badge.svg)](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml)
+
+I started Rehoboam as a side project after watching *Westworld*. I wanted to build a computer that could put a probability on a future event, publish it before the event happened and explain how the result changed its next prediction.
+
+## What it forecasts
+
+| Public source | Question for each six-hour UTC window |
+| --- | --- |
+| [NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/products/planetary-k-index) | Will the estimated planetary Kp index reach 3 or more? |
+| [USGS earthquake catalog](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php) | Will at least four earthquakes of magnitude 4.5 or higher be recorded worldwide? |
+
+A scheduled job checks both feeds hourly. Each published forecast stays fixed. Once a window closes and observations have had two hours to arrive, the engine measures its error, flags surprising outcomes and adjusts the weights of three simple models. The dashboard shows those weights, pending results, forecast history and the error of a simple baseline.
+
+These are experimental estimates of aggregate activity. They have no established predictive advantage and cannot locate or time an individual earthquake. Use official services for warnings.
 
 ```mermaid
 flowchart TD
-    A[Observed stocks and flows] --> B[State at warning time]
-    B --> C[No-aid forecast]
-    B --> D[Matched interventions]
-    C --> E[Validation and harm checks]
-    D --> E
-    E --> F[Recommendation or abstention]
-    A --> G[Later observations]
-    F --> H[Forecast audit]
+    A[NOAA] --> C[Validate and aggregate]
+    B[USGS] --> C
+    C --> D[Closed windows]
+    D --> E[Three probability estimates]
+    E --> F[Locked forecast]
+    D --> G[Later observation]
+    F --> H[Measure error]
     G --> H
+    H --> I[Update model weights]
+    I --> E
+    H --> J[Public audit]
+    F --> J
 ```
 
-## What can you do with it?
+## Run the live engine
+
+Python 3.12 and the standard library are enough. The first command starts an independent local ledger. Subsequent runs reuse it. The public schedule runs separately on GitHub.
+
+```sh
+python -m rehoboam.live runs/observations --init
+python -m rehoboam.live runs/observations
+python -m unittest discover -s core_tests -p test_live.py
+```
+
+[Inspect the code](rehoboam/live.py) · [Read the latest JSON](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/live.json) · [See each scheduled run](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml)
+
+## Synthetic scenario lab
+
+The [scenario lab](https://kulraj69.github.io/vivarium/#watch) tests intervention logic on a separate synthetic supply system.
 
 - **Detect** a sustained resource decline using only the observations so far.
 - **Forecast** how often it develops into a shortage if nobody intervenes.
@@ -27,7 +57,7 @@ flowchart TD
 - **Verify** the leading response against fresh draws. Inspect the uncertainty, cost and harm checks.
 - **Audit** what actually happened in the original synthetic episode after freezing the decision.
 
-## Run your own scenario
+### Run your own scenario
 
 Use Python 3.12 from the repository root.
 
@@ -36,7 +66,7 @@ python -m pip install -r requirements-core.txt
 python -m rehoboam
 ```
 
-Open [Forecast lab](http://127.0.0.1:8790/#watch), select **New run**, change severity or seed and run the watch. The initial case is saved. A fresh watch runs locally and can take a minute or more. The [knowledge base](http://127.0.0.1:8790/#guide) is searchable. [Futures](http://127.0.0.1:8790/futures) supports manual scenario comparisons.
+Open [Scenario lab](http://127.0.0.1:8790/#watch), select **New run**, change severity or seed and run the watch. The initial case is saved. A fresh watch runs locally and can take a minute or more. The [knowledge base](http://127.0.0.1:8790/#guide) is searchable. [Futures](http://127.0.0.1:8790/futures) supports manual scenario comparisons.
 
 For a reproducible JSON result, run the same monitor without the UI.
 
@@ -62,7 +92,7 @@ Change just one input, ending the drought at 18 instead of 45, and the monitor i
 
 </details>
 
-## Learning from forecast errors
+### Offline calibration experiment
 
 Run `python -m rehoboam.calibration` to replay the saved observations. After 20 warm-up episodes, the mean squared probability error over 75 further episodes was 0.4756 for raw stress projections, 0.2523 after correction and 0.2532 for a simple frequency baseline. The corrected estimate closely tracks that baseline. The experiment has yet to demonstrate a reliable advantage over it.
 
@@ -72,4 +102,4 @@ Find a missed crisis, report a policy that helps on average but hurts a district
 
 [Runtime and API](docs/FORECAST_LAB.md) · [Research roadmap](docs/ROADMAP.md) · [Case submission guide](CONTRIBUTING.md) · [Earlier project notes](https://github.com/Kulraj69/vivarium/blob/0e376cd8d2bb64dc5dfc43b767b68d0ff5dc50c0/README.md)
 
-Rehoboam uses synthetic data throughout. It has no validated predictive accuracy for real populations. Recommendations are advisory. No action is automatically applied. The repository URL and internal Python engine retain the historical Vivarium name for compatibility.
+The scenario lab uses synthetic data throughout. Recommendations are advisory. No action is automatically applied. The repository URL and internal Python engine retain the historical Vivarium name for compatibility.

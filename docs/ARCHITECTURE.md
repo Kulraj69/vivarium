@@ -6,9 +6,9 @@
 
 ## 1. What runs today
 
-A single Python process serves a local UI and accepts one bounded experiment at a time. The detector consumes synthetic observations. A checkpoint and paired CPU simulations support conditional forecasts. A separate replay reveals the outcome after selection. An offline calibration experiment learns from previously resolved synthetic episodes. The public site is a static report.
+The [live loop](LIVE.md) runs on GitHub Actions. It records NOAA and USGS observations, issues fixed forecasts and updates per-feed model weights after observed outcomes. A separate [data branch](https://github.com/Kulraj69/vivarium/tree/forecast-data) stores the ledger. GitHub Pages reads a compact view, with a clearly dated fallback if the request fails. The system has no demonstrated forecasting advantage over its baseline.
 
-The machine described below is a proposed extension. It requires conventional computing hardware. Live inputs, persistent scheduling, production model updates and validated real-world predictions remain open work.
+The optional local Python service runs synthetic interventions and an independent offline calibration experiment. The workstation design below is a proposed extension for heavier workloads.
 
 ## 2. Physical design
 
@@ -77,7 +77,7 @@ Example failure test — At 10:00 the computer knows inventory is 100. At 12:00 
 
 A failed worker must leave either a complete result or a retriable job. Bound concurrent jobs using measured peak memory and cancel incomplete batches at the deadline. Never present a partial draw count as complete.
 
-## 4. A first external forecasting task
+## 4. An additional economic forecasting task
 
 Proposed pilot — estimate the probability that the **next first release** of a chosen monthly aggregate series is below the preceding first release. One candidate is the US industrial production index via the [FRED observations API](https://fred.stlouisfed.org/docs/api/fred/series_observations.html). Verify release history, permitted use and revision coverage before ingestion. This pilot tests data integrity and predictability. A single decline is not a crisis label.
 

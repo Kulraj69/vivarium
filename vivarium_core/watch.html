@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rehoboam · Computer architecture</title>
-<meta name="description" content="Explore the architecture of an open-source forecasting computer, its synthetic experiments and the limits of its predictions.">
+<title>Rehoboam · Global signals</title>
+<meta name="description" content="Open forecasting computer for space weather and global seismic activity. Inspect timestamped predictions, divergences and model updates.">
 <meta name="theme-color" content="#0c1012">
-<meta property="og:title" content="Rehoboam · Forecasting computer">
+<meta property="og:title" content="Rehoboam · Global signals">
 <style>
 :root{color-scheme:dark;--bg:#0c1012;--line:#293235;--fog:#a6b0b2;--lime:#c3f19e;--hot:#ff9978;--ink:#f1f2eb;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}header,main,footer{width:min(1200px,92%);margin:auto}header,.row,nav,.tools,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap}header,.row,footer{justify-content:space-between}header{min-height:80px;border-bottom:1px solid var(--line);padding-block:14px}nav{gap:22px}.brand{display:flex;align-items:center;gap:13px;letter-spacing:3px;font-size:17px;font-weight:650;color:var(--ink)}.logo{height:29px;width:29px;border-radius:50%;border:1px solid currentColor;box-shadow:inset 0 0 0 4px var(--bg),inset 0 0 0 5px currentColor;position:relative;transform:rotate(30deg)}.logo:after{content:"";position:absolute;top:-5px;height:37px;background:currentColor;left:13px;width:1px}
@@ -27,19 +27,46 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-
 #losses{grid-template-columns:repeat(3,minmax(0,1fr))}#learning .stat b{font-family:var(--mono)}
 #learning .scroll{max-width:780px}
 @media(max-width:790px){#losses{grid-template-columns:1fr}#losses .stat{border:none;padding:0}#architecture h1{font-size:clamp(36px,10vw,60px)}#architecture .hero{grid-template-columns:1fr;gap:12px;padding:28px 0 0}#board{max-width:480px;margin:auto}#layers{grid-template-columns:repeat(2,1fr);gap:0 12px}#layers button{font-size:14px}}
+.mast{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;padding-top:36px}.mast h1{margin:8px 0 0;font-size:clamp(40px,5vw,68px)}
+.right{text-align:right;font-size:13px}.sub{margin:10px 0 24px}.sub p{max-width:80ch;margin:6px 0}
+.signals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.signal{border:1px solid #384446;border-radius:14px;padding:24px 26px;background:linear-gradient(145deg,#152022,#101618 70%);min-width:0}
+.signal h2{font-size:clamp(23px,2vw,29px);margin-top:12px;line-height:1.2}.signal p{margin:6px 0 0;font-size:14px}
+.signal .prob{font-size:clamp(52px,5vw,76px);letter-spacing:-.06em;line-height:1.12;font-weight:460;color:var(--tone)}
+.signal .window{font-size:14px;letter-spacing:0}.reading{display:flex;align-items:center;justify-content:space-between;margin:22px 0;gap:14px;flex-wrap:wrap}
+.signal svg{display:block;width:100%;margin:12px 0 6px}.signal .mini{font:11px/1.6 var(--mono);letter-spacing:.04em;color:#abbcbd}.signal .kicker{color:var(--tone)}.signal .rule{border-top:1px solid #334042;margin-top:14px;padding-top:13px}
+.signal .source{font:12px var(--mono)}.signal .muted{color:#adbabb;font-size:14px}.signal .alarm{color:var(--hot)}
+#live details{border-top:1px solid var(--line);padding:18px 0}#live summary{font-size:16px}#live .block{padding:24px 0 14px}
+#models .row{padding:9px 0;border-bottom:1px solid var(--line)}#models p{max-width:85ch}
+@media(max-width:820px){.signals{grid-template-columns:1fr}.right{text-align:left}.mast{padding-top:24px}.signal{padding:18px}.reading{margin:18px 0}nav{gap:10px 16px}.signal .window{font-size:13px}}
 </style></head><body>
-<header><a href="#architecture" class="brand"><i class="logo"></i>REHOBOAM</a>
-<nav><a href="#architecture">Architecture</a><a href="#watch">Forecast lab</a><a href="#learning">Calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a></nav>
+<header><a href="#live" class="brand"><i class="logo"></i>REHOBOAM</a>
+<nav><a href="#live">Observatory</a><a href="#architecture">Architecture</a><a href="#watch">Scenario lab</a><a href="#learning">Offline calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a></nav>
 <button id="export" hidden>Export JSON ↓</button></header>
 <main>
-<section id="architecture">
+<section id="live">
+<div class="mast">
+<div><div class="kicker">Rehoboam &nbsp; / &nbsp; Observatory</div><h1>Global signals</h1></div>
+<div class="right"><small id="sync" role="status">Reading observation log…</small><br><a class="green" href="https://github.com/Kulraj69/vivarium/tree/forecast-data">Public forecast ledger ↗</a></div>
+</div>
+<div class="row sub"><p>Six-hour probability forecasts from public observations. Each estimate is locked before its window opens.</p><button id="refresh">Refresh report ↻</button></div>
+<div class="signals" id="streams"></div>
+<p class="note">Research only. The earthquake model estimates a global catalog count. It cannot predict a specific earthquake, location or hazard. Use official services for warnings.</p>
+<div class="row block"><div><div class="kicker">Model audit</div><h2>Forecast history</h2></div>
+<a class="green" href="#guide/15">How the model learns →</a></div>
+<p id="auditStatus"></p>
+<div class="scroll"><table><thead><tr><th>Window · UTC</th><th>Signal</th><th>Forecast</th><th>Observed</th><th>Residual</th><th>Assessment</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+<p class="note">The system checks each hour. Results become eligible for evaluation two hours after a window closes. Delayed or missing observations remain unscored.</p>
+<div id="models"></div>
+</section>
+<section id="architecture" hidden>
 <div class="hero"><div>
 <div class="kicker">System design &nbsp; / &nbsp; Research prototype</div>
 <h1>Rehoboam<br><span class="green">forecasting computer</span></h1>
 <p class="lead">How early can we detect a crisis? Rehoboam reconstructs a system from observations, projects possible futures and checks its predictions against what happens next.</p>
-<div class="tools"><a class="button primary" href="#watch">Inspect a forecast →</a>
+<div class="tools"><a class="button primary" href="#live">Inspect a forecast →</a>
 <a class="button" href="https://github.com/Kulraj69/vivarium/blob/main/docs/ARCHITECTURE.md">Read the blueprint ↗</a></div>
-<p class="note">The working prototype uses synthetic data. Live feeds and continuous operation are planned.</p></div>
+<p class="note">The observatory runs on NOAA and USGS data. The separate intervention lab uses synthetic scenarios.</p></div>
 <svg id="board" viewBox="0 0 500 408" role="img" aria-label="Proposed stack from persistent storage through state and forecast computation to human review"></svg>
 </div>
 <div class="block" style="border-top:1px solid var(--line)">
@@ -87,7 +114,7 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-
 <details><summary>Investigation history and replay audit</summary><p id="audit"></p><div id="scans"></div></details>
 </section></section>
 <section id="guide" hidden><div class="block"><div class="kicker">Field guide / Methods</div><div class="row"><h1>Knowledge base</h1><input id="search" type="search" placeholder="Search topics or terms" aria-label="Search the knowledge base"></div><div id="kb"><aside id="topics"></aside><article id="article"></article></div></div></section>
-</main><footer><span id="mode"></span><span>Rehoboam · Synthetic research only</span><a href="https://github.com/Kulraj69/vivarium" rel="noreferrer">Source on GitHub ↗</a></footer>
+</main><footer><span id="mode"></span><span>Rehoboam · Research only</span><a href="https://github.com/Kulraj69/vivarium" rel="noreferrer">Source on GitHub ↗</a></footer>
 <script type="application/json" id="data">__WATCH__</script><script>
 'use strict';
 const $=id=>document.getElementById(id), put=(id,value)=>$(id).textContent=value;
@@ -100,8 +127,8 @@ let state=saved, scan, busy=false;
 function el(tag,text){const n=document.createElement(tag);n.textContent=text;return n}
 function median(values){const x=values.slice().sort((a,b)=>a-b),n=x.length;return (x[Math.floor(n/2)]+x[Math.floor((n-1)/2)])/2}
 function route(){
- const key=location.hash.slice(1).split('/')[0];
- const pages=['architecture','watch','learning','guide'];
+ const key=location.hash.slice(1).split('/')[0]||'live';
+ const pages=['live','architecture','watch','learning','guide'];
  const panel=key==='evidence'?'watch':pages.includes(key)?key:'architecture';
  $('export').hidden=panel!=='watch';
  for(const id of pages)$(id).hidden=id!==panel;
@@ -110,12 +137,12 @@ function route(){
  if(key==='evidence')$('evidence').scrollIntoView();else window.scrollTo(0,0)
 }
 const layers=[
- ['Observation','Prototype','The detector reads inventory and replenishment changes at each step. A proposed feed adapter would also record when each public observation became available and retain later corrections.'],
- ['State memory','Prototype','A checkpoint freezes balances, resources and event history at the alert. Each branch starts from a copy. A future time-indexed store would support replay at any historical cutoff.'],
- ['Forecasting','Implemented for synthetic data','The engine estimates supply loss and runs a group of no-aid projections. It investigates interventions when at least half of the projections reach the crisis threshold.'],
+ ['Observation','Public feeds','An hourly GitHub Actions job fetches the NOAA planetary Kp series and USGS earthquake catalog. It checks freshness, filters duplicate events and separates missing data from negative outcomes.'],
+ ['State memory','Versioned ledger','A dedicated Git branch stores observation windows, locked estimates, source digests and subsequent outcomes. The public dashboard reads a compact report from that branch.'],
+ ['Forecasting','Six-hour windows','The computer combines a five-day frequency, recent activity and the frequency following similar conditions. Each target has its own model weights.'],
  ['Interventions','Implemented for synthetic data','The engine tests cash, delivery and export restrictions with matched disturbances. It checks the preferred policy on separate draws and can withhold a recommendation. No action is executed.'],
- ['Divergence','Replay audit','In the reference case, crisis onset was projected at step 37 and observed at step 42. A second episode with identical early observations recovered without a crisis. Continuous detection on external feeds is proposed.'],
- ['Feedback','Offline experiment','The calibration module learns how often earlier warnings led to a crisis. A future production service would compare candidate revisions with simple baselines on unseen time windows before promotion.']
+ ['Divergence','Real observations','A residual of at least 0.75 in absolute value marks a surprise. Across 12 resolved predictions, a mean excess Brier loss above 0.05 triggers model review. In the separate synthetic example, crisis onset was forecast for step 37 and observed at step 42.'],
+ ['Feedback','Sequential updates','For each feed, the next forecast gives more weight to estimates with smaller squared probability errors over the last 60 resolved windows. Previously issued probabilities stay fixed.']
 ];
 function inspect(i){
  const [title,status,copy]=layers[i],k=el('div',status);k.className='kicker';
@@ -235,6 +262,100 @@ $('form').onsubmit=async e=>{
  finally{busy=false;fields.forEach(x=>x.disabled=false)}
 };
 $('futures').hidden=$('new').hidden=offline;
-put('mode',offline?'Published snapshot · synthetic data':'Local engine · synthetic data');
+put('mode','Open forecasting research · All times UTC');
+const sources={
+ noaa:['NOAA / SWPC','Geomagnetic activity','Will the planetary Kp index reach 3 or higher?',3,'#c3f19e','Peak Kp','https://www.swpc.noaa.gov/products/planetary-k-index'],
+ usgs:['USGS / Global','Earthquake count','Will USGS record at least four M4.5+ earthquakes?',4,'#83d9ed','Events','https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson']
+};
+const W=21600, ledgerUrl='https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/live.json';
+const stamp=t=>new Date(t*1000).toISOString().slice(0,16).replace('T',' ');
+const win=t=>stamp(t).slice(5)+'–'+stamp(t+W).slice(-5);
+const pct=x=>(100*x).toFixed(1)+'%';
+function node(tag,cls,txt=''){const e=el(tag,txt);e.className=cls;return e}
+function bars(series,cutoff,name){
+ const top=Math.max(cutoff+1,...series.map(x=>x[1])),height=v=>88*v/top;
+ const box=node('div',''),cut=96-height(cutoff);
+ const end=series.at(-1)[0];
+ let svg='<svg viewBox="0 0 480 102" role="img" aria-label="Observed values in completed six-hour windows">';
+ for(const [t,v] of series){
+  const x=462-19.9*(end-t)/W;
+  svg+='<rect x="'+x+'" y="'+(96-height(v))+'" width="14" height="'+Math.max(.6,height(v))+'" rx="2" fill="var(--tone)" opacity="'+(v>=cutoff?1:.32)+'"><title>'+win(t)+' UTC · '+name+' '+v+'</title></rect>';
+ }
+ box.innerHTML=svg+'<path d="M0 '+cut+'H480" stroke="#dbe6e5" stroke-dasharray="3 5" opacity=".65"/></svg>';
+ return box
+}
+function renderLedger(data,cached){
+ const now=Date.now()/1000,stale=now-data.checked>10800 || data.checked>now+300;
+ const banner=$('sync');
+ banner.className=cached||stale?'alarm':'green';
+ banner.textContent=(cached?'Saved copy':stale?'Updates delayed':'Last check')+' · '+stamp(data.checked)+' UTC';
+ const all=[],cards=[],sections=[];
+ let n=0,alerts=0;
+ for(const [key,[source,title,question,cut,tone,unit,url]] of Object.entries(sources)){
+  const f=data.feeds[key],series=f.observation,latest=series.at(-1);
+  const row=f.rows.at(-1),fresh=f.status==='ok'&&!stale&&!cached;
+  const card=node('div','signal');card.style.setProperty('--tone',tone);
+  const top=node('div','row'),link=node('a','source','Source ↗');link.href=url;
+  top.append(node('span','kicker',source),link);
+  card.append(top,el('h2',title),el('p',question));
+  const reading=node('div','reading'),timing=node('div','');
+  const phase=row.start>now?'Upcoming':row.start+W>now?'In progress':row.y!=null?'Resolved':'Awaiting outcome';
+  timing.append(node('div','mini',(fresh?'':'Archived · ')+phase),node('div','window',win(row.start)+' UTC'));
+  reading.append(node('div','prob',pct(row.p)),timing);card.append(reading);
+  const labels=node('div','row mini');labels.append(el('span',unit.toUpperCase()+' / 6 H'),el('span','THRESHOLD ≥ '+cut));
+  card.append(labels,bars(series,cut,unit));
+  const axis=node('div','row mini');axis.append(el('span',stamp(series[0][0]).slice(5,10)),el('span','Latest '+unit.toLowerCase()+'  '+latest[1]+' · '+stamp(latest[0]+W).slice(5)+' UTC'));
+  card.append(axis);
+  const status=node('div','row rule');
+  status.append(node('span','muted','Issued '+stamp(row.issued).slice(5)+' UTC'),node('span',fresh?'mini':'alarm',fresh?'Feed current':f.status!=='ok'?f.status:'Saved observation'));
+  card.append(status);
+  if(f.drift)card.append(node('p','alarm','Review needed · trailing error exceeds the baseline by over 0.05.'));
+  cards.push(card);
+  const detail=node('details','');
+  detail.append(el('summary',title+' · '+f.n+' evaluated'));
+  detail.append(el('p',f.n?'Brier error '+f.loss.toFixed(4)+' compared with '+f.baseline.toFixed(4)+' for the frequency baseline. Lower is better.':'No resolved forecasts yet. All three estimates start with equal weight.'));
+  ['Five-day frequency','Recent frequency','Conditional frequency'].forEach((label,i)=>{
+   const line=node('div','row');
+   line.append(el('span',label),el('small','Estimate '+pct(row.experts[i])+' · Weight at issue '+pct(row.weights[i])+' · Next weight '+pct(f.weights[i])));
+   detail.append(line)
+  });
+  sections.push(detail);
+  for(const r of f.rows)all.push({...r,name:unit});
+  n+=f.n;alerts+=f.surprises
+ }
+ const trs=all.sort((a,b)=>b.start-a.start).slice(0,16).map(r=>{
+  const tr=el('tr','');
+  const result=r.expired?'Unscored':r.y==null?(r.start>now?'Upcoming':r.start+W>now?'In progress':'Pending'):r.surprise?'Divergence':'Resolved';
+  for(const v of [win(r.start),r.name,pct(r.p),r.actual??'—',r.residual==null?'—':r.residual.toFixed(3),result])tr.append(el('td',v));
+  if(r.surprise)tr.className='alarm';return tr
+ });
+ put('auditStatus',n?n+' forecasts evaluated · '+alerts+' large probability errors across both feeds. Showing the latest 16 forecasts.':'Waiting for the first outcomes. Each forecast is evaluated against new observations before the model updates its weights.');
+ $('streams').replaceChildren(...cards);$('historyRows').replaceChildren(...trs);
+ sections.forEach((e,i)=>e.open=$('models').children[i]?.open||false);
+ $('models').replaceChildren(...sections);
+}
+let last=payload.snapshot;
+async function sync(){
+ if($('refresh').disabled)return;
+ $('refresh').disabled=true;
+ try{
+  const res=await fetch(ledgerUrl,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(12000)});
+  if(!res.ok)throw Error('unavailable');
+  const d=await res.json();
+  if(d.version!==last.version||!Number.isFinite(d.checked)||d.checked<last.checked)throw Error('unexpected data');
+  for(const k of Object.keys(sources)){
+   const f=d.feeds[k];
+   if(!f.observation.length||!f.rows.length||!f.observation.every(x=>x.length===2&&x.every(Number.isFinite)))throw Error('invalid data');
+  }
+  renderLedger(d,false);last=d;
+ }catch{renderLedger(last,true)}
+ finally{$('refresh').disabled=false}
+}
+$('refresh').onclick=sync;renderLedger(last,true);
+if(location.protocol!=='file:'){
+ sync();setInterval(()=>{if(!document.hidden)sync()},300000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});
+}
+
 window.addEventListener('hashchange',route);show(saved);route();
 </script></body></html>
