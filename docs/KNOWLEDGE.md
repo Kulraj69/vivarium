@@ -115,3 +115,19 @@ Missing observations remain unscored. A window expires if it falls outside the a
 The scheduler checks every hour, subject to delays. The public dashboard checks the ledger every five minutes while visible. All times are UTC. A saved copy or a delay warning means the current data could not be confirmed. The offline HTML opens with the initial dated snapshot.
 
 The global catalog count cannot identify where or when a particular earthquake will happen. These predictions are unvalidated research outputs. Refer to official monitoring services for alerts.
+
+## 18 / Stress monitor
+
+The four numbered arcs show the estimated probability of each indicator crossing its own threshold. Each arc has its own 0–100% scale. They are independent display sectors. The globe provides geographic context only. Arc positions do not locate crises and the probabilities do not sum to a global risk estimate.
+
+Select a domain to inspect its current issue, target dates and latest observations. A forecast uses only the releases available when it was published. If the same source later revises that release, the recorded prediction stays fixed.
+
+## 19 / Stress indicators
+
+Economy tracks US initial unemployment claims. Geopolitics measures the frequency of adverse geopolitical coverage in newspapers. Energy tracks the weekly average Europe Brent spot price. Supply chains tracks the New York Fed’s monthly Global Supply Chain Pressure Index. Each series is a limited proxy for its domain.
+
+The worker checks for updates every six hours. Three series use complete weeks. The supply chain series uses months. Publishing new forecasts depends on new releases. The six-hour Earth signals forecasts follow a separate clock.
+
+## 20 / Reading the audit
+
+The ledger keeps forecasts pending until the target observations arrive. On resolution, the system updates each model’s influence based on its past errors. The replay diagnostic uses revised historical observations. It is separate from the prospective record. No model has established live forecasting skill yet.

@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rehoboam · Global signals</title>
-<meta name="description" content="Open forecasting computer for space weather and global seismic activity. Inspect timestamped predictions, divergences and model updates.">
-<meta name="theme-color" content="#0c1012">
-<meta property="og:title" content="Rehoboam · Global signals">
+<title>Rehoboam · Global stress monitor</title>
+<meta name="description" content="Track economic, geopolitical, energy and supply chain stress with public data, timestamped probabilities and an open forecast ledger.">
+<meta name="theme-color" content="#070a0f">
+<meta property="og:title" content="Rehoboam · Global stress monitor">
 <style>
 :root{color-scheme:dark;--bg:#0c1012;--line:#293235;--fog:#a6b0b2;--lime:#c3f19e;--hot:#ff9978;--ink:#f1f2eb;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}header,main,footer{width:min(1200px,92%);margin:auto}header,.row,nav,.tools,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap}header,.row,footer{justify-content:space-between}header{min-height:80px;border-bottom:1px solid var(--line);padding-block:14px}nav{gap:22px}.brand{display:flex;align-items:center;gap:13px;letter-spacing:3px;font-size:17px;font-weight:650;color:var(--ink)}.logo{height:29px;width:29px;border-radius:50%;border:1px solid currentColor;box-shadow:inset 0 0 0 4px var(--bg),inset 0 0 0 5px currentColor;position:relative;transform:rotate(30deg)}.logo:after{content:"";position:absolute;top:-5px;height:37px;background:currentColor;left:13px;width:1px}
@@ -39,12 +39,14 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-
 #live details{border-top:1px solid var(--line);padding:18px 0}#live summary{font-size:16px}#live .block{padding:24px 0 14px}
 #models .row{padding:9px 0;border-bottom:1px solid var(--line)}#models p{max-width:85ch}
 @media(max-width:820px){.signals{grid-template-columns:1fr}.right{text-align:left}.mast{padding-top:24px}.signal{padding:18px}.reading{margin:18px 0}nav{gap:10px 16px}.signal .window{font-size:13px}}
+__MONITOR_CSS__
 </style></head><body>
-<header><a href="#live" class="brand"><i class="logo"></i>REHOBOAM</a>
-<nav><a href="#live">Observatory</a><a href="#architecture">Architecture</a><a href="#watch">Scenario lab</a><a href="#learning">Offline calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a></nav>
-<button id="export" hidden>Export JSON ↓</button></header>
+<header><a href="#monitor" class="brand"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="18"/><circle r="14" stroke-dasharray="58 6 19 5"/><circle r="10"/><ellipse rx="5" ry="18" transform="rotate(40)"/><circle r="2" fill="currentColor"/></svg>REHOBOAM</a>
+<nav><a href="#monitor">Monitor</a><a href="#live">Earth signals</a><a href="#architecture">Architecture</a><a href="#watch">Scenario lab</a><a href="#learning">Calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a></nav>
+<a href="https://github.com/Kulraj69/vivarium" class="repo">GitHub ↗</a><button id="export" hidden>Export JSON ↓</button></header>
 <main>
-<section id="live">
+__MONITOR_HTML__
+<section id="live" hidden>
 <div class="mast">
 <div><div class="kicker">Rehoboam &nbsp; / &nbsp; Observatory</div><h1>Global signals</h1></div>
 <div class="right"><small id="sync" role="status">Reading observation log…</small><br><a class="green" href="https://github.com/Kulraj69/vivarium/tree/forecast-data">Public forecast ledger ↗</a></div>
@@ -64,9 +66,9 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-
 <div class="kicker">System design &nbsp; / &nbsp; Research prototype</div>
 <h1>Rehoboam<br><span class="green">forecasting computer</span></h1>
 <p class="lead">How early can we detect a crisis? Rehoboam reconstructs a system from observations, projects possible futures and checks its predictions against what happens next.</p>
-<div class="tools"><a class="button primary" href="#live">Inspect a forecast →</a>
+<div class="tools"><a class="button primary" href="#monitor">Inspect a forecast →</a>
 <a class="button" href="https://github.com/Kulraj69/vivarium/blob/main/docs/ARCHITECTURE.md">Read the blueprint ↗</a></div>
-<p class="note">The observatory runs on NOAA and USGS data. The separate intervention lab uses synthetic scenarios.</p></div>
+<p class="note">The stress monitor reads four economic and geopolitical indicators. Earth signals tracks NOAA and USGS data. The intervention lab uses synthetic scenarios.</p></div>
 <svg id="board" viewBox="0 0 500 408" role="img" aria-label="Proposed stack from persistent storage through state and forecast computation to human review"></svg>
 </div>
 <div class="block" style="border-top:1px solid var(--line)">
@@ -127,8 +129,8 @@ let state=saved, scan, busy=false;
 function el(tag,text){const n=document.createElement(tag);n.textContent=text;return n}
 function median(values){const x=values.slice().sort((a,b)=>a-b),n=x.length;return (x[Math.floor(n/2)]+x[Math.floor((n-1)/2)])/2}
 function route(){
- const key=location.hash.slice(1).split('/')[0]||'live';
- const pages=['live','architecture','watch','learning','guide'];
+ const key=location.hash.slice(1).split('/')[0]||'monitor';
+ const pages=['monitor','live','architecture','watch','learning','guide'];
  const panel=key==='evidence'?'watch':pages.includes(key)?key:'architecture';
  $('export').hidden=panel!=='watch';
  for(const id of pages)$(id).hidden=id!==panel;
@@ -137,9 +139,9 @@ function route(){
  if(key==='evidence')$('evidence').scrollIntoView();else window.scrollTo(0,0)
 }
 const layers=[
- ['Observation','Public feeds','An hourly GitHub Actions job fetches the NOAA planetary Kp series and USGS earthquake catalog. It checks freshness, filters duplicate events and separates missing data from negative outcomes.'],
+ ['Observation','Public feeds','One job checks jobless claims, news coverage, oil and supply chain pressure four times daily. An hourly GitHub Actions job fetches the NOAA planetary Kp series and USGS earthquake catalog. It checks freshness, filters duplicate events and separates missing data from negative outcomes.'],
  ['State memory','Versioned ledger','A dedicated Git branch stores observation windows, locked estimates, source digests and subsequent outcomes. The public dashboard reads a compact report from that branch.'],
- ['Forecasting','Six-hour windows','The computer combines a five-day frequency, recent activity and the frequency following similar conditions. Each target has its own model weights.'],
+ ['Forecasting','Release calendars','The four stress models blend historical, recent and similar cases on weekly or monthly calendars. For six-hour Earth signals, the computer combines a five-day frequency, recent activity and the frequency following similar conditions. Each target has its own model weights.'],
  ['Interventions','Implemented for synthetic data','The engine tests cash, delivery and export restrictions with matched disturbances. It checks the preferred policy on separate draws and can withhold a recommendation. No action is executed.'],
  ['Divergence','Real observations','A residual of at least 0.75 in absolute value marks a surprise. Across 12 resolved predictions, a mean excess Brier loss above 0.05 triggers model review. In the separate synthetic example, crisis onset was forecast for step 37 and observed at step 42.'],
  ['Feedback','Sequential updates','For each feed, the next forecast gives more weight to estimates with smaller squared probability errors over the last 60 resolved windows. Previously issued probabilities stay fixed.']
@@ -262,7 +264,7 @@ $('form').onsubmit=async e=>{
  finally{busy=false;fields.forEach(x=>x.disabled=false)}
 };
 $('futures').hidden=$('new').hidden=offline;
-put('mode','Open forecasting research · All times UTC');
+put('mode','Land geometry · Natural Earth 1:110m / Times UTC');
 const sources={
  noaa:['NOAA / SWPC','Geomagnetic activity','Will the planetary Kp index reach 3 or higher?',3,'#c3f19e','Peak Kp','https://www.swpc.noaa.gov/products/planetary-k-index'],
  usgs:['USGS / Global','Earthquake count','Will USGS record at least four M4.5+ earthquakes?',4,'#83d9ed','Events','https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson']
@@ -358,4 +360,5 @@ if(location.protocol!=='file:'){
 }
 
 window.addEventListener('hashchange',route);show(saved);route();
+__MONITOR_JS__
 </script></body></html>

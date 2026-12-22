@@ -2,7 +2,7 @@ name: Rehoboam interface
 on:
   push:
     branches: [main]
-    paths: ['vivarium_core/watch.html', 'scripts/check_ui.cjs', 'demo/Rehoboam.html', '.github/workflows/interface.yml']
+    paths: ['vivarium_core/watch.html', 'vivarium_core/monitor.*', 'scripts/check_ui.cjs', 'demo/Rehoboam.html', '.github/workflows/interface.yml']
   workflow_dispatch:
 permissions:
   contents: read
