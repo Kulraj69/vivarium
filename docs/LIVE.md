@@ -1,6 +1,6 @@
 # Live forecasting protocol
 
-[Observatory](https://kulraj69.github.io/vivarium/) · [Engine](../rehoboam/live.py) · [Hourly job](../.github/workflows/forecast.yml) · [Forecast records](https://github.com/Kulraj69/vivarium/blob/forecast-data/ledger.json) · [Job history](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml)
+[Earth signals](https://kulraj69.github.io/vivarium/#live) · [Engine](../rehoboam/live.py) · [Hourly job](../.github/workflows/forecast.yml) · [Forecast records](https://github.com/Kulraj69/vivarium/blob/forecast-data/ledger.json) · [Job history](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml)
 
 ## What is observable
 

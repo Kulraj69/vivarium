@@ -7,6 +7,7 @@ The [computer architecture](ARCHITECTURE.md) sets the target. The [runtime refer
 | Built | Synthetic monitor, paired interventions and audit | Reproduce the saved alert, the identical-prefix false alarm and the export constraint tests. |
 | Built | Offline feedback experiment | Forecast before observing each outcome. Publish the raw error, corrected error and simple baseline together. |
 | Running | NOAA Kp and USGS catalog adapter, forecast ledger, scheduled worker and error-based weighting | [Inspect the ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) and track prospective skill against the baseline. |
+| Running | Weekly and monthly stress forecasts in four domains | [Track prospective outcomes](CRISIS.md) against the baseline. Evaluate the first true positive as well as false alarms. |
 | 1 | Full observation archive | Use one aggregate public series. Re-ingest a batch twice and prove counts stay fixed. Replay a correction and show the earlier snapshot is unchanged. |
 | 2 | Recovery drills | Simulate restart during each write. Exactly one issued prediction must survive per target, cutoff, horizon and model revision. Label missing data separately. |
 | 3 | Historical evaluation | Freeze a chronological test range and baseline before tuning. Publish all eligible cutoffs, misses, false alarms and coverage, including failures. |

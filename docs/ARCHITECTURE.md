@@ -6,7 +6,9 @@
 
 ## 1. What runs today
 
-The [live loop](LIVE.md) runs on GitHub Actions. It records NOAA and USGS observations, issues fixed forecasts and updates per-feed model weights after observed outcomes. A separate [data branch](https://github.com/Kulraj69/vivarium/tree/forecast-data) stores the ledger. GitHub Pages reads a compact view, with a clearly dated fallback if the request fails. The system has no demonstrated forecasting advantage over its baseline.
+The [stress monitor](CRISIS.md) checks four public datasets for new weekly and monthly releases. Its forecast worker and the hourly Earth signals worker share a single serialized writer group and publish separate ledgers. The UI shows original probabilities, later outcomes and retrospective tests separately.
+
+The [Earth signals loop](LIVE.md) runs on GitHub Actions. It records NOAA and USGS observations, issues fixed forecasts and updates per-feed model weights after observed outcomes. A separate [data branch](https://github.com/Kulraj69/vivarium/tree/forecast-data) stores the ledger. GitHub Pages reads a compact view, with a clearly dated fallback if the request fails. The system has no demonstrated forecasting advantage over its baseline.
 
 The optional local Python service runs synthetic interventions and an independent offline calibration experiment. The workstation design below is a proposed extension for heavier workloads.
 

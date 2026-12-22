@@ -1,14 +1,40 @@
 # Rehoboam
 
-**An open-source forecasting computer that keeps a public record of its mistakes.**
+**An open-source forecasting computer for economic, geopolitical, energy and supply chain stress. Every prediction has a public record.**
 
-[Live observatory](https://kulraj69.github.io/vivarium/) · [Forecast ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/LIVE.md) · [Roadmap](docs/ROADMAP.md)
+[Live stress monitor](https://kulraj69.github.io/vivarium/) · [Forecast ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/CRISIS.md) · [Roadmap](docs/ROADMAP.md)
 
+[![Stress forecasts](https://github.com/Kulraj69/vivarium/actions/workflows/stress.yml/badge.svg)](https://github.com/Kulraj69/vivarium/actions/workflows/stress.yml)
 [![Observation workflow](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml/badge.svg)](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml)
 
 I started Rehoboam as a side project after watching *Westworld*. I wanted to build a computer that could put a probability on a future event, publish it before the event happened and explain how the result changed its next prediction.
 
-## What it forecasts
+## Global stress monitor
+
+[Open the monitor](https://kulraj69.github.io/vivarium/) and select a domain. The globe rotates and the four surrounding arcs show the forecast probabilities. Each domain has its own scale. Select a channel to see its target window, source history and model weights. The ledger keeps the original prediction available for comparison with the eventual observation.
+
+| Domain | What counts as stress | Source |
+| --- | --- | --- |
+| Economy | Weekly US initial claims at least 15% above the four-week mean at issue | US Labor Department via FRED |
+| Geopolitics | A week of geopolitical risk coverage at or above its trailing 90th percentile | Caldara and Iacoviello |
+| Energy | A weekly Brent average at least 10% above or below the price at issue | US EIA |
+| Supply chains | Monthly global pressure at least one standard deviation above average | New York Fed |
+
+The worker checks for new releases four times per day. Forecasts cover future weeks or months. Rehoboam locks each probability before the target period begins, measures the eventual error and adjusts three model weights independently for each domain.
+
+The forecasts measure **indicator thresholds**. They do not establish the probability of war, recession or a system-wide emergency. Revised historical replays appear separately from prospective results. Predictive skill is still an open question.
+
+[Stress protocol](docs/CRISIS.md) · [Forecast engine](rehoboam/stress.py) · [Latest JSON](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/stress.json) · [Scheduled runs](https://github.com/Kulraj69/vivarium/actions/workflows/stress.yml)
+
+```sh
+python -m pip install -r requirements-signals.txt
+mkdir -p runs/stress
+python -m rehoboam.stress runs/stress
+```
+
+## Earth signals
+
+The [Earth signals view](https://kulraj69.github.io/vivarium/#live) uses the separate [six-hour protocol](docs/LIVE.md).
 
 | Public source | Question for each six-hour UTC window |
 | --- | --- |
@@ -35,7 +61,7 @@ flowchart TD
     F --> J
 ```
 
-## Run the live engine
+### Run the Earth signals engine
 
 Python 3.12 and the standard library are enough. The first command starts an independent local ledger. Subsequent runs reuse it. The public schedule runs separately on GitHub.
 
