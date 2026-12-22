@@ -1,0 +1,52 @@
+name: Rehoboam observations
+on:
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'rehoboam/live.py'
+      - '.github/workflows/forecast.yml'
+
+concurrency:
+  group: rehoboam-observations
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  observe:
+    if: github.repository == 'Kulraj69/vivarium' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: forecast-data
+          path: observations
+      - run: python3 -m unittest discover -s core_tests -p test_live.py
+      - run: python3 -m rehoboam.live observations
+      - name: Record observations and publish forecast ledger
+        working-directory: observations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- live.json ledger.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record UTC observations and update Rehoboam forecasts"
+            git push origin HEAD:forecast-data
+          fi
+      - name: Flag unavailable feeds after preserving valid results
+        run: |
+          python3 - <<'PY'
+          import json
+          with open('observations/live.json') as f:
+              streams = json.load(f)['feeds']
+          if all(s['status'] != 'ok' for s in streams.values()):
+              raise SystemExit('Both feeds unavailable')
+          PY
