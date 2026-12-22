@@ -1,0 +1,48 @@
+name: Rehoboam crisis forecasts
+on:
+  schedule:
+    - cron: '19 2,8,14,20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['rehoboam/stress.py','rehoboam/sources.py','requirements-signals.txt','.github/workflows/stress.yml']
+concurrency:
+  group: rehoboam-observations
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  releases:
+    if: github.repository == 'Kulraj69/vivarium' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-signals.txt
+      - uses: actions/checkout@v4
+        with:
+          ref: forecast-data
+          path: observations
+      - run: python -m unittest discover -s core_tests -p test_stress.py
+      - run: python -m rehoboam.stress observations
+      - name: Publish observations and forecasts together
+        working-directory: observations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- stress-ledger.json stress.json
+          git diff --cached --quiet || git commit -m "Refresh stress indicators and resolve published forecasts"
+          git push origin HEAD:forecast-data
+      - name: Report missing releases
+        run: |
+          python - <<'PY'
+          import json
+          feeds = json.load(open('observations/stress.json'))['feeds']
+          if not all(f['status']=='ok' for f in feeds.values()):
+              raise SystemExit('Check source status in the published report')
+          PY
