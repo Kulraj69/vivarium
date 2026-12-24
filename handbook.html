@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rehoboam · Market research handbook</title>
+<style>
+:root{--ink:#30261a;--wine:#872e21;--rule:#c9b698;--pine:#23594f}
+*{box-sizing:border-box}body{background:#f8f1df;color:var(--ink);margin:0;border-top:5px solid var(--wine);font:17px/1.65 Arial,sans-serif}
+a{color:var(--wine);text-underline-offset:4px}header,main{margin:auto;width:min(1240px,92%)}
+header,.between,#ticks{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:4px double var(--ink);padding:16px 0;font:19px Georgia,serif}header b{letter-spacing:.16em}
+main{display:grid;grid-template-columns:210px minmax(0,1fr);gap:5%;padding-top:34px;padding-bottom:120px}
+nav{position:sticky;top:20px;align-self:start}nav a{display:block;padding:12px 0;border-bottom:1px solid var(--rule);text-decoration:none;font:18px/1.35 Georgia,serif}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.12;font-weight:400;text-wrap:balance}h1{font-size:clamp(39px,5vw,71px);letter-spacing:-.05em;margin:0 0 22px}h2{font-size:clamp(32px,3.3vw,49px);border-top:4px double var(--rule);margin-top:52px;padding-top:26px;letter-spacing:-.04em}h3{font-size:29px;color:var(--pine);margin-top:40px}
+svg{width:100%;height:auto;border:1px solid var(--rule);display:block}p{max-width:80ch}article{min-width:0}nav a:hover{color:var(--pine);text-decoration:underline}
+.scroll,pre{overflow-x:auto}table{border-collapse:collapse;font-size:15px;width:100%;min-width:620px}
+td,th{text-align:left;vertical-align:top;padding:11px 10px;border-bottom:1px solid var(--rule)}th{color:var(--wine)}
+pre{background:#233c34;color:#f8f1df;padding:20px;font-size:14px}code{font-family:ui-monospace,monospace}
+.study{border:1px solid var(--rule);padding:22px;background:#fff9ec;margin:28px 0}
+small{color:var(--wine);font:bold 12px/1.6 Arial;letter-spacing:.12em}select{color:var(--ink);background:transparent;font:17px Georgia;padding:8px;border:1px solid var(--rule)}
+label{display:block;margin:12px 0 6px;font:22px Georgia}#ticks,.study p{font-size:14px}input{width:100%;accent-color:var(--wine);margin:12px 0}#reading{font:24px/1.4 Georgia;color:var(--pine)}
+@media(max-width:820px){main{display:block}nav{position:static;margin-bottom:32px}nav a{display:inline-block;margin:0 14px 0 0;font-size:15px}body{font-size:16px}.study{padding:14px}header{font-size:16px}#reading{font-size:21px}article p:has(svg){overflow:auto}svg{min-width:640px}}
+@media print{nav,header,.study{display:none}main{display:block;width:100%}body{background:white;font-size:12px}svg,table,pre{break-inside:avoid}pre{white-space:pre-wrap}a{color:inherit}}
+</style></head><body><header><b>✦ REHOBOAM</b><a href="https://kulraj69.github.io/vivarium/#oil">Open oil research</a><a href="https://github.com/Kulraj69/vivarium/tree/main/hft">GitHub</a></header>
+<main><nav aria-label="Contents"><small>FIELD GUIDE</small></nav><article><h1 id="rehoboam--market-research-handbook">Rehoboam · Market research handbook</h1>
+<p><a href="https://kulraj69.github.io/vivarium/#oil">Live oil research</a> · <a href="https://github.com/Kulraj69/vivarium/tree/main/hft">Code and tests</a> · <a href="https://github.com/Kulraj69/vivarium/blob/main/docs/ENERGY.md">Source register</a> · <a href="https://github.com/Kulraj69/vivarium/blob/main/docs/ARCHITECTURE.md">System design</a></p>
+<p><strong>How much does stale information hurt a short-horizon estimate?</strong> This project gives researchers a reproducible way to answer that question on quote data. A separate experiment asks whether inventories or flows improve a weekly Brent forecast. Both record what information was available when an estimate was made.</p>
+<p>The code runs offline with a generated fixture. The oil dashboard and the historical quote experiment are available now. The order-book workbench pictured below is a proposed interface. There is no exchange connection, order gateway, broker integration, trading recommendation or claim of live trading performance.</p>
+<h2 id="1-evaluate-the-evidence-first">1. Evaluate the evidence first</h2>
+<h3 id="weekly-oil-events">Weekly oil events</h3>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" role="img">
+<title>Brent shocks across 104 weeks</title><desc>Reconstructed forecasts, 27 Dec 2024 – 18 Dec 2026. The short marks above the chart are realized events.</desc>
+<rect width="1120" height="660" fill="#fbf6e8"/>
+<text x="40" y="36" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">REHOBOAM    /    PLATE I</text>
+<text x="40" y="84" font-family="Georgia, serif" font-size="39" fill="#31261d" text-anchor="start">Brent shocks across 104 weeks</text>
+<text x="40" y="117" font-family="Arial, sans-serif" font-size="18" fill="#31261d" text-anchor="start">Reconstructed forecasts, 27 Dec 2024 – 18 Dec 2026. The short marks above the chart are realized events.</text>
+<path d="M40.00 138.00L1080.00 138.00" stroke="#31261d" stroke-width="1"/>
+<text x="82" y="411" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="end">0%</text>
+<path d="M96.00 406.00L1056.00 406.00" stroke="#cab899" stroke-width="1"/>
+<text x="82" y="357.5" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="end">25%</text>
+<path d="M96.00 352.50L1056.00 352.50" stroke="#cab899" stroke-width="1"/>
+<text x="82" y="304.0" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="end">50%</text>
+<path d="M96.00 299.00L1056.00 299.00" stroke="#cab899" stroke-width="1"/>
+<text x="82" y="250.5" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="end">75%</text>
+<path d="M96.00 245.50L1056.00 245.50" stroke="#cab899" stroke-width="1"/>
+<text x="82" y="197" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="end">100%</text>
+<path d="M96.00 192.00L1056.00 192.00" stroke="#cab899" stroke-width="1"/>
+<path d="M126.84 159.00L126.84 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M331.04 159.00L331.04 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M628.05 159.00L628.05 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M674.46 159.00L674.46 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M683.74 159.00L683.74 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M693.02 159.00L693.02 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M702.30 159.00L702.30 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M711.58 159.00L711.58 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M720.86 159.00L720.86 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M739.43 159.00L739.43 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M795.12 159.00L795.12 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M804.40 159.00L804.40 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M813.68 159.00L813.68 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M822.96 159.00L822.96 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M832.24 159.00L832.24 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M850.81 159.00L850.81 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M860.09 159.00L860.09 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M869.37 159.00L869.37 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M925.06 159.00L925.06 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M934.34 159.00L934.34 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M943.62 159.00L943.62 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M999.31 159.00L999.31 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M1008.59 159.00L1008.59 178.00" stroke="#95652b" stroke-width="4"/>
+<path d="M1017.87 159.00L1017.87 178.00" stroke="#95652b" stroke-width="4"/>
+<text x="99.0" y="433" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">2024-12-27</text>
+<text x="340.3203883495146" y="433" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">2025-06-27</text>
+<text x="581.6407766990292" y="433" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">2025-12-26</text>
+<text x="822.9611650485436" y="433" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">2026-06-26</text>
+<text x="1055.0" y="433" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">2026-12-18</text>
+<polyline points="99.00,387.69 108.28,387.69 117.56,387.69 126.84,390.93 136.13,387.70 145.41,381.23 154.69,375.68 163.97,376.38 173.25,379.48 182.53,379.51 191.82,385.45 201.10,379.57 210.38,379.59 219.66,376.64 228.94,376.68 238.22,383.34 247.50,380.44 256.79,381.24 266.07,389.91 275.35,389.92 284.63,389.93 293.91,390.71 303.19,391.49 312.48,391.49 321.76,391.50 331.04,394.33 340.32,391.52 349.60,391.53 358.88,385.63 368.17,388.38 377.45,385.65 386.73,388.44 396.01,388.52 405.29,388.58 414.57,385.88 423.85,386.74 433.14,386.80 442.42,389.68 451.70,386.92 460.98,386.99 470.26,392.45 479.54,395.31 488.83,395.33 498.11,395.34 507.39,392.50 516.67,392.51 525.95,392.51 535.23,392.52 544.51,392.54 553.80,389.74 563.08,392.56 572.36,392.58 581.64,389.85 590.92,392.62 600.20,392.64 609.49,392.67 618.77,392.68 628.05,392.70 637.33,395.38 646.61,395.39 655.89,389.99 665.17,390.00 674.46,390.01 683.74,390.11 693.02,390.20 702.30,381.06 711.58,370.82 720.86,359.88 730.15,346.81 739.43,330.94 748.71,318.67 757.99,321.93 767.27,314.46 776.55,318.45 785.83,327.60 795.12,334.83 804.40,341.89 813.68,361.48 822.96,345.19 832.24,335.07 841.52,320.94 850.81,314.17 860.09,307.92 869.37,309.35 878.65,305.03 887.93,287.86 897.21,271.31 906.50,272.04 915.78,273.51 925.06,276.10 934.34,292.78 943.62,310.22 952.90,303.74 962.18,301.42 971.47,300.46 980.75,300.76 990.03,315.69 999.31,330.69 1008.59,345.39 1017.87,345.16 1027.16,330.85 1036.44,316.22 1045.72,301.50 1055.00,301.48" stroke="#31261d" stroke-width="2.7" fill="none"/>
+<polyline points="99.00,387.69 108.28,390.93 117.56,387.69 126.84,390.93 136.13,384.46 145.41,384.47 154.69,375.68 163.97,385.63 173.25,385.53 182.53,385.49 191.82,385.45 201.10,382.51 210.38,382.53 219.66,373.68 228.94,376.68 238.22,380.39 247.50,386.25 256.79,384.11 266.07,389.91 275.35,389.92 284.63,389.93 293.91,387.86 303.19,391.49 312.48,388.66 321.76,391.50 331.04,391.51 340.32,391.52 349.60,391.53 358.88,382.88 368.17,385.64 377.45,385.65 386.73,382.97 396.01,385.76 405.29,388.58 414.57,385.88 423.85,386.74 433.14,383.99 442.42,384.04 451.70,389.74 460.98,386.99 470.26,392.45 479.54,392.47 488.83,395.33 498.11,395.34 507.39,389.67 516.67,392.51 525.95,389.67 535.23,392.52 544.51,395.36 553.80,392.55 563.08,392.56 572.36,392.58 581.64,389.85 590.92,392.62 600.20,392.64 609.49,389.96 618.77,389.99 628.05,395.38 637.33,395.38 646.61,395.39 655.89,389.99 665.17,390.00 674.46,390.01 683.74,390.11 693.02,390.20 702.30,381.06 711.58,373.49 720.86,362.38 730.15,349.19 739.43,333.15 748.71,322.69 757.99,326.25 767.27,316.36 776.55,320.71 785.83,330.27 795.12,337.94 804.40,345.43 813.68,361.48 822.96,345.19 832.24,330.23 841.52,319.41 850.81,313.20 860.09,307.38 869.37,309.35 878.65,305.03 887.93,287.86 897.21,271.20 906.50,271.90 915.78,273.51 925.06,275.19 934.34,292.34 943.62,309.59 952.90,304.04 962.18,301.42 971.47,300.63 980.75,300.86 990.03,315.80 999.31,330.95 1008.59,345.39 1017.87,345.46 1027.16,331.28 1036.44,316.66 1045.72,301.67 1055.00,302.02" stroke="#23594f" stroke-width="2.7" fill="none"/>
+<polyline points="99.00,390.93 108.28,387.69 117.56,384.45 126.84,384.45 136.13,384.46 145.41,378.00 154.69,375.68 163.97,379.46 173.25,385.53 182.53,376.52 191.82,385.45 201.10,385.46 210.38,379.59 219.66,376.64 228.94,379.63 238.22,377.45 247.50,383.34 256.79,384.11 266.07,392.79 275.35,389.92 284.63,389.93 293.91,390.71 303.19,391.49 312.48,391.49 321.76,394.33 331.04,394.33 340.32,391.52 349.60,388.73 358.88,388.38 368.17,382.90 377.45,380.19 386.73,385.70 396.01,385.76 405.29,388.58 414.57,388.66 423.85,383.94 433.14,389.61 442.42,386.86 451.70,386.92 460.98,386.99 470.26,395.29 479.54,395.31 488.83,395.33 498.11,392.50 507.39,395.34 516.67,392.51 525.95,392.51 535.23,395.35 544.51,389.72 553.80,392.55 563.08,392.56 572.36,392.58 581.64,392.61 590.92,392.62 600.20,389.90 609.49,395.37 618.77,392.68 628.05,395.38 637.33,395.38 646.61,395.39 655.89,389.99 665.17,390.00 674.46,390.01 683.74,390.11 693.02,390.20 702.30,381.06 711.58,370.82 720.86,362.38 730.15,346.81 739.43,333.15 748.71,318.67 757.99,324.09 767.27,314.46 776.55,320.71 785.83,327.60 795.12,334.83 804.40,338.34 813.68,357.49 822.96,341.96 832.24,327.82 841.52,319.41 850.81,313.20 860.09,307.38 869.37,309.35 878.65,305.03 887.93,287.47 897.21,271.20 906.50,271.90 915.78,273.10 925.06,275.19 934.34,292.34 943.62,308.97 952.90,304.34 962.18,301.90 971.47,300.63 980.75,300.46 990.03,315.91 999.31,330.44 1008.59,345.24 1017.87,345.46 1027.16,330.85 1036.44,316.37 1045.72,301.15 1055.00,301.84" stroke="#8e3229" stroke-width="2.7" fill="none"/>
+<path d="M60.00 474.00L102.00 474.00" stroke="#31261d" stroke-width="4"/>
+<text x="115" y="480" font-family="Arial, sans-serif" font-size="21" fill="#31261d" text-anchor="start">Original</text>
+<text x="60" y="532" font-family="Georgia, serif" font-size="38" fill="#31261d" text-anchor="start">0.176798</text>
+<text x="60" y="561" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Mean Brier loss</text>
+<path d="M408.00 474.00L450.00 474.00" stroke="#23594f" stroke-width="4"/>
+<text x="463" y="480" font-family="Arial, sans-serif" font-size="21" fill="#23594f" text-anchor="start">Storage</text>
+<text x="408" y="532" font-family="Georgia, serif" font-size="38" fill="#23594f" text-anchor="start">0.176627</text>
+<text x="408" y="561" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Mean Brier loss</text>
+<path d="M756.00 474.00L798.00 474.00" stroke="#8e3229" stroke-width="4"/>
+<text x="811" y="480" font-family="Arial, sans-serif" font-size="21" fill="#8e3229" text-anchor="start">Oil flows</text>
+<text x="756" y="532" font-family="Georgia, serif" font-size="38" fill="#8e3229" text-anchor="start">0.175362</text>
+<text x="756" y="561" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Mean Brier loss</text>
+<path d="M40.00 588.00L1080.00 588.00" stroke="#cab899" stroke-width="1"/>
+<text x="40" y="624" font-family="Arial, sans-serif" font-size="17" fill="#31261d" text-anchor="start">24 threshold events. Lower loss is better. Revised data and overlapping weeks limit what this test can establish.</text>
+</svg>
+</p>
+<p>The event is a weekly average move of at least 10% in either direction from the original Brent reading three weeks earlier. The 104-week launch replay used revised data through 18 December 2026. This is a frozen reference, while the website’s 104-week window moves forward.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Target weeks</th>
+<th style="text-align: right;">Count</th>
+<th style="text-align: right;">Events</th>
+<th style="text-align: right;">Original loss</th>
+<th style="text-align: right;">Storage loss</th>
+<th style="text-align: right;">Flow loss</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>All</td>
+<td style="text-align: right;">104</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">0.176798</td>
+<td style="text-align: right;">0.176627</td>
+<td style="text-align: right;">0.175362</td>
+</tr>
+<tr class="even">
+<td>2025</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.041667</td>
+<td style="text-align: right;">0.040995</td>
+<td style="text-align: right;">0.040613</td>
+</tr>
+<tr class="odd">
+<td>2026 through 18 Dec</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">0.317903</td>
+<td style="text-align: right;">0.318238</td>
+<td style="text-align: right;">0.316095</td>
+</tr>
+</tbody>
+</table></div>
+<p>One target in December 2024 completes the 104 weeks. Loss is the mean of (probability − outcome)². Lower values are better. Storage helped slightly over the full sample and hurt in the 2026 subset. In 2025 a constant zero estimate would have scored 2/52, about 0.03846, lower than all three models that year. This is a useful warning about rare events. Look at calibration, frequency, uncertainty and matched live results before deciding whether any extra complexity earns its keep.</p>
+<h3 id="quote-replay">Quote replay</h3>
+<p>Three questions guide the experiment. Does the quoted size tell us anything about the next midpoint? Does the answer change with a delayed feed? How much time does local parsing and arithmetic cost?</p>
+<p>The example uses the public LOBSTER AAPL one-level sample for 21 June 2012. We processed 118,497 updates. A one-second grid yielded <strong>22,454 matched decisions</strong>. Another 944 failed the common freshness test. For every retained decision, all delays and horizons have a valid quote.</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="1120" height="603" viewBox="0 0 1120 603" role="img">
+<title>How delay changes forecast error</title><desc>AAPL sample, 21 June 2012. Mean absolute error in US cents per share at matched one-second decision times.</desc>
+<rect width="1120" height="603" fill="#fbf6e8"/>
+<text x="40" y="36" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">REHOBOAM    /    PLATE IV</text>
+<text x="40" y="84" font-family="Georgia, serif" font-size="39" fill="#31261d" text-anchor="start">How delay changes forecast error</text>
+<text x="40" y="117" font-family="Arial, sans-serif" font-size="18" fill="#31261d" text-anchor="start">AAPL sample, 21 June 2012. Mean absolute error in US cents per share at matched one-second decision times.</text>
+<path d="M40.00 138.00L1080.00 138.00" stroke="#31261d" stroke-width="1"/>
+<text x="63" y="181" font-family="Georgia, serif" font-size="26" fill="#31261d" text-anchor="start">100 ms ahead</text>
+<text x="95" y="408.11538461538464" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">0.267</text>
+<path d="M105.00 403.12L525.00 403.12" stroke="#cab899" stroke-width="1"/>
+<text x="95" y="368.3076923076923" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">1.158</text>
+<path d="M105.00 363.31L525.00 363.31" stroke="#cab899" stroke-width="1"/>
+<text x="95" y="328.5" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">2.049</text>
+<path d="M105.00 323.50L525.00 323.50" stroke="#cab899" stroke-width="1"/>
+<text x="95" y="288.6923076923077" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">2.940</text>
+<path d="M105.00 283.69L525.00 283.69" stroke="#cab899" stroke-width="1"/>
+<text x="95" y="248.8846153846154" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">3.831</text>
+<path d="M105.00 243.88L525.00 243.88" stroke="#cab899" stroke-width="1"/>
+<text x="105" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">0 ms</text>
+<text x="210" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">1 ms</text>
+<text x="315" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">10 ms</text>
+<text x="420" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">50 ms</text>
+<text x="525" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">100 ms</text>
+<polyline points="105.00,403.12 210.00,402.96 315.00,402.19 420.00,398.31 525.00,393.57" stroke="#8e3229" stroke-width="2.7" fill="none"/>
+<circle cx="105.00" cy="403.12" r="4.5" fill="#8e3229"/>
+<circle cx="210.00" cy="402.96" r="4.5" fill="#8e3229"/>
+<circle cx="315.00" cy="402.19" r="4.5" fill="#8e3229"/>
+<circle cx="420.00" cy="398.31" r="4.5" fill="#8e3229"/>
+<circle cx="525.00" cy="393.57" r="4.5" fill="#8e3229"/>
+<polyline points="105.00,247.26 210.00,247.28 315.00,247.15 420.00,245.91 525.00,243.88" stroke="#23594f" stroke-width="2.7" fill="none"/>
+<circle cx="105.00" cy="247.26" r="4.5" fill="#23594f"/>
+<circle cx="210.00" cy="247.28" r="4.5" fill="#23594f"/>
+<circle cx="315.00" cy="247.15" r="4.5" fill="#23594f"/>
+<circle cx="420.00" cy="245.91" r="4.5" fill="#23594f"/>
+<circle cx="525.00" cy="243.88" r="4.5" fill="#23594f"/>
+<text x="593" y="181" font-family="Georgia, serif" font-size="26" fill="#31261d" text-anchor="start">1 second ahead</text>
+<text x="625" y="408.11538461538464" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">1.679</text>
+<path d="M635.00 403.12L1055.00 403.12" stroke="#cab899" stroke-width="1"/>
+<text x="625" y="368.3076923076923" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">2.374</text>
+<path d="M635.00 363.31L1055.00 363.31" stroke="#cab899" stroke-width="1"/>
+<text x="625" y="328.5" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">3.069</text>
+<path d="M635.00 323.50L1055.00 323.50" stroke="#cab899" stroke-width="1"/>
+<text x="625" y="288.69230769230774" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">3.764</text>
+<path d="M635.00 283.69L1055.00 283.69" stroke="#cab899" stroke-width="1"/>
+<text x="625" y="248.8846153846154" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">4.459</text>
+<path d="M635.00 243.88L1055.00 243.88" stroke="#cab899" stroke-width="1"/>
+<text x="635" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">0 ms</text>
+<text x="740" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">1 ms</text>
+<text x="845" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">10 ms</text>
+<text x="950" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">50 ms</text>
+<text x="1055" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">100 ms</text>
+<polyline points="635.00,403.09 740.00,403.12 845.00,402.57 950.00,399.32 1055.00,395.53" stroke="#8e3229" stroke-width="2.7" fill="none"/>
+<circle cx="635.00" cy="403.09" r="4.5" fill="#8e3229"/>
+<circle cx="740.00" cy="403.12" r="4.5" fill="#8e3229"/>
+<circle cx="845.00" cy="402.57" r="4.5" fill="#8e3229"/>
+<circle cx="950.00" cy="399.32" r="4.5" fill="#8e3229"/>
+<circle cx="1055.00" cy="395.53" r="4.5" fill="#8e3229"/>
+<polyline points="635.00,247.89 740.00,247.97 845.00,247.63 950.00,246.03 1055.00,243.88" stroke="#23594f" stroke-width="2.7" fill="none"/>
+<circle cx="635.00" cy="247.89" r="4.5" fill="#23594f"/>
+<circle cx="740.00" cy="247.97" r="4.5" fill="#23594f"/>
+<circle cx="845.00" cy="247.63" r="4.5" fill="#23594f"/>
+<circle cx="950.00" cy="246.03" r="4.5" fill="#23594f"/>
+<circle cx="1055.00" cy="243.88" r="4.5" fill="#23594f"/>
+<path d="M45.00 512.00L88.00 512.00" stroke="#8e3229" stroke-width="4"/>
+<text x="100" y="518" font-family="Arial, sans-serif" font-size="19" fill="#8e3229" text-anchor="start">Midpoint</text>
+<path d="M255.00 512.00L298.00 512.00" stroke="#23594f" stroke-width="4"/>
+<text x="310" y="518" font-family="Arial, sans-serif" font-size="19" fill="#23594f" text-anchor="start">Microprice</text>
+<text x="1075" y="517" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="end">Simulated feed delay · categorical spacing</text>
+<path d="M40.00 540.00L1080.00 540.00" stroke="#cab899" stroke-width="1"/>
+<text x="40" y="574" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">22,454 matched times. Panels use different vertical scales. One historical session cannot establish trading profitability.</text>
+</svg>
+</p>
+<section class="study" aria-label="Explore the recorded AAPL results">
+<div class="between"><small>EXPLORE THE REPLAY</small><select id="horizon" aria-label="Horizon"><option value="100">100 ms ahead</option><option value="1000">1 second ahead</option></select></div>
+<label for="delay">Simulated feed delay</label>
+<div id="ticks"><span>0 ms</span><span>1 ms</span><span>10 ms</span><span>50 ms</span><span>100 ms</span></div>
+<input type="range" min="0" max="4" step="1" value="0" id="delay">
+<div id="reading" aria-live="polite"></div>
+<p>Both estimates use the same 22,454 decision times. The slider selects measured cases without interpolation.</p></section><div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Feed delay</th>
+<th style="text-align: right;">Midpoint, 100 ms</th>
+<th style="text-align: right;">Microprice, 100 ms</th>
+<th style="text-align: right;">Midpoint, 1 s</th>
+<th style="text-align: right;">Microprice, 1 s</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0 ms</td>
+<td style="text-align: right;">0.2670</td>
+<td style="text-align: right;">3.7558</td>
+<td style="text-align: right;">1.6790</td>
+<td style="text-align: right;">4.3888</td>
+</tr>
+<tr class="even">
+<td>1 ms</td>
+<td style="text-align: right;">0.2706</td>
+<td style="text-align: right;">3.7553</td>
+<td style="text-align: right;">1.6786</td>
+<td style="text-align: right;">4.3875</td>
+</tr>
+<tr class="odd">
+<td>10 ms</td>
+<td style="text-align: right;">0.2878</td>
+<td style="text-align: right;">3.7582</td>
+<td style="text-align: right;">1.6881</td>
+<td style="text-align: right;">4.3934</td>
+</tr>
+<tr class="even">
+<td>50 ms</td>
+<td style="text-align: right;">0.3745</td>
+<td style="text-align: right;">3.7860</td>
+<td style="text-align: right;">1.7448</td>
+<td style="text-align: right;">4.4213</td>
+</tr>
+<tr class="odd">
+<td>100 ms</td>
+<td style="text-align: right;">0.4808</td>
+<td style="text-align: right;">3.8313</td>
+<td style="text-align: right;">1.8110</td>
+<td style="text-align: right;">4.4588</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each entry is mean absolute error in US cents per share. The midpoint won across this grid. With 100 ms of simulated delay, its 100 ms forecast error rose by about 0.214 cents. On this sample, a large size imbalance often moves the microprice away from a midpoint that barely changes over the next 100 ms.</p>
+<p>This is one historical day, one stock and best quotes on one venue. Delay is simulated, not measured network latency. There are no fees, queue positions, fills or realized returns in the experiment. The oil data played no role in this replay. Combining a 2026 forecast with 2012 events would introduce future information.</p>
+<p><a href="https://github.com/Kulraj69/vivarium/blob/main/hft/example.json">Full-precision results</a> · <a href="https://github.com/Kulraj69/vivarium/actions/runs/51655054318">Recorded run</a> · <a href="https://github.com/Kulraj69/vivarium/blob/main/hft/evaluate.py">Evaluation code</a></p>
+<h2 id="2-architecture-and-responsibility">2. Architecture and responsibility</h2>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="1120" height="552" viewBox="0 0 1120 552" role="img">
+<title>Separate clocks for market research</title><desc>The event loop reads local records. A separate process refreshes slow context. Keep their clocks separate.</desc>
+<rect width="1120" height="552" fill="#fbf6e8"/>
+<text x="40" y="36" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">REHOBOAM    /    PLATE II</text>
+<text x="40" y="84" font-family="Georgia, serif" font-size="39" fill="#31261d" text-anchor="start">Separate clocks for market research</text>
+<text x="40" y="117" font-family="Arial, sans-serif" font-size="18" fill="#31261d" text-anchor="start">The event loop reads local records. A separate process refreshes slow context. Keep their clocks separate.</text>
+<path d="M40.00 138.00L1080.00 138.00" stroke="#31261d" stroke-width="1"/>
+<text x="42" y="181" font-family="Arial, sans-serif" font-size="14" fill="#23594f" text-anchor="start">EVENT TIME</text>
+<rect x="42" y="194" width="231.00" height="96" fill="#fffaf0" stroke="#23594f"/>
+<text x="56" y="232" font-family="Georgia, serif" font-size="24" fill="#23594f" text-anchor="start">Quote snapshots</text>
+<text x="56" y="264" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">LOBSTER or fixture</text>
+<path d="M273.00 242.00L306.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M297.00 236.00L306.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M297.00 248.00L306.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<rect x="309" y="194" width="231.00" height="96" fill="#fffaf0" stroke="#23594f"/>
+<text x="323" y="232" font-family="Georgia, serif" font-size="24" fill="#23594f" text-anchor="start">Validate</text>
+<text x="323" y="264" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Sequence and time</text>
+<path d="M540.00 242.00L573.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M564.00 236.00L573.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M564.00 248.00L573.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<rect x="576" y="194" width="231.00" height="96" fill="#fffaf0" stroke="#23594f"/>
+<text x="590" y="232" font-family="Georgia, serif" font-size="24" fill="#23594f" text-anchor="start">C++ features</text>
+<text x="590" y="264" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Spread and microprice</text>
+<path d="M807.00 242.00L840.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M831.00 236.00L840.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M831.00 248.00L840.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<rect x="843" y="194" width="231.00" height="96" fill="#fffaf0" stroke="#23594f"/>
+<text x="857" y="232" font-family="Georgia, serif" font-size="24" fill="#23594f" text-anchor="start">Delay replay</text>
+<text x="857" y="264" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">100 ms and 1 s</text>
+<text x="42" y="334" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">PUBLICATION TIME</text>
+<rect x="42" y="347" width="231.00" height="96" fill="#fffaf0" stroke="#8e3229"/>
+<text x="56" y="385" font-family="Georgia, serif" font-size="24" fill="#8e3229" text-anchor="start">Public data</text>
+<text x="56" y="417" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">EIA and FRED</text>
+<path d="M273.00 395.00L306.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M297.00 389.00L306.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M297.00 401.00L306.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<rect x="309" y="347" width="231.00" height="96" fill="#fffaf0" stroke="#8e3229"/>
+<text x="323" y="385" font-family="Georgia, serif" font-size="24" fill="#8e3229" text-anchor="start">Issue ledger</text>
+<text x="323" y="417" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Original and trials</text>
+<path d="M540.00 395.00L573.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M564.00 389.00L573.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M564.00 401.00L573.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<rect x="576" y="347" width="231.00" height="96" fill="#fffaf0" stroke="#8e3229"/>
+<text x="590" y="385" font-family="Georgia, serif" font-size="24" fill="#8e3229" text-anchor="start">Context snapshot</text>
+<text x="590" y="417" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Expiry and event ID</text>
+<path d="M807.00 395.00L840.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M831.00 389.00L840.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M831.00 401.00L840.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<rect x="843" y="347" width="231.00" height="96" fill="#fffaf0" stroke="#8e3229"/>
+<text x="857" y="385" font-family="Georgia, serif" font-size="24" fill="#8e3229" text-anchor="start">Review</text>
+<text x="857" y="417" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Reject stale context</text>
+<text x="42" y="500" font-family="Georgia, serif" font-size="22" fill="#8e3229" text-anchor="start">Boundary rule</text>
+<text x="205" y="500" font-family="Arial, sans-serif" font-size="17" fill="#31261d" text-anchor="start">No network requests, weekly data lookups or trade submission in the C++ loop.</text>
+</svg>
+</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>Reads</th>
+<th>Produces</th>
+<th>Failure behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Python importer</td>
+<td>Paired LOBSTER messages and books</td>
+<td>Six integer columns</td>
+<td>Reject ambiguous files, halts, missing rows and invalid times</td>
+</tr>
+<tr class="even">
+<td>C++17 replay</td>
+<td>Normalized snapshots</td>
+<td>Spread, midpoint, imbalance, microprice</td>
+<td>Stop on gap, duplicate, invalid sizes, nonmonotonic time or crossed book</td>
+</tr>
+<tr class="odd">
+<td>Python evaluation</td>
+<td>Feature rows from a completed replay</td>
+<td>Matched errors by delay and horizon</td>
+<td>Reject invalid sequence, skip stale grid points</td>
+</tr>
+<tr class="even">
+<td>Public oil workers</td>
+<td>EIA, FRED and the original issue</td>
+<td>Separate estimates and outcomes</td>
+<td>Isolate a missing dependency to its own model</td>
+</tr>
+<tr class="odd">
+<td>Local context process</td>
+<td>Public comparison ledger</td>
+<td>Atomically replaced JSON file</td>
+<td>Expire or mark unavailable on failed refresh</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Where this fits at a trading firm.</strong> A market-data engineer can reproduce feed anomalies with a minimal fixture. A quant can measure how quickly an estimate loses accuracy. A research infrastructure team can compare parser builds using exactly the same input. A risk team can review an expiring weekly context file outside the execution process. The current dashboard relies on scheduled GitHub Actions and cached public downloads. It is not a real-time exchange or economic-release feed.</p>
+<h3 id="what-the-clocks-mean">What the clocks mean</h3>
+<p>Quote time is the source’s session-relative timestamp. It has no associated receive timestamp in the sample. Publication time is the instant an estimate is recorded. Local first-seen time is the earliest instant this installation observed a particular state. Keep all three distinct.</p>
+<p>For a future joint study, record venue, instrument, session date, time zone and the exchange and receiver clocks. Convert to UTC with an exchange calendar, preserving daylight-saving transitions. Attach a context row only if its first-seen time is no later than the event and the event precedes expiry. Archive the original states before replay. A download made today cannot prove that a signal was available in the past.</p>
+<h2 id="3-build-and-run">3. Build and run</h2>
+<p>Use a Linux shell with Python 3.11 or newer and a C++17 compiler. All commands run in the repository root. The market-data tools use the standard libraries.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/Kulraj69/vivarium.git</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> vivarium</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">mkdir</span> <span class="at">-p</span> runs</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">g++</span> <span class="at">-O3</span> <span class="at">-std</span><span class="op">=</span>c++17 <span class="at">-Wall</span> <span class="at">-Wextra</span> <span class="at">-Werror</span> hft/replay.cpp <span class="at">-o</span> runs/replay</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> hft</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> hft/normalize.py <span class="at">--fixture</span> 200000 <span class="op">&gt;</span> runs/fixture.csv</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">runs/replay</span> <span class="at">--bench</span> <span class="op">&lt;</span> runs/fixture.csv</span></code></pre></div>
+<p>The fixture uses seed 2026, 50 μs between records and randomly varied sizes. Its 200,000 rows cover only ten seconds. Use it for correctness and timing, never as financial evidence.</p>
+<h3 id="reproduce-the-aapl-experiment">Reproduce the AAPL experiment</h3>
+<p>Download the AAPL level-one ZIP from <a href="https://php.lobsterdata.com/info/DataSamples.php">LOBSTER sample files</a>. The direct command below uses the same file as the recorded run. Keep data under runs, which Git ignores. Respect source terms for any additional use or redistribution.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="bu">set</span> <span class="at">-e</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">curl</span> <span class="at">-fLsS</span> <span class="at">--max-time</span> 60 <span class="at">--max-filesize</span> 60000000 <span class="dt">\</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AAPL_2012-06-21_1.zip <span class="dt">\</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">-o</span> runs/aapl.zip</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> hft/normalize.py <span class="at">--lobster</span> runs/aapl.zip <span class="op">&gt;</span> runs/aapl.csv</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="ex">runs/replay</span> <span class="op">&lt;</span> runs/aapl.csv <span class="op">&gt;</span> runs/features.tmp</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="fu">mv</span> runs/features.tmp runs/features.csv</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> hft/evaluate.py <span class="op">&lt;</span> runs/features.csv <span class="op">&gt;</span> runs/results.json</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> json.tool runs/results.json</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="ex">runs/replay</span> <span class="at">--bench</span> <span class="op">&lt;</span> runs/aapl.csv</span></code></pre></div>
+<p>Check the event count and matched grid size against the published results. If the provider changes the sample, retain a file digest, the retrieval time and the source version before comparing numbers. CI runs the synthetic tests independently. The public download is optional and can fail without breaking those tests. Inspect the actual sample step in Actions before reporting a successful replay.</p>
+<h3 id="data-contract">Data contract</h3>
+<p>The normalized file is headerless and contains exactly six integers per line. Keep one instrument and session per file.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Position</th>
+<th>Field</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td>seq</td>
+<td>Local ordinal starting at one, incrementing by one</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td>ns</td>
+<td>Nanoseconds since midnight in the sample’s session clock</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td>bid</td>
+<td>Best bid in 1/10,000 USD</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td>bid_qty</td>
+<td>Positive displayed bid size</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td>ask</td>
+<td>Best ask in 1/10,000 USD, strictly above bid</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td>ask_qty</td>
+<td>Positive displayed ask size</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ordinal is assigned during import. It catches records dropped downstream. It cannot detect an event the source omitted before normalization. The parser uses the first four order-book columns even when more levels are present. It does not reconstruct individual order queues. Reject partial output if any command exits with an error. The benchmark expects more than 1,000 valid records.</p>
+<h3 id="worked-quote">Worked quote</h3>
+<p>Take a bid of $100.00 for 300 shares and an ask of $100.02 for 100 shares. In normalized units the row is as follows.</p>
+<pre class="text"><code>1,34200000000001,1000000,300,1000200,100</code></pre>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>Formula</th>
+<th style="text-align: right;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Spread</td>
+<td>ask − bid</td>
+<td style="text-align: right;">$0.02</td>
+</tr>
+<tr class="even">
+<td>Midpoint</td>
+<td>(ask + bid) / 2</td>
+<td style="text-align: right;">$100.01</td>
+</tr>
+<tr class="odd">
+<td>Imbalance</td>
+<td>(bid size − ask size) / total size</td>
+<td style="text-align: right;">0.50</td>
+</tr>
+<tr class="even">
+<td>Microprice</td>
+<td>midpoint + spread × imbalance / 2</td>
+<td style="text-align: right;">$100.015</td>
+</tr>
+</tbody>
+</table></div>
+<p>The microprice weights the ask by bid quantity and the bid by ask quantity. It is a descriptive size-weighted estimate. The table above tests whether it actually improves future midpoint estimates. The engine emits price fields in the input scale, with fractional units retained where needed.</p>
+<h3 id="evaluation-algorithm">Evaluation algorithm</h3>
+<ol type="1">
+<li>Pick each whole second t for which the maximum delay and future horizon fit within the session.</li>
+<li>For delay d, use the last snapshot at or before t − d. For horizon h, use the last midpoint at or before t + h. Resolve equal timestamps in file order.</li>
+<li>Exclude a grid time from every cell if any required quote is over five seconds old relative to its cutoff. This holds the sample constant across experiments.</li>
+<li>Accumulate the absolute difference between each estimate and the future midpoint. Divide by 100 to convert price units to cents. Divide by the retained count.</li>
+<li>Separate the simulated feed delay from processing costs. The replay streams quotes. The evaluator holds arrays in memory and uses binary search, so it belongs outside a latency-sensitive process.</li>
+</ol>
+<h3 id="benchmark-interpretation">Benchmark interpretation</h3>
+<p>For a local run on an AMD EPYC 9V74 virtualized environment with g++ 14.2 and the synthetic fixture, the measured times were 80 ns at p50, 91 ns at p95, 110 ns at p99 and 140 ns at p99.9. The maximum was 96,553 ns. The first 1,000 records were excluded from the timing distribution.</p>
+<p>These are one-run measurements of CSV field parsing, validation, feature arithmetic and checksum updates, with clock overhead. Line reads, result formatting, network, exchange processing, feed decoding, order handling and disk waits are outside that timer. The benchmark stores samples in memory. For a fair comparison record CPU model, compiler flags, load, affinity and input digest. Repeat runs and inspect outliers before making a performance claim.</p>
+<h2 id="4-local-weekly-risk-context">4. Local weekly risk context</h2>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> unittest core_tests.test_context core_tests.test_energy</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> rehoboam.context runs/risk.json</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> json.tool runs/risk.json</span></code></pre></div>
+<p>The command performs one refresh. Run it from a separate process on your own research schedule. The public worker checks new releases four times a day. Refreshing this file more often cannot create newer exchange data. Read the snapshot from disk outside the quote-processing loop.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>version</td>
+<td>Schema identifier risk-context-v1</td>
+</tr>
+<tr class="even">
+<td>status</td>
+<td>ready for both arms, partial for one, unavailable for none</td>
+</tr>
+<tr class="odd">
+<td>event_id</td>
+<td>Content digest of the status and eligible issues, stable across identical checks</td>
+</tr>
+<tr class="even">
+<td>checked</td>
+<td>Public collector check in UTC epoch seconds</td>
+</tr>
+<tr class="odd">
+<td>observed</td>
+<td>Local retrieval time in UTC epoch seconds</td>
+</tr>
+<tr class="even">
+<td>first_seen</td>
+<td>Start of the current uninterrupted state when available</td>
+</tr>
+<tr class="odd">
+<td>expires</td>
+<td>Earlier of twelve hours after the collector check or the target week’s start</td>
+</tr>
+<tr class="even">
+<td>arms</td>
+<td>Eligible model probabilities, dates, issue times and input fingerprints</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Consumer rule.</strong> Check expiry on every read, even if the producer has stopped. Fail closed for a missing file, unknown schema, clock mismatch or invalid state. Treat partial coverage explicitly. A context change can trigger a research notification. There is no order-generation logic.</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> json</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> time</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> read_context(path):</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">try</span>:</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>        state <span class="op">=</span> json.loads(Path(path).read_text())</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>        now <span class="op">=</span> time.time()</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> (state[<span class="st">&quot;version&quot;</span>] <span class="op">==</span> <span class="st">&quot;risk-context-v1&quot;</span> <span class="kw">and</span> state[<span class="st">&quot;status&quot;</span>] <span class="op">==</span> <span class="st">&quot;ready&quot;</span></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>                <span class="kw">and</span> state[<span class="st">&quot;checked&quot;</span>] <span class="op">&lt;=</span> state[<span class="st">&quot;observed&quot;</span>] <span class="op">&lt;=</span> now <span class="op">&lt;</span> state[<span class="st">&quot;expires&quot;</span>]</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>                <span class="kw">and</span> <span class="bu">set</span>(state[<span class="st">&quot;arms&quot;</span>]) <span class="op">==</span> {<span class="st">&quot;storage&quot;</span>, <span class="st">&quot;flows&quot;</span>}):</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> state[<span class="st">&quot;arms&quot;</span>]</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">except</span> (<span class="pp">OSError</span>, <span class="pp">ValueError</span>, <span class="pp">KeyError</span>, <span class="pp">TypeError</span>):</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>        <span class="cf">pass</span></span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> {}</span></code></pre></div>
+<p>The producer replaces one local file. If you need a time series, append each distinct observed state to a separate dated archive. The last file alone cannot reconstruct the first time a past state was visible.</p>
+<h2 id="5-interface-and-wireframes">5. Interface and wireframes</h2>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710" role="img">
+<title>Reading the research screens</title><desc>Wireframes for the live comparison and the proposed microstructure workbench. Boxes describe behavior.</desc>
+<rect width="1120" height="710" fill="#fbf6e8"/>
+<text x="40" y="36" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">REHOBOAM    /    PLATE III</text>
+<text x="40" y="84" font-family="Georgia, serif" font-size="39" fill="#31261d" text-anchor="start">Reading the research screens</text>
+<text x="40" y="117" font-family="Arial, sans-serif" font-size="18" fill="#31261d" text-anchor="start">Wireframes for the live comparison and the proposed microstructure workbench. Boxes describe behavior.</text>
+<path d="M40.00 138.00L1080.00 138.00" stroke="#31261d" stroke-width="1"/>
+<rect x="40" y="164" width="500.00" height="500" fill="#fffaf0" stroke="#cab899"/>
+<text x="60" y="202" font-family="Georgia, serif" font-size="26" fill="#31261d" text-anchor="start">A   /   Oil research</text>
+<text x="517" y="201" font-family="Arial, sans-serif" font-size="14" fill="#23594f" text-anchor="end">LIVE</text>
+<path d="M60.00 222.00L520.00 222.00" stroke="#cab899" stroke-width="1"/>
+<rect x="60" y="239" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="74" y="270" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">01   Target week</text>
+<text x="74" y="299" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Open the original issue and check its dates.</text>
+<rect x="60" y="340" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="74" y="371" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">02   Matched estimates</text>
+<text x="74" y="400" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Compare the original, storage and flows.</text>
+<rect x="60" y="441" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="74" y="472" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">03   Replay chart</text>
+<text x="74" y="501" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Select a model and year. Export the rows.</text>
+<rect x="60" y="542" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="74" y="573" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">04   Source register</text>
+<text x="74" y="602" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Filter inputs and inspect observation dates.</text>
+<rect x="580" y="164" width="500.00" height="500" fill="#fffaf0" stroke="#cab899"/>
+<text x="600" y="202" font-family="Georgia, serif" font-size="26" fill="#31261d" text-anchor="start">B   /   Quote replay</text>
+<text x="1057" y="201" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="end">PROPOSED UI</text>
+<path d="M600.00 222.00L1060.00 222.00" stroke="#cab899" stroke-width="1"/>
+<rect x="600" y="239" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="614" y="270" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">01   Session and instrument</text>
+<text x="614" y="299" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Select an offline file and check its format.</text>
+<rect x="600" y="340" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="614" y="371" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">02   Data quality</text>
+<text x="614" y="400" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Review gaps, crossed quotes and halts.</text>
+<rect x="600" y="441" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="614" y="472" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">03   Delay study</text>
+<text x="614" y="501" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Compare errors on the same grid points.</text>
+<rect x="600" y="542" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="614" y="573" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">04   Reproduction log</text>
+<text x="614" y="602" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Export build, timing and data provenance.</text>
+<text x="40" y="692" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">The quote replay runs from the command line today. The web interface in B is a design proposal.</text>
+</svg>
+</p>
+<p>To use the live screen, select <strong>Oil research</strong> in the Atlas. Read the target week and issue timestamps. Switch between storage and oil flows. Choose 2025, export the replay and compare each target against the realized weekly price. Filter the source register to see the relevant series and their observation dates. The original issue link opens the exact threshold record.</p>
+<p>The proposed replay screen would accept a local session, expose integrity failures before evaluation and show two horizons over matched decisions. The current CLI already generates the aggregate values for the chart. A future frontend should load aggregate results by default, leaving raw market data local.</p>
+<h2 id="6-projects-to-build-next">6. Projects to build next</h2>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Project</th>
+<th>Engineering work</th>
+<th>Completion test</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Market-data integrity</td>
+<td>Record native sequence IDs, reset boundaries and trade halts for a single documented feed</td>
+<td>Inject dropped, duplicate and reordered messages. Verify the book stays invalid until a trusted snapshot restores it.</td>
+</tr>
+<tr class="even">
+<td>Multi-session evaluation</td>
+<td>Run many days, freeze parameters on training dates, reserve later sessions and report confidence intervals by day</td>
+<td>No overlap between training and held-out sessions. Publish the worst session and exclusion counts.</td>
+</tr>
+<tr class="odd">
+<td>Processing benchmarks</td>
+<td>Compare CSV with a fixed-width binary decoder against the same reference features</td>
+<td>Match outputs event by event, then compare median and tail costs across repeated runs.</td>
+</tr>
+<tr class="even">
+<td>Latency-aware simulator</td>
+<td>Add measured receive timestamps and test a simulator’s queue assumptions offline</td>
+<td>Reconcile a small hand-worked session including partial fills, fees and cancellations.</td>
+</tr>
+<tr class="odd">
+<td>Forecast research</td>
+<td>Archive public releases at first receipt and compare the same future windows across models</td>
+<td>Report counts, calibration, losses and missing releases on an untouched prospective set.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="7-resources-and-checks">7. Resources and checks</h2>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Resource</th>
+<th>What to use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://php.lobsterdata.com/info/DataStructure.php">LOBSTER file specification</a></td>
+<td>Verify message types, price scale, snapshot ordering and halt records</td>
+</tr>
+<tr class="even">
+<td><a href="https://php.lobsterdata.com/info/DataSamples.php">LOBSTER sample archive</a></td>
+<td>Repeat the AAPL analysis or test another instrument</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/nkaz001/hftbacktest">HftBacktest</a></td>
+<td>Study feed latency, queue models and fill assumptions before extending replay</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.nasdaqtrader.com/content/technicalsupport/specifications/dataproducts/NQTVITCHSpecification.pdf">Nasdaq TotalView ITCH</a></td>
+<td>Study native messages before implementing a venue adapter</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/Kulraj69/vivarium/blob/main/rehoboam/energy_sources.py">Rehoboam source adapters</a></td>
+<td>Inspect public URLs, measurement units and validation</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/Kulraj69/vivarium/blob/main/docs/ENERGY.md">Petroleum experiment</a></td>
+<td>Trace feature alignment, model weights and outcome scoring</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Troubleshooting.</strong> If the ZIP importer rejects a session, check that it contains one matching message and order-book pair. A halt requires explicit session segmentation. Never remove a bad line and silently renumber the remaining data. If an input source is unavailable, inspect the public register and the workflow logs. If the web replay differs from a saved chart, compare the last observation date and Git commit. Historical revisions and rolling windows are expected.</p>
+<p>Rebuild the four figures with <code>python3 scripts/research_charts.py</code>. The script reads the frozen public launch ledger and aggregate quote results. It makes no network requests.</p>
+</article></main>
+<script>
+for(const h of document.querySelectorAll('h2')){
+ const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;
+ document.querySelector('nav').append(a)
+}
+const results=[{"horizon_ms": 100, "delay_ms": 0, "mid_mae_cents": 0.26701255900953064, "micro_mae_cents": 3.7557912745615107}, {"horizon_ms": 100, "delay_ms": 1, "mid_mae_cents": 0.2705753985926784, "micro_mae_cents": 3.7553166024536}, {"horizon_ms": 100, "delay_ms": 10, "mid_mae_cents": 0.28776609958136634, "micro_mae_cents": 3.758232216328937}, {"horizon_ms": 100, "delay_ms": 50, "mid_mae_cents": 0.3745212434310145, "micro_mae_cents": 3.786018603131725}, {"horizon_ms": 100, "delay_ms": 100, "mid_mae_cents": 0.48076066625100206, "micro_mae_cents": 3.831321916612718}, {"horizon_ms": 1000, "delay_ms": 0, "mid_mae_cents": 1.6790104213057808, "micro_mae_cents": 4.3888279175746066}, {"horizon_ms": 1000, "delay_ms": 1, "mid_mae_cents": 1.6785650663578873, "micro_mae_cents": 4.387504046084228}, {"horizon_ms": 1000, "delay_ms": 10, "mid_mae_cents": 1.688140197737597, "micro_mae_cents": 4.393391425208527}, {"horizon_ms": 1000, "delay_ms": 50, "mid_mae_cents": 1.7447893471096463, "micro_mae_cents": 4.421251133467277}, {"horizon_ms": 1000, "delay_ms": 100, "mid_mae_cents": 1.810991360114011, "micro_mae_cents": 4.458796033978806}];
+const delay=document.querySelector('#delay'),horizon=document.querySelector('#horizon');
+function draw(){
+ const row=results.filter(r=>r.horizon_ms===Number(horizon.value))[Number(delay.value)];
+ delay.setAttribute('aria-valuetext',row.delay_ms+' milliseconds');
+ document.querySelector('#reading').textContent='At '+row.delay_ms+' ms delay, midpoint error was '+row.mid_mae_cents.toFixed(4)+'¢ and microprice error was '+row.micro_mae_cents.toFixed(4)+'¢ per share.'
+}
+delay.oninput=draw;horizon.onchange=draw;draw()
+</script></body></html>
