@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['rehoboam/stress.py','rehoboam/sources.py','requirements-signals.txt','.github/workflows/stress.yml']
+    paths: ['rehoboam/stress.py','rehoboam/feed.py','rehoboam/sources.py','requirements-signals.txt','.github/workflows/stress.yml']
 concurrency:
   group: rehoboam-observations
   cancel-in-progress: false
@@ -30,12 +30,14 @@ jobs:
           path: observations
       - run: python -m unittest discover -s core_tests -p test_stress.py
       - run: python -m rehoboam.stress observations
+      - run: python -m unittest core_tests.test_feed
+      - run: python -m rehoboam.feed observations
       - name: Publish observations and forecasts together
         working-directory: observations
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- stress-ledger.json stress.json
+          git add -- stress-ledger.json stress.json atlas.atom
           git diff --cached --quiet || git commit -m "Refresh stress indicators and resolve published forecasts"
           git push origin HEAD:forecast-data
       - name: Report missing releases
