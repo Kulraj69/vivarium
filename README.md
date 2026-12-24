@@ -63,7 +63,7 @@ The [Earth signals view](https://kulraj69.github.io/vivarium/#live) uses the sep
 | [NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/products/planetary-k-index) | Will the estimated planetary Kp index reach 3 or more? |
 | [USGS earthquake catalog](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php) | Will at least four earthquakes of magnitude 4.5 or higher be recorded worldwide? |
 
-A scheduled job checks both feeds hourly. Each published forecast stays fixed. Once a window closes and observations have had two hours to arrive, the engine measures its error, flags surprising outcomes and adjusts the weights of three simple models. The dashboard shows those weights, pending results, forecast history and the error of a simple baseline.
+A scheduled job asks GitHub to check both feeds twice an hour. GitHub skips many of those runs, so each run also files backup forecasts for later windows. Each published forecast stays fixed. Once a window closes and observations have had two hours to arrive, the engine measures its error, flags surprising outcomes and adjusts the weights of three simple models. The dashboard shows those weights, pending results, forecast history and the error of a simple baseline.
 
 These are experimental estimates of aggregate activity. They have no established predictive advantage and cannot locate or time an individual earthquake. Use official services for warnings.
 

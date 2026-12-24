@@ -17,6 +17,9 @@ HOUR = 3600
 WINDOW = 6 * HOUR
 LAG = 2 * HOUR
 CUT = {"noaa": 3, "usgs": 4}
+# Each run also issues backups for later windows. GitHub often skips scheduled
+# runs for hours, and a window without a forecast can never be backfilled.
+AHEAD = 3
 VERSION = "six-hour-v1"
 
 
@@ -83,11 +86,12 @@ def normalize(key, data, now):
     return blocks, generated
 
 
-def experts(bits):
+def experts(bits, gap=2):
     def frequency(values):
         return (1 + sum(values)) / (len(values) + 2)
-    # The window underway is excluded. Match transitions two blocks apart.
-    matching = [v for i, v in enumerate(bits[2:]) if bits[i] == bits[-1]]
+    # gap counts blocks from the latest observation to the target. The primary
+    # forecast skips the window underway, so its gap is two.
+    matching = [bits[i + gap] for i in range(len(bits) - gap) if bits[i] == bits[-1]]
     return [frequency(bits), frequency(bits[-4:]), frequency(matching)]
 
 
@@ -109,8 +113,22 @@ def update(key, previous, data, now):
     state = deepcopy(previous)
     end = now // WINDOW * WINDOW
     rows = state["rows"]
+    early = state.setdefault("early", [])
     state.update(status="ok", received=now, as_of=as_of, source_hash=digest(data),
                  observation=[[s, blocks[s]] for s in sorted(blocks)])
+    # Once a window can no longer receive its primary forecast, the most recent
+    # backup issued before the window becomes its record. The others stay archived.
+    taken = {r["start"] for r in rows}
+    backups = {}
+    for row in early:
+        if now >= row["start"] - 900 and row["start"] not in taken:
+            best = backups.get(row["start"])
+            if best is None or row["gap"] < best["gap"]:
+                backups[row["start"]] = row
+    if backups:
+        early[:] = [r for r in early if all(r is not b for b in backups.values())]
+        rows.extend(backups.values())
+        rows.sort(key=lambda r: r["start"])
     for row in rows:
         start = row["start"]
         if "y" in row or row.get("expired") or now < start + WINDOW + LAG:
@@ -125,19 +143,32 @@ def update(key, previous, data, now):
         row.update(y=y, actual=actual, resolved=now, residual=residual,
                    loss=residual**2, baseline_loss=(y - row["experts"][0])**2,
                    surprise=abs(residual) >= .75, resolution_hash=state["source_hash"])
-    start = end + WINDOW
-    # Make at most one prediction per target window. Never backfill after it starts.
-    if end + LAG <= now < start - 900 and not any(r["start"] == start for r in rows):
-        times = list(range(end - 20 * WINDOW, end, WINDOW))
-        if not all(t in blocks for t in times):
-            state["status"] = "incomplete history"
-            return state
-        values = [blocks[t] for t in times]
-        probs = experts([int(v >= CUT[key]) for v in values])
-        w = weights(rows)
-        rows.append(dict(start=start, issued=now, cutoff=end, values=values,
-                         experts=probs, weights=w, p=sum(a*b for a,b in zip(probs,w)),
-                         issue_hash=state["source_hash"]))
+    # The latest block whose observations have had LAG to arrive.
+    cutoff = (now - LAG) // WINDOW * WINDOW
+    # One primary forecast per window (gap 2, issued during the previous window)
+    # and at most one backup per window and gap. Never backfill after a start.
+    due = []
+    for k in range(1, AHEAD + 1):
+        start, gap = cutoff + k * WINDOW, k + 1
+        if now >= start - 900 or any(r["start"] == start for r in rows):
+            continue
+        if gap > 2 and any(r["start"] == start and r["gap"] == gap for r in early):
+            continue
+        due.append((start, gap))
+    if not due:
+        return state
+    times = list(range(cutoff - 20 * WINDOW, cutoff, WINDOW))
+    if not all(t in blocks for t in times):
+        state["status"] = "incomplete history"
+        return state
+    values = [blocks[t] for t in times]
+    w = weights(rows)
+    for start, gap in due:
+        probs = experts([int(v >= CUT[key]) for v in values], gap)
+        (rows if gap == 2 else early).append(dict(
+            start=start, issued=now, cutoff=cutoff, gap=gap, values=values,
+            experts=probs, weights=w, p=sum(a*b for a,b in zip(probs,w)),
+            issue_hash=state["source_hash"]))
     return state
 
 
@@ -149,8 +180,9 @@ def summary(state):
         def mean(name):
             return sum(r[name] for r in scored) / len(scored) if scored else None
         out["feeds"][key] = dict(
-            **{k:v for k,v in stream.items() if k != "rows"},
+            **{k:v for k,v in stream.items() if k not in ("rows", "early")},
             rows=stream["rows"][-32:], n=len(scored), weights=weights(scored),
+            backups=sum(r.get("gap", 2) > 2 for r in scored),
             loss=mean("loss"), baseline=mean("baseline_loss"),
             surprises=sum(r["surprise"] for r in scored),
             drift=len(recent)==12 and sum(r["loss"]-r["baseline_loss"] for r in recent)/12 > .05)
