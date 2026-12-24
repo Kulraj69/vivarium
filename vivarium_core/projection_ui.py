@@ -27,7 +27,7 @@ def render_watch(offline):
     from rehoboam.calibration import summary
     payload = {"case": json.loads(case.read_text(encoding="utf-8")),
                "stress": json.loads(case.with_name("stress.json").read_text(encoding="utf-8")),
-               "land": (ROOT / "land.b64").read_text(encoding="ascii").strip(),
+               "coasts": json.loads((ROOT / "coasts.json").read_text(encoding="ascii")),
                "snapshot": json.loads(case.with_name("first-live.json").read_text(encoding="utf-8")),
                "guide": docs.read_text(encoding="utf-8"),
                "calibration": summary(), "offline": offline}
@@ -36,4 +36,7 @@ def render_watch(offline):
     for ext in ("css", "html", "js"):
         part = (ROOT / f"monitor.{ext}").read_text(encoding="utf-8")
         template = template.replace(f"__MONITOR_{ext.upper()}__", part)
+    for face in ("book", "book-Italic", "OFL"):
+        filename = face + (".txt" if face == "OFL" else ".b64")
+        template = template.replace(f"__{face}__", (ROOT / "fonts" / filename).read_text().strip())
     return template.replace("__WATCH__", raw)

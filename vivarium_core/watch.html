@@ -1,15 +1,20 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rehoboam · Global stress monitor</title>
+<title>Rehoboam · The Forecast Atlas</title>
 <meta name="description" content="Track economic, geopolitical, energy and supply chain stress with public data, timestamped probabilities and an open forecast ledger.">
-<meta name="theme-color" content="#070a0f">
-<meta property="og:title" content="Rehoboam · Global stress monitor">
+<meta name="theme-color" content="#f6edd8">
+<meta property="og:title" content="Rehoboam · The Forecast Atlas">
+<meta property="og:image" content="https://kulraj69.github.io/vivarium/atlas.jpg">
+<meta property="og:description" content="Four public forecasts. Follow the evidence from the first estimate to the final outcome.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="Rehoboam forecasts" href="https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/atlas.atom">
+<!-- __OFL__ -->
 <style>
-:root{color-scheme:dark;--bg:#0c1012;--line:#293235;--fog:#a6b0b2;--lime:#c3f19e;--hot:#ff9978;--ink:#f1f2eb;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+:root{color-scheme:dark;--bg:#0c1012;--line:#293235;--fog:#a6b0b2;--lime:#892f25;--hot:#943720;--ink:#f1f2eb;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}header,main,footer{width:min(1200px,92%);margin:auto}header,.row,nav,.tools,footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap}header,.row,footer{justify-content:space-between}header{min-height:80px;border-bottom:1px solid var(--line);padding-block:14px}nav{gap:22px}.brand{display:flex;align-items:center;gap:13px;letter-spacing:3px;font-size:17px;font-weight:650;color:var(--ink)}.logo{height:29px;width:29px;border-radius:50%;border:1px solid currentColor;box-shadow:inset 0 0 0 4px var(--bg),inset 0 0 0 5px currentColor;position:relative;transform:rotate(30deg)}.logo:after{content:"";position:absolute;top:-5px;height:37px;background:currentColor;left:13px;width:1px}
 a{color:var(--fog);text-decoration:none}a:hover,a[aria-current=page]{color:var(--lime)}button,select,input,.button{color:var(--ink);background:#171d1f;border:1px solid #394345;font:inherit;font-size:14px;cursor:pointer;border-radius:7px;padding:9px 14px;max-width:100%}button:hover,.button:hover,select:hover{border-color:var(--lime)}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--lime);outline-offset:3px}input{cursor:text;min-width:0}button:disabled{opacity:.6;cursor:wait}.primary{background:var(--lime);color:#12200f;border-color:transparent;font-weight:600}.kicker,small,footer,.stat span,.caption{font:12px/1.65 var(--mono);letter-spacing:.055em;color:var(--fog)}.kicker{text-transform:uppercase;letter-spacing:.12em;color:var(--lime)}.alarm{color:var(--hot)}.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,1fr);align-items:center;gap:20px;padding:34px 0}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-spacing:-.055em;font-weight:480;margin:17px 0 20px;text-wrap:balance}h2{font-size:24px;letter-spacing:-.03em;font-weight:520}h3{font-size:18px;font-weight:540}p{color:#b8c1c1;max-width:70ch;margin:9px 0 18px}.lead{font-size:17px;max-width:55ch}.orb{position:relative;max-width:390px;justify-self:center;width:100%;aspect-ratio:1}.orb svg{width:100%;display:block}.center{display:grid;align-content:center;justify-items:center;position:absolute;inset:0;pointer-events:none}.center b{font-weight:450;font-size:clamp(32px,4.5vw,56px);line-height:1.1;letter-spacing:-.05em}.center small{font-size:11px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-spacing:-.055em;font-weight:480;margin:17px 0 20px;text-wrap:balance}h2{font-size:24px;letter-spacing:-.03em;font-weight:520}h3{font-size:18px;font-weight:540}p{color:#483b2b;max-width:70ch;margin:9px 0 18px}.lead{font-size:17px;max-width:55ch}.orb{position:relative;max-width:390px;justify-self:center;width:100%;aspect-ratio:1}.orb svg{width:100%;display:block}.center{display:grid;align-content:center;justify-items:center;position:absolute;inset:0;pointer-events:none}.center b{font-weight:450;font-size:clamp(32px,4.5vw,56px);line-height:1.1;letter-spacing:-.05em}.center small{font-size:11px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding:23px 0}.stat{padding:0 26px;border-left:1px solid var(--line)}.stat:first-child{border:0;padding-left:0}.stat b{font-weight:500;font-size:clamp(22px,2.5vw,32px);letter-spacing:-.04em;display:block}.stat span{display:block;letter-spacing:0}.block{padding:34px 0;border-bottom:1px solid var(--line)}.panel{padding:23px;background:#12181a;border:1px solid var(--line);border-radius:12px}.split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(270px,1fr);gap:28px;margin-top:20px}.green{color:var(--lime)}#chart svg{width:100%;display:block}#chart{min-width:0}.scale{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--fog);margin:20px 0 6px}
 .scroll{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{border-bottom:1px solid var(--line);padding:14px 10px}th{font-size:13px;color:var(--fog);font-weight:450}td:first-child,th:first-child{text-align:left;padding-left:0}tr.best td{color:var(--lime)}
 #kb{display:grid;grid-template-columns:minmax(215px,1fr) 2.5fr;gap:40px;padding:28px 0}aside button{display:block;border-radius:0;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;width:100%;padding:13px 4px}aside button.active{color:var(--lime)}article{max-width:68ch}article p{font-size:17px;line-height:1.72;overflow-wrap:anywhere}.form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}label{display:block;font-size:13px;color:var(--fog)}label input,label select{display:block;width:100%;margin-top:6px}footer{padding:24px 0 38px}summary{cursor:pointer;color:var(--lime)}#notice{color:var(--hot)}[hidden]{display:none!important}.note{font-size:13px}
@@ -19,7 +24,7 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-
 #architecture .hero{grid-template-columns:1.05fr 1fr;gap:4%;padding:42px 0}
 #architecture h1{font-size:clamp(48px,6.2vw,88px);line-height:1.01}
 #architecture .lead{max-width:43ch;margin:24px 0}
-#board{display:block;width:100%;background:radial-gradient(ellipse at 38% 50%,#14231f,transparent 70%)}
+#board{display:block;width:100%;background:radial-gradient(ellipse at 38% 50%,#dcc697,transparent 70%)}
 #layers{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px;margin:12px 0 24px}
 #layers button{border-radius:0;border-width:0 0 1px;background:none;padding:14px 0;text-align:left;font-size:16px}
 #layers button[aria-pressed=true],#layers button:hover{color:var(--lime);border-color:var(--lime)}
@@ -34,28 +39,28 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-
 .signal h2{font-size:clamp(23px,2vw,29px);margin-top:12px;line-height:1.2}.signal p{margin:6px 0 0;font-size:14px}
 .signal .prob{font-size:clamp(52px,5vw,76px);letter-spacing:-.06em;line-height:1.12;font-weight:460;color:var(--tone)}
 .signal .window{font-size:14px;letter-spacing:0}.reading{display:flex;align-items:center;justify-content:space-between;margin:22px 0;gap:14px;flex-wrap:wrap}
-.signal svg{display:block;width:100%;margin:12px 0 6px}.signal .mini{font:11px/1.6 var(--mono);letter-spacing:.04em;color:#abbcbd}.signal .kicker{color:var(--tone)}.signal .rule{border-top:1px solid #334042;margin-top:14px;padding-top:13px}
-.signal .source{font:12px var(--mono)}.signal .muted{color:#adbabb;font-size:14px}.signal .alarm{color:var(--hot)}
+.signal svg{display:block;width:100%;margin:12px 0 6px}.signal .mini{font:11px/1.6 var(--mono);letter-spacing:.04em;color:#594e43}.signal .kicker{color:var(--tone)}.signal .rule{border-top:1px solid #b09268;margin-top:14px;padding-top:13px}
+.signal .source{font:12px var(--mono)}.signal .muted{color:#594e43;font-size:14px}.signal .alarm{color:var(--hot)}
 #live details{border-top:1px solid var(--line);padding:18px 0}#live summary{font-size:16px}#live .block{padding:24px 0 14px}
 #models .row{padding:9px 0;border-bottom:1px solid var(--line)}#models p{max-width:85ch}
 @media(max-width:820px){.signals{grid-template-columns:1fr}.right{text-align:left}.mast{padding-top:24px}.signal{padding:18px}.reading{margin:18px 0}nav{gap:10px 16px}.signal .window{font-size:13px}}
 __MONITOR_CSS__
 </style></head><body>
-<header><a href="#monitor" class="brand"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="18"/><circle r="14" stroke-dasharray="58 6 19 5"/><circle r="10"/><ellipse rx="5" ry="18" transform="rotate(40)"/><circle r="2" fill="currentColor"/></svg>REHOBOAM</a>
-<nav><a href="#monitor">Monitor</a><a href="#live">Earth signals</a><a href="#architecture">Architecture</a><a href="#watch">Scenario lab</a><a href="#learning">Calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a></nav>
-<a href="https://github.com/Kulraj69/vivarium" class="repo">GitHub ↗</a><button id="export" hidden>Export JSON ↓</button></header>
+<header><a href="#monitor" class="brand"><svg width="44" height="44" viewBox="-25 -25 50 50" fill="none" stroke="currentColor" aria-hidden="true"><path transform="rotate(0)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(15)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(30)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(45)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(60)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(75)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(90)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(105)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(120)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(135)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(150)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(165)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(180)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(195)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(210)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(225)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(240)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(255)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(270)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(285)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(300)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(315)" d="M-1 12L0 17L1 12Z"/><path transform="rotate(330)" d="M-1 12L0 23L1 12Z"/><path transform="rotate(345)" d="M-1 12L0 17L1 12Z"/><circle r="10"/><circle r="7"/><path d="M-6 0Q0 -6 6 0Q0 6 -6 0Z"/><circle r="2" fill="currentColor"/></svg>REHOBOAM</a>
+<nav><a href="#monitor">Atlas</a><a href="#live">Earth signals</a><a href="#architecture">Architecture</a><a href="#watch">Scenario lab</a><a href="#learning">Calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a></nav>
+<a href="https://github.com/Kulraj69/vivarium" class="repo">GitHub</a><button id="export" hidden>Export JSON</button></header>
 <main>
 __MONITOR_HTML__
 <section id="live" hidden>
 <div class="mast">
 <div><div class="kicker">Rehoboam &nbsp; / &nbsp; Observatory</div><h1>Global signals</h1></div>
-<div class="right"><small id="sync" role="status">Reading observation log…</small><br><a class="green" href="https://github.com/Kulraj69/vivarium/tree/forecast-data">Public forecast ledger ↗</a></div>
+<div class="right"><small id="sync" role="status">Reading observation log…</small><br><a class="green" href="https://github.com/Kulraj69/vivarium/tree/forecast-data">Public forecast ledger</a></div>
 </div>
 <div class="row sub"><p>Six-hour probability forecasts from public observations. Each estimate is locked before its window opens.</p><button id="refresh">Refresh report ↻</button></div>
 <div class="signals" id="streams"></div>
 <p class="note">Research only. The earthquake model estimates a global catalog count. It cannot predict a specific earthquake, location or hazard. Use official services for warnings.</p>
 <div class="row block"><div><div class="kicker">Model audit</div><h2>Forecast history</h2></div>
-<a class="green" href="#guide/15">How the model learns →</a></div>
+<a class="green" href="#guide/15">How the model learns</a></div>
 <p id="auditStatus"></p>
 <div class="scroll"><table><thead><tr><th>Window · UTC</th><th>Signal</th><th>Forecast</th><th>Observed</th><th>Residual</th><th>Assessment</th></tr></thead><tbody id="historyRows"></tbody></table></div>
 <p class="note">The system checks each hour. Results become eligible for evaluation two hours after a window closes. Delayed or missing observations remain unscored.</p>
@@ -66,8 +71,8 @@ __MONITOR_HTML__
 <div class="kicker">System design &nbsp; / &nbsp; Research prototype</div>
 <h1>Rehoboam<br><span class="green">forecasting computer</span></h1>
 <p class="lead">How early can we detect a crisis? Rehoboam reconstructs a system from observations, projects possible futures and checks its predictions against what happens next.</p>
-<div class="tools"><a class="button primary" href="#monitor">Inspect a forecast →</a>
-<a class="button" href="https://github.com/Kulraj69/vivarium/blob/main/docs/ARCHITECTURE.md">Read the blueprint ↗</a></div>
+<div class="tools"><a class="button primary" href="#monitor">Inspect a forecast</a>
+<a class="button" href="https://github.com/Kulraj69/vivarium/blob/main/docs/ARCHITECTURE.md">Read the blueprint</a></div>
 <p class="note">The stress monitor reads four economic and geopolitical indicators. Earth signals tracks NOAA and USGS data. The intervention lab uses synthetic scenarios.</p></div>
 <svg id="board" viewBox="0 0 500 408" role="img" aria-label="Proposed stack from persistent storage through state and forecast computation to human review"></svg>
 </div>
@@ -85,10 +90,10 @@ __MONITOR_HTML__
 <p id="finding"></p></div><section class="block"><h2>When the model expects a crisis</h2>
 <p>Each episode has three forecasts that assume the disruption persists. Actual supply can recover earlier. The table includes the warm-up episodes.</p>
 <div class="scroll"><table><thead><tr><th>Stress draws with crisis</th><th>Episodes</th><th>Observed crises</th><th>Frequency</th></tr></thead><tbody id="bins"></tbody></table></div>
-<p>This experiment runs in seed order. It leaves the forecast lab’s policy decisions unchanged.</p><a class="green" href="#guide/13">Read the method →</a></section></section>
+<p>This experiment runs in seed order. It leaves the forecast lab’s policy decisions unchanged.</p><a class="green" href="#guide/13">Read the method</a></section></section>
 <section id="watch" hidden><div class="kicker" style="padding-top:22px">Forecast lab / Synthetic scenario</div>
 <div class="hero"><div><div class="kicker alarm" id="flag"></div><h1 id="action"></h1><p class="lead" id="why"></p>
-<div class="tools"><a href="#evidence" class="button">Inspect evidence ↓</a><button class="primary" id="new">New run</button></div></div>
+<div class="tools"><a href="#evidence" class="button">Inspect evidence</a><button class="primary" id="new">New run</button></div></div>
 <div class="orb"><svg viewBox="-190 -190 380 380" aria-hidden="true" id="orb"></svg><div class="center"><small>NO-AID RISK</small><b id="risk"></b><small id="count"></small></div></div></div>
 <div class="stats" id="stats"></div>
 <form id="form" class="block" hidden>
@@ -108,7 +113,7 @@ __MONITOR_HTML__
 <div id="analysis">
 <div class="split">
 <div id="chart"><div class="scale"><span class="alarm">━ No aid</span><span id="seriesLabel" class="green"></span><span>Shortfalls per epoch</span></div><div id="plot"></div><small id="chartnote"></small></div>
-<div class="panel"><div class="kicker" id="selected"></div><h2 id="wins"></h2><p id="bounds"></p><p id="cost"></p><a href="#guide/07" class="green">How confidence works →</a></div>
+<div class="panel"><div class="kicker" id="selected"></div><h2 id="wins"></h2><p id="bounds"></p><p id="cost"></p><a href="#guide/07" class="green">How confidence works</a></div>
 </div>
 <div class="scroll"><table><thead><tr><th>Response</th><th>Shortfalls avoided</th><th>Improved vs no aid</th><th>Peak need</th><th>Public spend</th><th>Export loss</th><th>Eligible</th></tr></thead><tbody id="rows"></tbody></table></div>
 <p class="note">Validation medians except for improvement counts and eligibility. Peak need counts people missing essentials in the worst epoch. The ranking prioritizes shortages and checks health deaths and shortfall rates. Export income is reported separately.</p>
@@ -116,7 +121,7 @@ __MONITOR_HTML__
 <details><summary>Investigation history and replay audit</summary><p id="audit"></p><div id="scans"></div></details>
 </section></section>
 <section id="guide" hidden><div class="block"><div class="kicker">Field guide / Methods</div><div class="row"><h1>Knowledge base</h1><input id="search" type="search" placeholder="Search topics or terms" aria-label="Search the knowledge base"></div><div id="kb"><aside id="topics"></aside><article id="article"></article></div></div></section>
-</main><footer><span id="mode"></span><span>Rehoboam · Research only</span><a href="https://github.com/Kulraj69/vivarium" rel="noreferrer">Source on GitHub ↗</a></footer>
+</main><footer><span id="mode"></span><span>Rehoboam · Research only</span><a href="https://github.com/Kulraj69/vivarium" rel="noreferrer">Source on GitHub</a></footer>
 <script type="application/json" id="data">__WATCH__</script><script>
 'use strict';
 const $=id=>document.getElementById(id), put=(id,value)=>$(id).textContent=value;
@@ -157,9 +162,9 @@ function stack(){
  let svg='<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#43514e"/></pattern></defs><rect width="500" height="408" fill="url(#grid)"/>';
  const names=['NVMe log','RAM state','CPU workers','Review'];
  for(let j=0;j<4;j++){
-  const y=302-73*j,c=j===3?'#c3f19e':'#87a8a1';
-  svg+='<g transform="translate(183 '+y+')"><path d="M-150 0V11L0 85L150 11V0" fill="#172729" stroke="'+c+'"/>';
-  svg+='<g transform="matrix(1 .49 -1 .49 0 -74)"><rect width="150" height="150" fill="#102021" stroke="'+c+'"/>';
+  const y=302-73*j,c=j===3?'#892f25':'#335b57';
+  svg+='<g transform="translate(183 '+y+')"><path d="M-150 0V11L0 85L150 11V0" fill="#e8dcc4" stroke="'+c+'"/>';
+  svg+='<g transform="matrix(1 .49 -1 .49 0 -74)"><rect width="150" height="150" fill="#f5ecd9" stroke="'+c+'"/>';
   for(let i=8;i<145;i+=8)svg+='<path d="M'+i+' 0V150 M0 '+i+'H150" stroke="'+c+'" opacity=".2" stroke-width=".7"/>';
   const n=[5,8,4,1][j],step=110/n;
   for(let x=0;x<n;x++)for(let z=0;z<n;z++){
@@ -179,7 +184,7 @@ for(const [name,key] of [['Raw estimate','raw'],['Corrected estimate','corrected
 put('finding','The absolute difference between the corrected estimate and the historical baseline is '+Math.abs(losses.corrected-losses.base).toFixed(4)+'. This sample gives little evidence of an advantage over the baseline.');
 counts.forEach(([n,h],i)=>{const row=el('tr','');for(const v of [i+' of 3',n,h,n?(100*h/n).toFixed(1)+'%':'—'])row.append(el('td',v));$('bins').append(row)});
 function ring(risk){
- let html='<circle r="178" stroke="#303c40" fill="none"/><circle r="100" stroke="#303c40" fill="none"/>';
+ let html='<circle r="178" stroke="#b19b7f" fill="none"/><circle r="100" stroke="#b19b7f" fill="none"/>';
  for(let i=0;i<120;i++)html+='<path d="M0 -174v'+(i%10===0?10:4)+'" transform="rotate('+(i*3)+')" stroke="#556266"/>';
  for(let k=0;k<30;k++){
   let d='';
@@ -187,9 +192,9 @@ function ring(risk){
    const t=i*Math.PI/180,r=109+k*1.4+(5+9*Math.pow(Math.cos(2*t+.2),6))*Math.sin(6*t+k*.18)+3*Math.sin(13*t+k*.15);
    d+=(i?'L':'M')+(r*Math.cos(t)).toFixed(1)+' '+(r*Math.sin(t)).toFixed(1);
   }
-  html+='<path fill="none" stroke="'+(k%6?'#8fabb0':'#cee2df')+'" stroke-width=".65" opacity=".65" d="'+d+'Z"/>';
+  html+='<path fill="none" stroke="'+(k%6?'#705945':'#493328')+'" stroke-width=".65" opacity=".65" d="'+d+'Z"/>';
  }
- if(risk)html+='<circle r="180" fill="none" transform="rotate(-90)" stroke="'+(risk.pct>=50?'#ff9978':'#c3f19e')+'" stroke-width="2.5" pathLength="100" stroke-dasharray="'+risk.pct+' 100"/>';
+ if(risk)html+='<circle r="180" fill="none" transform="rotate(-90)" stroke="'+(risk.pct>=50?'#943720':'#892f25')+'" stroke-width="2.5" pathLength="100" stroke-dasharray="'+risk.pct+' 100"/>';
  $('orb').innerHTML=html;put('risk',risk?risk.pct+'%':'—');put('count',risk?risk.wins+' / '+risk.n+' DRAWS':'NO TRIALS');
 }
 function show(next){
@@ -229,10 +234,10 @@ function chart(){
  let svg='<svg role="img" aria-label="Shortfalls by forecast epoch with and without intervention" viewBox="0 0 550 246">';
  for(let i=0;i<5;i++){
   const y=Y(top*i/4);
-  svg+='<path stroke="#30393d" d="M32 '+y+'H527"/><text fill="#abb7b8" text-anchor="end" x="25" y="'+(y+4)+'">'+top*i/4+'</text>';
+  svg+='<path stroke="#c5b59c" d="M32 '+y+'H527"/><text fill="#604a37" text-anchor="end" x="25" y="'+(y+4)+'">'+top*i/4+'</text>';
  }
- for(const j of new Set([0,1,2,3,4].map(i=>Math.round((scan.horizon-1)*i/4))))svg+='<text fill="#abb7b8" text-anchor="middle" x="'+X(j)+'" y="233">'+(state.through+1+j)+'</text>';
- curves.forEach((values,k)=>{svg+='<polyline fill="none" stroke="'+(k?'#c3f19e':'#ff9978')+'" stroke-width="2.7" stroke-linejoin="round" points="'+values.map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>'});
+ for(const j of new Set([0,1,2,3,4].map(i=>Math.round((scan.horizon-1)*i/4))))svg+='<text fill="#604a37" text-anchor="middle" x="'+X(j)+'" y="233">'+(state.through+1+j)+'</text>';
+ curves.forEach((values,k)=>{svg+='<polyline fill="none" stroke="'+(k?'#892f25':'#943720')+'" stroke-width="2.7" stroke-linejoin="round" points="'+values.map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>'});
  $('plot').innerHTML=svg+'</svg>';put('seriesLabel','━ '+row.label);
  put('chartnote','Epochs '+(state.through+1)+'–'+(state.through+scan.horizon)+' · '+(draws.length>1?'Median at each epoch':'One matched pair')+' · Table and improvement rates use all checks.');
  put('selected',row.label+' / validation');put('wins',w.wins+' of '+w.n+' improved vs no aid');
@@ -266,8 +271,8 @@ $('form').onsubmit=async e=>{
 $('futures').hidden=$('new').hidden=offline;
 put('mode','Land geometry · Natural Earth 1:110m / Times UTC');
 const sources={
- noaa:['NOAA / SWPC','Geomagnetic activity','Will the planetary Kp index reach 3 or higher?',3,'#c3f19e','Peak Kp','https://www.swpc.noaa.gov/products/planetary-k-index'],
- usgs:['USGS / Global','Earthquake count','Will USGS record at least four M4.5+ earthquakes?',4,'#83d9ed','Events','https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson']
+ noaa:['NOAA / SWPC','Geomagnetic activity','Will the planetary Kp index reach 3 or higher?',3,'#892f25','Peak Kp','https://www.swpc.noaa.gov/products/planetary-k-index'],
+ usgs:['USGS / Global','Earthquake count','Will USGS record at least four M4.5+ earthquakes?',4,'#2a5855','Events','https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson']
 };
 const W=21600, ledgerUrl='https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/live.json';
 const stamp=t=>new Date(t*1000).toISOString().slice(0,16).replace('T',' ');
@@ -283,7 +288,7 @@ function bars(series,cutoff,name){
   const x=462-19.9*(end-t)/W;
   svg+='<rect x="'+x+'" y="'+(96-height(v))+'" width="14" height="'+Math.max(.6,height(v))+'" rx="2" fill="var(--tone)" opacity="'+(v>=cutoff?1:.32)+'"><title>'+win(t)+' UTC · '+name+' '+v+'</title></rect>';
  }
- box.innerHTML=svg+'<path d="M0 '+cut+'H480" stroke="#dbe6e5" stroke-dasharray="3 5" opacity=".65"/></svg>';
+ box.innerHTML=svg+'<path d="M0 '+cut+'H480" stroke="#463d30" stroke-dasharray="3 5" opacity=".65"/></svg>';
  return box
 }
 function renderLedger(data,cached){
@@ -297,7 +302,7 @@ function renderLedger(data,cached){
   const f=data.feeds[key],series=f.observation,latest=series.at(-1);
   const row=f.rows.at(-1),fresh=f.status==='ok'&&!stale&&!cached;
   const card=node('div','signal');card.style.setProperty('--tone',tone);
-  const top=node('div','row'),link=node('a','source','Source ↗');link.href=url;
+  const top=node('div','row'),link=node('a','source','Source');link.href=url;
   top.append(node('span','kicker',source),link);
   card.append(top,el('h2',title),el('p',question));
   const reading=node('div','reading'),timing=node('div','');
