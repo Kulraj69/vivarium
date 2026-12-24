@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['rehoboam/stress.py','rehoboam/feed.py','rehoboam/sources.py','requirements-signals.txt','.github/workflows/stress.yml']
+    paths: ['rehoboam/stress.py','rehoboam/energy*.py','rehoboam/feed.py','rehoboam/sources.py','requirements-signals.txt','.github/workflows/stress.yml']
 concurrency:
   group: rehoboam-observations
   cancel-in-progress: false
@@ -40,10 +40,24 @@ jobs:
           git add -- stress-ledger.json stress.json atlas.atom
           git diff --cached --quiet || git commit -m "Refresh stress indicators and resolve published forecasts"
           git push origin HEAD:forecast-data
+      - name: Test and score independent Brent experiments
+        run: |
+          python -m unittest core_tests.test_energy
+          python -m rehoboam.energy observations
+      - name: Publish the experiment separately from primary forecasts
+        working-directory: observations
+        run: |
+          git add -- energy.json energy-ledger.json energy-inputs.json
+          git diff --cached --quiet || git commit -m "Record public oil inputs and matched Brent comparisons"
+          git push origin HEAD:forecast-data
       - name: Report missing releases
         run: |
           python - <<'PY'
           import json
+          oil = json.load(open('observations/energy.json'))
+          for source in oil['sources'].values():
+              if source['status'] != 'ok':
+                  print('::warning::Check source', source['code'])
           feeds = json.load(open('observations/stress.json'))['feeds']
           if not all(f['status']=='ok' for f in feeds.values()):
               raise SystemExit('Check source status in the published report')
