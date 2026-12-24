@@ -1,17 +1,24 @@
-# Rehoboam
+# Rehoboam · The Forecast Atlas
 
-**An open-source forecasting computer for economic, geopolitical, energy and supply chain stress. Every prediction has a public record.**
+**What did the model predict before the data came out?** Rehoboam publishes dated forecasts for oil, jobs, geopolitical news coverage and supply chains. Each estimate stays on the record when the outcome arrives.
 
-[Live stress monitor](https://kulraj69.github.io/vivarium/) · [Forecast ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/CRISIS.md) · [Roadmap](docs/ROADMAP.md)
+[Open the Atlas](https://kulraj69.github.io/vivarium/) · [Follow new forecasts and results](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/atlas.atom) · [Check the ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/CRISIS.md) · [Roadmap](docs/ROADMAP.md)
 
-[![Stress forecasts](https://github.com/Kulraj69/vivarium/actions/workflows/stress.yml/badge.svg)](https://github.com/Kulraj69/vivarium/actions/workflows/stress.yml)
-[![Observation workflow](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml/badge.svg)](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml)
+[![Rehoboam Forecast Atlas with an engraved globe, indicator histories and a dated Brent forecast](docs/atlas.jpg)](https://kulraj69.github.io/vivarium/)
 
-I started Rehoboam as a side project after watching *Westworld*. I wanted to build a computer that could put a probability on a future event, publish it before the event happened and explain how the result changed its next prediction.
+## Try one forecast in a minute
 
-## Global stress monitor
+I built this as a side project after watching *Westworld*. I kept coming back to one question. Would a forecasting computer admit where it got things wrong?
 
-[Open the monitor](https://kulraj69.github.io/vivarium/) and select a domain. The globe rotates and the four surrounding arcs show the forecast probabilities. Each domain has its own scale. Select a channel to see its target window, source history and model weights. The ledger keeps the original prediction available for comparison with the eventual observation.
+1. Open [the Brent forecast for 2–8 January 2027](https://kulraj69.github.io/vivarium/#monitor/energy/2027-01-08). Rehoboam put a **21.9%** chance on a weekly average at least 10% away from $87.20 per barrel. Both $78.48 and $95.92 count as crossing the threshold.
+2. Choose **Copy brief** for a source, issue time and link to this exact forecast. For a spreadsheet, filter the ledger by Energy and export CSV.
+3. Choose **Follow forecasts** and paste the Atom link into your reader. The next forecast and the eventual outcome are separate entries. Polls without changes stay quiet.
+
+If you write a weekly briefing, [tell me what you would need to cite one forecast](https://github.com/Kulraj69/vivarium/issues/new?template=atlas-feedback.md). If you work on forecasting, [challenge the baseline](docs/CRISIS.md). You can also star the repo to find it again.
+
+## What the Atlas measures
+
+Select a domain to see the source history, target window, threshold and model weights. Each numbered arc is a share of one quadrant. Its length measures probability, independent of the geography beneath it. Each release can introduce a different target week or month, so the change across issues compares distinct events.
 
 | Domain | What counts as stress | Source |
 | --- | --- | --- |
@@ -30,6 +37,7 @@ The forecasts measure **indicator thresholds**. They do not establish the probab
 python -m pip install -r requirements-signals.txt
 mkdir -p runs/stress
 python -m rehoboam.stress runs/stress
+python -m rehoboam.feed runs/stress
 ```
 
 ## Earth signals
@@ -129,3 +137,14 @@ Find a missed crisis, report a policy that helps on average but hurts a district
 [Runtime and API](docs/FORECAST_LAB.md) · [Research roadmap](docs/ROADMAP.md) · [Case submission guide](CONTRIBUTING.md) · [Earlier project notes](https://github.com/Kulraj69/vivarium/blob/0e376cd8d2bb64dc5dfc43b767b68d0ff5dc50c0/README.md)
 
 The scenario lab uses synthetic data throughout. Recommendations are advisory. No action is automatically applied. The repository URL and internal Python engine retain the historical Vivarium name for compatibility.
+
+## Reproduce the Atlas
+
+Run the following from the repository root to rebuild the self-contained HTML with the checked-in observations. Opening the file directly uses the snapshot. HTTP builds request the public report and visibly mark a saved copy when the network is unavailable. The CSV export covers the selected domain or all domains in the current report, up to 24 issues per indicator. Older links on the web can also load the full forecast ledger.
+
+```sh
+python -c "from pathlib import Path; from vivarium_core.projection_ui import render_watch; Path('demo/Rehoboam.html').write_text(render_watch(True))"
+python -m unittest discover -s core_tests
+```
+
+The map uses [Natural Earth 1:110m land](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson). Coordinates in [coasts.json](vivarium_core/coasts.json) are flattened longitude and latitude pairs in hundredths of a degree. The embedded fonts are subsets of [EB Garamond](https://github.com/google/fonts/tree/main/ofl/ebgaramond) under the [SIL Open Font License](vivarium_core/fonts/OFL.txt). See the [launch notes](docs/LAUNCH.md) for the first reader experiment and sample posts.

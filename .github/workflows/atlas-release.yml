@@ -1,0 +1,35 @@
+name: Publish Rehoboam Atlas v0.7.0
+on:
+  push:
+    branches: [main]
+    paths: ['docs/releases/v0.7.0.md']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: atlas-v0.7.0
+jobs:
+  release:
+    if: github.repository == 'Kulraj69/vivarium' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the Pages build matches the release
+        run: |
+          for attempt in {1..8}; do
+            if curl --max-time 15 -fsSL "https://kulraj69.github.io/vivarium/?build=$GITHUB_SHA" -o "$RUNNER_TEMP/atlas.html" &&
+              cmp -s demo/Rehoboam.html "$RUNNER_TEMP/atlas.html"; then exit 0; fi
+            sleep 12
+          done
+          echo "Pages build differs from the release candidate."
+          exit 1
+      - name: Create the release once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v0.7.0 >/dev/null 2>&1; then exit 0; fi
+          gh release create v0.7.0 demo/Rehoboam.html --target "$GITHUB_SHA" \
+            --title "Rehoboam v0.7.0 · The Forecast Atlas" \
+            --notes-file docs/releases/v0.7.0.md
