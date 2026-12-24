@@ -261,6 +261,9 @@ function render(){
   const back=el('a','Latest forecast');back.href='#monitor/'+chosen;desc.append(back)
  }
  const link=el('a',m.source);link.href=m.url;link.className='origin';chartBox.append(link);
+ if(chosen==='energy'){
+  const research=node('a','oil-door','Compare storage and flow models');research.href='#oil';chartBox.append(research)
+ }
  const wasOpen=box.querySelector('details')?.open&&box.dataset.key===chosen;
  box.replaceChildren(desc,chartBox);box.dataset.key=chosen;
  if(wasOpen&&box.querySelector('details'))box.querySelector('details').open=true;

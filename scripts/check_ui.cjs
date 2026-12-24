@@ -29,6 +29,20 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await p.getByText('Copy link',{exact:true}).click();
  assert.equal(await p.evaluate(()=>window.copied),'https://kulraj69.github.io/vivarium/#monitor/energy/2027-01-01');
  await p.click('#pauseOrbit');
+ await p.click('nav a[href="#oil"]');
+ await p.waitForSelector('#oilModels strong');
+ assert.equal(await p.locator('#oilModels strong').count(),3);
+ assert.equal(await p.locator('#oilInputs tr').count(),10);
+ await p.selectOption('#oilFilter','context');
+ assert.equal(await p.locator('#oilInputs tr').count(),2);
+ await p.selectOption('#oilArm','flows');
+ await p.selectOption('#oilPeriod','2025');
+ assert.match(await p.locator('#oilRecord').textContent(),/52/);
+ const exportOil=p.waitForEvent('download');await p.click('#oilCsv');
+ const history=require('node:fs').readFileSync(await (await exportOil).path(),'utf8');
+ assert.equal(history.trim().split('\n').length,53);
+ await p.screenshot({path:'/tmp/oil.png'});
+ await p.setViewportSize({width:390,height:844});await p.screenshot({path:"/tmp/oil-mobile.png",fullPage:true});await p.setViewportSize({width:1320,height:960});
  await p.click('nav a[href="#live"]');
  await p.waitForSelector('#live');assert.match(await p.locator('#sync').textContent(),/Saved copy/);
  assert.equal(await p.locator('.signal').count(),2);
@@ -52,7 +66,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await p.setViewportSize({width,height:845});await p.goto(base);
  await p.waitForSelector('#planet');
  if(width===375)await p.screenshot({path:'/tmp/watchsmall.png',fullPage:true});
- for(const id of ['monitor','live','architecture','watch','learning','guide']){
+ for(const id of ['monitor','oil','live','architecture','watch','learning','guide']){
  await p.click('nav a[href="#'+id+'"]');await p.waitForSelector('#'+id);
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'overflow '+id+' '+width);
  }}

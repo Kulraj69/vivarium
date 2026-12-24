@@ -27,15 +27,17 @@ def render_watch(offline):
     from rehoboam.calibration import summary
     payload = {"case": json.loads(case.read_text(encoding="utf-8")),
                "stress": json.loads(case.with_name("stress.json").read_text(encoding="utf-8")),
+               "oil": json.loads(case.with_name("energy-ledger.json").read_text(encoding="utf-8")),
                "coasts": json.loads((ROOT / "coasts.json").read_text(encoding="ascii")),
                "snapshot": json.loads(case.with_name("first-live.json").read_text(encoding="utf-8")),
                "guide": docs.read_text(encoding="utf-8"),
                "calibration": summary(), "offline": offline}
     raw = json.dumps(payload, separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
     template = (ROOT / "watch.html").read_text(encoding="utf-8")
-    for ext in ("css", "html", "js"):
-        part = (ROOT / f"monitor.{ext}").read_text(encoding="utf-8")
-        template = template.replace(f"__MONITOR_{ext.upper()}__", part)
+    for module in ("monitor", "oil"):
+        for ext in ("css", "html", "js"):
+            part = (ROOT / f"{module}.{ext}").read_text(encoding="utf-8")
+            template = template.replace(f"__{module.upper()}_{ext.upper()}__", part)
     for face in ("book", "book-Italic", "OFL"):
         filename = face + (".txt" if face == "OFL" else ".b64")
         template = template.replace(f"__{face}__", (ROOT / "fonts" / filename).read_text().strip())

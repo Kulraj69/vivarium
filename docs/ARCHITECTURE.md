@@ -12,6 +12,29 @@ The [Earth signals loop](LIVE.md) runs on GitHub Actions. It records NOAA and US
 
 The optional local Python service runs synthetic interventions and an independent offline calibration experiment. The workstation design below is a proposed extension for heavier workloads.
 
+### Oil experiment boundary
+
+The [oil research pipeline](ENERGY.md) runs after primary publication. It validates eight additional EIA series and two daily FRED series in a four-worker pool. Weekly data join on the Brent origin. Only the nearest-neighbor estimate changes. Each experiment independently reproduces the original before locking a candidate. Its result is matched to the primary resolution. Missing feeds and late releases stay visible.
+
+```mermaid
+sequenceDiagram
+    participant A as Primary engine
+    participant L as Public ledger
+    participant E as Oil experiments
+    participant U as Dashboard
+    A->>L: Commit issue and source hash
+    E->>L: Read locked Brent issue
+    E->>E: Check inputs and reproduce control
+    alt Before target and eligible
+      E->>L: Append storage or flow pair
+    else Missing data or late
+      E->>L: Record status
+    end
+    U->>L: Read versioned snapshot
+    A->>L: Record first accepted result
+    E->>L: Score only matching pairs
+```
+
 ## 2. Physical design
 
 Start with one Linux workstation. These are planning estimates, with no measured throughput guarantee.

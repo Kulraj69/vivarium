@@ -1,0 +1,36 @@
+<section id="oil" hidden>
+ <div class="mast">
+  <div><div class="kicker">Energy research &nbsp; / &nbsp; Plate II</div><h1>Inside the <em>oil market</em></h1></div>
+  <div class="right"><small id="oilStatus" role="status"></small><br><a class="green" href="https://github.com/Kulraj69/vivarium/blob/forecast-data/energy-ledger.json">Open experiment ledger</a></div>
+ </div>
+ <p class="lead">Do inventories or crude flows improve the odds we assign to a large weekly move in Brent?</p>
+ <div class="oil-trial">
+  <div class="row"><div class="ms-label" id="oilWindow"></div><a class="green" id="oilLink" href="#monitor/energy">Inspect original issue</a></div>
+  <div id="oilModels"></div>
+  <div class="row"><p id="oilTerms"></p><span class="ms-label" id="oilOutcome"></span></div>
+ </div>
+ <div class="oil-grid">
+  <div>
+   <div class="row"><h2>Track record</h2>
+    <select id="oilArm" aria-label="Experiment"><option value="storage">Storage</option><option value="flows">Oil flows</option></select></div>
+   <div class="oil-record" id="oilRecord"></div>
+   <p id="oilVerdict" class="note"></p>
+   <div class="ms-label">Live outcomes</div>
+   <p id="oilLive" class="note"></p>
+  </div>
+  <div class="oil-history">
+   <div class="row"><h2>Historical replay</h2><div class="tools"><select id="oilPeriod" aria-label="Replay year"></select><button id="oilCsv">Export replay</button></div></div>
+   <div id="oilGraph"></div>
+   <div class="row note"><span id="oilSpan"></span><span class="oil-key">● Original &nbsp; <b>● Experiment</b> &nbsp; ◆ Event</span></div>
+   <p class="note" id="oilCaution"></p>
+  </div>
+ </div>
+ <div class="block">
+   <div class="row"><div><div class="ms-label">Evidence register</div><h2 id="oilCount">Public inputs</h2></div>
+    <select id="oilFilter" aria-label="Filter public inputs"><option value="">All inputs</option><option value="storage">Storage</option><option value="flows">Oil flows</option><option value="context">Macro context</option></select></div>
+   <div class="scroll"><table><thead><tr><th>Public series</th><th>Role</th><th>Observation</th><th>Value</th><th>Change</th><th>Previous date</th><th>Source</th></tr></thead><tbody id="oilInputs"></tbody></table></div>
+   <p class="note">Each change compares two published observations. Percentages change in percentage points. kb means thousand barrels, kb/d means thousand barrels per day. Daily macro series provide context only.</p>
+   <div class="tools"><a class="button" href="https://github.com/Kulraj69/vivarium/blob/forecast-data/energy-inputs.json">Normalized history</a>
+   <a class="button" href="https://github.com/Kulraj69/vivarium/blob/main/docs/ENERGY.md">Experiment protocol</a><a class="button" href="#architecture">System architecture</a></div>
+ </div>
+</section>

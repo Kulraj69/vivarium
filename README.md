@@ -40,6 +40,12 @@ python -m rehoboam.stress runs/stress
 python -m rehoboam.feed runs/stress
 ```
 
+## Oil research
+
+[Compare the three Brent estimates](https://kulraj69.github.io/vivarium/#oil) · [Source register and protocol](docs/ENERGY.md) · [Public data](https://github.com/Kulraj69/vivarium/tree/forecast-data)
+
+The energy page compares the original forecast with storage and oil-flow experiments. Ten additional public series have source links and observation dates. Choose a replay year, export the matched weeks and compare squared probability errors. Historical results use revised data. Only issued predictions count toward live performance.
+
 ## Earth signals
 
 The [Earth signals view](https://kulraj69.github.io/vivarium/#live) uses the separate [six-hour protocol](docs/LIVE.md).

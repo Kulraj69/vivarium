@@ -2,7 +2,7 @@ name: Rehoboam interface
 on:
   push:
     branches: [main]
-    paths: ['vivarium_core/watch.html', 'vivarium_core/monitor.*', 'scripts/check_ui.cjs', 'demo/Rehoboam.html', '.github/workflows/interface.yml']
+    paths: ['vivarium_core/watch.html', 'vivarium_core/monitor.*', 'vivarium_core/oil.*', 'vivarium_core/projection_ui.py', 'scripts/check_ui.cjs', 'demo/Rehoboam.html', '.github/workflows/interface.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,3 +27,12 @@ jobs:
           trap 'kill "$service"' EXIT
           curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8790/ -o /dev/null
           node scripts/check_ui.cjs
+      - name: Archive the desktop and mobile views
+        uses: actions/upload-artifact@v4
+        with:
+          name: forecast-atlas-screens
+          path: |
+            /tmp/oil.png
+            /tmp/oil-mobile.png
+            /tmp/watchsmall.png
+          retention-days: 7
