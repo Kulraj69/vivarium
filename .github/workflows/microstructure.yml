@@ -21,9 +21,13 @@ jobs:
           g++ -std=c++17 -Wall -Wextra -Werror -O3 hft/replay.cpp -o runs/replay
           python3 hft/normalize.py --fixture 200000 >runs/fixture.csv
           runs/replay --bench <runs/fixture.csv
+          runs/replay <runs/fixture.csv > runs/features.csv
+          python3 hft/evaluate.py <runs/features.csv
       - name: Check optional public AAPL example without redistributing the data
         continue-on-error: true
         run: |
           curl -fsSL --max-time 60 --max-filesize 60000000 https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AAPL_2012-06-21_1.zip -o runs/sample.zip
           python3 hft/normalize.py --lobster runs/sample.zip >runs/quotes.csv
           runs/replay --bench <runs/quotes.csv
+          runs/replay <runs/quotes.csv > runs/features.csv
+          python3 hft/evaluate.py <runs/features.csv
