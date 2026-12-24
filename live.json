@@ -1,8 +1,8 @@
 {
- "checked": 1798139599,
+ "checked": 1798155905,
  "feeds": {
   "noaa": {
-   "as_of": 1798135200,
+   "as_of": 1798146000,
    "baseline": 0.26756198347107435,
    "drift": false,
    "loss": 0.227770750522715,
@@ -105,7 +105,7 @@
      5.33
     ]
    ],
-   "received": 1798139599,
+   "received": 1798155905,
    "rows": [
     {
      "actual": 0.33,
@@ -390,7 +390,7 @@
      "y": 1
     }
    ],
-   "source_hash": "ad835dc2ecab8f2bf093469ca235d897f46bbb7cc4e8c2ae388ee25ed15cfe87",
+   "source_hash": "27e940cef894d70a3e4bdb675545e74c2c9338afc9d9d188253b8e4eab87038c",
    "status": "ok",
    "surprises": 1,
    "weights": [
@@ -400,7 +400,7 @@
    ]
   },
   "usgs": {
-   "as_of": 1798139591,
+   "as_of": 1798155876,
    "baseline": 0.2585596221959858,
    "drift": false,
    "loss": 0.2686801410455312,
@@ -500,10 +500,10 @@
     ],
     [
      1798113600,
-     6
+     8
     ]
    ],
-   "received": 1798139599,
+   "received": 1798155905,
    "rows": [
     {
      "actual": 4,
@@ -835,7 +835,7 @@
      "y": 0
     }
    ],
-   "source_hash": "e40cc06e734622f3d4d1fde9f9e0dc092a70e94b22c70425bbdb39a737e5b0e5",
+   "source_hash": "fd7c8f9f9b273ab57c5213ced04e8c57c694896af59e5ff06cc800c2a3e941e5",
    "status": "ok",
    "surprises": 0,
    "weights": [
