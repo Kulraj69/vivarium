@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="603" viewBox="0 0 1120 603" role="img">
+<title>How delay changes forecast error</title><desc>AAPL sample, 21 June 2012. Mean absolute error in US cents per share at matched one-second decision times.</desc>
+<rect width="1120" height="603" fill="#fbf6e8"/>
+<text x="40" y="36" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">REHOBOAM    /    PLATE IV</text>
+<text x="40" y="84" font-family="Georgia, serif" font-size="39" fill="#31261d" text-anchor="start">How delay changes forecast error</text>
+<text x="40" y="117" font-family="Arial, sans-serif" font-size="18" fill="#31261d" text-anchor="start">AAPL sample, 21 June 2012. Mean absolute error in US cents per share at matched one-second decision times.</text>
+<path d="M40.00 138.00L1080.00 138.00" stroke="#31261d" stroke-width="1"/>
+<text x="63" y="181" font-family="Georgia, serif" font-size="26" fill="#31261d" text-anchor="start">100 ms ahead</text>
+<text x="95" y="408.11538461538464" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">0.267</text>
+<path d="M105.00 403.12L525.00 403.12" stroke="#cab899" stroke-width="1"/>
+<text x="95" y="368.3076923076923" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">1.158</text>
+<path d="M105.00 363.31L525.00 363.31" stroke="#cab899" stroke-width="1"/>
+<text x="95" y="328.5" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">2.049</text>
+<path d="M105.00 323.50L525.00 323.50" stroke="#cab899" stroke-width="1"/>
+<text x="95" y="288.6923076923077" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">2.940</text>
+<path d="M105.00 283.69L525.00 283.69" stroke="#cab899" stroke-width="1"/>
+<text x="95" y="248.8846153846154" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">3.831</text>
+<path d="M105.00 243.88L525.00 243.88" stroke="#cab899" stroke-width="1"/>
+<text x="105" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">0 ms</text>
+<text x="210" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">1 ms</text>
+<text x="315" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">10 ms</text>
+<text x="420" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">50 ms</text>
+<text x="525" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">100 ms</text>
+<polyline points="105.00,403.12 210.00,402.96 315.00,402.19 420.00,398.31 525.00,393.57" stroke="#8e3229" stroke-width="2.7" fill="none"/>
+<circle cx="105.00" cy="403.12" r="4.5" fill="#8e3229"/>
+<circle cx="210.00" cy="402.96" r="4.5" fill="#8e3229"/>
+<circle cx="315.00" cy="402.19" r="4.5" fill="#8e3229"/>
+<circle cx="420.00" cy="398.31" r="4.5" fill="#8e3229"/>
+<circle cx="525.00" cy="393.57" r="4.5" fill="#8e3229"/>
+<polyline points="105.00,247.26 210.00,247.28 315.00,247.15 420.00,245.91 525.00,243.88" stroke="#23594f" stroke-width="2.7" fill="none"/>
+<circle cx="105.00" cy="247.26" r="4.5" fill="#23594f"/>
+<circle cx="210.00" cy="247.28" r="4.5" fill="#23594f"/>
+<circle cx="315.00" cy="247.15" r="4.5" fill="#23594f"/>
+<circle cx="420.00" cy="245.91" r="4.5" fill="#23594f"/>
+<circle cx="525.00" cy="243.88" r="4.5" fill="#23594f"/>
+<text x="593" y="181" font-family="Georgia, serif" font-size="26" fill="#31261d" text-anchor="start">1 second ahead</text>
+<text x="625" y="408.11538461538464" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">1.679</text>
+<path d="M635.00 403.12L1055.00 403.12" stroke="#cab899" stroke-width="1"/>
+<text x="625" y="368.3076923076923" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">2.374</text>
+<path d="M635.00 363.31L1055.00 363.31" stroke="#cab899" stroke-width="1"/>
+<text x="625" y="328.5" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">3.069</text>
+<path d="M635.00 323.50L1055.00 323.50" stroke="#cab899" stroke-width="1"/>
+<text x="625" y="288.69230769230774" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">3.764</text>
+<path d="M635.00 283.69L1055.00 283.69" stroke="#cab899" stroke-width="1"/>
+<text x="625" y="248.8846153846154" font-family="Arial, sans-serif" font-size="14" fill="#31261d" text-anchor="end">4.459</text>
+<path d="M635.00 243.88L1055.00 243.88" stroke="#cab899" stroke-width="1"/>
+<text x="635" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">0 ms</text>
+<text x="740" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">1 ms</text>
+<text x="845" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">10 ms</text>
+<text x="950" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">50 ms</text>
+<text x="1055" y="462" font-family="Arial, sans-serif" font-size="15" fill="#31261d" text-anchor="middle">100 ms</text>
+<polyline points="635.00,403.09 740.00,403.12 845.00,402.57 950.00,399.32 1055.00,395.53" stroke="#8e3229" stroke-width="2.7" fill="none"/>
+<circle cx="635.00" cy="403.09" r="4.5" fill="#8e3229"/>
+<circle cx="740.00" cy="403.12" r="4.5" fill="#8e3229"/>
+<circle cx="845.00" cy="402.57" r="4.5" fill="#8e3229"/>
+<circle cx="950.00" cy="399.32" r="4.5" fill="#8e3229"/>
+<circle cx="1055.00" cy="395.53" r="4.5" fill="#8e3229"/>
+<polyline points="635.00,247.89 740.00,247.97 845.00,247.63 950.00,246.03 1055.00,243.88" stroke="#23594f" stroke-width="2.7" fill="none"/>
+<circle cx="635.00" cy="247.89" r="4.5" fill="#23594f"/>
+<circle cx="740.00" cy="247.97" r="4.5" fill="#23594f"/>
+<circle cx="845.00" cy="247.63" r="4.5" fill="#23594f"/>
+<circle cx="950.00" cy="246.03" r="4.5" fill="#23594f"/>
+<circle cx="1055.00" cy="243.88" r="4.5" fill="#23594f"/>
+<path d="M45.00 512.00L88.00 512.00" stroke="#8e3229" stroke-width="4"/>
+<text x="100" y="518" font-family="Arial, sans-serif" font-size="19" fill="#8e3229" text-anchor="start">Midpoint</text>
+<path d="M255.00 512.00L298.00 512.00" stroke="#23594f" stroke-width="4"/>
+<text x="310" y="518" font-family="Arial, sans-serif" font-size="19" fill="#23594f" text-anchor="start">Microprice</text>
+<text x="1075" y="517" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="end">Simulated feed delay · categorical spacing</text>
+<path d="M40.00 540.00L1080.00 540.00" stroke="#cab899" stroke-width="1"/>
+<text x="40" y="574" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">22,454 matched times. Panels use different vertical scales. One historical session cannot establish trading profitability.</text>
+</svg>

@@ -40,6 +40,14 @@ python -m rehoboam.stress runs/stress
 python -m rehoboam.feed runs/stress
 ```
 
+## Market microstructure for HFT research
+
+[Read the illustrated handbook](https://kulraj69.github.io/vivarium/handbook.html) · [GitHub documentation](docs/HFT.md) · [C++ replay and Python tools](hft/) · [Recorded run](https://github.com/Kulraj69/vivarium/actions/runs/51655054318)
+
+Replay best quotes, measure local feature costs and compare midpoint versus microprice with simulated feed delays. On one historical AAPL session, the midpoint produced lower error across all ten comparisons. The separate weekly context service has explicit expiry. There is no order routing.
+
+![AAPL replay across five feed delays](docs/figures/delay.svg)
+
 ## Oil research
 
 [Compare the three Brent estimates](https://kulraj69.github.io/vivarium/#oil) · [Source register and protocol](docs/ENERGY.md) · [Public data](https://github.com/Kulraj69/vivarium/tree/forecast-data)

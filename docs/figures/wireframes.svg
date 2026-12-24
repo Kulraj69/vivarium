@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710" role="img">
+<title>Reading the research screens</title><desc>Wireframes for the live comparison and the proposed microstructure workbench. Boxes describe behavior.</desc>
+<rect width="1120" height="710" fill="#fbf6e8"/>
+<text x="40" y="36" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">REHOBOAM    /    PLATE III</text>
+<text x="40" y="84" font-family="Georgia, serif" font-size="39" fill="#31261d" text-anchor="start">Reading the research screens</text>
+<text x="40" y="117" font-family="Arial, sans-serif" font-size="18" fill="#31261d" text-anchor="start">Wireframes for the live comparison and the proposed microstructure workbench. Boxes describe behavior.</text>
+<path d="M40.00 138.00L1080.00 138.00" stroke="#31261d" stroke-width="1"/>
+<rect x="40" y="164" width="500.00" height="500" fill="#fffaf0" stroke="#cab899"/>
+<text x="60" y="202" font-family="Georgia, serif" font-size="26" fill="#31261d" text-anchor="start">A   /   Oil research</text>
+<text x="517" y="201" font-family="Arial, sans-serif" font-size="14" fill="#23594f" text-anchor="end">LIVE</text>
+<path d="M60.00 222.00L520.00 222.00" stroke="#cab899" stroke-width="1"/>
+<rect x="60" y="239" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="74" y="270" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">01   Target week</text>
+<text x="74" y="299" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Open the original issue and check its dates.</text>
+<rect x="60" y="340" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="74" y="371" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">02   Matched estimates</text>
+<text x="74" y="400" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Compare the original, storage and flows.</text>
+<rect x="60" y="441" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="74" y="472" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">03   Replay chart</text>
+<text x="74" y="501" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Select a model and year. Export the rows.</text>
+<rect x="60" y="542" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="74" y="573" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">04   Source register</text>
+<text x="74" y="602" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Filter inputs and inspect observation dates.</text>
+<rect x="580" y="164" width="500.00" height="500" fill="#fffaf0" stroke="#cab899"/>
+<text x="600" y="202" font-family="Georgia, serif" font-size="26" fill="#31261d" text-anchor="start">B   /   Quote replay</text>
+<text x="1057" y="201" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="end">PROPOSED UI</text>
+<path d="M600.00 222.00L1060.00 222.00" stroke="#cab899" stroke-width="1"/>
+<rect x="600" y="239" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="614" y="270" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">01   Session and instrument</text>
+<text x="614" y="299" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Select an offline file and check its format.</text>
+<rect x="600" y="340" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="614" y="371" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">02   Data quality</text>
+<text x="614" y="400" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Review gaps, crossed quotes and halts.</text>
+<rect x="600" y="441" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="614" y="472" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">03   Delay study</text>
+<text x="614" y="501" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Compare errors on the same grid points.</text>
+<rect x="600" y="542" width="460.00" height="83" fill="#f4ecd9" stroke="none"/>
+<text x="614" y="573" font-family="Georgia, serif" font-size="21" fill="#8e3229" text-anchor="start">04   Reproduction log</text>
+<text x="614" y="602" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Export build, timing and data provenance.</text>
+<text x="40" y="692" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">The quote replay runs from the command line today. The web interface in B is a design proposal.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="552" viewBox="0 0 1120 552" role="img">
+<title>Separate clocks for market research</title><desc>The event loop reads local records. A separate process refreshes slow context. Keep their clocks separate.</desc>
+<rect width="1120" height="552" fill="#fbf6e8"/>
+<text x="40" y="36" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">REHOBOAM    /    PLATE II</text>
+<text x="40" y="84" font-family="Georgia, serif" font-size="39" fill="#31261d" text-anchor="start">Separate clocks for market research</text>
+<text x="40" y="117" font-family="Arial, sans-serif" font-size="18" fill="#31261d" text-anchor="start">The event loop reads local records. A separate process refreshes slow context. Keep their clocks separate.</text>
+<path d="M40.00 138.00L1080.00 138.00" stroke="#31261d" stroke-width="1"/>
+<text x="42" y="181" font-family="Arial, sans-serif" font-size="14" fill="#23594f" text-anchor="start">EVENT TIME</text>
+<rect x="42" y="194" width="231.00" height="96" fill="#fffaf0" stroke="#23594f"/>
+<text x="56" y="232" font-family="Georgia, serif" font-size="24" fill="#23594f" text-anchor="start">Quote snapshots</text>
+<text x="56" y="264" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">LOBSTER or fixture</text>
+<path d="M273.00 242.00L306.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M297.00 236.00L306.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M297.00 248.00L306.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<rect x="309" y="194" width="231.00" height="96" fill="#fffaf0" stroke="#23594f"/>
+<text x="323" y="232" font-family="Georgia, serif" font-size="24" fill="#23594f" text-anchor="start">Validate</text>
+<text x="323" y="264" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Sequence and time</text>
+<path d="M540.00 242.00L573.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M564.00 236.00L573.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M564.00 248.00L573.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<rect x="576" y="194" width="231.00" height="96" fill="#fffaf0" stroke="#23594f"/>
+<text x="590" y="232" font-family="Georgia, serif" font-size="24" fill="#23594f" text-anchor="start">C++ features</text>
+<text x="590" y="264" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Spread and microprice</text>
+<path d="M807.00 242.00L840.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M831.00 236.00L840.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<path d="M831.00 248.00L840.00 242.00" stroke="#23594f" stroke-width="1.7"/>
+<rect x="843" y="194" width="231.00" height="96" fill="#fffaf0" stroke="#23594f"/>
+<text x="857" y="232" font-family="Georgia, serif" font-size="24" fill="#23594f" text-anchor="start">Delay replay</text>
+<text x="857" y="264" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">100 ms and 1 s</text>
+<text x="42" y="334" font-family="Arial, sans-serif" font-size="14" fill="#8e3229" text-anchor="start">PUBLICATION TIME</text>
+<rect x="42" y="347" width="231.00" height="96" fill="#fffaf0" stroke="#8e3229"/>
+<text x="56" y="385" font-family="Georgia, serif" font-size="24" fill="#8e3229" text-anchor="start">Public data</text>
+<text x="56" y="417" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">EIA and FRED</text>
+<path d="M273.00 395.00L306.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M297.00 389.00L306.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M297.00 401.00L306.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<rect x="309" y="347" width="231.00" height="96" fill="#fffaf0" stroke="#8e3229"/>
+<text x="323" y="385" font-family="Georgia, serif" font-size="24" fill="#8e3229" text-anchor="start">Issue ledger</text>
+<text x="323" y="417" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Original and trials</text>
+<path d="M540.00 395.00L573.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M564.00 389.00L573.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M564.00 401.00L573.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<rect x="576" y="347" width="231.00" height="96" fill="#fffaf0" stroke="#8e3229"/>
+<text x="590" y="385" font-family="Georgia, serif" font-size="24" fill="#8e3229" text-anchor="start">Context snapshot</text>
+<text x="590" y="417" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Expiry and event ID</text>
+<path d="M807.00 395.00L840.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M831.00 389.00L840.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<path d="M831.00 401.00L840.00 395.00" stroke="#8e3229" stroke-width="1.7"/>
+<rect x="843" y="347" width="231.00" height="96" fill="#fffaf0" stroke="#8e3229"/>
+<text x="857" y="385" font-family="Georgia, serif" font-size="24" fill="#8e3229" text-anchor="start">Review</text>
+<text x="857" y="417" font-family="Arial, sans-serif" font-size="16" fill="#31261d" text-anchor="start">Reject stale context</text>
+<text x="42" y="500" font-family="Georgia, serif" font-size="22" fill="#8e3229" text-anchor="start">Boundary rule</text>
+<text x="205" y="500" font-family="Arial, sans-serif" font-size="17" fill="#31261d" text-anchor="start">No network requests, weekly data lookups or trade submission in the C++ loop.</text>
+</svg>

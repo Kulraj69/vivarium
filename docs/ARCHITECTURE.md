@@ -35,6 +35,12 @@ sequenceDiagram
     E->>L: Score only matching pairs
 ```
 
+### Market research boundary
+
+![Local event clock and public release clock](figures/clocks.svg)
+
+See the [research handbook](HFT.md) for the data contract, failure behavior, matched replay, benchmark limitations and interface wireframes. The weekly context process writes atomic local snapshots. The C++ loop reads quote rows independently and never calls the network.
+
 ## 2. Physical design
 
 Start with one Linux workstation. These are planning estimates, with no measured throughput guarantee.

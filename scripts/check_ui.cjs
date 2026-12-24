@@ -60,6 +60,16 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await p.selectOption('#policy','cash');await p.selectOption('#draw','0');assert.match(await p.locator('#wins').textContent(),/^3 of 10/);
  await p.locator('nav a[href="#guide"]').click();await p.fill('#search','Wilson');assert.equal(await p.locator('#topics button').count(),1);
  await p.fill('#search','unknownzzz');assert.match(await p.locator('#article').textContent(),/No topics/);
+ await p.goto('file://'+process.cwd()+'/demo/handbook.html');
+ assert.equal(await p.locator('article svg').count(),4);
+ assert.equal(await p.locator('nav a').count(),7);
+ assert.match(await p.locator('#reading').textContent(),/0\.2670/);
+ await p.locator('#delay').press('End');
+ await p.selectOption('#horizon','1000');
+ assert.match(await p.locator('#reading').textContent(),/1\.8110/);
+ await p.setViewportSize({width:375,height:800});
+ assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'handbook mobile overflow');
+ await p.setViewportSize({width:1320,height:960});
  await p.goto(base+'/#watch');await p.waitForSelector('#watch');
  await p.screenshot({path:'/tmp/watchweb.png',fullPage:true});
  for(const width of [375,768,1366]){
