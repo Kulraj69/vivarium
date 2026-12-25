@@ -13,13 +13,13 @@ Every source is public and needs no API key. The engine column says which job co
 | `conditions` | [Chicago Fed financial conditions](https://fred.stlouisfed.org/series/NFCI) | Finance | FRED | weekly | index | pulse | Positive values are tighter than average |
 | `wti_daily` | [WTI crude, daily](https://fred.stlouisfed.org/series/DCOILWTICO) | Energy | FRED | daily | USD/bbl | pulse |  |
 | `henry_hub` | [Henry Hub natural gas](https://fred.stlouisfed.org/series/DHHNGSP) | Energy | FRED | daily | USD/MMBtu | pulse |  |
-| `solar_wind` | [Solar wind speed](https://www.swpc.noaa.gov/products/real-time-solar-wind) | Space weather | NOAA SWPC | hourly | km/s | pulse | Hourly mean |
+| `solar_wind` | [Solar wind speed](https://www.swpc.noaa.gov/products/real-time-solar-wind) | Space weather | NOAA SWPC | hourly | km/s | pulse | Hourly mean of the active spacecraft |
 | `xray` | [Solar X-ray flux](https://www.swpc.noaa.gov/products/goes-x-ray-flux) | Space weather | NOAA SWPC | hourly | W/m² | pulse | Hourly peak, 0.1-0.8 nm |
 | `quakes_significant` | [Significant earthquakes](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php) | Hazards | USGS | daily | events/day | pulse |  |
 | `wildfires` | [Open wildfire events](https://eonet.gsfc.nasa.gov/docs/v3) | Hazards | NASA EONET | each run | open events | pulse | Snapshot at each run |
 | `storms` | [Open severe storms](https://eonet.gsfc.nasa.gov/docs/v3) | Hazards | NASA EONET | each run | open events | pulse | Snapshot at each run |
 | `volcanoes` | [Open volcano events](https://eonet.gsfc.nasa.gov/docs/v3) | Hazards | NASA EONET | each run | open events | pulse | Snapshot at each run |
-| `gdacs` | [GDACS orange and red alerts](https://www.gdacs.org/) | Hazards | GDACS | each run | alerts | pulse | Snapshot at each run |
+| `gdacs` | [GDACS orange and red alerts](https://www.gdacs.org/) | Hazards | GDACS | each run | alerts | pulse | Events at orange or red in the last 30 days; snapshot at each run |
 | `conflict_news` | [Conflict news volume](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) | Geopolitics | GDELT | daily | % of coverage | pulse | Share of monitored news mentioning (airstrike OR missile OR shelling OR invasion) |
 | `hormuz` | [Strait of Hormuz transits](https://portwatch.imf.org/) | Shipping | IMF PortWatch | daily | ships/day | pulse | AIS-based; published a few days behind |
 | `suez` | [Suez Canal transits](https://portwatch.imf.org/) | Shipping | IMF PortWatch | daily | ships/day | pulse | AIS-based; published a few days behind |

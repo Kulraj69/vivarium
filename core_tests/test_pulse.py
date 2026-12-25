@@ -2,6 +2,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from urllib.error import HTTPError
 
 from rehoboam import archive, catalog, pulse
 from rehoboam.live import InvalidFeed
@@ -28,10 +29,11 @@ def fixtures():
             rows.append(("2026-12-25", 21.0))  # today: provisional, dropped
             body[f.url] = fred_csv(f.params["code"], rows)
     body[FEEDS["solar_wind"].url] = json.dumps(
-        [["time_tag", "density", "speed", "temperature"]]
-        + [[f"2026-12-24 {h:02d}:{m:02d}:00.000", "3.1", str(400 + h), "90000"]
-           for h in range(24) for m in (0, 30)]
-        + [["2026-12-25 00:00:00.000", "3", "999", "1"], ["2026-12-24 05:10:00.000", None, None, None]]).encode()
+        [{"time_tag": f"2026-12-24T{h:02d}:{m:02d}:10", "active": active, "source": src,
+          "proton_speed": (400 + h) if active else 9999, "proton_density": 3.1}
+         for h in range(24) for m in (0, 30) for active, src in ((True, "IMAP"), (False, "ACE"))]
+        + [{"time_tag": "2026-12-25T00:00:10", "active": True, "proton_speed": 999},
+           {"time_tag": "2026-12-24T05:10:10", "active": True, "proton_speed": None}]).encode()
     body[FEEDS["xray"].url] = json.dumps(
         [{"time_tag": f"2026-12-24T{h:02d}:{m:02d}:00Z", "satellite": 18, "flux": 1e-7 * (1 + m),
           "observed_flux": 1e-7, "electron_correction": 0, "electron_contaminaton": False,
@@ -59,6 +61,18 @@ def fixtures():
             {"attributes": {"date": (NOW - 86400 * i) * 1000, "portname": "x", "n_total": 40 + i}}
             for i in range(3, 60)]}).encode()
     return body
+
+
+def network(body, fail=()):
+    """A fake fetch keyed by each feed's URL template."""
+    def fetch(url):
+        for f in catalog.PULSE:
+            if url == f.url or ("{" in f.url and url.startswith(f.url.split("{")[0])):
+                if f.key in fail:
+                    raise OSError("timeout")
+                return body[f.url]
+        raise AssertionError("unexpected URL " + url)
+    return fetch
 
 
 class ArchiveTests(unittest.TestCase):
@@ -125,12 +139,7 @@ class ParserTests(unittest.TestCase):
 
 class PulseTests(unittest.TestCase):
     def test_collect_archives_flags_and_keeps_failures_honest(self):
-        body = fixtures()
-        down = FEEDS["gdacs"].url
-        def fetch(url):
-            if url == down:
-                raise OSError("timeout")
-            return body[url]
+        fetch = network(fixtures(), fail={"gdacs"})
         with tempfile.TemporaryDirectory() as tmp:
             first = pulse.collect(tmp, now=NOW, fetch=fetch)
             vix = first["feeds"]["vix"]
@@ -146,6 +155,30 @@ class PulseTests(unittest.TestCase):
             self.assertEqual(stale["feeds"]["vix"]["status"], "late")
             saved = json.loads((Path(tmp) / "pulse.json").read_text())
             self.assertEqual(saved["registered"], len(catalog.registry()))
+
+    def test_rate_limited_feed_retries_slowly_and_reports_the_code(self):
+        body, calls, waits = fixtures(), [], []
+        news = FEEDS["conflict_news"].url
+        def fetch(url):
+            if url == news:
+                calls.append(url)
+                if len(calls) < 3:
+                    raise HTTPError(url, 429, "Too Many Requests", None, None)
+            return network(body)(url)
+        with tempfile.TemporaryDirectory() as tmp:
+            report = pulse.collect(tmp, now=NOW, fetch=fetch, wait=waits.append)
+            self.assertEqual((len(calls), waits), (3, [8, 16]))
+            self.assertEqual(report["feeds"]["conflict_news"]["status"], "ok")
+            def refuse(url):
+                raise HTTPError(url, 404, "Not Found", None, None)
+            gone = pulse.collect(tmp, now=NOW, fetch=refuse, wait=waits.append)
+            self.assertEqual(gone["feeds"]["vix"]["status"], "HTTP 404")
+            self.assertEqual(gone["feeds"]["vix"]["value"], 45.0)  # last archived value, flagged
+
+    def test_date_window_is_filled(self):
+        url = pulse.resolve(FEEDS["gdacs"], NOW)
+        self.assertIn("fromdate=2026-11-25&todate=2026-12-25", url)
+        self.assertNotIn("{", url)
 
     def test_robust_z_needs_history_and_spread(self):
         self.assertIsNone(pulse.robust_z([1.0] * 40, 5.0))

@@ -56,6 +56,25 @@ def fred(raw, feed, now):
     return sorted(points.items())
 
 
+def swpc_rtsw(raw, feed, now):
+    """Real-time solar wind, one object per minute. Hourly mean of the active spacecraft."""
+    data = _json(raw)
+    check(isinstance(data, list) and data and "time_tag" in data[0] and feed.params["column"] in data[0],
+          "unexpected solar wind layout")
+    rows = [r for r in data if r.get("active") is True] or data
+    current = _hour(_now(now))
+    buckets = defaultdict(list)
+    for row in rows:
+        v = _num(row.get(feed.params["column"]))
+        if v is None:
+            continue
+        stamp = str(row["time_tag"])[:13] + ":00Z"
+        if stamp < current:
+            buckets[stamp].append(v)
+    check(buckets, "no complete hours")
+    return [(t, round(sum(vs) / len(vs), 1)) for t, vs in sorted(buckets.items())]
+
+
 def swpc_plasma(raw, feed, now):
     """List of lists with a header row. Hourly mean of one column."""
     data = _json(raw)
@@ -127,7 +146,7 @@ def eonet_open(raw, feed, now):
 
 
 def gdacs_alerts(raw, feed, now):
-    """Snapshot: current GDACS events at orange or red alert level."""
+    """Snapshot: GDACS events at orange or red alert level in the search window."""
     data = _json(raw)
     features = data.get("features") if isinstance(data, dict) else None
     check(isinstance(features, list), "not a GDACS feature list")
@@ -180,7 +199,7 @@ def portwatch(raw, feed, now):
     return sorted(points.items())
 
 
-PARSERS = dict(fred=fred, swpc_plasma=swpc_plasma, swpc_xray=swpc_xray, usgs_daily=usgs_daily,
+PARSERS = dict(fred=fred, swpc_rtsw=swpc_rtsw, swpc_plasma=swpc_plasma, swpc_xray=swpc_xray, usgs_daily=usgs_daily,
                eonet_open=eonet_open, gdacs_alerts=gdacs_alerts, gdelt_volume=gdelt_volume,
                portwatch=portwatch)
 

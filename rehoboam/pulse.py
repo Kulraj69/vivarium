@@ -18,6 +18,8 @@ from statistics import median
 import sys
 import tempfile
 import time
+from datetime import timedelta
+from urllib.error import HTTPError
 
 from .archive import ingest, latest, load
 from .catalog import PULSE, registry
@@ -68,16 +70,40 @@ def summarise(feed, series, now):
                 n=len(values), spark=values[-SPARK:], spark_from=periods[-SPARK:][0])
 
 
-def fetch_all(feeds, fetch):
-    urls = list(dict.fromkeys(f.url for f in feeds))
+def resolve(feed, now):
+    """Fill the date window in URLs that take one."""
+    today = datetime.fromtimestamp(now, timezone.utc).date()
+    return (feed.url.replace("{today}", today.isoformat())
+            .replace("{from30}", (today - timedelta(days=30)).isoformat()))
+
+
+def fetch_all(feeds, fetch, now, wait=time.sleep):
+    patient = {resolve(f, now) for f in feeds if f.params.get("patient")}
+    urls = list(dict.fromkeys(resolve(f, now) for f in feeds))
 
     def one(url):
-        try:
-            return url, (fetch(url), int(time.time()))
-        except Exception as exc:  # reported per feed below
-            return url, exc
+        # Rate-limited hosts (GDELT asks for one request every 5 seconds and
+        # shared CI addresses often exceed it) get two slower retries.
+        tries = 3 if url in patient else 1
+        for attempt in range(tries):
+            try:
+                return url, (fetch(url), int(time.time()))
+            except HTTPError as exc:
+                error = exc
+                if exc.code != 429 or attempt == tries - 1:
+                    break
+                wait(8 * (attempt + 1))
+            except Exception as exc:  # reported per feed below
+                return url, exc
+        return url, error
     with ThreadPoolExecutor(max_workers=4) as pool:
         return dict(pool.map(one, urls))
+
+
+def describe(exc):
+    if isinstance(exc, HTTPError):
+        return f"HTTP {exc.code}"
+    return "unavailable"
 
 
 def engine_health(root):
@@ -99,16 +125,16 @@ def engine_health(root):
     return out
 
 
-def collect(root, now=None, fetch=download, feeds=PULSE, write=True):
+def collect(root, now=None, fetch=download, feeds=PULSE, write=True, wait=time.sleep):
     root = Path(root)
     now = int(now or time.time())
-    bodies = fetch_all(feeds, fetch)
+    bodies = fetch_all(feeds, fetch, now, wait)
     report = dict(version=VERSION, checked=now, registered=len(registry()), feeds={})
     for feed in feeds:
         meta = dict(name=feed.name, domain=feed.domain, provider=feed.provider, unit=feed.unit,
                     cadence=feed.cadence, info=feed.info, note=feed.note, status="unavailable")
         path = root / "archive" / f"{feed.key}.jsonl"
-        got = bodies[feed.url]
+        got = bodies[resolve(feed, now)]
         error = None
         try:
             if isinstance(got, Exception):
@@ -125,7 +151,7 @@ def collect(root, now=None, fetch=download, feeds=PULSE, write=True):
         except InvalidFeed as exc:
             error = str(exc)
         except Exception as exc:
-            error = "unavailable"
+            error = describe(exc)
             print("FETCH", feed.key, type(exc).__name__, str(exc)[:120], file=sys.stderr)
         if error:
             archived = latest(load(path)) if write else {}
