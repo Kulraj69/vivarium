@@ -5,10 +5,9 @@ shortfall is counted as unresolved, never silently assumed profitable.
 """
 import argparse
 from bisect import bisect_right
-from dataclasses import asdict
 import json
 import math
-from depth import digest, lobster_depth, Quote
+from depth import digest, lobster_depth
 
 MS=1_000_000
 DELAYS=(0,1,10,50,100)
@@ -102,9 +101,10 @@ def evaluate(quotes, size=1., slip_bps=0., clock="exchange_session_ns"):
 
 
 def historical(path,symbol):
+    clocks={}
+    metrics=evaluate(lobster_depth(path,clock_stats=clocks))
     return dict(kind="historical_lobster",symbol=symbol,session="2012-06-21",
-                archive_sha256=digest(path),depth=10,
-                **evaluate(lobster_depth(path)))
+                archive_sha256=digest(path),depth=10,clock_adjustments=clocks,**metrics)
 
 
 if __name__=="__main__":

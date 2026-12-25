@@ -4,11 +4,10 @@ Prices and quantities remain decimal on ingestion. Research features use float;
 this is not an exchange matching engine. One file is one instrument/session.
 """
 from dataclasses import dataclass
-from decimal import Decimal
+from decimal import Decimal, ROUND_CEILING
 from hashlib import sha256
 from io import TextIOWrapper
 from itertools import zip_longest
-from pathlib import Path
 from zipfile import ZipFile
 import csv
 import math
@@ -66,10 +65,12 @@ def sha256_file(f):
     return h.hexdigest()
 
 
-def lobster_depth(path, depth=10):
+def lobster_depth(path, depth=10, clock_stats=None):
     """Event-aligned post-event snapshots; timestamps in exchange-session ns."""
     if not 1 <= depth <= 50:
         raise ValueError("Invalid requested depth")
+    stats=clock_stats if clock_stats is not None else {}
+    stats.update(subnanosecond_rounded=0, regressed_events=0, max_regression_ns=0, regression_limit_ns=1_000_000)
     with ZipFile(path) as z:
         def pick(marker):
             files=[f for f in z.infolist() if marker in f.filename.lower()
@@ -88,9 +89,22 @@ def lobster_depth(path, depth=10):
                 if int(event[1]) not in range(1,7):
                     raise ValueError(f"Halt or unsupported event at {i}; split the session")
                 time=Decimal(event[0])*1_000_000_000
-                if time!=int(time) or not 0<=time<86_400_000_000_000 or time<last:
+                if not time.is_finite() or not 0<=time<86_400_000_000_000:
                     raise ValueError(f"Invalid time at {i}")
-                last=int(time)
+                # Decimal artifacts below ns precision are rounded *up* to
+                # avoid making an event available earlier than recorded.
+                ns=int(time.to_integral_value(rounding=ROUND_CEILING))
+                stats["subnanosecond_rounded"]+=time!=ns
+                if ns<last:
+                    delta=last-ns
+                    stats["regressed_events"]+=1
+                    stats["max_regression_ns"]=max(stats["max_regression_ns"],delta)
+                    if delta>stats["regression_limit_ns"]:
+                        raise ValueError(f"Clock regression {delta} ns at event {i}; split or reject session")
+                    # Never sort reconstructed snapshots: keep source order,
+                    # delaying availability to the existing watermark.
+                    ns=last
+                last=ns
                 bids,asks=[],[]
                 for j in range(0,4*depth,4):
                     ap,aq,bp,bq=map(int,levels[j:j+4])

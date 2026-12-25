@@ -96,12 +96,17 @@ class Book:
                 raise ValueError("Kraken CRC mismatch; discard session")
             source_time=utc_ns(data.get("timestamp"))
         else:
+            # Sequence numbers may include subscription/control envelopes.
+            # Check them before filtering the book channel on this connection.
+            seq=msg.get("sequence_num")
+            if seq is not None:
+                if type(seq)!=int or seq<0 or self.seq is not None and seq!=self.seq+1:
+                    raise ValueError(f"Coinbase sequence gap ({self.seq} -> {seq}); discard session")
+                self.seq=seq
             if msg.get("channel")!="l2_data":
                 return None
-            seq=msg["sequence_num"]
-            if type(seq)!=int or seq<0 or self.seq is not None and seq!=self.seq+1:
-                raise ValueError("Coinbase sequence gap; discard session")
-            self.seq=seq
+            if seq is None:
+                raise ValueError("Coinbase book envelope lacks sequence")
             if len(msg["events"])!=1:
                 raise ValueError("Expected one product event")
             data=msg["events"][0]
@@ -179,7 +184,7 @@ async def collect(venue,seconds,directory,analyze=True):
                 capture_start_utc=datetime.fromtimestamp(start_utc/1e9,timezone.utc).isoformat(),
                 duration_seconds=(time.monotonic_ns()-start)/1e9,frames=frames,
                 book_updates=updates,depth=10,raw_sha256=digest(raw_path),
-                integrity="all CRC32 checks passed" if venue=="kraken" else "contiguous L2 sequence numbers",
+                integrity="all CRC32 checks passed" if venue=="kraken" else "contiguous sequenced connection envelopes",
                 timestamp_source="book event" if venue=="kraken" else "message envelope",
                 wall_minus_source_ms=dict(samples=len(obs),negative=negative,p50=quantile(.5),p95=quantile(.95),p99=quantile(.99)))
     if analyze:

@@ -118,7 +118,11 @@ def report(inputs,out,run_url,commit):
             m.append(f'| {d["symbol"]} | passed | {d["events"]:,} | {d["session"]}; {d["matched"]:,} matched grid points; {d["excluded"]:,} excluded |')
         else:
             m.append(f'| {d["venue"]} | passed | {d["book_updates"]:,} | {d["capture_start_utc"]}; {d["duration_seconds"]:.1f}s; {d["integrity"]} |')
-    m+=["","## Historical latency sweep",
+    m+=["","### Historical clock audit","","| Symbol | Rounded sub-ns values | Delayed regressions | Max regression (ns) |","|---|---:|---:|---:|"]
+    for d in history:
+        c=d.get("clock_adjustments",{})
+        m.append(f'| {d["symbol"]} | {c.get("subnanosecond_rounded","—")} | {c.get("regressed_events","—")} | {c.get("max_regression_ns","—")} |')
+    m+=["","Sub-ns timestamps are rounded upward; regressions of 1 ms or less are delayed to the prior watermark without reordering snapshots. Larger regressions are rejected.","","## Historical latency sweep",
         "", "NASDAQ LOBSTER depth-10 snapshots. All policies and delays use identical eligible decision points within each instrument. L1 uses quantity imbalance at the best quote; L10 sums the ten displayed levels. Both use fixed ±0.6 thresholds, 1-share hypothetical round trips, 100/1,000 ms holds and the five matched feed/order delays shown. Zero is the no-trade baseline.",
         "", "Amounts are **basis points per completed round trip**, not an account return. Hypothetical 0.5 bps per side; no additional slippage in this run. Size insufficiency is reported; unresolved exits are not priced. All quotes at each cutoff are as-of snapshots, not guaranteed fills.",
         "", "![100ms net markout heatmap](markout-100ms.svg)",

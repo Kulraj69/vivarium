@@ -24,6 +24,24 @@ class DepthTests(unittest.TestCase):
             self.assertEqual((x.ns,x.bid,x.ask,x.bid_depth,x.ask_depth),(34200000000001,99,101,8,6))
             with self.assertRaises(ValueError): list(lobster_depth(p,3))
 
+    def test_watermark_never_reorders(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"x.zip"
+            def write(times):
+                with ZipFile(p,"w") as z:
+                    z.writestr("X_message_1.csv","".join(t+",1,123,2,1010000,1\n" for t in times))
+                    z.writestr("X_orderbook_1.csv","1010000,2,990000,3\n"*len(times))
+            write(["34200.0000000011","34200.0000000010","34200.000000003"])
+            stats={}
+            xs=list(lobster_depth(p,1,stats))
+            self.assertEqual([x.ns for x in xs],[34200000000002,34200000000002,34200000000003])
+            self.assertEqual(stats["subnanosecond_rounded"],1)
+            self.assertEqual(stats["regressed_events"],1)
+            self.assertEqual(stats["max_regression_ns"],1)
+            write(["34200.002","34200.000"])
+            with self.assertRaisesRegex(ValueError,"Clock regression"):
+                list(lobster_depth(p,1))
+
     def test_bad_book(self):
         with self.assertRaises(ValueError): q(1,101,101)
         with self.assertRaises(ValueError): quote(1,[(99,1),(100,2)],[(101,1)])
@@ -92,8 +110,9 @@ class FeedTests(unittest.TestCase):
     def test_coinbase_sequence(self):
         b=Book("coinbase")
         b.apply(self.coin(0),1)
-        b.apply(self.coin(1,"update"),2)
-        with self.assertRaisesRegex(ValueError,"gap"): b.apply(self.coin(3,"update"),3)
+        b.apply({"channel":"subscriptions","sequence_num":1},2)
+        b.apply(self.coin(2,"update"),3)
+        with self.assertRaisesRegex(ValueError,"gap"): b.apply(self.coin(4,"update"),4)
 
     def test_update_before_snapshot(self):
         with self.assertRaisesRegex(ValueError,"before snapshot"):
