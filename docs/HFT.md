@@ -220,3 +220,8 @@ The proposed replay screen would accept a local session, expose integrity failur
 **Troubleshooting.** If the ZIP importer rejects a session, check that it contains one matching message and order-book pair. A halt requires explicit session segmentation. Never remove a bad line and silently renumber the remaining data. If an input source is unavailable, inspect the public register and the workflow logs. If the web replay differs from a saved chart, compare the last observation date and Git commit. Historical revisions and rolling windows are expected.
 
 Rebuild the four figures with `python3 scripts/research_charts.py`. The script reads the frozen public launch ledger and aggregate quote results. It makes no network requests.
+
+
+## Next-phase exchange research
+
+See [Market replay architecture and execution study](MARKET_REPLAY.md) and the [measured results branch](https://github.com/Kulraj69/vivarium/tree/market-research/hft/results). The research layer adds real L2 adapters, depth-10 historical snapshots and separate feed/order delay with spread and hypothetical costs. The first-stage C++ benchmark remains a separate measurement.

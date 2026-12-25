@@ -48,6 +48,13 @@ Replay best quotes, measure local feature costs and compare midpoint versus micr
 
 ![AAPL replay across five feed delays](docs/figures/delay.svg)
 
+### Exchange feeds and depth-10 execution research
+
+[Measured report and charts](https://github.com/Kulraj69/vivarium/tree/market-research/hft/results) · [Full architecture and reproduction guide](docs/MARKET_REPLAY.md) · [Research workflow](https://github.com/Kulraj69/vivarium/actions/workflows/market-research.yml)
+
+The next-phase research layer consumes Kraken and Coinbase public L2 updates with integrity checks and replays five public historical NASDAQ depth-10 samples. The latency study distinguishes feed delay from order-arrival delay and checks displayed liquidity, spread crossing and hypothetical fees. Actual input availability and results are published by CI; no raw provider data or orders are published.
+
+
 ## Oil research
 
 [Compare the three Brent estimates](https://kulraj69.github.io/vivarium/#oil) · [Source register and protocol](docs/ENERGY.md) · [Public data](https://github.com/Kulraj69/vivarium/tree/forecast-data)

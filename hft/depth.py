@@ -1,0 +1,101 @@
+"""Strict historical L2 snapshot importer and common replay records.
+
+Prices and quantities remain decimal on ingestion. Research features use float;
+this is not an exchange matching engine. One file is one instrument/session.
+"""
+from dataclasses import dataclass
+from decimal import Decimal
+from hashlib import sha256
+from io import TextIOWrapper
+from itertools import zip_longest
+from pathlib import Path
+from zipfile import ZipFile
+import csv
+import math
+
+
+@dataclass(frozen=True, slots=True)
+class Quote:
+    ns: int
+    bid: float
+    ask: float
+    bid_size: float
+    ask_size: float
+    bid_depth: float
+    ask_depth: float
+
+    @property
+    def mid(self):
+        return (self.bid + self.ask) / 2
+
+    @property
+    def imbalance(self):
+        return (self.bid_size-self.ask_size)/(self.bid_size+self.ask_size)
+
+    @property
+    def depth_imbalance(self):
+        return (self.bid_depth-self.ask_depth)/(self.bid_depth+self.ask_depth)
+
+
+def quote(ns, bids, asks):
+    # bids + asks are already best-first. All prices/quantities normalized.
+    if ns < 0 or not bids or not asks:
+        raise ValueError("Empty book or invalid clock")
+    for side, descending in ((bids, True), (asks, False)):
+        if any(not math.isfinite(float(x)) or x <= 0 for level in side for x in level):
+            raise ValueError("Invalid price or size")
+        if any((a[0] <= b[0] if descending else a[0] >= b[0])
+               for a,b in zip(side,side[1:])):
+            raise ValueError("Unordered/duplicate level")
+    if bids[0][0] >= asks[0][0]:
+        raise ValueError("Locked/crossed book")
+    return Quote(ns,float(bids[0][0]),float(asks[0][0]),float(bids[0][1]),
+                 float(asks[0][1]),float(sum(q for _,q in bids)),
+                 float(sum(q for _,q in asks)))
+
+
+def digest(path):
+    with open(path,"rb") as f:
+        return sha256_file(f)
+
+
+def sha256_file(f):
+    h=sha256()
+    for chunk in iter(lambda:f.read(1024*1024),b""):
+        h.update(chunk)
+    return h.hexdigest()
+
+
+def lobster_depth(path, depth=10):
+    """Event-aligned post-event snapshots; timestamps in exchange-session ns."""
+    if not 1 <= depth <= 50:
+        raise ValueError("Invalid requested depth")
+    with ZipFile(path) as z:
+        def pick(marker):
+            files=[f for f in z.infolist() if marker in f.filename.lower()
+                   and f.filename.lower().endswith(".csv") and "__MACOSX" not in f.filename]
+            if len(files)!=1 or files[0].file_size>500_000_000:
+                raise ValueError("Need one bounded message/orderbook pair")
+            return files[0]
+        messages,books=pick("_message_"),pick("_orderbook_")
+        if messages.filename.lower().replace("_message_","_orderbook_")!=books.filename.lower():
+            raise ValueError("Unmatched files")
+        last=-1
+        with TextIOWrapper(z.open(messages),encoding="utf-8-sig") as m, TextIOWrapper(z.open(books),encoding="utf-8-sig") as b:
+            for i,(event,levels) in enumerate(zip_longest(csv.reader(m),csv.reader(b)),1):
+                if not event or not levels or len(event)<6 or len(levels)%4 or len(levels)<4*depth:
+                    raise ValueError(f"Unpaired or insufficient depth at {i}")
+                if int(event[1]) not in range(1,7):
+                    raise ValueError(f"Halt or unsupported event at {i}; split the session")
+                time=Decimal(event[0])*1_000_000_000
+                if time!=int(time) or not 0<=time<86_400_000_000_000 or time<last:
+                    raise ValueError(f"Invalid time at {i}")
+                last=int(time)
+                bids,asks=[],[]
+                for j in range(0,4*depth,4):
+                    ap,aq,bp,bq=map(int,levels[j:j+4])
+                    if aq<0 or bq<0:
+                        raise ValueError("Negative size")
+                    if aq: asks.append((ap/10000,aq))
+                    if bq: bids.append((bp/10000,bq))
+                yield quote(last,bids,asks)
