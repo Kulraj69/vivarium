@@ -97,7 +97,17 @@ python -m unittest discover -s core_tests -p test_live.py
 
 ## Live sources
 
-The [source health table](https://kulraj69.github.io/vivarium/#live) tracks 18 more public feeds every three hours: market and credit stress (VIX, the yield curve, high-yield spreads, two Fed stress indices), daily WTI and Henry Hub prices, solar wind and X-rays, significant earthquakes, NASA EONET wildfires, storms and volcanoes, GDACS orange and red alerts, GDELT conflict news volume, and daily ship transits through Hormuz, Suez and Panama from IMF PortWatch. None needs an API key.
+The [source health table](https://kulraj69.github.io/vivarium/#live) tracks 36 more public feeds every three hours:
+
+- **Markets and finance:** VIX, the 10-year yield, the 10y–2y curve, 5-year breakeven inflation, high-yield spreads, SOFR, two Fed stress indices, the yuan and bitcoin (all FRED)
+- **Prediction markets:** Kalshi's market-implied next Fed upper bound, unemployment rate, GDP growth and WTI settlement (the median of each strike ladder), and the probability of a 2027 recession
+- **Energy:** daily WTI and Henry Hub
+- **Hazards and health:** significant earthquakes, NASA EONET wildfires, storms and volcanoes, GDACS orange and red alerts, active tropical cyclones, US volcanoes at elevated alert, and WHO outbreak notices
+- **Space weather:** solar wind and X-rays
+- **Conflict:** GDELT conflict news volume
+- **Shipping:** daily ship transits through Hormuz, Bab el-Mandeb, Suez, the Cape of Good Hope, Panama, Malacca, the Taiwan Strait and the Bosporus (IMF PortWatch)
+
+None needs an API key.
 
 Every value lands in an append-only archive on the forecast-data branch. A correction adds a revision instead of overwriting, so any past forecast can be replayed with what was known at the time. A reading is flagged when it sits more than 3.5 robust standard deviations from its own history. These feeds are monitored, not forecast yet.
 
