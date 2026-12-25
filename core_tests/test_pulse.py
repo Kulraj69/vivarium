@@ -152,7 +152,7 @@ class ParserTests(unittest.TestCase):
     def test_prediction_markets_and_counts(self):
         self.assertEqual(self.run_feed("fed_implied"), [("2026-12-25T00:00Z", 4.625)])
         self.assertEqual(self.run_feed("recession_2027")[0][1], 0.255)
-        self.assertEqual(self.run_feed("outbreaks")[0][1], 2.0)
+        self.assertEqual(self.run_feed("outbreaks")[0][1], 3.0)
         self.assertEqual(self.run_feed("tropical_storms")[0][1], 0.0)
         self.assertEqual(self.run_feed("volcano_alerts")[0][1], 2.0)
         low = json.loads(kalshi_ladder())
