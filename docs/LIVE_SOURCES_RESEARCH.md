@@ -4,36 +4,43 @@ Researched on 25 December 2026. Feed behaviour was checked with GitHub Actions r
 
 ## Bottom line
 
-Add 18 keyless live feeds now and put every source behind one registry and one versioned archive. Then stop relying on GitHub’s own timer.
+Add 36 keyless live feeds now and put every source behind one registry and one versioned archive. Then stop relying on GitHub’s own timer.
 
-- **Sources:** market and credit stress from FRED, space weather from NOAA, natural hazards from USGS, NASA and GDACS, conflict news volume from GDELT, and shipping chokepoints from IMF PortWatch. All are free and need no API key.
-- **Architecture:** today each engine fetches, checks and stores its own data its own way. The new layer puts all 34 sources in one catalog. Every observation lands in an append-only archive that keeps corrections as new revisions, so any past forecast can be replayed with the data known at the time. This is step 1 of the existing roadmap.
+- **Sources:** market and credit stress from FRED, space weather from NOAA, natural hazards from USGS, NASA and GDACS, conflict news volume from GDELT, eight shipping chokepoints from IMF PortWatch, outbreak notices from WHO, and market-implied levels from Kalshi’s prediction markets. All are free and need no API key.
+- **Architecture:** today each engine fetches, checks and stores its own data its own way. The new layer puts all 52 sources in one catalog. Every observation lands in an append-only archive that keeps corrections as new revisions, so any past forecast can be replayed with the data known at the time. This is step 1 of the existing roadmap.
 - **Scheduling:** GitHub says scheduled runs can be delayed or dropped under load. An outside timer that calls the workflows directly fixes that for free.
-- **Still to add:** prediction-market prices (Kalshi, Polymarket) as a benchmark, WHO outbreak notices, and forecasts on the new feeds.
+- **Still to add:** Polymarket as a second market benchmark, FRED’s ALFRED vintages for honest backtests, and forecasts on the new feeds.
 
 ## Candidate live sources
 
-Eighteen feeds are added on the branch. Four more are worth adding next. All are free and public. All but the last need no API key.
+Thirty-six feeds are added on the branch. Two more are worth adding next. All are free and public. All but the last need no API key.
 
 | Source | Domain | What it measures | Cadence | Plan |
 | --- | --- | --- | --- | --- |
 | [FRED VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | Markets | Expected S&P 500 volatility (VIX) | Daily | Added |
+| [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) | Markets | 10-year Treasury yield | Daily | Added |
+| [FRED DEXCHUS](https://fred.stlouisfed.org/series/DEXCHUS) | Markets | Chinese yuan per US dollar | Daily | Added |
+| [FRED CBBTCUSD](https://fred.stlouisfed.org/series/CBBTCUSD) | Markets | Bitcoin price on Coinbase | Daily | Added |
 | [FRED T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | Economy | 10-year minus 2-year Treasury yield, a recession signal when negative | Daily | Added |
+| [FRED T5YIE](https://fred.stlouisfed.org/series/T5YIE) | Economy | Inflation priced into 5-year Treasury bonds | Daily | Added |
 | [FRED BAMLH0A0HYM2](https://fred.stlouisfed.org/graph/?g=fVbi) | Credit | US high-yield bond spread | Daily | Added for display only: FRED keeps 3 years since April 2026, and ICE’s licence bars using it as a reference index for financial products |
 | [FRED STLFSI4](https://fred.stlouisfed.org/series/STLFSI4) | Finance | St. Louis Fed Financial Stress Index; zero is normal, above zero is above-average stress | Weekly | Added |
 | [FRED NFCI](https://fred.stlouisfed.org/series/NFCI) | Finance | Chicago Fed National Financial Conditions Index | Weekly | Added |
+| [FRED SOFR](https://fred.stlouisfed.org/series/SOFR) | Finance | Overnight secured funding rate; spikes signal funding stress | Daily | Added |
 | [FRED DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | Energy | WTI crude spot price | Daily | Added |
 | [FRED DHHNGSP](https://fred.stlouisfed.org/series/DHHNGSP) | Energy | Henry Hub natural gas spot price | Daily | Added |
-| [NOAA solar wind](https://services.swpc.noaa.gov/products/solar-wind/) | Space weather | Solar wind speed, averaged by hour | Minutes | Added |
+| [Kalshi market data](https://docs.kalshi.com/getting_started/quick_start_market_data) | Prediction markets | Market-implied next Fed upper bound, unemployment rate, GDP growth and WTI settlement (median of each strike ladder), and the 2027 recession probability | Each run | Added (5 feeds) |
+| [NOAA solar wind](https://www.swpc.noaa.gov/products/real-time-solar-wind) | Space weather | Solar wind speed, averaged by hour | Minutes | Added |
 | [NOAA GOES X-rays](https://www.spaceweather.gov/content/data-access) | Space weather | Solar X-ray flux (flare strength), hourly peak | Minutes | Added |
 | [USGS significant earthquakes](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php) | Hazards | Significant earthquakes per day | Minutes | Added |
 | [NASA EONET](https://eonet.gsfc.nasa.gov/docs/v3) | Hazards | Open wildfire, severe-storm and volcano events | Each run | Added (3 feeds) |
-| [GDACS](https://www.elastic.co/docs/reference/integrations/gdacs) | Hazards | Orange and red disaster alerts worldwide | Each run | Added |
+| [GDACS](https://www.elastic.co/docs/reference/integrations/gdacs) | Hazards | Orange and red disaster alerts worldwide, last 30 days | Each run | Added |
+| [NOAA NHC current storms](https://www.nhc.noaa.gov/) | Hazards | Active tropical cyclones | Each run | Added |
+| [USGS volcano notifications](https://volcanoes.usgs.gov/hans-public/) | Hazards | US volcanoes at an elevated alert level | Each run | Added |
+| [WHO Disease Outbreak News](https://www.who.int/api/news/diseaseoutbreaknews/sfhelp) | Health | Outbreak notices published in the last 30 days | Each run | Added |
 | [GDELT DOC 2.0](https://jentic.com/apis/api.gdeltproject.org/gdelt.md) | Conflict | News volume about strikes, missiles and shelling | Daily | Added; one request at a time, at least 5 seconds apart |
-| [IMF PortWatch](https://worldbank.github.io/alternative-data-for-crisis/notebooks/disruptions-business-trade/chokepoints-monitor.html) | Shipping | Daily ship transits through Hormuz, Suez and Panama | Daily, a few days behind | Added (3 feeds) |
-| [Kalshi market data](https://docs.kalshi.com/getting_started/quick_start_market_data) | Benchmark | Market-implied probabilities for matching thresholds | Live | Next |
-| [Polymarket Gamma](https://docs.polymarket.com/market-data/overview.md) | Benchmark | Same, from a second venue | Live | Next |
-| [WHO Disease Outbreak News](https://www.who.int/api/news/diseaseoutbreaknews/sfhelp) | Health | Official outbreak notices | Irregular | Next |
+| [IMF PortWatch](https://worldbank.github.io/alternative-data-for-crisis/notebooks/disruptions-business-trade/chokepoints-monitor.html) | Shipping | Daily ship transits through Hormuz, Bab el-Mandeb, Suez, the Cape of Good Hope, Panama, Malacca, the Taiwan Strait and the Bosporus | Daily, a few days behind | Added (8 feeds) |
+| [Polymarket Gamma](https://docs.polymarket.com/market-data/overview.md) | Prediction markets | Market-implied probabilities from a second venue | Live | Next: most of its markets expire within weeks, so it suits threshold-by-threshold benchmarks rather than a standing feed |
 | [FRED ALFRED vintages](https://fred.stlouisfed.org/docs/api/fred/realtime_period.html) | All FRED series | What each value was on a past date | On release | Next, for honest backtests (needs a free FRED key) |
 
 The 16 sources already in use (4 stress indicators, NOAA Kp, USGS M4.5+ and 10 oil inputs) move into the same registry unchanged.
@@ -58,7 +65,7 @@ Three separate engines each fetch, check and store their own data. They share a 
 | --- | --- | --- |
 | Each engine has its own fetch code (`sources.download`, `live.read_feed`, the oil pool) | Retries, size limits and error handling differ by engine | Pulse reuses one fetcher; the other engines can move over one at a time |
 | History is kept as rolling windows inside each ledger | A revised value overwrites the old one, so the data seen when a forecast was issued can’t be rebuilt beyond its input hash | Append-only archive with revisions and an as-of lookup |
-| No single list of sources | Adding a feed means editing an engine; health is spread across three reports | `rehoboam/catalog.py` lists all 34 sources; `docs/SOURCES.md` is generated from it and a test keeps the two in sync |
+| No single list of sources | Adding a feed means editing an engine; health is spread across three reports | `rehoboam/catalog.py` lists all 52 sources; `docs/SOURCES.md` is generated from it and a test keeps the two in sync |
 | Two jobs share one concurrency group | GitHub keeps only one pending run per group and cancels the older one, so a burst of triggers can drop a run | Pulse has its own group and rebases before pushing |
 | GitHub’s timer runs the schedule | Runs were 4 to 8 hours apart on 22 to 24 December | Backup forecasts, plus a `tick` trigger for an outside timer |
 | Formats are checked only when an engine runs | A changed file breaks the next forecast | Every parser rejects an unexpected shape with a named reason, and the format workflow now checks all pulse feeds on demand |
@@ -69,8 +76,8 @@ One path for every source: a timer starts the run, the catalog says what to fetc
 
 ```mermaid
 flowchart LR
-    T[Timer: tick + schedule] --> C[Catalog: 34 sources]
-    C --> F[Fetch once per URL]
+    T[Timer: tick + schedule] --> C[Catalog: 52 sources]
+    C --> F[Fetch, one request at a time per provider]
     F --> K{Format check}
     K -->|fail| S[Named status]
     K -->|pass| A[Append-only archive with revisions]
@@ -84,7 +91,7 @@ flowchart LR
 
 Solid steps run today; dotted steps are next.
 
-The steps up to the archive are built for the 18 new feeds. The remaining step is moving the stress and Earth signals engines onto the archive, so their forecasts can be replayed from stored data alone.
+The steps up to the archive are built for the 36 new feeds. The remaining step is moving the stress and Earth signals engines onto the archive, so their forecasts can be replayed from stored data alone.
 
 ## Scheduling
 
@@ -101,28 +108,31 @@ The branch adds a `repository_dispatch` event called `tick` to the Earth signals
 
 ## What is built and what comes next
 
-The registry, archive, 18 feeds and source-health table are on the [feat/live-sources](https://github.com/Kulraj69/vivarium/compare/fix/backup-forecasts...feat/live-sources) branch. It sits on top of `fix/backup-forecasts`, so merge that one first. Nothing is merged.
+The registry, archive, 36 feeds and source-health table are on the [feat/live-sources](https://github.com/Kulraj69/vivarium/compare/fix/backup-forecasts...feat/live-sources) branch. It sits on top of `fix/backup-forecasts`, so merge that one first. Nothing is merged.
 
 | Check | Result |
 | --- | --- |
-| Unit tests | 84 pass, including 10 new ones for parsers, the archive, retries and the registry |
-| Live feed check on GitHub Actions | 18 of 18 feeds fetched and parsed ([run](https://github.com/Kulraj69/vivarium/actions/runs/51729434994)) |
-| Browser test of the page | Passes in Chrome; the new table shows all 18 rows from the saved snapshot |
+| Unit tests | 85 pass, including 11 new ones for parsers, the archive, Kalshi ladders, retries and the registry |
+| Live feed check on GitHub Actions | 36 of 36 feeds fetched and parsed ([run](https://github.com/Kulraj69/vivarium/actions/runs/51838003254)) |
+| Browser test of the page | Passes in Chrome; the new table shows all 36 rows from the saved snapshot |
 | Archive guarantees | Re-ingesting a batch adds nothing; a correction adds a revision and earlier snapshots stay unchanged |
+| Politeness | One request at a time per provider; Kalshi requests 1.5 seconds apart, with slower retries after HTTP 429 |
 
 Three endpoints needed fixing during the live checks. NOAA’s old solar wind files now return 404; the feed uses `json/rtsw/rtsw_wind_1m.json`. GDACS’s app feed stops at 100 events, nearly all green, so the feed uses the search endpoint with a 30-day window. GDELT refused one run with HTTP 429, so that feed now retries twice, 8 and 16 seconds apart.
 
 What the feeds showed on 25 December 2026: 3 ship transits a day through Hormuz on 20 December, against 52 for Suez and 30 for Panama. The US high-yield spread was 3.55%, flagged unusual at 5.1 robust standard deviations above its history. GDACS listed 5 orange alerts in the past 30 days: 4 droughts and 1 earthquake.
+
+The second batch added on the evening of 25 December: Kalshi’s ladders implied a 4.36% Fed upper bound after the next meeting, 3.98% unemployment, 1.52% GDP growth and an $80.88 WTI settlement, with a 25.5% chance of a 2027 recession. WHO published 8 outbreak notices in the past 30 days. SOFR, at 4.19%, was flagged unusual at 8.1 robust standard deviations above its recent history.
 
 Next steps:
 
 - [ ] Merge `fix/backup-forecasts`, then `feat/live-sources`
 - [ ] Run Rehoboam pulse once from the Actions tab to start the archive
 - [ ] Set up an outside timer that sends `tick` every hour
-- [ ] Add Kalshi and Polymarket prices as a benchmark for matching thresholds
+- [ ] Compare Atlas forecasts with Kalshi’s ladders for the same thresholds, starting with weekly oil
 - [ ] Move the Earth signals engine onto the archive, then the stress engine
 - [ ] After 30 days of archive, add threshold forecasts for two or three of the new feeds
-- [ ] Add WHO Disease Outbreak News
+- [ ] Delete the leftover \`probe/discovery\` branch on GitHub
 
 ## Sources
 
