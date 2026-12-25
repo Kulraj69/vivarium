@@ -46,6 +46,8 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await p.click('nav a[href="#live"]');
  await p.waitForSelector('#live');assert.match(await p.locator('#sync').textContent(),/Saved copy/);
  assert.equal(await p.locator('.signal').count(),2);
+ assert.equal(await p.locator('#pulseRows tr').count(),18);assert.match(await p.locator('#pulseStatus').textContent(),/^Saved copy · 18 of 18 live feeds current/);
+ await p.locator('#pulse').scrollIntoViewIfNeeded();await p.screenshot({path:'/tmp/pulse.png'});
  await p.click('nav a[href="#architecture"]');
  await p.waitForSelector('#architecture');
  await p.locator('#layers button').nth(4).click();

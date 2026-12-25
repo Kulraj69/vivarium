@@ -95,6 +95,22 @@ python -m unittest discover -s core_tests -p test_live.py
 
 [Inspect the code](rehoboam/live.py) · [Read the latest JSON](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/live.json) · [See each scheduled run](https://github.com/Kulraj69/vivarium/actions/workflows/forecast.yml)
 
+## Live sources
+
+The [source health table](https://kulraj69.github.io/vivarium/#live) tracks 18 more public feeds every three hours: market and credit stress (VIX, the yield curve, high-yield spreads, two Fed stress indices), daily WTI and Henry Hub prices, solar wind and X-rays, significant earthquakes, NASA EONET wildfires, storms and volcanoes, GDACS orange and red alerts, GDELT conflict news volume, and daily ship transits through Hormuz, Suez and Panama from IMF PortWatch. None needs an API key.
+
+Every value lands in an append-only archive on the forecast-data branch. A correction adds a revision instead of overwriting, so any past forecast can be replayed with what was known at the time. A reading is flagged when it sits more than 3.5 robust standard deviations from its own history. These feeds are monitored, not forecast yet.
+
+[Source registry](docs/SOURCES.md) · [Collector](rehoboam/pulse.py) · [Latest report](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/pulse.json)
+
+```sh
+python -m rehoboam.pulse --inspect      # fetch and parse every feed, write nothing
+python -m rehoboam.pulse runs/pulse     # archive and report locally
+python -m unittest core_tests.test_pulse
+```
+
+GitHub can skip scheduled runs for hours. To drive the Earth signals and pulse jobs from an outside timer, send `{"event_type":"tick"}` to `POST /repos/Kulraj69/vivarium/dispatches` with a fine-grained token that has Actions write access to this repository only.
+
 ## Synthetic scenario lab
 
 The [scenario lab](https://kulraj69.github.io/vivarium/#watch) tests intervention logic on a separate synthetic supply system.

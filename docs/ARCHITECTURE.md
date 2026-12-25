@@ -12,6 +12,24 @@ The [Earth signals loop](LIVE.md) runs on GitHub Actions. It records NOAA and US
 
 The optional local Python service runs synthetic interventions and an independent offline calibration experiment. The workstation design below is a proposed extension for heavier workloads.
 
+### Source registry and observation archive
+
+[rehoboam/catalog.py](../rehoboam/catalog.py) lists every public source: 18 pulse feeds plus the 16 the stress, Earth signals and oil engines collect. [docs/SOURCES.md](SOURCES.md) is generated from it, and a test fails if the two drift apart.
+
+The pulse job fetches each URL once, parses it with a format check that names what changed, and appends accepted values to `archive/<feed>.jsonl` on the data branch. Each line carries the period, value, revision number, receipt time and payload digest. Re-ingesting the same batch adds nothing. A changed value adds a revision, and `archive.as_of(records, t)` returns what was known at time `t`. This is roadmap step 1, built for the pulse feeds first. The stress and Earth signals engines can move onto it one at a time.
+
+```mermaid
+flowchart LR
+    R[Catalog] --> F[Fetch once per URL]
+    F --> P{Parser format check}
+    P -->|Fail| S[Status with reason]
+    P -->|Pass| A[Append-only archive]
+    A --> H[Pulse report: freshness and unusual readings]
+    A -.-> E[Forecast engines, next]
+    S --> H
+    H --> U[Source health table]
+```
+
 ### Oil experiment boundary
 
 The [oil research pipeline](ENERGY.md) runs after primary publication. It validates eight additional EIA series and two daily FRED series in a four-worker pool. Weekly data join on the Brent origin. Only the nearest-neighbor estimate changes. Each experiment independently reproduces the original before locking a candidate. Its result is matched to the primary resolution. Missing feeds and late releases stay visible.
