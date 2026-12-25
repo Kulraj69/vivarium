@@ -1,8 +1,10 @@
 name: Rehoboam observations
 on:
   schedule:
-    - cron: '37 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
+  repository_dispatch:
+    types: [tick]
   push:
     branches: [main]
     paths:
