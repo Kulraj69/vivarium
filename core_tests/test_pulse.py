@@ -56,11 +56,35 @@ def fixtures():
     body[FEEDS["conflict_news"].url] = json.dumps({"query_details": {}, "timeline": [{
         "series": "Volume Intensity", "data": [{"date": f"202612{d:02d}T{h:02d}0000Z", "value": 0.1 * d}
                                                for d in range(1, 26) for h in (0, 12)]}]}).encode()
-    for key in ("hormuz", "suez", "panama"):
-        body[FEEDS[key].url] = json.dumps({"features": [
-            {"attributes": {"date": (NOW - 86400 * i) * 1000, "portname": "x", "n_total": 40 + i}}
-            for i in range(3, 60)]}).encode()
+    for f in catalog.PULSE:
+        if f.kind == "portwatch":
+            body[f.url] = json.dumps({"features": [
+                {"attributes": {"date": (NOW - 86400 * i) * 1000, "portname": "x", "n_total": 40 + i}}
+                for i in range(3, 60)]}).encode()
+        if f.kind == "kalshi_ladder":
+            body[f.url] = kalshi_ladder()
+    body[FEEDS["recession_2027"].url] = json.dumps({"market": {
+        "ticker": "KXRECSSNBER-27", "yes_bid_dollars": "0.2500", "yes_ask_dollars": "0.2600"}}).encode()
+    body[FEEDS["outbreaks"].url] = json.dumps({"@odata.context": "x", "value": [
+        {"DonId": f"2026-DON{i}", "PublicationDate": f"2026-12-{d:02d}T10:00:00Z"} for i, d in enumerate((20, 18, 2))]
+        + [{"DonId": "old", "DateCreated": "2026-11-01T09:00:00.000Z"}]}).encode()
+    body[FEEDS["tropical_storms"].url] = b'{ "activeStorms": [] }'
+    body[FEEDS["volcano_alerts"].url] = json.dumps([{"volcano_name": "Great Sitkin", "color_code": "ORANGE"},
+                                                    {"volcano_name": "Kilauea", "color_code": "YELLOW"}]).encode()
     return body
+
+
+def kalshi_ladder():
+    """Two events; the nearer one implies a median of 4.625 (P(above 4.5)=0.60, P(above 4.75)=0.40)."""
+    def market(event, close, strike, bid, ask):
+        return {"ticker": f"{event}-T{strike}", "event_ticker": event, "close_time": close,
+                "strike_type": "greater", "floor_strike": strike,
+                "yes_bid_dollars": f"{bid:.4f}", "yes_ask_dollars": f"{ask:.4f}"}
+    near = [market("X-27JAN", "2027-01-27T19:00:00Z", k, b, a) for k, b, a in
+            ((4.0, .97, .99), (4.25, .9, .94), (4.5, .58, .62), (4.75, .38, .42), (5.0, .03, .06), (5.25, .05, .08))]
+    far = [market("X-27MAR", "2027-03-17T19:00:00Z", k, .5, .5) for k in (3.0, 4.0, 5.0)]
+    done = [market("X-26DEC", "2026-12-24T19:00:00Z", 1.0, .99, 1.0)]
+    return json.dumps({"markets": far + near + done, "cursor": ""}).encode()
 
 
 def network(body, fail=()):
@@ -125,6 +149,18 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(parse(self.body[FEEDS["storms"].url], FEEDS["storms"], NOW)[0][1], 1.0)
         self.assertEqual(self.run_feed("gdacs")[0][1], 2.0)
 
+    def test_prediction_markets_and_counts(self):
+        self.assertEqual(self.run_feed("fed_implied"), [("2026-12-25T00:00Z", 4.625)])
+        self.assertEqual(self.run_feed("recession_2027")[0][1], 0.255)
+        self.assertEqual(self.run_feed("outbreaks")[0][1], 2.0)
+        self.assertEqual(self.run_feed("tropical_storms")[0][1], 0.0)
+        self.assertEqual(self.run_feed("volcano_alerts")[0][1], 2.0)
+        low = json.loads(kalshi_ladder())
+        for m in low["markets"]:
+            m["yes_bid_dollars"] = m["yes_ask_dollars"] = "0.1000"
+        with self.assertRaises(InvalidFeed):
+            parse(json.dumps(low).encode(), FEEDS["fed_implied"], NOW)
+
     def test_news_and_shipping(self):
         news = self.run_feed("conflict_news")
         self.assertEqual(news[-1][0], "2026-12-24")
@@ -141,17 +177,17 @@ class PulseTests(unittest.TestCase):
     def test_collect_archives_flags_and_keeps_failures_honest(self):
         fetch = network(fixtures(), fail={"gdacs"})
         with tempfile.TemporaryDirectory() as tmp:
-            first = pulse.collect(tmp, now=NOW, fetch=fetch)
+            first = pulse.collect(tmp, now=NOW, fetch=fetch, wait=lambda s: None)
             vix = first["feeds"]["vix"]
             self.assertEqual((vix["status"], vix["asof"], vix["value"]), ("ok", "2026-12-24", 45.0))
             self.assertTrue(vix["unusual"])
             self.assertEqual(first["feeds"]["gdacs"]["status"], "unavailable")
             self.assertNotIn("value", first["feeds"]["gdacs"])
             self.assertEqual(first["feeds"]["hormuz"]["status"], "ok")
-            again = pulse.collect(tmp, now=NOW + 3600, fetch=fetch)
+            again = pulse.collect(tmp, now=NOW + 3600, fetch=fetch, wait=lambda s: None)
             self.assertEqual(again["feeds"]["vix"]["added"], 0)
             self.assertEqual(again["feeds"]["vix"]["n"], vix["n"])
-            stale = pulse.collect(tmp, now=NOW + 86400 * 20, fetch=fetch)
+            stale = pulse.collect(tmp, now=NOW + 86400 * 20, fetch=fetch, wait=lambda s: None)
             self.assertEqual(stale["feeds"]["vix"]["status"], "late")
             saved = json.loads((Path(tmp) / "pulse.json").read_text())
             self.assertEqual(saved["registered"], len(catalog.registry()))
@@ -167,7 +203,8 @@ class PulseTests(unittest.TestCase):
             return network(body)(url)
         with tempfile.TemporaryDirectory() as tmp:
             report = pulse.collect(tmp, now=NOW, fetch=fetch, wait=waits.append)
-            self.assertEqual((len(calls), waits), (3, [8, 16]))
+            self.assertEqual((len(calls), [w for w in waits if w >= 8]), (3, [8, 16]))
+            self.assertIn(1.5, waits)  # Kalshi requests are spaced out
             self.assertEqual(report["feeds"]["conflict_news"]["status"], "ok")
             def refuse(url):
                 raise HTTPError(url, 404, "Not Found", None, None)
@@ -191,7 +228,7 @@ class CatalogTests(unittest.TestCase):
     def test_keys_unique_and_docs_in_sync(self):
         keys = [f.key for f in catalog.registry()]
         self.assertEqual(len(keys), len(set(keys)))
-        self.assertEqual(len([f for f in catalog.registry() if f.engine == "pulse"]), 18)
+        self.assertEqual(len([f for f in catalog.registry() if f.engine == "pulse"]), 36)
         self.assertTrue(all(f.url.startswith("https://") for f in catalog.registry()))
         self.assertEqual((ROOT / "docs" / "SOURCES.md").read_text(), catalog.markdown())
 

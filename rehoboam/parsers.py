@@ -199,7 +199,78 @@ def portwatch(raw, feed, now):
     return sorted(points.items())
 
 
-PARSERS = dict(fred=fred, swpc_rtsw=swpc_rtsw, swpc_plasma=swpc_plasma, swpc_xray=swpc_xray, usgs_daily=usgs_daily,
+def _mid(m):
+    """Midpoint of the yes bid and ask, in dollars (equal to probability)."""
+    bid, ask = _num(m.get("yes_bid_dollars")), _num(m.get("yes_ask_dollars"))
+    if ask is None or ask <= 0:
+        return bid
+    return ask if bid is None else (bid + ask) / 2
+
+
+def kalshi_ladder(raw, feed, now):
+    """Snapshot: market-implied median of the next event in a series of 'above X' strikes."""
+    data = _json(raw)
+    markets = data.get("markets")
+    check(isinstance(markets, list) and markets, "no open Kalshi markets")
+    events = defaultdict(list)
+    for m in markets:
+        if m.get("strike_type") == "greater" and _num(m.get("floor_strike")) is not None:
+            events[m["event_ticker"]].append(m)
+    soon = []
+    for ticker, ms in events.items():
+        close = min(datetime.fromisoformat(m["close_time"].replace("Z", "+00:00")).timestamp() for m in ms)
+        if close > now + 3600:
+            soon.append((close, ticker))
+    check(soon, "no upcoming Kalshi event")
+    ladder = sorted((float(m["floor_strike"]), _mid(m)) for m in events[min(soon)[1]] if _mid(m) is not None)
+    check(len(ladder) >= 3, "Kalshi ladder too short")
+    survival, running = [], 1.0
+    for strike, p in ladder:   # P(above k) cannot rise with k
+        running = min(running, p)
+        survival.append((strike, running))
+    check(survival[0][1] >= 0.5, "median below the Kalshi ladder")
+    check(survival[-1][1] < 0.5, "median above the Kalshi ladder")
+    for (k0, p0), (k1, p1) in zip(survival, survival[1:]):
+        if p0 >= 0.5 > p1:
+            return [(_hour(_now(now)), round(k0 + (p0 - 0.5) / (p0 - p1) * (k1 - k0), 3))]
+
+
+def kalshi_market(raw, feed, now):
+    """Snapshot: probability of one named market."""
+    m = _json(raw).get("market") or {}
+    check(m.get("ticker") == feed.params["ticker"], "wrong Kalshi market")
+    p = _mid(m)
+    check(p is not None and 0 <= p <= 1, "no Kalshi price")
+    return [(_hour(_now(now)), round(p, 4))]
+
+
+def who_don(raw, feed, now):
+    """Snapshot: WHO Disease Outbreak News items published in the last N days."""
+    data = json.loads(raw.decode("utf-8", "replace"))
+    items = data.get("value") if isinstance(data, dict) else None
+    check(isinstance(items, list) and items, "no WHO outbreak items")
+    cutoff = now - feed.params.get("days", 30) * 86400
+    n = 0
+    for item in items:
+        stamp = item.get("PublicationDate") or item.get("DateCreated")
+        check(isinstance(stamp, str) and len(stamp) >= 19, "missing WHO date")
+        when = datetime.strptime(stamp[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc).timestamp()
+        n += when >= cutoff
+    check(n < len(items), "WHO window wider than the page; raise $top")
+    return [(_hour(_now(now)), float(n))]
+
+
+def json_count(raw, feed, now):
+    """Snapshot: length of a JSON list, optionally under one key."""
+    data = _json(raw)
+    key = feed.params.get("key")
+    items = data.get(key) if key else data
+    check(isinstance(items, list), "expected a list")
+    return [(_hour(_now(now)), float(len(items)))]
+
+
+PARSERS = dict(kalshi_ladder=kalshi_ladder, kalshi_market=kalshi_market, who_don=who_don,
+               json_count=json_count, fred=fred, swpc_rtsw=swpc_rtsw, swpc_plasma=swpc_plasma, swpc_xray=swpc_xray, usgs_daily=usgs_daily,
                eonet_open=eonet_open, gdacs_alerts=gdacs_alerts, gdelt_volume=gdelt_volume,
                portwatch=portwatch)
 

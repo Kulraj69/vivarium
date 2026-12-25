@@ -20,6 +20,7 @@ import tempfile
 import time
 from datetime import timedelta
 from urllib.error import HTTPError
+from urllib.parse import urlsplit
 
 from .archive import ingest, latest, load
 from .catalog import PULSE, registry
@@ -79,7 +80,9 @@ def resolve(feed, now):
 
 def fetch_all(feeds, fetch, now, wait=time.sleep):
     patient = {resolve(f, now) for f in feeds if f.params.get("patient")}
-    urls = list(dict.fromkeys(resolve(f, now) for f in feeds))
+    hosts = {}
+    for url in dict.fromkeys(resolve(f, now) for f in feeds):
+        hosts.setdefault(urlsplit(url).netloc, []).append(url)
 
     def one(url):
         # Rate-limited hosts (GDELT asks for one request every 5 seconds and
@@ -96,8 +99,17 @@ def fetch_all(feeds, fetch, now, wait=time.sleep):
             except Exception as exc:  # reported per feed below
                 return url, exc
         return url, error
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        return dict(pool.map(one, urls))
+
+    def host(urls):
+        # One request at a time per provider, with a pause for rate-limited ones.
+        out = []
+        for i, url in enumerate(urls):
+            if i and url in patient:
+                wait(1.5)
+            out.append(one(url))
+        return out
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        return dict(pair for batch in pool.map(host, hosts.values()) for pair in batch)
 
 
 def describe(exc):
