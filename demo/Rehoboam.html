@@ -380,7 +380,7 @@ figcaption{margin-top:5px}
 <a class="green" href="#guide/15">How the model learns</a></div>
 <p id="auditStatus"></p>
 <div class="scroll"><table><thead><tr><th>Window · UTC</th><th>Signal</th><th>Forecast</th><th>Observed</th><th>Residual</th><th>Assessment</th></tr></thead><tbody id="historyRows"></tbody></table></div>
-<p class="note">The system checks each hour. Results become eligible for evaluation two hours after a window closes. Delayed or missing observations remain unscored.</p>
+<p class="note">The system asks to check twice an hour, but GitHub can skip runs for hours. Backup forecasts filed earlier cover those gaps and are marked as backups. Results become eligible for evaluation two hours after a window closes. Delayed or missing observations remain unscored.</p>
 <div id="models"></div>
 </section>
 <section id="architecture" hidden>
@@ -653,7 +653,7 @@ function renderLedger(data,cached){
  const trs=all.sort((a,b)=>b.start-a.start).slice(0,16).map(r=>{
   const tr=el('tr','');
   const result=r.expired?'Unscored':r.y==null?(r.start>now?'Upcoming':r.start+W>now?'In progress':'Pending'):r.surprise?'Divergence':'Resolved';
-  for(const v of [win(r.start),r.name,pct(r.p),r.actual??'—',r.residual==null?'—':r.residual.toFixed(3),result])tr.append(el('td',v));
+  for(const v of [win(r.start),r.name,pct(r.p)+(r.gap>2?' · backup':''),r.actual??'—',r.residual==null?'—':r.residual.toFixed(3),result])tr.append(el('td',v));
   if(r.surprise)tr.className='alarm';return tr
  });
  put('auditStatus',n?n+' forecasts evaluated · '+alerts+' large probability errors across both feeds. Showing the latest 16 forecasts.':'Waiting for the first outcomes. Each forecast is evaluated against new observations before the model updates its weights.');
