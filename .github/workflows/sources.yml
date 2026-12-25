@@ -24,3 +24,6 @@ jobs:
       - name: Fetch and parse every pulse feed without writing
         if: ${{ !cancelled() }}
         run: python -m rehoboam.pulse --inspect
+      - name: Probe candidate URLs (temporary)
+        if: ${{ !cancelled() }}
+        run: python scripts/probe_feeds.py 'https://services.swpc.noaa.gov/products/solar-wind/plasma-7-day.json' 'https://services.swpc.noaa.gov/products/solar-wind/plasma-1-day.json' 'https://services.swpc.noaa.gov/products/solar-wind/' 'https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json' 'https://services.swpc.noaa.gov/products/summary/solar-wind-speed.json' 'https://www.gdacs.org/gdacsapi/api/events/geteventlist/EVENTS4APP' 'https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;DR;WF&alertlevel=orange;red&fromdate=2026-12-01&todate=2026-12-25'
