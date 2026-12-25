@@ -24,3 +24,6 @@ jobs:
       - name: Fetch and parse every pulse feed without writing
         if: ${{ !cancelled() }}
         run: python -m rehoboam.pulse --inspect
+      - name: Discover candidate feeds (temporary)
+        if: ${{ !cancelled() }}
+        run: python scripts/discover_feeds.py
