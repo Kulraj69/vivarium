@@ -84,7 +84,7 @@ flowchart LR
 
 Solid steps run today; dotted steps are next.
 
-The top row is built for the 18 new feeds. The remaining step is moving the stress and Earth signals engines onto the archive, so their forecasts can be replayed from stored data alone.
+The steps up to the archive are built for the 18 new feeds. The remaining step is moving the stress and Earth signals engines onto the archive, so their forecasts can be replayed from stored data alone.
 
 ## Scheduling
 
