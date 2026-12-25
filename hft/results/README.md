@@ -1,20 +1,32 @@
 # Rehoboam · Market microstructure results
 
-[Reproduction run](https://github.com/Kulraj69/vivarium/actions/runs/51756833644) · [Source commit](https://github.com/Kulraj69/vivarium/commit/05a20c9930b0655206538b6d73a0c06fdd6ef876) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/MARKET_REPLAY.md)
+[Reproduction run](https://github.com/Kulraj69/vivarium/actions/runs/51757041522) · [Source commit](https://github.com/Kulraj69/vivarium/commit/2142d7eeb4553193ffdd3dad19a7b38fd1357b16) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/MARKET_REPLAY.md)
 
-**2/5 historical order books and 1/2 live feeds passed.** Raw market data is not redistributed.
+**5/5 historical order books and 2/2 live feeds passed.** Raw market data is not redistributed.
 
 ## Source execution status
 
 | Source | Status | Events / updates | Coverage |
 |---|---|---:|---|
 | AAPL | passed | 400,391 | 2012-06-21; 23,361 matched grid points; 37 excluded |
-| AMZN | unavailable | — | ValueError: Invalid time at 29332 |
+| AMZN | passed | 269,748 | 2012-06-21; 23,111 matched grid points; 287 excluded |
 | GOOG | passed | 147,916 | 2012-06-21; 22,657 matched grid points; 741 excluded |
-| MSFT | unavailable | — | ValueError: Invalid time at 7815 |
-| INTC | unavailable | — | ValueError: Invalid time at 178417 |
-| kraken | passed | 2,704 | 2026-12-25T08:40:10.627495+00:00; 45.1s; all CRC32 checks passed |
-| coinbase | unavailable | — | ValueError: Coinbase sequence gap; discard session |
+| MSFT | passed | 668,765 | 2012-06-21; 23,393 matched grid points; 5 excluded |
+| INTC | passed | 624,040 | 2012-06-21; 23,393 matched grid points; 5 excluded |
+| kraken | passed | 3,651 | 2026-12-25T08:41:49.058638+00:00; 45.1s; all CRC32 checks passed |
+| coinbase | passed | 864 | 2026-12-25T08:41:48.934183+00:00; 45.0s; contiguous sequenced connection envelopes |
+
+### Historical clock audit
+
+| Symbol | Rounded sub-ns values | Delayed regressions | Max regression (ns) |
+|---|---:|---:|---:|
+| AAPL | 0 | 0 | 0 |
+| AMZN | 2 | 0 | 0 |
+| GOOG | 0 | 0 | 0 |
+| MSFT | 3 | 0 | 0 |
+| INTC | 5 | 0 | 0 |
+
+Sub-ns timestamps are rounded upward; regressions of 1 ms or less are delayed to the prior watermark without reordering snapshots. Larger regressions are rejected.
 
 ## Historical latency sweep
 
@@ -32,8 +44,14 @@ Amounts are **basis points per completed round trip**, not an account return. Hy
 |---|---|---:|---:|---:|---:|---:|---:|
 | AAPL | L1 | 9,794 | 9,794 | 0 | 0 | -2.670 | -3.670 |
 | AAPL | L10 | 1,806 | 1,806 | 0 | 0 | -2.589 | -3.589 |
+| AMZN | L1 | 9,880 | 9,880 | 0 | 0 | -5.824 | -6.824 |
+| AMZN | L10 | 767 | 767 | 0 | 0 | -6.067 | -7.067 |
 | GOOG | L1 | 8,154 | 8,154 | 0 | 0 | -4.883 | -5.883 |
 | GOOG | L10 | 931 | 931 | 0 | 0 | -5.922 | -6.922 |
+| MSFT | L1 | 2,909 | 2,909 | 0 | 0 | -3.246 | -4.246 |
+| MSFT | L10 | 0 | 0 | 0 | 0 | — | — |
+| INTC | L1 | 2,585 | 2,585 | 0 | 0 | -3.679 | -4.679 |
+| INTC | L10 | 72 | 72 | 0 | 0 | -3.942 | -4.942 |
 
 ## Live feed validation
 
@@ -41,7 +59,8 @@ Amounts are **basis points per completed round trip**, not an account return. Hy
 
 | Venue | Timestamp samples | Negative offsets | p50 ms | p95 ms | p99 ms |
 |---|---:|---:|---:|---:|---:|
-| kraken | 2,704 | 0 | 65.939 | 218.584 | 273.147 |
+| kraken | 3,651 | 0 | 89.714 | 254.774 | 331.458 |
+| coinbase | 864 | 0 | 22.774 | 24.497 | 138.101 |
 
 ## Reproducibility and limitations
 

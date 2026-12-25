@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="334" viewBox="0 0 980 334" role="img"><title>1000 ms hold · net execution markout</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="592" viewBox="0 0 980 592" role="img"><title>1000 ms hold · net execution markout</title>
 <rect width="100%" height="100%" fill="#f9f4e8"/>
 <text x="30" y="44" font-family="Georgia,serif" font-size="30" fill="#342c22">1000 ms hold · net execution markout</text>
 <text x="30" y="71" font-family="system-ui,sans-serif" font-size="14" fill="#6e6252">Mean bps per completed round trip; 0.5 bps hypothetical fee per side. Same delay on each path.</text>
@@ -8,48 +8,114 @@
 <text x="686" y="106" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">50 ms</text>
 <text x="828" y="106" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">100 ms</text>
 <text x="30" y="146" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">AAPL · L1</text>
-<rect x="194" y="120" width="132" height="36" rx="3" fill="#c08b85"/>
+<rect x="194" y="120" width="132" height="36" rx="3" fill="#c28e87"/>
 <text x="260" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.651</text>
-<rect x="336" y="120" width="132" height="36" rx="3" fill="#c08b85"/>
+<rect x="336" y="120" width="132" height="36" rx="3" fill="#c28e87"/>
 <text x="402" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.651</text>
-<rect x="478" y="120" width="132" height="36" rx="3" fill="#c08b85"/>
+<rect x="478" y="120" width="132" height="36" rx="3" fill="#c28e87"/>
 <text x="544" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.654</text>
-<rect x="620" y="120" width="132" height="36" rx="3" fill="#c08b84"/>
+<rect x="620" y="120" width="132" height="36" rx="3" fill="#c28e87"/>
 <text x="686" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.661</text>
-<rect x="762" y="120" width="132" height="36" rx="3" fill="#c08b84"/>
+<rect x="762" y="120" width="132" height="36" rx="3" fill="#c28e87"/>
 <text x="828" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.663</text>
 <text x="30" y="189" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">AAPL · L10</text>
-<rect x="194" y="163" width="132" height="36" rx="3" fill="#c18c85"/>
+<rect x="194" y="163" width="132" height="36" rx="3" fill="#c28e88"/>
 <text x="260" y="186" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.618</text>
-<rect x="336" y="163" width="132" height="36" rx="3" fill="#c18c85"/>
+<rect x="336" y="163" width="132" height="36" rx="3" fill="#c28e88"/>
 <text x="402" y="186" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.617</text>
-<rect x="478" y="163" width="132" height="36" rx="3" fill="#c18c85"/>
+<rect x="478" y="163" width="132" height="36" rx="3" fill="#c28e88"/>
 <text x="544" y="186" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.618</text>
-<rect x="620" y="163" width="132" height="36" rx="3" fill="#c18b85"/>
+<rect x="620" y="163" width="132" height="36" rx="3" fill="#c28e88"/>
 <text x="686" y="186" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.635</text>
-<rect x="762" y="163" width="132" height="36" rx="3" fill="#c18b85"/>
+<rect x="762" y="163" width="132" height="36" rx="3" fill="#c28e88"/>
 <text x="828" y="186" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">-3.637</text>
-<text x="30" y="232" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">GOOG · L1</text>
-<rect x="194" y="206" width="132" height="36" rx="3" fill="#a85d53"/>
-<text x="260" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.845</text>
-<rect x="336" y="206" width="132" height="36" rx="3" fill="#a85d53"/>
-<text x="402" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.846</text>
-<rect x="478" y="206" width="132" height="36" rx="3" fill="#a85d53"/>
-<text x="544" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.845</text>
-<rect x="620" y="206" width="132" height="36" rx="3" fill="#a85d53"/>
-<text x="686" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.843</text>
-<rect x="762" y="206" width="132" height="36" rx="3" fill="#a85d53"/>
-<text x="828" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.841</text>
-<text x="30" y="275" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">GOOG · L10</text>
-<rect x="194" y="249" width="132" height="36" rx="3" fill="#9e473d"/>
-<text x="260" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.844</text>
-<rect x="336" y="249" width="132" height="36" rx="3" fill="#9e473d"/>
-<text x="402" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.844</text>
-<rect x="478" y="249" width="132" height="36" rx="3" fill="#9d473d"/>
-<text x="544" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.849</text>
-<rect x="620" y="249" width="132" height="36" rx="3" fill="#9e483d"/>
-<text x="686" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.822</text>
+<text x="30" y="232" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">AMZN · L1</text>
+<rect x="194" y="206" width="132" height="36" rx="3" fill="#a14e43"/>
+<text x="260" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.782</text>
+<rect x="336" y="206" width="132" height="36" rx="3" fill="#a14e43"/>
+<text x="402" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.781</text>
+<rect x="478" y="206" width="132" height="36" rx="3" fill="#a14e43"/>
+<text x="544" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.776</text>
+<rect x="620" y="206" width="132" height="36" rx="3" fill="#a14e43"/>
+<text x="686" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.777</text>
+<rect x="762" y="206" width="132" height="36" rx="3" fill="#a14e43"/>
+<text x="828" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.779</text>
+<text x="30" y="275" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">AMZN · L10</text>
+<rect x="194" y="249" width="132" height="36" rx="3" fill="#9e483e"/>
+<text x="260" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-7.044</text>
+<rect x="336" y="249" width="132" height="36" rx="3" fill="#9e483e"/>
+<text x="402" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-7.045</text>
+<rect x="478" y="249" width="132" height="36" rx="3" fill="#9e483e"/>
+<text x="544" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-7.049</text>
+<rect x="620" y="249" width="132" height="36" rx="3" fill="#9d473d"/>
+<text x="686" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-7.087</text>
 <rect x="762" y="249" width="132" height="36" rx="3" fill="#9e483d"/>
-<text x="828" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.836</text>
-<text x="30" y="316" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">Red: negative · green: positive · color scale ±6.849 bps · —: no completed round trips</text>
+<text x="828" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-7.066</text>
+<text x="30" y="318" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">GOOG · L1</text>
+<rect x="194" y="292" width="132" height="36" rx="3" fill="#ab6158"/>
+<text x="260" y="315" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.845</text>
+<rect x="336" y="292" width="132" height="36" rx="3" fill="#ab6158"/>
+<text x="402" y="315" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.846</text>
+<rect x="478" y="292" width="132" height="36" rx="3" fill="#ab6158"/>
+<text x="544" y="315" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.845</text>
+<rect x="620" y="292" width="132" height="36" rx="3" fill="#ab6158"/>
+<text x="686" y="315" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.843</text>
+<rect x="762" y="292" width="132" height="36" rx="3" fill="#ab6158"/>
+<text x="828" y="315" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-5.841</text>
+<text x="30" y="361" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">GOOG · L10</text>
+<rect x="194" y="335" width="132" height="36" rx="3" fill="#a04c42"/>
+<text x="260" y="358" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.844</text>
+<rect x="336" y="335" width="132" height="36" rx="3" fill="#a04c42"/>
+<text x="402" y="358" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.844</text>
+<rect x="478" y="335" width="132" height="36" rx="3" fill="#a04c42"/>
+<text x="544" y="358" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.849</text>
+<rect x="620" y="335" width="132" height="36" rx="3" fill="#a04d42"/>
+<text x="686" y="358" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.822</text>
+<rect x="762" y="335" width="132" height="36" rx="3" fill="#a04c42"/>
+<text x="828" y="358" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-6.836</text>
+<text x="30" y="404" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">MSFT · L1</text>
+<rect x="194" y="378" width="132" height="36" rx="3" fill="#bf8881"/>
+<text x="260" y="401" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-3.929</text>
+<rect x="336" y="378" width="132" height="36" rx="3" fill="#bf8881"/>
+<text x="402" y="401" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-3.929</text>
+<rect x="478" y="378" width="132" height="36" rx="3" fill="#bf8881"/>
+<text x="544" y="401" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-3.937</text>
+<rect x="620" y="378" width="132" height="36" rx="3" fill="#bf8781"/>
+<text x="686" y="401" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-3.961</text>
+<rect x="762" y="378" width="132" height="36" rx="3" fill="#be8780"/>
+<text x="828" y="401" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-3.981</text>
+<text x="30" y="447" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">MSFT · L10</text>
+<rect x="194" y="421" width="132" height="36" rx="3" fill="#ddd6c8"/>
+<text x="260" y="444" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">—</text>
+<rect x="336" y="421" width="132" height="36" rx="3" fill="#ddd6c8"/>
+<text x="402" y="444" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">—</text>
+<rect x="478" y="421" width="132" height="36" rx="3" fill="#ddd6c8"/>
+<text x="544" y="444" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">—</text>
+<rect x="620" y="421" width="132" height="36" rx="3" fill="#ddd6c8"/>
+<text x="686" y="444" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">—</text>
+<rect x="762" y="421" width="132" height="36" rx="3" fill="#ddd6c8"/>
+<text x="828" y="444" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">—</text>
+<text x="30" y="490" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">INTC · L1</text>
+<rect x="194" y="464" width="132" height="36" rx="3" fill="#ba7f77"/>
+<text x="260" y="487" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.390</text>
+<rect x="336" y="464" width="132" height="36" rx="3" fill="#ba7f77"/>
+<text x="402" y="487" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.391</text>
+<rect x="478" y="464" width="132" height="36" rx="3" fill="#ba7f77"/>
+<text x="544" y="487" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.393</text>
+<rect x="620" y="464" width="132" height="36" rx="3" fill="#ba7e77"/>
+<text x="686" y="487" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.411</text>
+<rect x="762" y="464" width="132" height="36" rx="3" fill="#ba7e77"/>
+<text x="828" y="487" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.423</text>
+<text x="30" y="533" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">INTC · L10</text>
+<rect x="194" y="507" width="132" height="36" rx="3" fill="#bc827b"/>
+<text x="260" y="530" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.235</text>
+<rect x="336" y="507" width="132" height="36" rx="3" fill="#bc827b"/>
+<text x="402" y="530" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.235</text>
+<rect x="478" y="507" width="132" height="36" rx="3" fill="#bb817a"/>
+<text x="544" y="530" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.285</text>
+<rect x="620" y="507" width="132" height="36" rx="3" fill="#bb8079"/>
+<text x="686" y="530" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.335</text>
+<rect x="762" y="507" width="132" height="36" rx="3" fill="#ba7f77"/>
+<text x="828" y="530" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#fff">-4.382</text>
+<text x="30" y="574" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">Red: negative · green: positive · color scale ±7.087 bps · —: no completed round trips</text>
 </svg>
