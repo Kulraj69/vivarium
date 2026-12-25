@@ -16,7 +16,7 @@ The optional local Python service runs synthetic interventions and an independen
 
 [rehoboam/catalog.py](../rehoboam/catalog.py) lists every public source: 18 pulse feeds plus the 16 the stress, Earth signals and oil engines collect. [docs/SOURCES.md](SOURCES.md) is generated from it, and a test fails if the two drift apart.
 
-The pulse job fetches each URL once, parses it with a format check that names what changed, and appends accepted values to `archive/<feed>.jsonl` on the data branch. Each line carries the period, value, revision number, receipt time and payload digest. Re-ingesting the same batch adds nothing. A changed value adds a revision, and `archive.as_of(records, t)` returns what was known at time `t`. This is roadmap step 1, built for the pulse feeds first. The stress and Earth signals engines can move onto it one at a time.
+The pulse job fetches each URL once, parses it with a format check that names what changed, and appends accepted values to `archive/<feed>.jsonl` on the data branch. Each line carries the period, value, revision number, receipt time and payload digest. Re-ingesting the same batch adds nothing. A changed value adds a revision, and `archive.as_of(records, t)` returns what was known at time `t`. This is roadmap step 1, built for the pulse feeds first. [LIVE_SOURCES_RESEARCH.md](LIVE_SOURCES_RESEARCH.md) explains which feeds were chosen, which were deferred and why. The stress and Earth signals engines can move onto it one at a time.
 
 ```mermaid
 flowchart LR

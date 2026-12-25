@@ -101,7 +101,7 @@ The [source health table](https://kulraj69.github.io/vivarium/#live) tracks 18 m
 
 Every value lands in an append-only archive on the forecast-data branch. A correction adds a revision instead of overwriting, so any past forecast can be replayed with what was known at the time. A reading is flagged when it sits more than 3.5 robust standard deviations from its own history. These feeds are monitored, not forecast yet.
 
-[Source registry](docs/SOURCES.md) · [Collector](rehoboam/pulse.py) · [Latest report](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/pulse.json)
+[Source registry](docs/SOURCES.md) · [Research and source choices](docs/LIVE_SOURCES_RESEARCH.md) · [Collector](rehoboam/pulse.py) · [Latest report](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/pulse.json)
 
 ```sh
 python -m rehoboam.pulse --inspect      # fetch and parse every feed, write nothing
