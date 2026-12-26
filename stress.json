@@ -1,5 +1,5 @@
 {
- "checked": 1798274874,
+ "checked": 1798311412,
  "feeds": {
   "economy": {
    "asof": "2026-12-19",
@@ -218,7 +218,7 @@
    ],
    "loss": null,
    "n": 0,
-   "received": 1798274872,
+   "received": 1798311410,
    "replay": {
     "baseline": 8.899964400142399e-05,
     "events": 0,
@@ -498,7 +498,7 @@
    ],
    "loss": null,
    "n": 0,
-   "received": 1798274873,
+   "received": 1798311411,
    "replay": {
     "baseline": 0.3407505408439905,
     "events": 22,
@@ -778,7 +778,7 @@
    ],
    "loss": null,
    "n": 0,
-   "received": 1798274873,
+   "received": 1798311411,
    "replay": {
     "baseline": 0.19234192294000058,
     "events": 12,
@@ -1035,7 +1035,7 @@
    ],
    "loss": null,
    "n": 0,
-   "received": 1798274874,
+   "received": 1798311412,
    "replay": {
     "baseline": 0.19964103476919426,
     "events": 7,
