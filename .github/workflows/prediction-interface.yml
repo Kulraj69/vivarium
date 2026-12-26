@@ -1,0 +1,28 @@
+name: Prediction observatory interface
+on:
+  push:
+    branches: [main]
+    paths: ['demo/markets.html','scripts/check_prediction_ui.cjs','.github/workflows/prediction-interface.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          ref: prediction-data
+          path: actual-observations
+          persist-credentials: false
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_prediction_ui.cjs actual-observations/markets/latest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prediction-observatory-screens
+          path: /tmp/prediction-markets*.png
+          retention-days: 7

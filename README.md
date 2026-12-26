@@ -40,6 +40,12 @@ python -m rehoboam.stress runs/stress
 python -m rehoboam.feed runs/stress
 ```
 
+## Prediction market observatory
+
+[Open the prediction market atlas](https://kulraj69.github.io/vivarium/markets.html) · [Public immutable evidence ledger](https://github.com/Kulraj69/vivarium/tree/prediction-data/markets) · [Integration architecture and research protocol](docs/PREDICTION_MARKETS.md)
+
+Polymarket, Kalshi and Manifold public read-only observations form a separate external intelligence layer: binary questions, UTC snapshots, domain filters, comparable history, large probability changes and first-observation settlement scoring. Market prices are not Rehoboam’s forecasts, and no orders, wallets or betting functions are included. Cross-provider disagreements are shown only for reviewed equivalent questions. The acquisition workflow runs four times daily.
+
 ## Market microstructure for HFT research
 
 [Read the illustrated handbook](https://kulraj69.github.io/vivarium/handbook.html) · [GitHub documentation](docs/HFT.md) · [C++ replay and Python tools](hft/) · [Recorded run](https://github.com/Kulraj69/vivarium/actions/runs/51655054318)

@@ -5,6 +5,9 @@ from hashlib import sha256
 import json
 import math
 import re
+import time
+from threading import Lock
+from urllib.error import HTTPError
 from urllib.parse import urlencode, quote
 from urllib.request import Request, urlopen
 
@@ -13,15 +16,17 @@ KALSHI="https://external-api.kalshi.com/trade-api/v2"
 MANIFOLD="https://api.manifold.markets/v0"
 PROVIDERS=("Polymarket","Kalshi","Manifold")
 TOPICS={
-    "Economy":r"\b(inflation|recession|cpi|gdp|unemployment|jobless|jobs report|payrolls?|fed rate|federal reserve|interest rate|rate cut|rate hike|fomc|fed funds|central bank|consumer price)\b",
+    "Economy":r"\b(inflation|recession|cpi|gdp|unemployment|jobless|jobs report|payrolls?|fed rate|fed decision|fed meeting|fed cut|fed hike|fed chair|federal funds|federal reserve|interest rate|rate cut|rate hike|fomc|fed funds|central bank|consumer price)\b",
     "Energy":r"\b(brent|wti|crude oil|oil price|oil prices|oil production|natural gas|gasoline|electricity|energy prices?|oil inventory|nuclear power)\b",
     "Trade":r"\b(tariff[s]?|trade war|trade deal|trade agreement|supply chain|shipping|freight|container port|export controls?|import duties|export ban)\b",
     "Technology":r"\b(artificial intelligence|agi|semiconductors?|chip export|ai model|ai regulation|ai act|gpt-[0-9]|quantum computing|data center[s]?)\b",
 }
 # Narrow research scope; do not surface violent, personal, entertainment or sports contracts.
 EXCLUDE=re.compile(r"\b(assassinat\w*|kill\w*|death\w*|dead|shoot\w*|massacre\w*|attack\w*|bomb\w*|casualt\w*|invasion\w*|military|war\b(?!\s+trade)|nba|nfl|mlb|nhl|uefa|fifa|soccer|football|basketball|matchup|vs\.|album|oscar|grammy|celebrity|parlay|sex\w*|suicide\w*|rape\w*|porn\w*|my |i will|i get|i buy)\b",re.I)
-TERMS=("inflation","recession","Federal Reserve","oil prices","natural gas","tariffs","shipping","artificial intelligence","semiconductor")
+TERMS=("inflation","recession","Federal Reserve","Fed decision","oil prices","crude oil","Brent","natural gas","tariffs","shipping","artificial intelligence","semiconductor")
 MAX_PER_PROVIDER=24
+_REQUEST_LOCKS={base:Lock() for base in (POLY,KALSHI,MANIFOLD)}
+_LAST_REQUEST={}
 
 
 def utc_now():
@@ -85,11 +90,22 @@ def array(v):
 def request(base,path,params=None):
     url=base+path+("?" + urlencode(params) if params else "")
     req=Request(url,headers={"User-Agent":"Rehoboam-Research/1.0 (public read-only market snapshots)","Accept":"application/json"})
-    with urlopen(req,timeout=15) as response:
-        data=response.read(12_000_001)
-        if len(data)>12_000_000: raise ValueError("Response exceeds byte budget")
-        if not response.geturl().startswith(base+"/"): raise ValueError("Unexpected redirect")
-        return json.loads(data)
+    for attempt in range(2):
+        with _REQUEST_LOCKS[base]:
+            wait=.22-(time.monotonic()-_LAST_REQUEST.get(base,0))
+            if wait>0: time.sleep(wait)
+            _LAST_REQUEST[base]=time.monotonic()
+        try:
+            with urlopen(req,timeout=15) as response:
+                data=response.read(12_000_001)
+                if len(data)>12_000_000: raise ValueError("Response exceeds byte budget")
+                if not response.geturl().startswith(base+"/"): raise ValueError("Unexpected redirect")
+                return json.loads(data)
+        except HTTPError as e:
+            if attempt or e.code not in (429,500,502,503,504): raise
+            retry=num(e.headers.get("Retry-After")) or 2
+            if retry>5: raise
+            time.sleep(max(1,retry))
 
 
 def rules_hash(provider,m,title,close):
@@ -189,6 +205,9 @@ def detail(provider,ident,get=request):
     return get(MANIFOLD,"/market/"+ident)
 
 
+def error_code(exc):
+    return f"HTTP {exc.code}" if isinstance(exc,HTTPError) else type(exc).__name__
+
 def discover(provider,get=request,now=utc_now):
     """Bounded queries; explicit failed queries; diverse selection within provider."""
     raw=[]; errors=[]; success=0
@@ -199,7 +218,7 @@ def discover(provider,get=request,now=utc_now):
             records=extract(data)
             if not isinstance(records,list): raise ValueError("Unexpected response shape")
             raw.extend(records); success+=1
-        except Exception as e: errors.append({"query":label,"error":type(e).__name__})
+        except Exception as e: errors.append({"query":label,"error":error_code(e)})
     if provider=="Polymarket":
         for term in TERMS:
             query(POLY,"/public-search",{"q":term,"limit_per_type":15,"search_profiles":"false","search_tags":"false"},"search:"+term,
@@ -208,11 +227,11 @@ def discover(provider,get=request,now=utc_now):
               "active-volume",lambda d:d)
     elif provider=="Kalshi":
         series=[]
-        for cat in ("Economics","Financials","Science and Technology","Climate and Weather"):
+        for cat in ("Economics","Financials","Science and Technology","Climate and Weather","Companies"):
             try:
                 response=get(KALSHI,"/series",{"category":cat,"include_volume":"true"})
                 series.extend(response["series"]); success+=1
-            except Exception as e: errors.append({"query":"series:"+cat,"error":type(e).__name__})
+            except Exception as e: errors.append({"query":"series:"+cat,"error":error_code(e)})
         # Use diverse relevant series discovered through the official catalog.
         ranked=sorted([s for s in series if topic(s.get("title"))],key=lambda s:num(s.get("volume_fp")) or 0,reverse=True)
         seen=set(); lane={d:0 for d in TOPICS}
@@ -246,7 +265,7 @@ def discover(provider,get=request,now=utc_now):
         try:
             m=detail(provider,q["source_id"],get)
             return normalize(provider,m,now()),None
-        except Exception as e: return None,{"query":"detail:"+q["source_id"],"error":type(e).__name__}
+        except Exception as e: return None,{"query":"detail:"+q["source_id"],"error":error_code(e)}
     confirmed=[]
     with ThreadPoolExecutor(max_workers=3) as pool:
         for q,e in pool.map(confirm,chosen):
