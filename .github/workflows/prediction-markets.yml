@@ -1,0 +1,42 @@
+name: Prediction market observatory
+on:
+  push:
+    branches: [main]
+    paths: ['rehoboam/prediction_markets.py','rehoboam/market_ledger.py','rehoboam/prediction_pairs.json','core_tests/test_prediction_markets.py','.github/workflows/prediction-markets.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '43 0,6,12,18 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: prediction-markets
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'Kulraj69/vivarium' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v5
+        with:
+          ref: prediction-data
+          path: publication
+      - run: python -m unittest core_tests.test_prediction_markets
+      - name: Observe markets, settle first forecasts and record provenance
+        run: |
+          python -m rehoboam.market_ledger publication/markets --identity "${{ github.run_id }}-${{ github.run_attempt }}" --run "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          cat publication/markets/README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish market observations and outcome ledger
+        working-directory: publication
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- markets
+          git commit -m "Observe public prediction markets ${{ github.run_id }}-${{ github.run_attempt }}"
+          git push origin HEAD:prediction-data
