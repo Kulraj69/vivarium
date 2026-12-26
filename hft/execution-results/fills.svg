@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="600" viewBox="0 0 1040 600" role="img"><title>Passive fill sensitivity</title>
+<rect width="100%" height="100%" fill="#f9f4e8"/>
+<text x="30" y="44" font-family="Georgia,serif" font-size="30" fill="#342c22">Passive fill sensitivity</text>
+<text x="30" y="71" font-family="system-ui,sans-serif" font-size="14" fill="#6e6252">Filled shares / submitted accepted shares · 100 shares per hypothetical order · queue assumptions</text>
+<text x="30" y="107" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">Symbol · hold</text>
+<text x="245" y="107" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">0 ms</text>
+<text x="500" y="107" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">10 ms</text>
+<text x="755" y="107" text-anchor="start" font-family="system-ui,sans-serif" font-size="15" fill="#342c22">100 ms</text>
+<text x="30" y="141" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">AAPL · 250ms</text>
+<rect x="245" y="120" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="120" width="0.54" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="132" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.35%</text>
+<rect x="245" y="139" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="139" width="5.01" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="151" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">3.25%</text>
+<rect x="500" y="120" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="120" width="0.48" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="132" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.31%</text>
+<rect x="500" y="139" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="139" width="4.86" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="151" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">3.16%</text>
+<rect x="755" y="120" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="120" width="0.51" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="132" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.33%</text>
+<rect x="755" y="139" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="139" width="4.32" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="151" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.81%</text>
+<text x="30" y="187" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">AAPL · 750ms</text>
+<rect x="245" y="166" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="166" width="1.53" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="178" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.99%</text>
+<rect x="245" y="185" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="185" width="11.48" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="197" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">7.45%</text>
+<rect x="500" y="166" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="166" width="1.45" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="178" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.94%</text>
+<rect x="500" y="185" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="185" width="11.27" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="197" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">7.32%</text>
+<rect x="755" y="166" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="166" width="1.46" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="178" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.95%</text>
+<rect x="755" y="185" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="185" width="10.38" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="197" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">6.74%</text>
+<text x="30" y="233" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">AMZN · 250ms</text>
+<rect x="245" y="212" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="212" width="0.19" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="224" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.12%</text>
+<rect x="245" y="231" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="231" width="1.94" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="243" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">1.26%</text>
+<rect x="500" y="212" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="212" width="0.20" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="224" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.13%</text>
+<rect x="500" y="231" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="231" width="1.91" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="243" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">1.24%</text>
+<rect x="755" y="212" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="212" width="0.11" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="224" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.07%</text>
+<rect x="755" y="231" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="231" width="1.72" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="243" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">1.11%</text>
+<text x="30" y="279" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">AMZN · 750ms</text>
+<rect x="245" y="258" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="258" width="0.39" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="270" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.26%</text>
+<rect x="245" y="277" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="277" width="4.38" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="289" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.84%</text>
+<rect x="500" y="258" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="258" width="0.41" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="270" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.27%</text>
+<rect x="500" y="277" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="277" width="4.36" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="289" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.83%</text>
+<rect x="755" y="258" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="258" width="0.26" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="270" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.17%</text>
+<rect x="755" y="277" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="277" width="4.08" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="289" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.65%</text>
+<text x="30" y="325" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">GOOG · 250ms</text>
+<rect x="245" y="304" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="304" width="0.13" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="316" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.09%</text>
+<rect x="245" y="323" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="323" width="1.35" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="335" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.88%</text>
+<rect x="500" y="304" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="304" width="0.10" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="316" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.06%</text>
+<rect x="500" y="323" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="323" width="1.38" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="335" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.89%</text>
+<rect x="755" y="304" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="304" width="0.13" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="316" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.08%</text>
+<rect x="755" y="323" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="323" width="1.44" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="335" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.93%</text>
+<text x="30" y="371" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">GOOG · 750ms</text>
+<rect x="245" y="350" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="350" width="0.36" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="362" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.23%</text>
+<rect x="245" y="369" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="369" width="3.73" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="381" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.42%</text>
+<rect x="500" y="350" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="350" width="0.32" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="362" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.21%</text>
+<rect x="500" y="369" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="369" width="3.67" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="381" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.38%</text>
+<rect x="755" y="350" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="350" width="0.31" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="362" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.20%</text>
+<rect x="755" y="369" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="369" width="3.50" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="381" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.27%</text>
+<text x="30" y="417" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">MSFT · 250ms</text>
+<rect x="245" y="396" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="396" width="0.00" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="408" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.00%</text>
+<rect x="245" y="415" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="415" width="1.14" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="427" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.74%</text>
+<rect x="500" y="396" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="396" width="0.00" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="408" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.00%</text>
+<rect x="500" y="415" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="415" width="1.14" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="427" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.74%</text>
+<rect x="755" y="396" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="396" width="0.00" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="408" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.00%</text>
+<rect x="755" y="415" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="415" width="1.40" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="427" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.91%</text>
+<text x="30" y="463" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">MSFT · 750ms</text>
+<rect x="245" y="442" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="442" width="0.05" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="454" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.03%</text>
+<rect x="245" y="461" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="461" width="4.30" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="473" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.79%</text>
+<rect x="500" y="442" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="442" width="0.05" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="454" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.03%</text>
+<rect x="500" y="461" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="461" width="4.35" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="473" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.83%</text>
+<rect x="755" y="442" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="442" width="0.11" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="454" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.07%</text>
+<rect x="755" y="461" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="461" width="4.25" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="473" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.76%</text>
+<text x="30" y="509" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">INTC · 250ms</text>
+<rect x="245" y="488" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="488" width="0.12" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="500" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.08%</text>
+<rect x="245" y="507" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="507" width="1.38" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="519" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.89%</text>
+<rect x="500" y="488" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="488" width="0.12" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="500" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.08%</text>
+<rect x="500" y="507" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="507" width="1.37" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="519" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.89%</text>
+<rect x="755" y="488" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="488" width="0.06" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="500" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.04%</text>
+<rect x="755" y="507" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="507" width="1.94" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="519" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">1.26%</text>
+<text x="30" y="555" text-anchor="start" font-family="system-ui,sans-serif" font-size="14" fill="#342c22">INTC · 750ms</text>
+<rect x="245" y="534" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="534" width="0.36" height="13" rx="2" fill="#2e7366"/>
+<text x="406" y="546" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.23%</text>
+<rect x="245" y="553" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="245" y="553" width="3.69" height="13" rx="2" fill="#a77837"/>
+<text x="406" y="565" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.40%</text>
+<rect x="500" y="534" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="534" width="0.36" height="13" rx="2" fill="#2e7366"/>
+<text x="661" y="546" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.23%</text>
+<rect x="500" y="553" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="500" y="553" width="3.70" height="13" rx="2" fill="#a77837"/>
+<text x="661" y="565" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.40%</text>
+<rect x="755" y="534" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="534" width="0.24" height="13" rx="2" fill="#2e7366"/>
+<text x="916" y="546" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">0.16%</text>
+<rect x="755" y="553" width="154" height="13" rx="2" fill="#e9dfcd"/>
+<rect x="755" y="553" width="3.71" height="13" rx="2" fill="#a77837"/>
+<text x="916" y="565" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">2.41%</text>
+<text x="30" y="592" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">Teal: displayed queue ahead · ochre: zero ahead (optimistic sensitivity, not guaranteed fills)</text>
+</svg>
