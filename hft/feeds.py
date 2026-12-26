@@ -131,8 +131,9 @@ def decode(raw):
     return json.loads(raw,parse_float=Decimal)
 
 
-async def collect(venue,seconds,directory,analyze=True):
+async def collect(venue,seconds,directory,analyze=True,byte_limit=250_000_000):
     from websockets.asyncio.client import connect
+    if not 1<=byte_limit<=250_000_000: raise ValueError("Invalid byte limit")
     if not 5<=seconds<=3600:
         raise ValueError("Choose 5–3600 seconds")
     directory=Path(directory)
@@ -148,7 +149,7 @@ async def collect(venue,seconds,directory,analyze=True):
     start=time.monotonic_ns()
     deadline=start+seconds*1_000_000_000
     # Exclusive creation, retain raw invalid session locally for diagnosis only.
-    with raw_path.open("x") as out:
+    with raw_path.open("xb") as out:
         async with connect(ENDPOINTS[venue],open_timeout=12,close_timeout=2,
                            max_size=32*1024*1024,ping_interval=15) as ws:
             subscribe=({"method":"subscribe","params":{"channel":"book","symbol":[SYMBOLS[venue]],"depth":10,"snapshot":True}}
@@ -163,9 +164,10 @@ async def collect(venue,seconds,directory,analyze=True):
                     break
                 mono,wall=time.monotonic_ns(),time.time_ns()
                 if isinstance(payload,bytes): payload=payload.decode()
-                out.write(json.dumps({"receive_ns":mono-start,"wall_utc_ns":wall,"wire":payload})+"\n")
+                line=(json.dumps({"receive_ns":mono-start,"wall_utc_ns":wall,"wire":payload})+"\n").encode()
+                if out.tell()+len(line)>byte_limit: raise ValueError("Capture byte budget exceeded")
+                out.write(line)
                 frames+=1
-                if out.tell()>250_000_000: raise ValueError("Capture byte budget exceeded")
                 event=book.apply(decode(payload),mono-start)
                 if event:
                     q,source,kind=event

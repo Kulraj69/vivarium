@@ -65,8 +65,8 @@ def sha256_file(f):
     return h.hexdigest()
 
 
-def lobster_depth(path, depth=10, clock_stats=None):
-    """Event-aligned post-event snapshots; timestamps in exchange-session ns."""
+def lobster_events(path, depth=10, clock_stats=None):
+    """Yield post-event quotes and fixed-point price/size arrays with message metadata."""
     if not 1 <= depth <= 50:
         raise ValueError("Invalid requested depth")
     stats=clock_stats if clock_stats is not None else {}
@@ -112,4 +112,14 @@ def lobster_depth(path, depth=10, clock_stats=None):
                         raise ValueError("Negative size")
                     if aq: asks.append((ap/10000,aq))
                     if bq: bids.append((bp/10000,bq))
-                yield quote(last,bids,asks)
+                q=quote(last,bids,asks)
+                kind,order_id,size,price,direction=map(int,event[1:6])
+                if kind==4 and (size<=0 or price<=0 or direction not in (-1,1)):
+                    raise ValueError(f"Invalid visible execution at {i}")
+                yield q,kind,order_id,size,price,direction,tuple(map(int,levels[:4*depth]))
+
+
+def lobster_depth(path, depth=10, clock_stats=None):
+    """Event-aligned post-event snapshots; timestamps in exchange-session ns."""
+    for q,*_ in lobster_events(path,depth,clock_stats):
+        yield q

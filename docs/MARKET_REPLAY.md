@@ -108,3 +108,8 @@ The matrix workflow downloads the five listed ten-level ZIPs independently and t
 3. True execution simulation: L3/order lifecycle, passive queue model, partial fills, trade-through, outages, acknowledgments and market impact, with venue-specific charges.
 4. C++/Rust exchange decoders and deterministic binary storage, benchmark end-to-end on dedicated hardware.
 5. Point-in-time macro context conditioning from Rehoboam's prospective forecast ledger, with expiry and independent evaluation; never block the market data loop.
+
+
+## Next phase: passive execution and durable captures
+
+See [Execution lab](EXECUTION_LAB.md) for the shipped rotation/replay recorder, scheduled aggregate capture ledger, and visible-execution queue sensitivity experiment. The original taker markout study remains separate.

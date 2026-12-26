@@ -48,6 +48,12 @@ Replay best quotes, measure local feature costs and compare midpoint versus micr
 
 ![AAPL replay across five feed delays](docs/figures/delay.svg)
 
+### Durable market capture and passive execution experiments
+
+[Passive execution research and charts](https://github.com/Kulraj69/vivarium/tree/execution-research/hft/execution-results) · [Live capture evidence ledger](https://github.com/Kulraj69/vivarium/tree/execution-research/hft/capture-ledger) · [Engineering methods](docs/EXECUTION_LAB.md)
+
+The next phase adds a rotating, disk-backed collector with independent wire replay, sealed manifests and quota controls, plus a passive post-only order study using visible execution messages, two queue-ahead assumptions, partial fills and ten-level liquidation. Bounded GitHub capture checks recur twice daily; continuous raw collection runs locally. The research remains read-only.
+
 ### Exchange feeds and depth-10 execution research
 
 [Measured report and charts](https://github.com/Kulraj69/vivarium/tree/market-research/hft/results) · [Full architecture and reproduction guide](docs/MARKET_REPLAY.md) · [Research workflow](https://github.com/Kulraj69/vivarium/actions/workflows/market-research.yml)
