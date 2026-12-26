@@ -1,8 +1,8 @@
 {
- "checked": 1798316605,
+ "checked": 1798329536,
  "feeds": {
   "noaa": {
-   "as_of": 1798308000,
+   "as_of": 1798318800,
    "observation": [
     [
      1797789600,
@@ -101,7 +101,7 @@
      1.33
     ]
    ],
-   "received": 1798316605,
+   "received": 1798329536,
    "rows": [
     {
      "actual": 0.33,
@@ -605,11 +605,11 @@
      ]
     }
    ],
-   "source_hash": "1dd739d82d254886e3af5cca10a757c3c77702b72c97fd7827c77bc443bc20c0",
+   "source_hash": "f85f6fa998ad5d6b03feff2df81db0668375fe88319866e6974cbb7a225d550b",
    "status": "ok"
   },
   "usgs": {
-   "as_of": 1798316578,
+   "as_of": 1798329510,
    "observation": [
     [
      1797789600,
@@ -708,7 +708,7 @@
      1
     ]
    ],
-   "received": 1798316605,
+   "received": 1798329536,
    "rows": [
     {
      "actual": 4,
@@ -1259,7 +1259,7 @@
      ]
     }
    ],
-   "source_hash": "c981d71665c0d725636d3d3d5a646f89e7f23f2ae9fa13116e5f9f3d753cf3c6",
+   "source_hash": "d8540d1bbe24d730e69484006635dae1f5815382e374c3478c07e7e65d68bc65",
    "status": "ok"
   }
  },
