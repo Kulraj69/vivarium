@@ -5,23 +5,23 @@
 <line x1="240.0" x2="240.0" y1="88" y2="314" stroke="#968876"/>
 <text x="30" y="115" text-anchor="start" font-family="system-ui,sans-serif" font-size="19" fill="#342c22">kraken</text>
 <text x="160" y="114" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">p50</text>
-<rect x="240.0" y="100" width="178.63885469043203" height="17" fill="#387969"/>
-<text x="426.638854690432" y="114" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">89.7 ms</text>
+<rect x="240.0" y="100" width="165.6245620210077" height="17" fill="#387969"/>
+<text x="413.6245620210077" y="114" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">54.7 ms</text>
 <text x="160" y="139" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">p95</text>
-<rect x="240.0" y="125" width="507.30636991240135" height="17" fill="#a17b35"/>
-<text x="755.3063699124014" y="139" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">254.8 ms</text>
+<rect x="240.0" y="125" width="383.19786274551757" height="17" fill="#a17b35"/>
+<text x="631.1978627455176" y="139" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">126.6 ms</text>
 <text x="160" y="164" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">p99</text>
 <rect x="240.0" y="150" width="660.0" height="17" fill="#8d3f31"/>
-<text x="908.0" y="164" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">331.5 ms</text>
+<text x="908.0" y="164" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">218.1 ms</text>
 <text x="30" y="215" text-anchor="start" font-family="system-ui,sans-serif" font-size="19" fill="#342c22">coinbase</text>
 <text x="160" y="214" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">p50</text>
-<rect x="240.0" y="200" width="45.34713198566419" height="17" fill="#387969"/>
-<text x="293.3471319856642" y="214" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">22.8 ms</text>
+<rect x="240.0" y="200" width="161.16005740361584" height="17" fill="#387969"/>
+<text x="409.16005740361584" y="214" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">53.2 ms</text>
 <text x="160" y="239" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">p95</text>
-<rect x="240.0" y="225" width="48.77869000357367" height="17" fill="#a17b35"/>
-<text x="296.7786900035737" y="239" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">24.5 ms</text>
+<rect x="240.0" y="225" width="163.35773330316476" height="17" fill="#a17b35"/>
+<text x="411.35773330316476" y="239" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">54.0 ms</text>
 <text x="160" y="264" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">p99</text>
-<rect x="240.0" y="250" width="274.9862296840673" height="17" fill="#8d3f31"/>
-<text x="522.9862296840673" y="264" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">138.1 ms</text>
+<rect x="240.0" y="250" width="389.1674769852182" height="17" fill="#8d3f31"/>
+<text x="637.1674769852182" y="264" text-anchor="start" font-family="system-ui,sans-serif" font-size="12" fill="#342c22">128.6 ms</text>
 <text x="30" y="335" text-anchor="start" font-family="system-ui,sans-serif" font-size="13" fill="#342c22">Source timestamps differ between venues; compare cautiously.</text>
 </svg>

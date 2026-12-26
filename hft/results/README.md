@@ -1,6 +1,6 @@
 # Rehoboam · Market microstructure results
 
-[Reproduction run](https://github.com/Kulraj69/vivarium/actions/runs/51757041522) · [Source commit](https://github.com/Kulraj69/vivarium/commit/2142d7eeb4553193ffdd3dad19a7b38fd1357b16) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/MARKET_REPLAY.md)
+[Reproduction run](https://github.com/Kulraj69/vivarium/actions/runs/52013581080) · [Source commit](https://github.com/Kulraj69/vivarium/commit/4ff91655dd680558fb58843ffed9261987f67f1a) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/MARKET_REPLAY.md)
 
 **5/5 historical order books and 2/2 live feeds passed.** Raw market data is not redistributed.
 
@@ -13,8 +13,8 @@
 | GOOG | passed | 147,916 | 2012-06-21; 22,657 matched grid points; 741 excluded |
 | MSFT | passed | 668,765 | 2012-06-21; 23,393 matched grid points; 5 excluded |
 | INTC | passed | 624,040 | 2012-06-21; 23,393 matched grid points; 5 excluded |
-| kraken | passed | 3,651 | 2026-12-25T08:41:49.058638+00:00; 45.1s; all CRC32 checks passed |
-| coinbase | passed | 864 | 2026-12-25T08:41:48.934183+00:00; 45.0s; contiguous sequenced connection envelopes |
+| kraken | passed | 1,619 | 2026-12-26T21:48:51.587425+00:00; 45.1s; all CRC32 checks passed |
+| coinbase | passed | 824 | 2026-12-26T21:48:53.760514+00:00; 45.1s; contiguous sequenced connection envelopes |
 
 ### Historical clock audit
 
@@ -59,8 +59,8 @@ Amounts are **basis points per completed round trip**, not an account return. Hy
 
 | Venue | Timestamp samples | Negative offsets | p50 ms | p95 ms | p99 ms |
 |---|---:|---:|---:|---:|---:|
-| kraken | 3,651 | 0 | 89.714 | 254.774 | 331.458 |
-| coinbase | 864 | 0 | 22.774 | 24.497 | 138.101 |
+| kraken | 1,619 | 0 | 54.725 | 126.614 | 218.073 |
+| coinbase | 824 | 0 | 53.249 | 53.976 | 128.586 |
 
 ## Reproducibility and limitations
 

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "run_url": "https://github.com/Kulraj69/vivarium/actions/runs/51757041522",
-  "code_commit": "2142d7eeb4553193ffdd3dad19a7b38fd1357b16",
+  "run_url": "https://github.com/Kulraj69/vivarium/actions/runs/52013581080",
+  "code_commit": "4ff91655dd680558fb58843ffed9261987f67f1a",
   "sources": [
     {
       "kind": "historical_lobster",
@@ -4353,20 +4353,20 @@
       "venue": "kraken",
       "symbol": "BTC/USD",
       "endpoint": "wss://ws.kraken.com/v2",
-      "capture_start_utc": "2026-12-25T08:41:49.058638+00:00",
-      "duration_seconds": 45.136958664,
-      "frames": 3698,
-      "book_updates": 3651,
+      "capture_start_utc": "2026-12-26T21:48:51.587425+00:00",
+      "duration_seconds": 45.088012905,
+      "frames": 1666,
+      "book_updates": 1619,
       "depth": 10,
-      "raw_sha256": "2a46a179440abb3dc8ab5ad88c2c6f55324a1c6dba6a395e876ec51bc365e4e3",
+      "raw_sha256": "295a722d1517bc963265c5a20a7a1627eed8f1d5f6a4fc307c15c0302246402a",
       "integrity": "all CRC32 checks passed",
       "timestamp_source": "book event",
       "wall_minus_source_ms": {
-        "samples": 3651,
+        "samples": 1619,
         "negative": 0,
-        "p50": 89.714128,
-        "p95": 254.774073,
-        "p99": 331.458263
+        "p50": 54.724532,
+        "p95": 126.61361,
+        "p99": 218.072674
       },
       "status": "ok",
       "source": "kraken"
@@ -4376,20 +4376,20 @@
       "venue": "coinbase",
       "symbol": "BTC-USD",
       "endpoint": "wss://advanced-trade-ws.coinbase.com",
-      "capture_start_utc": "2026-12-25T08:41:48.934183+00:00",
-      "duration_seconds": 45.04718718,
-      "frames": 866,
-      "book_updates": 864,
+      "capture_start_utc": "2026-12-26T21:48:53.760514+00:00",
+      "duration_seconds": 45.097063029,
+      "frames": 826,
+      "book_updates": 824,
       "depth": 10,
-      "raw_sha256": "ce3659f00b5cc72c0ea821ae0b5e9f17106bc65e533b38fff8378047ed550b13",
+      "raw_sha256": "d2de384d1b780f7331266dcb40b6c8f301476c99e096e00c0b340419733eb6d7",
       "integrity": "contiguous sequenced connection envelopes",
       "timestamp_source": "message envelope",
       "wall_minus_source_ms": {
-        "samples": 864,
+        "samples": 824,
         "negative": 0,
-        "p50": 22.77376,
-        "p95": 24.497121,
-        "p99": 138.100694
+        "p50": 53.249401,
+        "p95": 53.975542,
+        "p99": 128.586049
       },
       "status": "ok",
       "source": "coinbase"
