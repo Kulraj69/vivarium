@@ -52,6 +52,12 @@ Polymarket, Kalshi and Manifold public read-only observations form a separate ex
 
 Rehoboam computes price-blind forecasts using historical terminal labels, a reviewed FRED policy-rate model and independent data-series forecasts. Every paired estimate is locked against a contemporaneous Polymarket observation of the identical contract. The engine learns from confirmed future outcomes by reweighting experts; Brier and log loss are measured on identical outcomes, never backfilled. World-source coverage includes FRED, World Bank, IMF, GDELT, EIA, USGS, Coinbase and Copernicus metadata, with conditional NASA FIRMS and EDGAR adapters. Metaculus remains permission-gated. The reference-class forecasts are experimental, not evidence of an edge.
 
+## Daily intelligence and public track record
+
+[**Read the daily intelligence brief**](https://kulraj69.github.io/vivarium/brief.html) · [**Audit live performance**](https://kulraj69.github.io/vivarium/brief.html#performance) · [Model cards & architecture](docs/DAILY_INTELLIGENCE.md) · [Atom feed](https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/research/daily/feed.atom)
+
+Rehoboam publishes the first successful UTC daily edition from its real world and market observations. Domain-specific models forecast jobless claims, US CPI, crude inventory, WTI spot, BTC daily close and earthquake counts, and abstain when data are unavailable. A rule-reviewed Canadian CPI challenger produces price-blind probabilities against two exact Polymarket contracts. Four separate prospective scorecards report Brier loss, log loss, calibration, model-band coverage and benchmark comparison only after real outcomes settle. The frozen research ledger, markdown editions and raw JSON live on the [prediction-data branch](https://github.com/Kulraj69/vivarium/tree/prediction-data/research). Current-vintage historical analogs are not proof of forecasting skill.
+
 ## Market microstructure for HFT research
 
 [Read the illustrated handbook](https://kulraj69.github.io/vivarium/handbook.html) · [GitHub documentation](docs/HFT.md) · [C++ replay and Python tools](hft/) · [Recorded run](https://github.com/Kulraj69/vivarium/actions/runs/51655054318)
