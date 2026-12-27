@@ -891,6 +891,171 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/1132795",
       "gap_pp": -8.224
+    },
+    "Polymarket:1132794": {
+      "id": "Polymarket:1132794",
+      "title": "Will China's annual inflation in 2026 be between 0.1% and 0.5%?",
+      "domain": "Economy",
+      "close_at": "2027-01-10T00:00:00Z",
+      "terms_hash": "b963ef1f40e8bae7d02fccd9867e428f2a17daa56aca818015388c009708fd57",
+      "p": 0.279976,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3399929929119219,
+        "domain": 0.27789912840467207,
+        "lexical": 0.22203713446812023
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 148,
+        "domain": 43,
+        "lexical": 4
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "market_observed_at": "2026-12-27T21:57:29Z",
+      "market_p": 0.6565,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1132794",
+      "gap_pp": -37.652
+    },
+    "Polymarket:1250465": {
+      "id": "Polymarket:1250465",
+      "title": "Will South African inflation be greater than 5.0% in 2026?",
+      "domain": "Economy",
+      "close_at": "2027-01-21T04:59:00Z",
+      "terms_hash": "c7137e53a836b24d801140e378747076abc6ac8f9b9ce9bbffaae648a40fa6a3",
+      "p": 0.298597,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3399929929119219,
+        "domain": 0.27789912840467207,
+        "lexical": 0.27789912840467207
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 148,
+        "domain": 43,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "market_observed_at": "2026-12-27T21:57:29Z",
+      "market_p": 0.2145,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1250465",
+      "gap_pp": 8.41
+    },
+    "Polymarket:8044514": {
+      "id": "Polymarket:8044514",
+      "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 Week of December 28 2026?",
+      "domain": "Energy",
+      "close_at": "2026-12-31T22:00:00Z",
+      "terms_hash": "652ff6b6229f7b64527b613f6c234fa4211e56e79e0bc0d0e6fe2412dd6e79ae",
+      "p": 0.271604,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3399929929119219,
+        "domain": 0.19804064683611672,
+        "lexical": 0.27677767143403326
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 148,
+        "domain": 53,
+        "lexical": 34
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "market_observed_at": "2026-12-27T21:57:29Z",
+      "market_p": 0.355,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8044514",
+      "gap_pp": -8.34
+    },
+    "Polymarket:7987396": {
+      "id": "Polymarket:7987396",
+      "title": "Will Trump veto the chip export bill?",
+      "domain": "Technology",
+      "close_at": "2027-04-01T03:59:00Z",
+      "terms_hash": "3e50251d7ed6f85f7b13784dd053adee3ae2ca056ee9113c6ca63cb44ecb5104",
+      "p": 0.484527,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3399929929119219,
+        "domain": 0.5567944034822429,
+        "lexical": 0.5567944034822429
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 148,
+        "domain": 34,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "market_observed_at": "2026-12-27T21:57:31Z",
+      "market_p": 0.0895,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7987396",
+      "gap_pp": 39.503
+    },
+    "Polymarket:1250462": {
+      "id": "Polymarket:1250462",
+      "title": "Will South African inflation be between 4.1% and 4.4% in 2026?",
+      "domain": "Economy",
+      "close_at": "2027-01-21T04:59:00Z",
+      "terms_hash": "f5a13c7cdafe5f0f5dae93635e7e1073d01839ab5acff9671201751ec1336f9e",
+      "p": 0.298597,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3399929929119219,
+        "domain": 0.27789912840467207,
+        "lexical": 0.27789912840467207
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 148,
+        "domain": 43,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "market_observed_at": "2026-12-27T21:57:33Z",
+      "market_p": 0.003,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1250462",
+      "gap_pp": 29.56
     }
   },
   "resolutions": {},
