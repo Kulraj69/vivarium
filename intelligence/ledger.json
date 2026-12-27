@@ -792,6 +792,105 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/1243903",
       "gap_pp": 25.88
+    },
+    "Polymarket:3247712": {
+      "id": "Polymarket:3247712",
+      "title": "Will no one dissent the January Fed decision?",
+      "domain": "Economy",
+      "close_at": "2027-01-28T04:59:00Z",
+      "terms_hash": "d4d742c7d5bd3be35be23f07c6fea729e63234cb6b82a286b939cbb9a250c83a",
+      "p": 0.292678,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3397786014258561,
+        "domain": 0.2725314563969778,
+        "lexical": 0.2657243091513279
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 150,
+        "domain": 45,
+        "lexical": 6
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T14:01:05Z",
+      "market_observed_at": "2026-12-27T14:00:32Z",
+      "market_p": 0.635,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/3247712",
+      "gap_pp": -34.232
+    },
+    "Polymarket:7911546": {
+      "id": "Polymarket:7911546",
+      "title": "Will Canada's monthly inflation be -0.4% or higher in December?",
+      "domain": "Economy",
+      "close_at": "2027-01-19T04:59:00Z",
+      "terms_hash": "129b0dad8b43d129c1bbce0442fd55c9fa3ddb3e74a0012b9923e7ba9221fcdb",
+      "p": 0.281787,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3397786014258561,
+        "domain": 0.2725314563969778,
+        "lexical": 0.2330500179077339
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 150,
+        "domain": 45,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T14:01:05Z",
+      "market_observed_at": "2026-12-27T14:00:32Z",
+      "market_p": 0.725,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7911546",
+      "gap_pp": -44.321
+    },
+    "Polymarket:1132795": {
+      "id": "Polymarket:1132795",
+      "title": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
+      "domain": "Economy",
+      "close_at": "2027-01-10T00:00:00Z",
+      "terms_hash": "d27ee162c79563abc67b4d283d2d5f287ac5d7ab183f0190b2715d2c07924a0d",
+      "p": 0.272762,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3397786014258561,
+        "domain": 0.2725314563969778,
+        "lexical": 0.20597625801540168
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 150,
+        "domain": 45,
+        "lexical": 6
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T14:01:05Z",
+      "market_observed_at": "2026-12-27T14:00:36Z",
+      "market_p": 0.355,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1132795",
+      "gap_pp": -8.224
     }
   },
   "resolutions": {},
