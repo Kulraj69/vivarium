@@ -864,6 +864,52 @@
       "issued_at": "2026-12-27T08:39:26Z",
       "source_hash": "27ca0905686a60ffbd69de5c42c3a75dda7ce9dff4b0f59a3b4c8e7d330f28ba",
       "frequency": "daily"
+    },
+    "FRED:ICSA:2027-01-02": {
+      "id": "FRED:ICSA:2027-01-02",
+      "stream": "FRED:ICSA",
+      "title": "US initial jobless claims above the latest recorded value?",
+      "threshold": 181000.0,
+      "threshold_date": "2026-12-19",
+      "unit": "claims",
+      "target_date": "2027-01-02",
+      "p": 0.4212497434845065,
+      "experts": {
+        "long": 0.43340857787810383,
+        "recent": 0.4090909090909091
+      },
+      "weights": {
+        "long": 0.5,
+        "recent": 0.5
+      },
+      "prior_scored": 0,
+      "historical_samples": 884,
+      "issued_at": "2026-12-27T08:41:24Z",
+      "source_hash": "14ece6a352c466386ecbb406df2479ee8cf17e5c4a905b7bcb3838875b1e4dfd",
+      "frequency": "weekly"
+    },
+    "FRED:CPIAUCSL:2027-01-01": {
+      "id": "FRED:CPIAUCSL:2027-01-01",
+      "stream": "FRED:CPIAUCSL",
+      "title": "US consumer price index above the latest recorded value?",
+      "threshold": 337.196,
+      "threshold_date": "2026-11-01",
+      "unit": "index",
+      "target_date": "2027-01-01",
+      "p": 0.8848937132519221,
+      "experts": {
+        "long": 0.8606965174129353,
+        "recent": 0.9090909090909091
+      },
+      "weights": {
+        "long": 0.5,
+        "recent": 0.5
+      },
+      "prior_scored": 0,
+      "historical_samples": 199,
+      "issued_at": "2026-12-27T08:41:24Z",
+      "source_hash": "14ece6a352c466386ecbb406df2479ee8cf17e5c4a905b7bcb3838875b1e4dfd",
+      "frequency": "monthly"
     }
   },
   "native_resolutions": {}
