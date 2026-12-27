@@ -4,6 +4,9 @@ from datetime import date, timedelta
 from hashlib import sha256
 from io import StringIO
 import csv
+import gzip
+import io
+import time
 import json
 import math
 import os
@@ -15,8 +18,18 @@ from .prediction_markets import iso, utc_now, parse_time
 UA = "Rehoboam Research/1.0 (https://github.com/Kulraj69/vivarium)"
 MAX_BYTES = 8_000_000
 def get(url, headers=None):
-    with urlopen(Request(url, headers={"User-Agent": UA, **(headers or {})}), timeout=22) as r:
-        raw = r.read(MAX_BYTES + 1)
+    for attempt in range(2):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": UA, "Accept-Encoding":"identity", **(headers or {})}), timeout=22) as r:
+                raw = r.read(MAX_BYTES + 1)
+            break
+        except HTTPError as e:
+            retry=e.headers.get("Retry-After")
+            if attempt or e.code not in (429,503) or retry is None or not retry.isdigit() or int(retry)>30: raise
+            time.sleep(max(1,int(retry)))
+    if raw.startswith(b"\x1f\x8b"):
+        with gzip.GzipFile(fileobj=io.BytesIO(raw)) as stream:
+            raw=stream.read(MAX_BYTES+1)
     if not raw or len(raw) > MAX_BYTES:
         raise ValueError("empty or oversized response")
     return raw
@@ -63,7 +76,7 @@ def imf(raw,now):
     data=json.loads(raw)["values"]["NGDP_RPCH"]
     # IMF publishes estimates/projections, not realized observations. Never use as resolution labels.
     result={}
-    for c in ("USA","CHN","IND","WEO"):
+    for c in ("USA","CHN","IND","WEOWORLD"):
         years=data.get(c,{})
         points=[(int(y),float(v)) for y,v in years.items() if now.year-2<=int(y)<=now.year+2 and v is not None]
         if points and all(math.isfinite(v) for _,v in points):
@@ -152,9 +165,9 @@ def collect(now=utc_now,fetch=get):
     t=now()
     # Each request uses a fixed provider endpoint and bounded schema; key never serialized.
     sources=[
-      ("FRED","https://fred.stlouisfed.org/graph/fredgraph.csv?"+urlencode({"id":"DFEDTARU,ICSA,CPIAUCSL,DCOILWTICO","cosd":"2010-01-01"}),fred,None),
+      ("FRED","https://fred.stlouisfed.org/graph/fredgraph.csv",fred,None),
       ("World Bank","https://api.worldbank.org/v2/country/USA;CHN;IND;WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100&date=2010:"+str(t.year),wb,None),
-      ("IMF","https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH/USA/CHN/IND/WEO",imf,None),
+      ("IMF","https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH/USA/CHN/IND/WEOWORLD",imf,None),
       ("GDELT","https://api.gdeltproject.org/api/v2/doc/doc?"+urlencode({"query":"(\"supply chain disruption\" OR \"trade tariffs\")","mode":"timelinevol","format":"json","timespan":"30d"}),gdelt,None),
       ("EIA","https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls",eia,None),
       ("USGS","https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",usgs,None),
@@ -175,6 +188,19 @@ def collect(now=utc_now,fetch=get):
         public_url="https://firms.modaps.eosdis.nasa.gov/api/area" if provider=="NASA FIRMS" else url
         row=dict(provider=provider,url=public_url,status="unavailable",metrics={})
         try:
+            if provider=="FRED":
+                vals={}; digests={}; errors={}
+                for series in ("DFEDTARU","ICSA","CPIAUCSL","DCOILWTICO"):
+                    try:
+                        raw=fetch(url+"?"+urlencode({"id":series,"cosd":"2010-01-01"}),headers)
+                        metric_set=parser(raw,now())
+                        if series not in metric_set: raise ValueError("wrong FRED series")
+                        vals.update(metric_set);digests[series]=sha256(raw).hexdigest()
+                    except Exception as exc: errors[series]=f"HTTP {exc.code}" if isinstance(exc,HTTPError) else type(exc).__name__
+                received=now()
+                row.update(series_hashes=digests,errors=errors,status="ok" if len(vals)==4 and all(m["status"]=="ok" for m in vals.values()) else "partial" if vals else "unavailable",
+                           retrieved_at=iso(received),sha256=sha256(json.dumps(digests,sort_keys=True).encode()).hexdigest(),metrics=vals)
+                return row
             raw=fetch(url,headers)
             received=now()
             vals=parser(raw,received)

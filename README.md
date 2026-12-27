@@ -46,6 +46,12 @@ python -m rehoboam.feed runs/stress
 
 Polymarket, Kalshi and Manifold public read-only observations form a separate external intelligence layer: binary questions, UTC snapshots, domain filters, comparable history, large probability changes and first-observation settlement scoring. Market prices are not Rehoboam’s forecasts, and no orders, wallets or betting functions are included. Cross-provider disagreements are shown only for reviewed equivalent questions. The acquisition workflow runs four times daily.
 
+## Independent intelligence: prospective forecast experiment
+
+[Open the live independent forecasting lab](https://kulraj69.github.io/vivarium/intelligence.html) · [Evidence and scores](https://github.com/Kulraj69/vivarium/tree/prediction-data/intelligence) · [Model card and source register](docs/INDEPENDENT_FORECASTS.md)
+
+Rehoboam computes price-blind forecasts using historical terminal labels, a reviewed FRED policy-rate model and independent data-series forecasts. Every paired estimate is locked against a contemporaneous Polymarket observation of the identical contract. The engine learns from confirmed future outcomes by reweighting experts; Brier and log loss are measured on identical outcomes, never backfilled. World-source coverage includes FRED, World Bank, IMF, GDELT, EIA, USGS, Coinbase and Copernicus metadata, with conditional NASA FIRMS and EDGAR adapters. Metaculus remains permission-gated. The reference-class forecasts are experimental, not evidence of an edge.
+
 ## Market microstructure for HFT research
 
 [Read the illustrated handbook](https://kulraj69.github.io/vivarium/handbook.html) · [GitHub documentation](docs/HFT.md) · [C++ replay and Python tools](hft/) · [Recorded run](https://github.com/Kulraj69/vivarium/actions/runs/51655054318)
