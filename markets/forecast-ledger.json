@@ -2204,6 +2204,25 @@
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/sqgO9O0Cz5",
       "terms_hash": "3efb2c5ca00f9bef73017afa584e665f05b6ecaf0c97047dcc19c2f7db7925fc"
+    },
+    "Polymarket:7737796": {
+      "id": "Polymarket:7737796",
+      "provider": "Polymarket",
+      "source_id": "7737796",
+      "title": "Will 1 Fed rate hike happen in 2027?",
+      "domain": "Economy",
+      "probability": 0.235,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.23,
+      "ask": 0.24,
+      "spread": 0.01,
+      "volume_24h": 5401.666394,
+      "liquidity": 80040.17767855,
+      "units": "USD (provider reported)",
+      "observed_at": "2026-12-27T22:40:48Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737796",
+      "terms_hash": "f4d02b349330b04265a9fc142e842bb37c3efe44857fb57ea4e068fac59c4f30"
     }
   },
   "resolutions": {},

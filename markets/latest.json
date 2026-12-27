@@ -1,34 +1,34 @@
 {
   "schema": 1,
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52177503667",
-  "published_at": "2026-12-27T21:57:38Z",
-  "identity": "52177503667-1",
-  "snapshots": 7,
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52182649383",
+  "published_at": "2026-12-27T22:40:57Z",
+  "identity": "52182649383-1",
+  "snapshots": 8,
   "sources": [
     {
       "provider": "Polymarket",
       "status": "ok",
-      "retrieved_at": "2026-12-27T21:57:33Z",
+      "retrieved_at": "2026-12-27T22:40:53Z",
       "successful_queries": 13,
-      "raw_candidates": 1635,
-      "eligible": 205,
+      "raw_candidates": 1605,
+      "eligible": 216,
       "retained": 24,
       "errors": []
     },
     {
       "provider": "Kalshi",
       "status": "ok",
-      "retrieved_at": "2026-12-27T21:57:38Z",
+      "retrieved_at": "2026-12-27T22:40:57Z",
       "successful_queries": 22,
       "raw_candidates": 658,
-      "eligible": 97,
+      "eligible": 98,
       "retained": 24,
       "errors": []
     },
     {
       "provider": "Manifold",
       "status": "ok",
-      "retrieved_at": "2026-12-27T21:57:34Z",
+      "retrieved_at": "2026-12-27T22:40:52Z",
       "successful_queries": 12,
       "raw_candidates": 266,
       "eligible": 83,
@@ -37,6 +37,34 @@
     }
   ],
   "markets": [
+    {
+      "id": "Polymarket:7737796",
+      "provider": "Polymarket",
+      "source_id": "7737796",
+      "title": "Will 1 Fed rate hike happen in 2027?",
+      "domain": "Economy",
+      "probability": 0.235,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.23,
+      "ask": 0.24,
+      "spread": 0.01,
+      "volume_24h": 5401.666394,
+      "liquidity": 80040.17767855,
+      "units": "USD (provider reported)",
+      "observed_at": "2026-12-27T22:40:48Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737796",
+      "terms_hash": "f4d02b349330b04265a9fc142e842bb37c3efe44857fb57ea4e068fac59c4f30",
+      "change_pp": null,
+      "elapsed_hours": null,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-27T22:40:48Z",
+          "p": 0.235
+        }
+      ]
+    },
     {
       "id": "Polymarket:7911547",
       "provider": "Polymarket",
@@ -49,14 +77,14 @@
       "ask": 0.43,
       "spread": 0.03,
       "volume_24h": 5207.878897,
-      "liquidity": 3860.0381,
+      "liquidity": 3767.7562,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:28Z",
+      "observed_at": "2026-12-27T22:40:48Z",
       "close_at": "2027-01-19T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7911547",
       "terms_hash": "1bf730b1cbdba9744c769a3bd2e64c2b50ead5e00e8f4bede0b9c693a1c9a330",
-      "change_pp": 7.0,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -78,6 +106,10 @@
         {
           "at": "2026-12-27T21:57:28Z",
           "p": 0.415
+        },
+        {
+          "at": "2026-12-27T22:40:48Z",
+          "p": 0.415
         }
       ]
     },
@@ -87,20 +119,20 @@
       "source_id": "609655",
       "title": "US recession by end of 2026?",
       "domain": "Economy",
-      "probability": 0.008,
+      "probability": 0.0085,
       "basis": "Gamma YES outcome price",
-      "bid": 0.007,
+      "bid": 0.008,
       "ask": 0.009,
-      "spread": 0.002,
+      "spread": 0.001,
       "volume_24h": 4840.883718,
-      "liquidity": 79371.134780006,
+      "liquidity": 79411.950880006,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:28Z",
+      "observed_at": "2026-12-27T22:40:48Z",
       "close_at": "2027-01-31T00:00:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/609655",
       "terms_hash": "e4c6bf7669cef4faf530689aae056864b193e40cf686631c2f552ca06d00b773",
-      "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.05,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -130,6 +162,10 @@
         {
           "at": "2026-12-27T21:57:28Z",
           "p": 0.008
+        },
+        {
+          "at": "2026-12-27T22:40:48Z",
+          "p": 0.0085
         }
       ]
     },
@@ -139,20 +175,20 @@
       "source_id": "7911546",
       "title": "Will Canada's monthly inflation be -0.4% or higher in December?",
       "domain": "Economy",
-      "probability": 0.705,
+      "probability": 0.71,
       "basis": "Gamma YES outcome price",
-      "bid": 0.67,
-      "ask": 0.74,
-      "spread": 0.07,
+      "bid": 0.7,
+      "ask": 0.72,
+      "spread": 0.02,
       "volume_24h": 1611.269877,
-      "liquidity": 1236.418699,
+      "liquidity": 1425.738799,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:28Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2027-01-19T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7911546",
       "terms_hash": "129b0dad8b43d129c1bbce0442fd55c9fa3ddb3e74a0012b9923e7ba9221fcdb",
-      "change_pp": -2.0,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.5,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -162,6 +198,10 @@
         {
           "at": "2026-12-27T21:57:28Z",
           "p": 0.705
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.71
         }
       ]
     },
@@ -176,15 +216,15 @@
       "bid": 0.34,
       "ask": 0.35,
       "spread": 0.01,
-      "volume_24h": 1279.049783,
-      "liquidity": 6812.8669,
+      "volume_24h": 1284.049783,
+      "liquidity": 6323.7336,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:28Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2027-01-10T00:00:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/1132795",
       "terms_hash": "d27ee162c79563abc67b4d283d2d5f287ac5d7ab183f0190b2715d2c07924a0d",
-      "change_pp": -1.0,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -202,6 +242,10 @@
         {
           "at": "2026-12-27T21:57:28Z",
           "p": 0.345
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.345
         }
       ]
     },
@@ -216,15 +260,15 @@
       "bid": 0.653,
       "ask": 0.66,
       "spread": 0.007,
-      "volume_24h": 1277.790629,
-      "liquidity": 8541.118864744,
+      "volume_24h": 1254.178325,
+      "liquidity": 9196.437724744,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:29Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2027-01-10T00:00:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/1132794",
       "terms_hash": "b963ef1f40e8bae7d02fccd9867e428f2a17daa56aca818015388c009708fd57",
-      "change_pp": -3.5,
-      "elapsed_hours": 23.98,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -238,38 +282,10 @@
         {
           "at": "2026-12-27T21:57:29Z",
           "p": 0.6565
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:1250465",
-      "provider": "Polymarket",
-      "source_id": "1250465",
-      "title": "Will South African inflation be greater than 5.0% in 2026?",
-      "domain": "Economy",
-      "probability": 0.2145,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.197,
-      "ask": 0.232,
-      "spread": 0.035,
-      "volume_24h": 1239.774555,
-      "liquidity": 16092.20906,
-      "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:29Z",
-      "close_at": "2027-01-21T04:59:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/1250465",
-      "terms_hash": "c7137e53a836b24d801140e378747076abc6ac8f9b9ce9bbffaae648a40fa6a3",
-      "change_pp": 12.35,
-      "elapsed_hours": 24.01,
-      "alert": true,
-      "history": [
-        {
-          "at": "2026-12-26T21:56:45Z",
-          "p": 0.091
         },
         {
-          "at": "2026-12-27T21:57:29Z",
-          "p": 0.2145
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.6565
         }
       ]
     },
@@ -285,14 +301,14 @@
       "ask": 0.082,
       "spread": 0.027,
       "volume_24h": 1229.24156,
-      "liquidity": 5247.01601703,
+      "liquidity": 5257.32989703,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:29Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2027-01-01T04:59:59.999000Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7800131",
       "terms_hash": "c782bad5d90b0ecf8565f3d7f1cf7398ba2f86c1aa7102ff3a5daf201e624aed",
-      "change_pp": 0.4,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -318,6 +334,10 @@
         {
           "at": "2026-12-27T21:57:29Z",
           "p": 0.0685
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.0685
         }
       ]
     },
@@ -327,25 +347,29 @@
       "source_id": "8044514",
       "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 Week of December 28 2026?",
       "domain": "Energy",
-      "probability": 0.355,
+      "probability": 0.325,
       "basis": "Gamma YES outcome price",
       "bid": 0.02,
-      "ask": 0.69,
-      "spread": 0.67,
+      "ask": 0.63,
+      "spread": 0.61,
       "volume_24h": 1219.75,
-      "liquidity": 115.187,
+      "liquidity": 199.4302,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:29Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2026-12-31T22:00:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/8044514",
       "terms_hash": "652ff6b6229f7b64527b613f6c234fa4211e56e79e0bc0d0e6fe2412dd6e79ae",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": -3.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:29Z",
           "p": 0.355
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.325
         }
       ]
     },
@@ -361,14 +385,14 @@
       "ask": 0.002,
       "spread": 0.001,
       "volume_24h": 834.13,
-      "liquidity": 236527.017294872,
+      "liquidity": 236462.290294872,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/2126461",
       "terms_hash": "83f7767fa25d26cccece290184bc8b05781e1c110181384cb0436e5fc84c3fe7",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -394,6 +418,10 @@
         {
           "at": "2026-12-27T21:57:30Z",
           "p": 0.0015
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.0015
         }
       ]
     },
@@ -403,20 +431,20 @@
       "source_id": "8014093",
       "title": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in December?",
       "domain": "Energy",
-      "probability": 0.17,
+      "probability": 0.215,
       "basis": "Gamma YES outcome price",
-      "bid": 0.11,
-      "ask": 0.23,
-      "spread": 0.12,
-      "volume_24h": 267.24,
-      "liquidity": 1509.9334,
+      "bid": 0.15,
+      "ask": 0.28,
+      "spread": 0.13,
+      "volume_24h": 767.24,
+      "liquidity": 2630.8013,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2027-01-01T04:59:59.999000Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/8014093",
       "terms_hash": "a693541afbb4085a175022f05d40349e2a73e7e603ea714f83c8a94bd1dccc5c",
-      "change_pp": -7.5,
-      "elapsed_hours": 7.95,
+      "change_pp": 4.5,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -442,6 +470,10 @@
         {
           "at": "2026-12-27T21:57:30Z",
           "p": 0.17
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.215
         }
       ]
     },
@@ -457,14 +489,14 @@
       "ask": 0.21,
       "spread": 0.01,
       "volume_24h": 250.0,
-      "liquidity": 88220.64615225,
+      "liquidity": 88121.42535225,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7547642",
       "terms_hash": "ee6355500b5c95b0bfd8e1b538b9e189de9ae6b91c54d2cdd03951178b1f9019",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -490,6 +522,10 @@
         {
           "at": "2026-12-27T21:57:30Z",
           "p": 0.205
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.205
         }
       ]
     },
@@ -505,14 +541,14 @@
       "ask": 0.05,
       "spread": 0.01,
       "volume_24h": 240.0,
-      "liquidity": 173871.40486732,
+      "liquidity": 174923.30666732,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2027-04-01T03:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/5426238",
       "terms_hash": "e4bc8cdbc7973578b5bb5e85e2b7586291766dcbab878176b9c0c5207ea5abf7",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -538,6 +574,10 @@
         {
           "at": "2026-12-27T21:57:30Z",
           "p": 0.045
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.045
         }
       ]
     },
@@ -553,14 +593,14 @@
       "ask": 0.73,
       "spread": 0.05,
       "volume_24h": 327.793788,
-      "liquidity": 13357.22983701,
+      "liquidity": 13301.73863701,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:51Z",
       "close_at": "2027-12-31T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7126246",
       "terms_hash": "bbbe24e16e4f23e9aab0ab5c93fddffea721ed9fdf54b65856321281bf60c745",
-      "change_pp": 2.0,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -590,6 +630,10 @@
         {
           "at": "2026-12-27T21:57:30Z",
           "p": 0.705
+        },
+        {
+          "at": "2026-12-27T22:40:51Z",
+          "p": 0.705
         }
       ]
     },
@@ -604,15 +648,15 @@
       "bid": 0.024,
       "ask": 0.042,
       "spread": 0.018,
-      "volume_24h": 268.643066,
-      "liquidity": 13360.91816,
+      "volume_24h": 265.54,
+      "liquidity": 13380.9895,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:51Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/3840852",
       "terms_hash": "68d7070f7584ab8b9ba97a5459b6e9d7df792507b4964cff8da03e1a2136ed1d",
-      "change_pp": -0.7,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -642,6 +686,10 @@
         {
           "at": "2026-12-27T21:57:31Z",
           "p": 0.033
+        },
+        {
+          "at": "2026-12-27T22:40:51Z",
+          "p": 0.033
         }
       ]
     },
@@ -651,20 +699,20 @@
       "source_id": "3029903",
       "title": "Copper cable hit with Sec. 232 tariffs by December 31, 2026?",
       "domain": "Trade",
-      "probability": 0.0325,
+      "probability": 0.0335,
       "basis": "Gamma YES outcome price",
-      "bid": 0.01,
+      "bid": 0.012,
       "ask": 0.055,
-      "spread": 0.045,
+      "spread": 0.043,
       "volume_24h": 13.81,
-      "liquidity": 8906.93465,
+      "liquidity": 8915.65912,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:51Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/3029903",
       "terms_hash": "01485b9a15033ea1c077c8c51f75bd9d770ddea360d5504fd5992b31b23fb660",
-      "change_pp": 0.15,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.1,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -694,6 +742,10 @@
         {
           "at": "2026-12-27T21:57:31Z",
           "p": 0.0325
+        },
+        {
+          "at": "2026-12-27T22:40:51Z",
+          "p": 0.0335
         }
       ]
     },
@@ -711,12 +763,12 @@
       "volume_24h": null,
       "liquidity": 19398.3049,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:51Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/3029904",
       "terms_hash": "253e2522f58ae799fc5ac57a60c65c1faffcf9d838697358939feba3fb6bacaa",
-      "change_pp": -0.5,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -746,6 +798,10 @@
         {
           "at": "2026-12-27T21:57:31Z",
           "p": 0.45
+        },
+        {
+          "at": "2026-12-27T22:40:51Z",
+          "p": 0.45
         }
       ]
     },
@@ -761,14 +817,14 @@
       "ask": 0.043,
       "spread": 0.026,
       "volume_24h": null,
-      "liquidity": 1558.72701,
+      "liquidity": 1557.72701,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:51Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/2734380",
       "terms_hash": "39dbc2b2d57913041ead925f9958f0a83d119918de9ab527a5b386b15339a73b",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -798,6 +854,10 @@
         {
           "at": "2026-12-27T21:57:31Z",
           "p": 0.03
+        },
+        {
+          "at": "2026-12-27T22:40:51Z",
+          "p": 0.03
         }
       ]
     },
@@ -807,20 +867,20 @@
       "source_id": "7987396",
       "title": "Will Trump veto the chip export bill?",
       "domain": "Technology",
-      "probability": 0.0895,
+      "probability": 0.1555,
       "basis": "Gamma YES outcome price",
-      "bid": 0.08,
-      "ask": 0.099,
-      "spread": 0.019,
-      "volume_24h": 116593.965236,
-      "liquidity": 32456.3798654,
+      "bid": 0.141,
+      "ask": 0.17,
+      "spread": 0.029,
+      "volume_24h": 129875.375481,
+      "liquidity": 30804.858927203,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2027-04-01T03:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7987396",
       "terms_hash": "3e50251d7ed6f85f7b13784dd053adee3ae2ca056ee9113c6ca63cb44ecb5104",
-      "change_pp": 3.35,
-      "elapsed_hours": 15.32,
+      "change_pp": 6.6,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -830,6 +890,10 @@
         {
           "at": "2026-12-27T21:57:31Z",
           "p": 0.0895
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.1555
         }
       ]
     },
@@ -839,20 +903,20 @@
       "source_id": "2431414",
       "title": "Will OpenAI have the best AI model at the end of December 2026?",
       "domain": "Technology",
-      "probability": 0.9135,
+      "probability": 0.9265,
       "basis": "Gamma YES outcome price",
-      "bid": 0.909,
-      "ask": 0.918,
-      "spread": 0.009,
-      "volume_24h": 84871.321195,
-      "liquidity": 41232.35253627,
+      "bid": 0.926,
+      "ask": 0.927,
+      "spread": 0.001,
+      "volume_24h": 86243.853571,
+      "liquidity": 43259.81153627,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:32Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/2431414",
       "terms_hash": "7d552c67460760b15de007702bf1d5a5d1a24d3dd3324863880fcbff489888c9",
-      "change_pp": 0.05,
-      "elapsed_hours": 13.28,
+      "change_pp": 1.3,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -870,6 +934,10 @@
         {
           "at": "2026-12-27T21:57:32Z",
           "p": 0.9135
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.9265
         }
       ]
     },
@@ -884,15 +952,15 @@
       "bid": 0.01,
       "ask": 0.018,
       "spread": 0.008,
-      "volume_24h": 1142.422,
-      "liquidity": 15446.80273,
+      "volume_24h": 1139.36,
+      "liquidity": 15379.64393,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:32Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/653788",
       "terms_hash": "6df63237045f0fdb266f1b8c6086be0a64430f25c64761b531ceea287c0277b4",
-      "change_pp": -0.3,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -922,6 +990,10 @@
         {
           "at": "2026-12-27T21:57:32Z",
           "p": 0.014
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.014
         }
       ]
     },
@@ -937,14 +1009,14 @@
       "ask": 0.44,
       "spread": 0.11,
       "volume_24h": 1062.530285,
-      "liquidity": 12978.4893142,
+      "liquidity": 13012.0080142,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:32Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7360583",
       "terms_hash": "68975e34d1e6a987718156c9ddad9c176979899e352083def8f2c369d8973008",
-      "change_pp": 4.0,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -966,6 +1038,10 @@
         {
           "at": "2026-12-27T21:57:32Z",
           "p": 0.385
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.385
         }
       ]
     },
@@ -981,14 +1057,14 @@
       "ask": 0.3,
       "spread": 0.01,
       "volume_24h": 892.51,
-      "liquidity": 16632.387,
+      "liquidity": 17432.9498,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:32Z",
+      "observed_at": "2026-12-27T22:40:53Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7360584",
       "terms_hash": "2f32667438b582cf2114c3c43f0e99889a1472642c4c30057e6efcd7287de996",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1014,6 +1090,46 @@
         {
           "at": "2026-12-27T21:57:32Z",
           "p": 0.295
+        },
+        {
+          "at": "2026-12-27T22:40:53Z",
+          "p": 0.295
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:1250465",
+      "provider": "Polymarket",
+      "source_id": "1250465",
+      "title": "Will South African inflation be greater than 5.0% in 2026?",
+      "domain": "Economy",
+      "probability": 0.2145,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.197,
+      "ask": 0.232,
+      "spread": 0.035,
+      "volume_24h": 1239.774555,
+      "liquidity": 17520.16062,
+      "units": "USD (provider reported)",
+      "observed_at": "2026-12-27T22:40:53Z",
+      "close_at": "2027-01-21T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1250465",
+      "terms_hash": "c7137e53a836b24d801140e378747076abc6ac8f9b9ce9bbffaae648a40fa6a3",
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-26T21:56:45Z",
+          "p": 0.091
+        },
+        {
+          "at": "2026-12-27T21:57:29Z",
+          "p": 0.2145
+        },
+        {
+          "at": "2026-12-27T22:40:53Z",
+          "p": 0.2145
         }
       ]
     },
@@ -1029,14 +1145,14 @@
       "ask": 0.65,
       "spread": 0.04,
       "volume_24h": 1158.03,
-      "liquidity": 6618.6812,
+      "liquidity": 5205.7759,
       "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:53Z",
       "close_at": "2027-01-28T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/3247712",
       "terms_hash": "d4d742c7d5bd3be35be23f07c6fea729e63234cb6b82a286b939cbb9a250c83a",
-      "change_pp": -0.5,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1050,34 +1166,62 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.63
+        },
+        {
+          "at": "2026-12-27T22:40:53Z",
+          "p": 0.63
         }
       ]
     },
     {
-      "id": "Polymarket:1250462",
-      "provider": "Polymarket",
-      "source_id": "1250462",
-      "title": "Will South African inflation be between 4.1% and 4.4% in 2026?",
+      "id": "Kalshi:KXFEDDECISION-27JAN-H26",
+      "provider": "Kalshi",
+      "source_id": "KXFEDDECISION-27JAN-H26",
+      "title": "Will the Federal Reserve Hike rates by >25bps at their January 2027 meeting? — Hike >25bps",
       "domain": "Economy",
-      "probability": 0.003,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.002,
-      "ask": 0.004,
-      "spread": 0.002,
-      "volume_24h": 1141.8,
-      "liquidity": 4722.233404,
-      "units": "USD (provider reported)",
-      "observed_at": "2026-12-27T21:57:33Z",
-      "close_at": "2027-01-21T04:59:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/1250462",
-      "terms_hash": "f5a13c7cdafe5f0f5dae93635e7e1073d01839ab5acff9671201751ec1336f9e",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "probability": 0.015,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.01,
+      "ask": 0.02,
+      "spread": 0.01,
+      "volume_24h": 227878.02,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2026-12-27T22:40:52Z",
+      "close_at": "2027-01-27T18:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H26",
+      "terms_hash": "a22a6aeab46765f2aaca49b63cda055be6179331dfe15f88735482e50776b83b",
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
+          "at": "2026-12-26T21:58:48Z",
+          "p": 0.015
+        },
+        {
+          "at": "2026-12-27T06:38:06Z",
+          "p": 0.015
+        },
+        {
+          "at": "2026-12-27T08:38:59Z",
+          "p": 0.015
+        },
+        {
+          "at": "2026-12-27T08:40:58Z",
+          "p": 0.015
+        },
+        {
+          "at": "2026-12-27T14:00:36Z",
+          "p": 0.015
+        },
+        {
           "at": "2026-12-27T21:57:33Z",
-          "p": 0.003
+          "p": 0.015
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.015
         }
       ]
     },
@@ -1092,15 +1236,15 @@
       "bid": 0.89,
       "ask": 0.9,
       "spread": 0.01,
-      "volume_24h": 139724.74,
+      "volume_24h": 139546.5,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2027-01-27T18:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H25",
       "terms_hash": "360694aead2cf2c6060c7e28de0da72286f476eff8adfa90d4cfd91b5b807c4f",
-      "change_pp": 1.0,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1126,6 +1270,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.895
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.895
         }
       ]
     },
@@ -1135,20 +1283,20 @@
       "source_id": "KXFEDDECISION-27JAN-H0",
       "title": "Will the Federal Reserve Hike rates by 0bps at their January 2027 meeting? — Fed maintains rate",
       "domain": "Economy",
-      "probability": 0.085,
+      "probability": 0.095,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.08,
-      "ask": 0.09,
+      "bid": 0.09,
+      "ask": 0.1,
       "spread": 0.01,
-      "volume_24h": 49611.48,
+      "volume_24h": 58700.34,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:53Z",
       "close_at": "2027-01-27T18:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H0",
       "terms_hash": "cc7828fd437ff1876bd84095ce0bda1903ec5a6081c851bbceb08dd8e9c7c972",
-      "change_pp": -2.0,
-      "elapsed_hours": 7.95,
+      "change_pp": 1.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1174,54 +1322,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.085
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXFEDDECISION-27JAN-H26",
-      "provider": "Kalshi",
-      "source_id": "KXFEDDECISION-27JAN-H26",
-      "title": "Will the Federal Reserve Hike rates by >25bps at their January 2027 meeting? — Hike >25bps",
-      "domain": "Economy",
-      "probability": 0.015,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.01,
-      "ask": 0.02,
-      "spread": 0.01,
-      "volume_24h": 27631.23,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:33Z",
-      "close_at": "2027-01-27T18:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H26",
-      "terms_hash": "a22a6aeab46765f2aaca49b63cda055be6179331dfe15f88735482e50776b83b",
-      "change_pp": 0.0,
-      "elapsed_hours": 7.95,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-26T21:58:48Z",
-          "p": 0.015
         },
         {
-          "at": "2026-12-27T06:38:06Z",
-          "p": 0.015
-        },
-        {
-          "at": "2026-12-27T08:38:59Z",
-          "p": 0.015
-        },
-        {
-          "at": "2026-12-27T08:40:58Z",
-          "p": 0.015
-        },
-        {
-          "at": "2026-12-27T14:00:36Z",
-          "p": 0.015
-        },
-        {
-          "at": "2026-12-27T21:57:33Z",
-          "p": 0.015
+          "at": "2026-12-27T22:40:53Z",
+          "p": 0.095
         }
       ]
     },
@@ -1239,12 +1343,12 @@
       "volume_24h": 3122.78,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:53Z",
       "close_at": "2027-03-17T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-C25",
       "terms_hash": "6dd49f0e4361a2eeb2371340523096c11139044ceb322bf404c02f0566fd7193",
-      "change_pp": 0.5,
-      "elapsed_hours": 13.28,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1266,6 +1370,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.04
+        },
+        {
+          "at": "2026-12-27T22:40:53Z",
+          "p": 0.04
         }
       ]
     },
@@ -1283,12 +1391,12 @@
       "volume_24h": 1879.64,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:34Z",
+      "observed_at": "2026-12-27T22:40:53Z",
       "close_at": "2027-12-08T18:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27DEC-H25",
       "terms_hash": "32f6e7d662073ea4ca82c044c95786bc783006b30012dd493469434df341f867",
-      "change_pp": 0.5,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1305,6 +1413,10 @@
         },
         {
           "at": "2026-12-27T21:57:34Z",
+          "p": 0.02
+        },
+        {
+          "at": "2026-12-27T22:40:53Z",
           "p": 0.02
         }
       ]
@@ -1323,12 +1435,12 @@
       "volume_24h": 1432.15,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:34Z",
+      "observed_at": "2026-12-27T22:40:53Z",
       "close_at": "2027-03-17T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-H0",
       "terms_hash": "da43513ec65343318a3ac55c11a3de361a7faa3171f069d0fe12234d5178d72f",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1354,6 +1466,10 @@
         {
           "at": "2026-12-27T21:57:34Z",
           "p": 0.355
+        },
+        {
+          "at": "2026-12-27T22:40:53Z",
+          "p": 0.355
         }
       ]
     },
@@ -1371,12 +1487,12 @@
       "volume_24h": 75.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:34Z",
+      "observed_at": "2026-12-27T22:40:53Z",
       "close_at": "2027-01-28T13:29:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXTARIFFREVENUE-26DEC31-T300",
       "terms_hash": "bf306278cbd3f2a43c912e0d13004dba5f8288478d346c45ee90272a75f1b761",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1406,6 +1522,10 @@
         {
           "at": "2026-12-27T21:57:34Z",
           "p": 0.745
+        },
+        {
+          "at": "2026-12-27T22:40:53Z",
+          "p": 0.745
         }
       ]
     },
@@ -1423,12 +1543,12 @@
       "volume_24h": 7.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:34Z",
+      "observed_at": "2026-12-27T22:40:54Z",
       "close_at": "2027-01-28T13:29:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXTARIFFREVENUE-26DEC31-T250",
       "terms_hash": "792f1e8afe06e799a984c8cd1f515592dcf586bce70030e7dc5a75e9024882bf",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1458,6 +1578,10 @@
         {
           "at": "2026-12-27T21:57:34Z",
           "p": 0.98
+        },
+        {
+          "at": "2026-12-27T22:40:54Z",
+          "p": 0.98
         }
       ]
     },
@@ -1475,12 +1599,12 @@
       "volume_24h": 0.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:35Z",
+      "observed_at": "2026-12-27T22:40:54Z",
       "close_at": "2027-01-28T13:29:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXTARIFFREVENUE-26DEC31-T350",
       "terms_hash": "ac19697ac4b873a869e1235419b26f398bc0692b27dcc47844181246c0e4724b",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1510,6 +1634,10 @@
         {
           "at": "2026-12-27T21:57:35Z",
           "p": 0.06
+        },
+        {
+          "at": "2026-12-27T22:40:54Z",
+          "p": 0.06
         }
       ]
     },
@@ -1527,12 +1655,12 @@
       "volume_24h": 0.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:35Z",
+      "observed_at": "2026-12-27T22:40:54Z",
       "close_at": "2027-01-28T13:29:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXTARIFFREVENUE-26DEC31-T200",
       "terms_hash": "99ec291c934521263d1ebc2b646a1f068d9b0618909f9219a21758d18a6323de",
-      "change_pp": 0.5,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1562,6 +1690,10 @@
         {
           "at": "2026-12-27T21:57:35Z",
           "p": 0.985
+        },
+        {
+          "at": "2026-12-27T22:40:54Z",
+          "p": 0.985
         }
       ]
     },
@@ -1579,12 +1711,12 @@
       "volume_24h": 1276.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:35Z",
+      "observed_at": "2026-12-27T22:40:54Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-26Q4",
       "terms_hash": "b4185c8932a70cda58fee19e455f9b6634521b34390983cd589d61d517d06516",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1614,6 +1746,10 @@
         {
           "at": "2026-12-27T21:57:35Z",
           "p": 0.015
+        },
+        {
+          "at": "2026-12-27T22:40:54Z",
+          "p": 0.015
         }
       ]
     },
@@ -1623,20 +1759,20 @@
       "source_id": "OAIAGI-26",
       "title": "Will OpenAI announce the creation of AGI? — Before 2027",
       "domain": "Technology",
-      "probability": 0.008,
+      "probability": 0.011,
       "basis": "YES bid/ask midpoint",
       "bid": 0.002,
-      "ask": 0.014,
-      "spread": 0.012,
+      "ask": 0.02,
+      "spread": 0.018,
       "volume_24h": 702.38,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:35Z",
+      "observed_at": "2026-12-27T22:40:55Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/OAIAGI-26",
       "terms_hash": "19c7c9d06312df6fed2cdb83996d30c2e27b8ca902b9560061c27cd44102aee7",
-      "change_pp": -0.35,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.3,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1654,6 +1790,10 @@
         {
           "at": "2026-12-27T21:57:35Z",
           "p": 0.008
+        },
+        {
+          "at": "2026-12-27T22:40:55Z",
+          "p": 0.011
         }
       ]
     },
@@ -1671,12 +1811,12 @@
       "volume_24h": 398.65,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:35Z",
+      "observed_at": "2026-12-27T22:40:55Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q4",
       "terms_hash": "80af34f00985f69d839008c1fabf89852d9230109897ddb8b052501b09a4cb88",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1702,6 +1842,10 @@
         {
           "at": "2026-12-27T21:57:35Z",
           "p": 0.51
+        },
+        {
+          "at": "2026-12-27T22:40:55Z",
+          "p": 0.51
         }
       ]
     },
@@ -1719,12 +1863,12 @@
       "volume_24h": 372.74,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:36Z",
+      "observed_at": "2026-12-27T22:40:55Z",
       "close_at": "2028-01-07T15:00:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXPADATACENTERS-27DEC31-T300",
       "terms_hash": "4fe1206248bf4a64b87c999a69a11c45d5ef3a27c817200cc989b75a910f5627",
-      "change_pp": 0.5,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1754,6 +1898,10 @@
         {
           "at": "2026-12-27T21:57:36Z",
           "p": 0.575
+        },
+        {
+          "at": "2026-12-27T22:40:55Z",
+          "p": 0.575
         }
       ]
     },
@@ -1771,12 +1919,12 @@
       "volume_24h": 300.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:36Z",
+      "observed_at": "2026-12-27T22:40:55Z",
       "close_at": "2027-04-01T03:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q1",
       "terms_hash": "fdc1552c21925046f8d4b8102f10ba081ca5c7243cef17a5bfc7027921a3783a",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1806,6 +1954,10 @@
         {
           "at": "2026-12-27T21:57:36Z",
           "p": 0.135
+        },
+        {
+          "at": "2026-12-27T22:40:55Z",
+          "p": 0.135
         }
       ]
     },
@@ -1823,12 +1975,12 @@
       "volume_24h": 118.68,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:36Z",
+      "observed_at": "2026-12-27T22:40:55Z",
       "close_at": "2027-07-01T03:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q2",
       "terms_hash": "182dbe68b14544a00201ee47435442801e45378a8d7352f66a4a7c02b3d4a63d",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1850,6 +2002,10 @@
         {
           "at": "2026-12-27T21:57:36Z",
           "p": 0.275
+        },
+        {
+          "at": "2026-12-27T22:40:55Z",
+          "p": 0.275
         }
       ]
     },
@@ -1867,12 +2023,12 @@
       "volume_24h": 1194.77,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:36Z",
+      "observed_at": "2026-12-27T22:40:56Z",
       "close_at": "2027-07-28T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JUL-C25",
       "terms_hash": "5945f91d3e4b6c670b289f78c4ca84a6fc708c70845e203d02004ea6f3a75b14",
-      "change_pp": -0.5,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1894,6 +2050,10 @@
         {
           "at": "2026-12-27T21:57:36Z",
           "p": 0.155
+        },
+        {
+          "at": "2026-12-27T22:40:56Z",
+          "p": 0.155
         }
       ]
     },
@@ -1911,16 +2071,20 @@
       "volume_24h": 453.5,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:37Z",
+      "observed_at": "2026-12-27T22:40:56Z",
       "close_at": "2027-12-08T18:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27DEC-H0",
       "terms_hash": "5b2502830b3c8d249760112e4800f6b48b7748bc98b71ae928e5a1356dad691c",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:37Z",
+          "p": 0.92
+        },
+        {
+          "at": "2026-12-27T22:40:56Z",
           "p": 0.92
         }
       ]
@@ -1939,12 +2103,12 @@
       "volume_24h": 235.51,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:37Z",
+      "observed_at": "2026-12-27T22:40:56Z",
       "close_at": "2027-12-08T18:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27DEC-C25",
       "terms_hash": "4fca1a9c679f33e1186de9fcc9b3a36b1f2192b159b5bd3b69200a3687b73476",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -1966,6 +2130,10 @@
         {
           "at": "2026-12-27T21:57:37Z",
           "p": 0.065
+        },
+        {
+          "at": "2026-12-27T22:40:56Z",
+          "p": 0.065
         }
       ]
     },
@@ -1975,20 +2143,20 @@
       "source_id": "KXPADATACENTERS-27DEC31-T320",
       "title": "Will Pennsylvania have at least 320 data centers listed in 2027?",
       "domain": "Technology",
-      "probability": 0.65,
+      "probability": 0.6,
       "basis": "YES bid/ask midpoint",
       "bid": 0.4,
-      "ask": 0.9,
-      "spread": 0.5,
+      "ask": 0.8,
+      "spread": 0.4,
       "volume_24h": 100.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:37Z",
+      "observed_at": "2026-12-27T22:40:56Z",
       "close_at": "2028-01-07T15:00:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXPADATACENTERS-27DEC31-T320",
       "terms_hash": "f8a351e2912cf162c8869024bcef48006b961728a3fd52c633ba0e815b83490f",
-      "change_pp": 5.0,
-      "elapsed_hours": 7.95,
+      "change_pp": -5.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2010,6 +2178,10 @@
         {
           "at": "2026-12-27T21:57:37Z",
           "p": 0.65
+        },
+        {
+          "at": "2026-12-27T22:40:56Z",
+          "p": 0.6
         }
       ]
     },
@@ -2027,12 +2199,12 @@
       "volume_24h": 100.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:37Z",
+      "observed_at": "2026-12-27T22:40:56Z",
       "close_at": "2027-04-28T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27APR-H0",
       "terms_hash": "71cfc1e0980ed3f233fd1536ca7368fbddcc544810dd2089ea3c1625d99c4ab1",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2058,6 +2230,10 @@
         {
           "at": "2026-12-27T21:57:37Z",
           "p": 0.64
+        },
+        {
+          "at": "2026-12-27T22:40:56Z",
+          "p": 0.64
         }
       ]
     },
@@ -2075,16 +2251,20 @@
       "volume_24h": 77.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:37Z",
+      "observed_at": "2026-12-27T22:40:57Z",
       "close_at": "2027-10-27T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27OCT-C25",
       "terms_hash": "e81b3b776e7d88cd4b4b8e9771cfdaec6a6c5a080d7b10da2c27fa42491ce410",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:37Z",
+          "p": 0.085
+        },
+        {
+          "at": "2026-12-27T22:40:57Z",
           "p": 0.085
         }
       ]
@@ -2103,12 +2283,12 @@
       "volume_24h": 67.18,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:38Z",
+      "observed_at": "2026-12-27T22:40:57Z",
       "close_at": "2027-03-17T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-H25",
       "terms_hash": "80a1920857d96a9ae2186a5f0ec8bbea65ef5c760b7816990de745b1700e0f81",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2134,6 +2314,10 @@
         {
           "at": "2026-12-27T21:57:38Z",
           "p": 0.615
+        },
+        {
+          "at": "2026-12-27T22:40:57Z",
+          "p": 0.615
         }
       ]
     },
@@ -2151,16 +2335,20 @@
       "volume_24h": 59.19,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2026-12-27T21:57:38Z",
+      "observed_at": "2026-12-27T22:40:57Z",
       "close_at": "2027-07-28T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JUL-H0",
       "terms_hash": "1833090d3dabdb2487c1adde1a799719b770272e282e1dce8efc8d40f618c2e4",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:38Z",
+          "p": 0.815
+        },
+        {
+          "at": "2026-12-27T22:40:57Z",
           "p": 0.815
         }
       ]
@@ -2171,25 +2359,29 @@
       "source_id": "P95P2nOP5Z",
       "title": "Will Trump name Fed Chair Warsh in a Truth Social post by December 31, 2026?",
       "domain": "Economy",
-      "probability": 0.96,
+      "probability": 0.947027,
       "basis": "Community probability",
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 674.3930563642815,
+      "volume_24h": 675.3930563642815,
       "liquidity": 100.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:29Z",
+      "observed_at": "2026-12-27T22:40:48Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/P95P2nOP5Z",
       "terms_hash": "ec0943265414ff2bd2b475e658e6c773e02145a783d24aecf703020e913b2db2",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": -1.297,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:29Z",
           "p": 0.96
+        },
+        {
+          "at": "2026-12-27T22:40:48Z",
+          "p": 0.947027
         }
       ]
     },
@@ -2207,16 +2399,20 @@
       "volume_24h": 100.0,
       "liquidity": 250.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:29Z",
+      "observed_at": "2026-12-27T22:40:47Z",
       "close_at": "2027-03-31T22:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/zSR2sCE6RC",
       "terms_hash": "113ba17784b09ddd07a5dfc2afdd7ccc08233baaf216fad5a1bbc0a0694f2d21",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:29Z",
+          "p": 0.022961
+        },
+        {
+          "at": "2026-12-27T22:40:47Z",
           "p": 0.022961
         }
       ]
@@ -2235,16 +2431,20 @@
       "volume_24h": 24.0,
       "liquidity": 210.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:47Z",
       "close_at": "2028-01-02T04:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/OlIG5sLFeNk6iO2Va2BR",
       "terms_hash": "a8146151daf25c81653e4680a6ebb6a3fe199c3c11e4d0ef1db1de8b56505f45",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:30Z",
+          "p": 0.177273
+        },
+        {
+          "at": "2026-12-27T22:40:47Z",
           "p": 0.177273
         }
       ]
@@ -2263,16 +2463,20 @@
       "volume_24h": 24.0,
       "liquidity": 150.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:47Z",
       "close_at": "2028-01-02T04:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/e3LETfBT1YDakwItUnJP",
       "terms_hash": "65aa7e1a7b3a93233e42b564b23e25aba61b76952dbad09efcd4ebf801ddb8b0",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:30Z",
+          "p": 0.13592
+        },
+        {
+          "at": "2026-12-27T22:40:47Z",
           "p": 0.13592
         }
       ]
@@ -2291,16 +2495,20 @@
       "volume_24h": 23.0,
       "liquidity": 100.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:47Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/sqgO9O0Cz5",
       "terms_hash": "3efb2c5ca00f9bef73017afa584e665f05b6ecaf0c97047dcc19c2f7db7925fc",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
           "at": "2026-12-27T21:57:30Z",
+          "p": 0.361154
+        },
+        {
+          "at": "2026-12-27T22:40:47Z",
           "p": 0.361154
         }
       ]
@@ -2319,12 +2527,12 @@
       "volume_24h": 22.97390162256357,
       "liquidity": 100.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:48Z",
       "close_at": "2028-11-06T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/Ps2ytNNLsc",
       "terms_hash": "d1b27502ceb3903f56d10ca4c655b2c2d0826b9247c35a733506530a3ef09a20",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2346,6 +2554,10 @@
         {
           "at": "2026-12-27T21:57:30Z",
           "p": 0.27
+        },
+        {
+          "at": "2026-12-27T22:40:48Z",
+          "p": 0.27
         }
       ]
     },
@@ -2363,12 +2575,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:30Z",
+      "observed_at": "2026-12-27T22:40:48Z",
       "close_at": "2027-02-28T14:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/yI2OQn0s8y",
       "terms_hash": "f7b9d294fd7448b2ccc988d65a3034e1e32219abfd62b121e69b2c7c43374ffb",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2394,6 +2606,10 @@
         {
           "at": "2026-12-27T21:57:30Z",
           "p": 0.494976
+        },
+        {
+          "at": "2026-12-27T22:40:48Z",
+          "p": 0.494976
         }
       ]
     },
@@ -2411,12 +2627,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/sE5pSL0Isd",
       "terms_hash": "ce02a6f04ff03760d7feaec1287bebc5f8ba2940a6d30191e3823394c2a390b0",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2445,6 +2661,10 @@
         },
         {
           "at": "2026-12-27T21:57:31Z",
+          "p": 0.97
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
           "p": 0.97
         }
       ]
@@ -2463,12 +2683,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:48Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/gOIpc56qQO",
       "terms_hash": "1428fbc5d7eda899c2e8bc69c7b786df9adc1fbac2704509a32ec8698d9f700d",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2498,6 +2718,10 @@
         {
           "at": "2026-12-27T21:57:31Z",
           "p": 0.148368
+        },
+        {
+          "at": "2026-12-27T22:40:48Z",
+          "p": 0.148368
         }
       ]
     },
@@ -2515,12 +2739,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/UVFi6fMsr4YnW2deT4Ck",
       "terms_hash": "92f53bd51d547d3e89b9efa9d17ecaa316c91c367aa0de8754ce36c76eff9a1c",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2550,6 +2774,10 @@
         {
           "at": "2026-12-27T21:57:31Z",
           "p": 0.179504
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.179504
         }
       ]
     },
@@ -2567,12 +2795,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:32Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2028-01-02T04:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/JNyDnmdd47ACk7yeH1p1",
       "terms_hash": "319b705ac53267c8a4d204b345831946f471a345c1f604d6fe730dc92cc9e816",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2602,6 +2830,10 @@
         {
           "at": "2026-12-27T21:57:32Z",
           "p": 0.147563
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.147563
         }
       ]
     },
@@ -2619,12 +2851,12 @@
       "volume_24h": 0.0,
       "liquidity": 100.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:31Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2027-01-01T04:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/yNn0NAzyAU",
       "terms_hash": "f621c4e3bae62630a94675c94d19ca4958e2a7ec8e7267e920749bc6daf5847e",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2650,6 +2882,10 @@
         {
           "at": "2026-12-27T21:57:31Z",
           "p": 0.060713
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.060713
         }
       ]
     },
@@ -2667,12 +2903,12 @@
       "volume_24h": 21.223806762102026,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:32Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2026-12-31T15:42:19.510000Z",
       "endpoint": "https://api.manifold.markets/v0/market/zEqqCpSu0C",
       "terms_hash": "a0d0f1717a1683f0ba7b2a8e76090817fa5f40060b26f76960255a9ec27d7d5b",
-      "change_pp": -1.033,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2702,6 +2938,10 @@
         {
           "at": "2026-12-27T21:57:32Z",
           "p": 0.509671
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.509671
         }
       ]
     },
@@ -2719,12 +2959,12 @@
       "volume_24h": 0.0,
       "liquidity": 100000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:49Z",
       "close_at": "2027-12-31T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/22Pp9P8zps",
       "terms_hash": "1c65aaf6c2a0546d4948c370423e23ec0b3e1e0d52fe2f8bb51ef37fe2dfc49a",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2754,6 +2994,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.161578
+        },
+        {
+          "at": "2026-12-27T22:40:49Z",
+          "p": 0.161578
         }
       ]
     },
@@ -2771,12 +3015,12 @@
       "volume_24h": 0.0,
       "liquidity": 10000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:32Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2026-12-31T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/cQQqhzPp8l",
       "terms_hash": "91290209538fcf360a2f3dce1870f372eecfbcc480caff41d56aa2bd04ea9741",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2802,6 +3046,10 @@
         {
           "at": "2026-12-27T21:57:32Z",
           "p": 0.042775
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.042775
         }
       ]
     },
@@ -2819,12 +3067,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2027-06-30T15:42:19.510000Z",
       "endpoint": "https://api.manifold.markets/v0/market/z56PgnOzhs",
       "terms_hash": "9ab3210d5db778a52a0a0eab4bb1b486f1e43b5977685930fe3953dc493f6302",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2854,6 +3102,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.51049
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.51049
         }
       ]
     },
@@ -2871,12 +3123,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2028-06-30T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/qARtP5pZhg",
       "terms_hash": "3c277a78f504e09b9fdffeeecfea24d84728eb419959a38242c30e3a1f0b454c",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2906,6 +3158,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.289146
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.289146
         }
       ]
     },
@@ -2923,12 +3179,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2027-03-31T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/q2q5AzNpnn",
       "terms_hash": "95bbd43dba12563f07cd4b5e4a2e403bcfb5beb2a6689794608b79674eb5cbf6",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -2958,6 +3214,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.596024
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.596024
         }
       ]
     },
@@ -2972,15 +3232,15 @@
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 37.4,
+      "volume_24h": 23.4,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:50Z",
       "close_at": "2026-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/URcRS6dCIU",
       "terms_hash": "55307aeedf1720f23b15e2d5cb453f5c55b1904b69a253c5b338b65dfd8e143a",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -3010,6 +3270,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.54966
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.54966
         }
       ]
     },
@@ -3027,12 +3291,12 @@
       "volume_24h": 19.0,
       "liquidity": 120.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:33Z",
+      "observed_at": "2026-12-27T22:40:51Z",
       "close_at": "2027-09-03T22:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/Nuh3eM8uxkXDnXqMRP0k",
       "terms_hash": "f4643f537753093d2f85f3056b782746515e86372c69b5a68bdcfd361c6046e8",
-      "change_pp": -8.213,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -3062,6 +3326,10 @@
         {
           "at": "2026-12-27T21:57:33Z",
           "p": 0.476332
+        },
+        {
+          "at": "2026-12-27T22:40:51Z",
+          "p": 0.476332
         }
       ]
     },
@@ -3079,12 +3347,12 @@
       "volume_24h": 7.0,
       "liquidity": 1050.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:34Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2027-10-17T06:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/AY7BD3sKiqU1kGrcCxIk",
       "terms_hash": "f12b65037fca9f59e4f2e5f731824da11143a8de092aee9b28acff2fd4865088",
-      "change_pp": 0.281,
-      "elapsed_hours": 7.95,
+      "change_pp": 0.0,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -3114,6 +3382,10 @@
         {
           "at": "2026-12-27T21:57:34Z",
           "p": 0.689425
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.689425
         }
       ]
     },
@@ -3131,12 +3403,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:34Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/QzOzsuRNN6",
       "terms_hash": "cc802c046409d3938911e37a8c7b16794e2c87ac17ac0461b6e34812bf5d8dfe",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -3166,6 +3438,10 @@
         {
           "at": "2026-12-27T21:57:34Z",
           "p": 0.466691
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.466691
         }
       ]
     },
@@ -3183,12 +3459,12 @@
       "volume_24h": 0.0,
       "liquidity": 400.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:34Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2026-12-31T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/lupSu56tQE",
       "terms_hash": "64f9f0dfbd5ca663aa05d94a9314d306775a8d7dc9b471ae737da5edb2f0c09c",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -3218,6 +3494,10 @@
         {
           "at": "2026-12-27T21:57:34Z",
           "p": 0.062346
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.062346
         }
       ]
     },
@@ -3235,12 +3515,12 @@
       "volume_24h": 0.0,
       "liquidity": 110.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2026-12-27T21:57:34Z",
+      "observed_at": "2026-12-27T22:40:52Z",
       "close_at": "2027-12-31T15:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/o1n5m7Yt9lYPzbBF43Zb",
       "terms_hash": "4c75901c0bc00646308af09e69ca96a742d8eef9890550c28c3cc636c53ed625",
       "change_pp": 0.0,
-      "elapsed_hours": 7.95,
+      "elapsed_hours": 0.72,
       "alert": false,
       "history": [
         {
@@ -3270,6 +3550,10 @@
         {
           "at": "2026-12-27T21:57:34Z",
           "p": 0.116439
+        },
+        {
+          "at": "2026-12-27T22:40:52Z",
+          "p": 0.116439
         }
       ]
     }
@@ -3277,7 +3561,7 @@
   "pairs": [],
   "calibration": {
     "Polymarket": {
-      "locked": 40,
+      "locked": 41,
       "resolved": 0,
       "void_or_changed": 0,
       "brier": null,
@@ -3298,9 +3582,9 @@
       "baseline": null
     }
   },
-  "locked": 116,
+  "locked": 117,
   "resolved": 0,
   "resolution_checks": 0,
   "lock_capacity": 5000,
-  "alerts": 1
+  "alerts": 0
 }

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "research-observatory-v1",
-  "published_at": "2026-12-27T21:57:54Z",
-  "identity": "52177503667-1",
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52177503667",
+  "published_at": "2026-12-27T22:41:15Z",
+  "identity": "52182649383-1",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52182649383",
   "daily": {
     "schema": 1,
     "date": "2026-12-27",
@@ -824,8 +824,8 @@
   },
   "performance": {
     "paired_reference_class": {
-      "locked": 32,
-      "pending": 32,
+      "locked": 33,
+      "pending": 33,
       "excluded": 0,
       "metrics": {
         "n": 0,
@@ -840,7 +840,7 @@
       },
       "groups": {
         "Economy": {
-          "locked": 13,
+          "locked": 14,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,

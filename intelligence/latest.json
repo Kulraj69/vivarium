@@ -124,9 +124,9 @@
     "brier": null,
     "baseline": null
   },
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52177503667",
-  "identity": "52177503667-1",
-  "published_at": "2026-12-27T21:57:54Z",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52182649383",
+  "identity": "52182649383-1",
+  "published_at": "2026-12-27T22:41:15Z",
   "source_status": [
     {
       "provider": "Coinbase Exchange",
@@ -1540,12 +1540,12 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-27T21:57:39Z",
-      "sha256": "935c1b4ebc4bf7f7549affadd53e441eec3d8078be898d27c75e9d2a3d63b913"
+      "retrieved_at": "2026-12-27T22:40:58Z",
+      "sha256": "20729ea526662ebeae134127e599e55c3fd24fa8a86efdf365a5f2e1959e1b6a"
     },
     {
       "provider": "Copernicus Sentinel-1",
-      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+ContentDate%2FStart+gt+2026-12-20T21%3A57%3A38Z&%24orderby=ContentDate%2FStart+desc&%24top=40&%24select=Id%2CName%2CContentDate",
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+ContentDate%2FStart+gt+2026-12-20T22%3A40%3A57Z&%24orderby=ContentDate%2FStart+desc&%24top=40&%24select=Id%2CName%2CContentDate",
       "status": "ok",
       "metrics": {
         "catalogue": {
@@ -1556,51 +1556,51 @@
           "value": 40,
           "as_of": "2026-12-27T21:09:06Z",
           "product_ids": [
-            "06a9024f-8446-421c-b394-fce5e9f97150",
-            "0dc991d9-685b-4501-a44b-859bc43ad0c1",
-            "11b1ccc3-a00c-42c1-a389-ad11b5af12be",
-            "209c7ede-fcdb-42e7-aeb2-ed79e265a85b",
-            "37e00a13-a782-45de-9d23-39eae6d60a12",
-            "4ae88b99-6f29-4527-bcbc-e85ffdea5219",
-            "5215b201-051d-4353-b774-14a08069b24f",
-            "53ef793f-d948-4a32-b829-167df82617bc",
-            "55a3e91a-c3af-4704-ad8a-29b4d2627737",
-            "58161a62-e056-4ed6-89be-bedbdc808b3a",
-            "5869ccc0-3199-4306-9f4a-47c7e164d7a8",
-            "62c07287-72f3-4627-9b85-174b48022f56",
-            "633bd44f-0ca0-4d59-b5b9-9a21e272c8ed",
-            "695b13b9-b356-4fc2-aff3-a960252003fd",
-            "6b0897ed-2f1a-423f-be6a-ad9814ac8450",
-            "74c05c1e-d3f7-4a43-bccf-4a0d126dc333",
-            "76d20e58-e6ef-414f-8b0b-6228fb62b309",
-            "8136c939-f3f1-4b1b-8a6c-c7195e1d84d9",
-            "87729b60-f82f-4f90-bcd7-458325977359",
-            "8803e8a1-5e75-4bdc-aae0-a56368ab2af2",
-            "8813adf6-df85-4141-b4ea-4707da4f9ed8",
-            "8c8f8029-cdb1-4cab-8e76-249a23891b66",
-            "8d98e376-e0f4-4ccf-833c-d4cf9d520427",
-            "9c452403-6b27-4c64-b7e1-702458aeed5a",
-            "a6db867b-dad2-401b-a845-5607eae7896a",
-            "afdc7dad-c3ac-4a4d-a2f5-8adfb8f9b255",
-            "b0cd6fde-4948-49ee-af5c-120bd4e1a30e",
-            "b1ac2e9a-3982-445f-a6da-0d76759e4c51",
-            "b28c80ce-a228-4620-8344-be1ef911821f",
-            "bfab2982-fb84-4c8e-81da-8c3125e09713",
-            "c4701d18-041c-44c1-9253-9fd7bed6e0e7",
-            "c4827711-cb7e-4f3c-85fc-879b71be26ba",
-            "ca61e6b8-4f6d-4887-a03b-551b51b5f8ac",
-            "cde9231b-7c7a-4fb7-baa6-ec47555b57f4",
-            "d483f661-c30a-4a2a-8fe6-10076f0b5ee1",
+            "03878276-f6e3-4780-acaa-d08bb08ef372",
+            "0747c054-b1a8-4298-aa8d-3dd21bbdd4bf",
+            "07df695f-f0a9-4e68-9dc1-235348a1ef7c",
+            "0d19198a-2ff8-47c4-a41d-ec4ebfaee585",
+            "1ebccd59-af3f-405b-a3b3-4241d84b3ba6",
+            "208b2249-5293-425a-9e18-e6459bba4144",
+            "23470aa3-3880-4154-a77f-c82d75c65c03",
+            "355d14de-3ea6-488d-ae4f-849a6c2a58be",
+            "36974cab-d3d1-4b56-a899-e690f078a722",
+            "36e93831-c445-49a1-b17d-e79dfe150865",
+            "3b17be75-b2b8-4968-a884-5b4fceca051c",
+            "40c6a0ff-ba81-430d-a168-3ad00a3eff77",
+            "45681f5d-b475-4277-9a7e-3376749af048",
+            "47725301-1921-4b2f-8861-b8303a8f0f99",
+            "48464fbf-6c30-4816-a0fa-800224a42b6e",
+            "4df2e6a8-eb25-4199-b498-07dab8afa4b9",
+            "4e2d0a13-babb-4ac2-8f64-78dd4c0d8aae",
+            "5106c8c5-874a-4152-b6b1-8850ea32b19f",
+            "58db11d2-1a04-4b50-9311-57e259b04eb4",
+            "6f370768-2416-40b6-b3f5-c305e03f1cb7",
+            "7d9cb3b3-744c-4525-b057-990086181069",
+            "85d1ed49-510d-4e21-8de2-11a6be178c7e",
+            "92be6f25-4a3c-4ddf-97f0-3f31f2ff8c95",
+            "9b1de01f-8dac-427c-804f-54c16837cf1e",
+            "9fff16bd-fa86-442d-bd38-3cede34c032d",
+            "af45d674-ec71-4071-b4cb-04963a781ae8",
+            "b22d73e0-ddcf-4b25-94c9-898e7a26e304",
+            "c0141728-3e91-41d8-a3ce-1c5a8f8916ff",
+            "c26c557e-7b95-44db-b466-d7550e16d9d0",
+            "c839062e-ede7-4b9a-9bf8-9e1d4addec5a",
+            "ca16cc8f-c344-4241-8566-50a73bf87bdf",
+            "ca3b9846-3b03-4cc0-b8a9-66b7d1a47229",
+            "d4fb175e-155a-4ade-96de-79347207ec75",
+            "d68a5831-cbec-488d-bfd1-37433b6f7b7a",
+            "e0c1f660-5e8c-4a8a-8d2f-eb1bb3d70126",
             "e25e49ed-743e-4219-8ebb-eee5e6758f29",
-            "e6ac9562-05e1-42d8-9ccd-78d75aab06a1",
-            "ecdea61f-c4aa-45eb-9b3e-e90ef581960c",
-            "f2ca27e1-2d03-44e5-82c0-6aa42712a0ba",
-            "f3d20949-5b8e-4610-a7c2-9d31883864fd"
+            "e3a90cee-43e0-4dc8-a755-e1060682953b",
+            "f245b523-8c4d-40c9-b624-6456538f94cc",
+            "face08ed-ad36-44e0-8aa4-c5b3d39903df",
+            "fdd3c513-6cf4-44b8-865c-1820a43190fd"
           ]
         }
       },
-      "retrieved_at": "2026-12-27T21:57:40Z",
-      "sha256": "c523b397f80cf4d118c257d87a39802208cfadc92fcb4cc8b17ef21592526a21"
+      "retrieved_at": "2026-12-27T22:40:59Z",
+      "sha256": "e30df2febc58083b5045dea2e717a3f724e3707d1131d2f8cefb12f84b542140"
     },
     {
       "provider": "EIA",
@@ -2738,7 +2738,7 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-27T21:57:39Z",
+      "retrieved_at": "2026-12-27T22:40:58Z",
       "sha256": "2e06460eb7c2c02779823645cbf09e6dcdfb38006b553b9f6d87fa25660a5a5d"
     },
     {
@@ -39146,7 +39146,7 @@
         "DCOILWTICO": "709d751fcced6edc3c4a8b97cba43dab3ac2ee356b5613a9638bdf3e815ce198"
       },
       "errors": {},
-      "retrieved_at": "2026-12-27T21:57:40Z",
+      "retrieved_at": "2026-12-27T22:40:58Z",
       "sha256": "14fcd881f3c8f428de02d030afe765d95dd4e9e49474b94006485d008c06c8d9"
     },
     {
@@ -39282,7 +39282,7 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-27T21:57:38Z",
+      "retrieved_at": "2026-12-27T22:40:58Z",
       "sha256": "428f3e58534ac017d58e43bbda87d613f94c673171c102d5b64ee97f86f3cc61"
     },
     {
@@ -40134,7 +40134,7 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-27T21:57:38Z",
+      "retrieved_at": "2026-12-27T22:40:58Z",
       "sha256": "0a75c7688ce928d2ef6ddcdda73f9b9e0e517d8f09d28b48aeb7da4d01140355"
     },
     {
@@ -40265,8 +40265,8 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-27T21:57:39Z",
-      "sha256": "beeab563d796eb5e4433ec954d6aaff1ef67c75a41dc24106885acefd9b21aba"
+      "retrieved_at": "2026-12-27T22:40:58Z",
+      "sha256": "9dcd6ba57e48d3c1451e66d3fe147a5573432eed5bfc487a766debfc697d8be3"
     },
     {
       "provider": "World Bank",
@@ -40570,17 +40570,50 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-27T21:57:38Z",
+      "retrieved_at": "2026-12-27T22:40:57Z",
       "sha256": "8176417ddb2b0341277e6c502742471b0ffa8423e502c664b3bc7a3c1a971609"
     }
   ],
   "history": {
-    "labels": 1190,
-    "groups": 148,
-    "digest": "457a58190be39de54e808c3657732d31b0cc6bf8a4f68015a2a8335fab403111",
+    "labels": 1179,
+    "groups": 147,
+    "digest": "7f4d675ac266c2ae9f66967caea057e14f99eb911d04d274e6ecb407f6cee5f2",
     "failures": []
   },
   "active": [
+    {
+      "id": "Polymarket:7737796",
+      "title": "Will 1 Fed rate hike happen in 2027?",
+      "domain": "Economy",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "f4d02b349330b04265a9fc142e842bb37c3efe44857fb57ea4e068fac59c4f30",
+      "p": 0.302418,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.33803027341886427,
+        "domain": 0.27765879540552213,
+        "lexical": 0.29156468177616185
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 147,
+        "domain": 43,
+        "lexical": 1
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T22:41:15Z",
+      "market_observed_at": "2026-12-27T22:40:48Z",
+      "market_p": 0.235,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737796",
+      "gap_pp": 6.742
+    },
     {
       "id": "Polymarket:7911547",
       "title": "Will Canada's annual inflation increase by ≤2.2% in December?",
@@ -40745,39 +40778,6 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/1132794",
       "gap_pp": -37.652
-    },
-    {
-      "id": "Polymarket:1250465",
-      "title": "Will South African inflation be greater than 5.0% in 2026?",
-      "domain": "Economy",
-      "close_at": "2027-01-21T04:59:00Z",
-      "terms_hash": "c7137e53a836b24d801140e378747076abc6ac8f9b9ce9bbffaae648a40fa6a3",
-      "p": 0.298597,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.3399929929119219,
-        "domain": 0.27789912840467207,
-        "lexical": 0.27789912840467207
-      },
-      "weights": {
-        "global_": 0.3333333333333333,
-        "domain": 0.3333333333333333,
-        "lexical": 0.3333333333333333
-      },
-      "prior_scored": 0,
-      "support": {
-        "global_": 148,
-        "domain": 43,
-        "lexical": 0
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2026-12-27T21:57:54Z",
-      "market_observed_at": "2026-12-27T21:57:29Z",
-      "market_p": 0.2145,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/1250465",
-      "gap_pp": 8.41
     },
     {
       "id": "Polymarket:7800131",
@@ -41308,6 +41308,39 @@
       "gap_pp": 11.224
     },
     {
+      "id": "Polymarket:1250465",
+      "title": "Will South African inflation be greater than 5.0% in 2026?",
+      "domain": "Economy",
+      "close_at": "2027-01-21T04:59:00Z",
+      "terms_hash": "c7137e53a836b24d801140e378747076abc6ac8f9b9ce9bbffaae648a40fa6a3",
+      "p": 0.298597,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3399929929119219,
+        "domain": 0.27789912840467207,
+        "lexical": 0.27789912840467207
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 148,
+        "domain": 43,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "market_observed_at": "2026-12-27T21:57:29Z",
+      "market_p": 0.2145,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1250465",
+      "gap_pp": 8.41
+    },
+    {
       "id": "Polymarket:3247712",
       "title": "Will no one dissent the January Fed decision?",
       "domain": "Economy",
@@ -41339,43 +41372,10 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/3247712",
       "gap_pp": -34.232
-    },
-    {
-      "id": "Polymarket:1250462",
-      "title": "Will South African inflation be between 4.1% and 4.4% in 2026?",
-      "domain": "Economy",
-      "close_at": "2027-01-21T04:59:00Z",
-      "terms_hash": "f5a13c7cdafe5f0f5dae93635e7e1073d01839ab5acff9671201751ec1336f9e",
-      "p": 0.298597,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.3399929929119219,
-        "domain": 0.27789912840467207,
-        "lexical": 0.27789912840467207
-      },
-      "weights": {
-        "global_": 0.3333333333333333,
-        "domain": 0.3333333333333333,
-        "lexical": 0.3333333333333333
-      },
-      "prior_scored": 0,
-      "support": {
-        "global_": 148,
-        "domain": 43,
-        "lexical": 0
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2026-12-27T21:57:54Z",
-      "market_observed_at": "2026-12-27T21:57:33Z",
-      "market_p": 0.003,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/1250462",
-      "gap_pp": 29.56
     }
   ],
   "skipped": [],
-  "locked": 32,
+  "locked": 33,
   "settled": 0,
   "scores": {
     "All": {
