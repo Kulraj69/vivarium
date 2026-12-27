@@ -161,11 +161,26 @@ def sec(raw,now):
     if not result: raise ValueError("empty SEC filing list")
     return result
 
+def statcan(raw,now):
+    payload=json.loads(raw)
+    records=payload if isinstance(payload,list) else [payload]
+    if len(records)!=1 or records[0].get("status")!="SUCCESS":raise ValueError("StatCan status")
+    obj=records[0]["object"]
+    if int(obj["vectorId"])!=41690973 or int(obj["productId"])!=18100004:raise ValueError("wrong StatCan vector")
+    vals=[]
+    for r in obj["vectorDataPoint"]:
+        if r.get("value") is None:continue
+        d=date.fromisoformat(r.get("refPerRaw") or r["refPer"])
+        if d.day!=1 or float(r["value"])<=0:raise ValueError("invalid CPI observation")
+        if d<now.date():vals.append((d.isoformat(),r["value"]))
+    return {"cpi_nsa":metric("Canada all-items CPI (not seasonally adjusted)","index",vals,now,70,min_points=120)}
+
 def collect(now=utc_now,fetch=get):
     t=now()
     # Each request uses a fixed provider endpoint and bounded schema; key never serialized.
     sources=[
       ("FRED","https://fred.stlouisfed.org/graph/fredgraph.csv",fred,None),
+      ("Statistics Canada","https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?"+urlencode({"vectorIds":'"41690973"',"startRefPeriod":"2010-01-01","endReferencePeriod":t.date().isoformat()}),statcan,None),
       ("World Bank","https://api.worldbank.org/v2/country/USA;CHN;IND;WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100&date=2010:"+str(t.year),wb,None),
       ("IMF","https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH/USA/CHN/IND/WEOWORLD",imf,None),
       ("GDELT","https://api.gdeltproject.org/api/v2/doc/doc?"+urlencode({"query":"(\"supply chain disruption\" OR \"trade tariffs\")","mode":"timelinevol","format":"json","timespan":"30d"}),gdelt,None),
