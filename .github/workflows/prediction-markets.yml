@@ -1,0 +1,54 @@
+name: Prediction market observatory
+on:
+  push:
+    branches: [main]
+    paths: ['rehoboam/prediction_markets.py','rehoboam/market_ledger.py','rehoboam/prediction_pairs.json','core_tests/test_prediction_markets.py','rehoboam/world_intelligence.py','rehoboam/independent_forecasts.py','rehoboam/native_forecasts.py','core_tests/test_independent_forecasts.py','rehoboam/specialists.py','rehoboam/market_specialists.py','rehoboam/research_release.py','core_tests/test_research_release.py','.github/workflows/prediction-markets.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '43 0,6,12,18 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: prediction-markets
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'Kulraj69/vivarium' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v5
+        with:
+          ref: prediction-data
+          path: publication
+      - run: pip install -r requirements-signals.txt
+      - run: python -m unittest core_tests.test_prediction_markets core_tests.test_independent_forecasts core_tests.test_research_release
+      - name: Observe markets, settle first forecasts and record provenance
+        run: |
+          python -m rehoboam.market_ledger publication/markets --identity "${{ github.run_id }}-${{ github.run_attempt }}" --run "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          cat publication/markets/README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Collect world intelligence and issue independent forecasts
+        env:
+          FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          python -m rehoboam.independent_forecasts publication/intelligence publication/markets --identity "${{ github.run_id }}-${{ github.run_attempt }}" --run "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          cat publication/intelligence/README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish research brief and prospective performance
+        run: |
+          python -m rehoboam.research_release publication
+          cat publication/research/README.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish market observations and outcome ledger
+        working-directory: publication
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- markets intelligence research
+          git commit -m "Observe public prediction markets ${{ github.run_id }}-${{ github.run_attempt }}"
+          git push origin HEAD:prediction-data

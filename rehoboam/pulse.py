@@ -78,7 +78,7 @@ def resolve(feed, now):
             .replace("{from30}", (today - timedelta(days=30)).isoformat()))
 
 
-def fetch_all(feeds, fetch, now, wait=time.sleep):
+def fetch_all(feeds, fetch, now, wait=time.sleep, clock=time.time):
     patient = {resolve(f, now) for f in feeds if f.params.get("patient")}
     hosts = {}
     for url in dict.fromkeys(resolve(f, now) for f in feeds):
@@ -90,7 +90,7 @@ def fetch_all(feeds, fetch, now, wait=time.sleep):
         tries = 3 if url in patient else 1
         for attempt in range(tries):
             try:
-                return url, (fetch(url), int(time.time()))
+                return url, (fetch(url), int(clock()))
             except HTTPError as exc:
                 error = exc
                 if exc.code != 429 or attempt == tries - 1:
@@ -139,8 +139,9 @@ def engine_health(root):
 
 def collect(root, now=None, fetch=download, feeds=PULSE, write=True, wait=time.sleep):
     root = Path(root)
+    clock = (lambda: now) if now else time.time  # receipt times follow the run's clock
     now = int(now or time.time())
-    bodies = fetch_all(feeds, fetch, now, wait)
+    bodies = fetch_all(feeds, fetch, now, wait, clock)
     report = dict(version=VERSION, checked=now, registered=len(registry()), feeds={})
     for feed in feeds:
         meta = dict(name=feed.name, domain=feed.domain, provider=feed.provider, unit=feed.unit,
