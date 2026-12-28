@@ -1,0 +1,31 @@
+/* Shared navigation and market reading layout. */
+:root{--paper:#f5f7f6;--ink:#142c2d;--muted:#586c6c;--line:#d9e2e1;--cream:white;--card:white;--green:#04705c;--pine:#04705c;--rust:#006954;--gold:#a27638}
+body{border-top:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header.desk{background:#102b29;color:white;width:100%;max-width:none;padding:0 max(3.5%,calc((100vw - 1360px)/2));min-height:70px;gap:32px;flex-wrap:nowrap;border:0}
+.desk .identity{font:500 29px/1 Georgia,serif;letter-spacing:-1.2px;color:#fffef2;display:flex;gap:12px;align-items:center;text-decoration:none}
+.desk .sun{width:31px;height:31px;background:repeating-conic-gradient(#e8c77d 0deg 5deg,transparent 5deg 15deg);border-radius:50%;position:relative}
+.desk .sun:before{content:"";position:absolute;inset:7px;border:1px solid #e8c77d;background:#102b29;border-radius:50%}
+.desk .sun:after{content:"";position:absolute;inset:13px;background:#e8c77d;border-radius:50%}
+.desk nav{display:flex;justify-content:flex-start;align-items:stretch;align-self:stretch;flex-wrap:nowrap;gap:26px;flex:1;overflow:auto;scrollbar-width:none}
+.desk nav a{display:flex;align-items:center;color:#c3d4d2;font-size:14px;white-space:nowrap;font-weight:500;position:relative;border:0}
+.desk nav a:hover,.desk nav a[aria-current]{color:white;text-decoration:none}
+.desk nav a[aria-current]:after{content:"";height:3px;background:#a7ead0;position:absolute;bottom:0;left:0;right:0}
+.desk .code{font-size:13px;color:#ecf6f2;border:1px solid #47635e;padding:7px 13px;border-radius:8px;white-space:nowrap}
+h1{font-size:clamp(40px,4.4vw,62px);letter-spacing:-.045em}h2{font-size:clamp(28px,3.2vw,39px)}
+.hero,.mast{padding:28px 0 24px;align-items:center}.hero p,.mast p{font-size:15px;max-width:65ch}
+.stats{padding:18px;background:white;border:1px solid var(--line);border-radius:13px}
+.stats .stat b,.stats .stat strong{font:600 clamp(26px,3vw,37px)/1.25 Arial,sans-serif;letter-spacing:-.03em}
+.section,.sect{border-top:1px solid var(--line);margin-top:24px}
+button,input,select,.badge,.pill{border-radius:8px}
+.source,.detail,.catalog,.card,.native,.eval article,.tablewrap{border-radius:13px}
+.catalog{background:white;border:1px solid var(--line);overflow:hidden}
+.market,.market:hover,.market[aria-pressed=true]{padding:16px}
+.market:hover,.market[aria-pressed=true]{background:#e8f5ee}
+.market[aria-pressed=true]{box-shadow:inset 3px 0 #04705c}
+.market .question,.forecast h3{font:600 17px/1.4 Arial,sans-serif}
+.forecast{background:white;padding:17px}.forecast:first-child{border-radius:11px 11px 0 0}
+.track,.track i{border-radius:6px}.track{background:#e2ebe8}
+.warn,.status-bad,.badge.warn,.pill.warn{color:#963921!important}
+#refresh{background:var(--pine);color:white;border:0;font-size:14px}
+@media(max-width:1010px){header.desk{gap:15px;flex-wrap:wrap;padding-top:15px}.desk nav{order:3;height:40px;flex:0 0 100%;gap:20px}.desk .identity{font-size:25px}}
+@media(max-width:600px){.market{padding:12px}.stats{gap:14px;padding:14px}.stats .stat{padding-left:6px}.stats .stat:nth-child(odd){padding-left:0}.hero,.mast{padding:20px 0;gap:15px}}

@@ -2,7 +2,7 @@
 
 **What did the model predict before the data came out?** Rehoboam publishes dated forecasts for oil, jobs, geopolitical news coverage and supply chains. Each estimate stays on the record when the outcome arrives.
 
-[Open the Atlas](https://kulraj69.github.io/vivarium/) · [Follow new forecasts and results](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/atlas.atom) · [Check the ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/CRISIS.md) · [Roadmap](docs/ROADMAP.md)
+[Open the Atlas](https://kulraj69.github.io/vivarium/) · [Explore regional trends](https://kulraj69.github.io/vivarium/trends.html) · [Follow new forecasts and results](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/atlas.atom) · [Check the ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/CRISIS.md) · [Roadmap](docs/ROADMAP.md)
 
 [![Rehoboam Forecast Atlas with an engraved globe, indicator histories and a dated Brent forecast](docs/atlas.jpg)](https://kulraj69.github.io/vivarium/)
 
@@ -40,6 +40,30 @@ python -m rehoboam.stress runs/stress
 python -m rehoboam.feed runs/stress
 ```
 
+## Regional trends and keyword research
+
+[Explore 12 countries](https://kulraj69.github.io/vivarium/trends.html?geo=ALL) · [Google Ads and X setup](docs/TRENDS.md) · [Public trends snapshot](https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/attention/latest.json)
+
+Select a trending Google search to see related headlines, other countries with the same term, links to X discussions and a search of observed markets. Browse Mastodon hashtags and Hacker News threads with their own metrics. The public collector runs on a two-hour schedule. Official X rankings require opt-in access. Import historical Google Ads Keyword Planner metrics privately in the browser to compare monthly demand with current search activity.
+
+## Prediction market observatory
+
+[Open the prediction market atlas](https://kulraj69.github.io/vivarium/markets.html) · [Public immutable evidence ledger](https://github.com/Kulraj69/vivarium/tree/prediction-data/markets) · [Integration architecture and research protocol](docs/PREDICTION_MARKETS.md)
+
+Polymarket, Kalshi and Manifold public read-only observations form a separate external intelligence layer: binary questions, UTC snapshots, domain filters, comparable history, large probability changes and first-observation settlement scoring. Market prices are not Rehoboam’s forecasts, and no orders, wallets or betting functions are included. Cross-provider disagreements are shown only for reviewed equivalent questions. The acquisition workflow runs four times daily.
+
+## Independent intelligence: prospective forecast experiment
+
+[Open the live independent forecasting lab](https://kulraj69.github.io/vivarium/intelligence.html) · [Evidence and scores](https://github.com/Kulraj69/vivarium/tree/prediction-data/intelligence) · [Model card and source register](docs/INDEPENDENT_FORECASTS.md)
+
+Rehoboam computes price-blind forecasts using historical terminal labels, a reviewed FRED policy-rate model and independent data-series forecasts. Every paired estimate is locked against a contemporaneous Polymarket observation of the identical contract. The engine learns from confirmed future outcomes by reweighting experts; Brier and log loss are measured on identical outcomes, never backfilled. World-source coverage includes FRED, World Bank, IMF, GDELT, EIA, USGS, Coinbase and Copernicus metadata, with conditional NASA FIRMS and EDGAR adapters. Metaculus remains permission-gated. The reference-class forecasts are experimental, not evidence of an edge.
+
+## Daily intelligence and public track record
+
+[**Read the daily intelligence brief**](https://kulraj69.github.io/vivarium/brief.html) · [**Audit live performance**](https://kulraj69.github.io/vivarium/brief.html#performance) · [Model cards & architecture](docs/DAILY_INTELLIGENCE.md) · [Atom feed](https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/research/daily/feed.atom)
+
+Rehoboam publishes the first successful UTC daily edition from its real world and market observations. Domain-specific models forecast jobless claims, US CPI, crude inventory, WTI spot, BTC daily close and earthquake counts, and abstain when data are unavailable. A rule-reviewed Canadian CPI challenger produces price-blind probabilities against two exact Polymarket contracts. Four separate prospective scorecards report Brier loss, log loss, calibration, model-band coverage and benchmark comparison only after real outcomes settle. The frozen research ledger, markdown editions and raw JSON live on the [prediction-data branch](https://github.com/Kulraj69/vivarium/tree/prediction-data/research). Current-vintage historical analogs are not proof of forecasting skill.
+
 ## Market microstructure for HFT research
 
 [Read the illustrated handbook](https://kulraj69.github.io/vivarium/handbook.html) · [GitHub documentation](docs/HFT.md) · [C++ replay and Python tools](hft/) · [Recorded run](https://github.com/Kulraj69/vivarium/actions/runs/51655054318)
@@ -47,6 +71,19 @@ python -m rehoboam.feed runs/stress
 Replay best quotes, measure local feature costs and compare midpoint versus microprice with simulated feed delays. On one historical AAPL session, the midpoint produced lower error across all ten comparisons. The separate weekly context service has explicit expiry. There is no order routing.
 
 ![AAPL replay across five feed delays](docs/figures/delay.svg)
+
+### Durable market capture and passive execution experiments
+
+[Passive execution research and charts](https://github.com/Kulraj69/vivarium/tree/execution-research/hft/execution-results) · [Live capture evidence ledger](https://github.com/Kulraj69/vivarium/tree/execution-research/hft/capture-ledger) · [Engineering methods](docs/EXECUTION_LAB.md)
+
+The next phase adds a rotating, disk-backed collector with independent wire replay, sealed manifests and quota controls, plus a passive post-only order study using visible execution messages, two queue-ahead assumptions, partial fills and ten-level liquidation. Bounded GitHub capture checks recur twice daily; continuous raw collection runs locally. The research remains read-only.
+
+### Exchange feeds and depth-10 execution research
+
+[Measured report and charts](https://github.com/Kulraj69/vivarium/tree/market-research/hft/results) · [Full architecture and reproduction guide](docs/MARKET_REPLAY.md) · [Research workflow](https://github.com/Kulraj69/vivarium/actions/workflows/market-research.yml)
+
+The next-phase research layer consumes Kraken and Coinbase public L2 updates with integrity checks and replays five public historical NASDAQ depth-10 samples. The latency study distinguishes feed delay from order-arrival delay and checks displayed liquidity, spread crossing and hypothetical fees. Actual input availability and results are published by CI; no raw provider data or orders are published.
+
 
 ## Oil research
 

@@ -1,0 +1,79 @@
+name: Market data and latency research
+on:
+  push:
+    branches: [main]
+    paths: ['hft/depth.py', 'hft/backtest.py', 'hft/feeds.py', 'hft/study.py', 'hft/report.py', 'hft/requirements.txt', 'hft/test_depth.py', '.github/workflows/market-research.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: market-research
+  cancel-in-progress: false
+jobs:
+  input:
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [AAPL, AMZN, GOOG, MSFT, INTC, kraken, coinbase]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r hft/requirements.txt
+      - run: python -m unittest discover -s hft
+      - name: Acquire actual data and run the study
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: |
+          mkdir -p runs/aggregate
+          python hft/study.py "$SOURCE" --directory runs/raw --seconds 45 --out "runs/aggregate/$SOURCE.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: market-${{ matrix.source }}
+          path: runs/aggregate/*.json
+          retention-days: 30
+  publish:
+    needs: input
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: market-*
+          merge-multiple: true
+          path: runs/aggregate
+      - name: Render aggregate results
+        run: |
+          python hft/report.py runs/aggregate runs/report --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" --commit "${{ github.sha }}"
+          cat runs/report/README.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: market-research-report
+          path: runs/report/
+          retention-days: 30
+      - uses: actions/checkout@v5
+        with:
+          ref: market-research
+          path: research-publication
+      - name: Publish only aggregates and charts to research branch
+        run: |
+          mkdir -p research-publication/hft/results
+          cp runs/report/* research-publication/hft/results/
+          cd research-publication
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hft/results
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish measured market research run ${{ github.run_id }}"
+          git push origin HEAD:market-research
