@@ -1,12 +1,12 @@
 # Rehoboam · prediction market observatory
 
-[Live dashboard](https://kulraj69.github.io/vivarium/markets.html) · [Acquisition run](https://github.com/Kulraj69/vivarium/actions/runs/52182649383) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/PREDICTION_MARKETS.md)
+[Live dashboard](https://kulraj69.github.io/vivarium/markets.html) · [Acquisition run](https://github.com/Kulraj69/vivarium/actions/runs/52247946014) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/PREDICTION_MARKETS.md)
 
-Observed 2026-12-27T22:40:57Z · 72 selected active questions · 8 immutable snapshots · 0 recent probability moves ≥10 pp.
+Observed 2026-12-28T07:28:00Z · 72 selected active questions · 9 immutable snapshots · 1 recent probability moves ≥10 pp.
 
 | Source | Status | Eligible | Confirmed |
 |---|---|---:|---:|
-| Polymarket | ok | 216 | 24 |
+| Polymarket | ok | 215 | 24 |
 | Kalshi | ok | 98 | 24 |
 | Manifold | ok | 83 | 24 |
 
@@ -14,6 +14,6 @@ Observed 2026-12-27T22:40:57Z · 72 selected active questions · 8 immutable sna
 
 **0 reviewed cross-source comparisons.** Different contract rules, thresholds or deadlines must not be combined.
 
-**117 first observations locked; 0 binary outcomes scored.** No historical backfill into the prospective ledger.
+**125 first observations locked; 0 binary outcomes scored.** No historical backfill into the prospective ledger.
 
 [Latest normalized JSON](latest.json) · [Immutable snapshots](snapshots/) · [First quote / outcome ledger](forecast-ledger.json)

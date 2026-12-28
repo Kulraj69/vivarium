@@ -1089,6 +1089,171 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/7737796",
       "gap_pp": 6.742
+    },
+    "Polymarket:616912": {
+      "id": "Polymarket:616912",
+      "title": "Will 10 Fed rate cuts happen in 2026?",
+      "domain": "Economy",
+      "close_at": "2027-01-01T04:59:00Z",
+      "terms_hash": "0719c1aa576d9e758dc37fc6286da321f29f3eb9a2c66399c5eb1e65d249edca",
+      "p": 0.317379,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3770937028281498,
+        "domain": 0.2807932310265259,
+        "lexical": 0.29425134087987936
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 108,
+        "domain": 44,
+        "lexical": 1
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-28T07:28:23Z",
+      "market_observed_at": "2026-12-28T07:27:51Z",
+      "market_p": 0.0015,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/616912",
+      "gap_pp": 31.588
+    },
+    "Polymarket:8030092": {
+      "id": "Polymarket:8030092",
+      "title": "Will China's monthly inflation increase by 0.0% in December?",
+      "domain": "Economy",
+      "close_at": "2027-01-08T01:30:00Z",
+      "terms_hash": "7443f6584cf2a2923838d7f7af4d3542b50f039c5da2a0f64708767560e450ce",
+      "p": 0.29049,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3770937028281498,
+        "domain": 0.2807932310265259,
+        "lexical": 0.21358196540465904
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 108,
+        "domain": 44,
+        "lexical": 7
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-28T07:28:23Z",
+      "market_observed_at": "2026-12-28T07:27:52Z",
+      "market_p": 0.28,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8030092",
+      "gap_pp": 1.049
+    },
+    "Polymarket:8030093": {
+      "id": "Polymarket:8030093",
+      "title": "Will China's monthly inflation increase by 0.1% in December?",
+      "domain": "Economy",
+      "close_at": "2027-01-08T01:30:00Z",
+      "terms_hash": "495a79719f9e6bdcfa037c93e796673469dcd11c9d700c76001876fb3a2dd0b3",
+      "p": 0.29049,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3770937028281498,
+        "domain": 0.2807932310265259,
+        "lexical": 0.21358196540465904
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 108,
+        "domain": 44,
+        "lexical": 7
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-28T07:28:23Z",
+      "market_observed_at": "2026-12-28T07:27:53Z",
+      "market_p": 0.305,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8030093",
+      "gap_pp": -1.451
+    },
+    "Polymarket:7780500": {
+      "id": "Polymarket:7780500",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $100 in December?",
+      "domain": "Energy",
+      "close_at": "2026-12-31T22:00:00Z",
+      "terms_hash": "5ce68a266af307fbd77abef2c87e0df347918ac9017c464c8ab12792da730d99",
+      "p": 0.199022,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3770937028281498,
+        "domain": 0.1256979009427166,
+        "lexical": 0.09427342570703745
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 108,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-28T07:28:23Z",
+      "market_observed_at": "2026-12-28T07:27:54Z",
+      "market_p": 0.0095,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7780500",
+      "gap_pp": 18.952
+    },
+    "Polymarket:2431417": {
+      "id": "Polymarket:2431417",
+      "title": "Will xAI have the best AI model at the end of December 2026?",
+      "domain": "Technology",
+      "close_at": "2027-01-01T04:59:00Z",
+      "terms_hash": "e3f25862a2c1d7f093fc56f41077e3333f19a64aafbfe11eb69cb104385d48f5",
+      "p": 0.500604,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3770937028281498,
+        "domain": 0.562359509969677,
+        "lexical": 0.562359509969677
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 108,
+        "domain": 34,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-28T07:28:23Z",
+      "market_observed_at": "2026-12-28T07:27:56Z",
+      "market_p": 0.0025,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/2431417",
+      "gap_pp": 49.81
     }
   },
   "resolutions": {},
@@ -1207,6 +1372,52 @@
       "issued_at": "2026-12-27T08:41:24Z",
       "source_hash": "14ece6a352c466386ecbb406df2479ee8cf17e5c4a905b7bcb3838875b1e4dfd",
       "frequency": "monthly"
+    },
+    "Coinbase Exchange:btc:2026-12-29": {
+      "id": "Coinbase Exchange:btc:2026-12-29",
+      "stream": "Coinbase Exchange:btc",
+      "title": "BTC-USD daily close above the latest recorded value?",
+      "threshold": 49249.08,
+      "threshold_date": "2026-12-27",
+      "unit": "USD",
+      "target_date": "2026-12-29",
+      "p": 0.5502735087262308,
+      "experts": {
+        "long": 0.46418338108882523,
+        "recent": 0.6363636363636364
+      },
+      "weights": {
+        "long": 0.5,
+        "recent": 0.5
+      },
+      "prior_scored": 0,
+      "historical_samples": 347,
+      "issued_at": "2026-12-28T07:28:23Z",
+      "source_hash": "439484b29482ebdc1b5b6d6d681296c3d2051605afd53d1bac2184e138393294",
+      "frequency": "daily"
+    },
+    "USGS:quakes:2026-12-29": {
+      "id": "USGS:quakes:2026-12-29",
+      "stream": "USGS:quakes",
+      "title": "Global M4.5+ earthquake count above the latest recorded value?",
+      "threshold": 18.0,
+      "threshold_date": "2026-12-27",
+      "unit": "events/day",
+      "target_date": "2026-12-29",
+      "p": 0.44155844155844154,
+      "experts": {
+        "long": 0.42857142857142855,
+        "recent": 0.45454545454545453
+      },
+      "weights": {
+        "long": 0.5,
+        "recent": 0.5
+      },
+      "prior_scored": 0,
+      "historical_samples": 26,
+      "issued_at": "2026-12-28T07:28:23Z",
+      "source_hash": "47ba740b452d6fad4169eb36621b41a1d3ae9cd5255d2d2cb6ba00a13b5fcb63",
+      "frequency": "daily"
     }
   },
   "native_resolutions": {}
