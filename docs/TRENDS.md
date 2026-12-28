@@ -6,6 +6,10 @@
 
 Choose a country, search the topic list and headlines, then select a row to see its evidence. **Search X** opens a live search for the term on X. **Find markets** searches the observed market questions for that text. Either search can have no results. Related stories provide context for an observed search spike. They cannot establish the cause of the spike or represent public opinion.
 
+The activity filters count rows in the selected feed, region and search results. **New entries** were absent from that feed’s previous successful sample. **Climbing** means a better rank than in that sample. Both filters require comparable observations. Open the topic to check the comparison timestamp in UTC.
+
+**Multi-country** finds the same normalized title in at least two countries on the same source. The match ignores case, repeated spaces and leading hash marks. It does not translate or infer related subjects. Select another country under **Across countries** to inspect its original feed row. The bars scale to the largest reported search bucket for that topic. A match alone cannot show which country saw the topic first.
+
 The country list covers India, the United States, the United Kingdom, Canada, Australia, Singapore, Japan, Germany, France, Brazil, South Africa and the United Arab Emirates. India is the default. All countries combines the covered country feeds and keeps each country's own positions. Repeated phrases in different countries remain separate. Global discussion sources display their own scope. Choosing a country from the global discussion view returns you to regional search topics.
 
 | Source | Unit | Scope and interpretation |
