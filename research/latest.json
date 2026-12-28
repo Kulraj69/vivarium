@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "research-observatory-v1",
-  "published_at": "2026-12-28T07:28:23Z",
-  "identity": "52247946014-1",
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52247946014",
+  "published_at": "2026-12-28T23:01:36Z",
+  "identity": "52404206463-1",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52404206463",
   "daily": {
     "schema": 1,
     "date": "2026-12-28",
@@ -748,41 +748,15 @@
     "settled": 0
   },
   "market_specialists": {
-    "active": [
-      {
-        "id": "canada-cpi-seasonal-v1:Polymarket:7911547",
-        "market_id": "Polymarket:7911547",
-        "title": "Will Canada's annual inflation increase by ≤2.2% in December?",
-        "domain": "Economy",
-        "version": "canada-cpi-seasonal-v1",
-        "family": "canada_cpi_seasonal",
-        "terms_hash": "1bf730b1cbdba9744c769a3bd2e64c2b50ead5e00e8f4bede0b9c693a1c9a330",
-        "issued_at": "2026-12-27T21:57:54Z",
-        "close_at": "2027-01-19T04:59:00Z",
-        "market_observed_at": "2026-12-27T21:57:28Z",
-        "market_p": 0.415,
-        "source_hash": "0a75c7688ce928d2ef6ddcdda73f9b9e0e517d8f09d28b48aeb7da4d01140355",
-        "source_url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690973%22&startRefPeriod=2010-01-01&endReferencePeriod=2026-12-27",
-        "target_date": "2026-12-01",
-        "threshold": 2.2,
-        "threshold_operator": "le",
-        "method": "Seasonal December CPI analogs, rounded to published one-decimal precision; delayed-release fallback not modeled.",
-        "p": 0.4444444444444444,
-        "support": 16,
-        "point": 2.3499999999999996,
-        "low": 2.0,
-        "high": 2.55,
-        "unit": "% CPI change"
-      }
-    ],
+    "active": [],
     "skipped": [],
     "locked": 2,
     "settled": 0
   },
   "performance": {
     "paired_reference_class": {
-      "locked": 38,
-      "pending": 38,
+      "locked": 45,
+      "pending": 45,
       "excluded": 0,
       "metrics": {
         "n": 0,
@@ -797,7 +771,7 @@
       },
       "groups": {
         "Economy": {
-          "locked": 17,
+          "locked": 21,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,
@@ -809,7 +783,7 @@
           "interval_n": 0
         },
         "Energy": {
-          "locked": 8,
+          "locked": 10,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,
@@ -821,7 +795,7 @@
           "interval_n": 0
         },
         "Technology": {
-          "locked": 8,
+          "locked": 9,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,
