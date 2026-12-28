@@ -2,7 +2,7 @@
 
 **What did the model predict before the data came out?** Rehoboam publishes dated forecasts for oil, jobs, geopolitical news coverage and supply chains. Each estimate stays on the record when the outcome arrives.
 
-[Open the Atlas](https://kulraj69.github.io/vivarium/) · [Follow new forecasts and results](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/atlas.atom) · [Check the ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/CRISIS.md) · [Roadmap](docs/ROADMAP.md)
+[Open the Atlas](https://kulraj69.github.io/vivarium/) · [Explore regional trends](https://kulraj69.github.io/vivarium/trends.html) · [Follow new forecasts and results](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/atlas.atom) · [Check the ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/CRISIS.md) · [Roadmap](docs/ROADMAP.md)
 
 [![Rehoboam Forecast Atlas with an engraved globe, indicator histories and a dated Brent forecast](docs/atlas.jpg)](https://kulraj69.github.io/vivarium/)
 
@@ -39,6 +39,12 @@ mkdir -p runs/stress
 python -m rehoboam.stress runs/stress
 python -m rehoboam.feed runs/stress
 ```
+
+## Regional trends and keyword research
+
+[Explore 12 countries](https://kulraj69.github.io/vivarium/trends.html?geo=ALL) · [Google Ads and X setup](docs/TRENDS.md) · [Public trends snapshot](https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/attention/latest.json)
+
+Select a trending Google search to see related headlines, other countries with the same term, links to X discussions and a search of observed markets. Browse Mastodon hashtags and Hacker News threads with their own metrics. The public collector runs on a two-hour schedule. Official X rankings require opt-in access. Import historical Google Ads Keyword Planner metrics privately in the browser to compare monthly demand with current search activity.
 
 ## Prediction market observatory
 
