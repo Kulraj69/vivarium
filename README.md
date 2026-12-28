@@ -198,6 +198,21 @@ python -c "from pathlib import Path; from vivarium_core.projection_ui import ren
 python -m unittest discover -s core_tests
 ```
 
+## Maintaining the public interface
+
+The six public pages share [navigation markup](vivarium_core/interface.py), [styles](demo/desk.css) and [navigation and UTC formatting](demo/desk.js). Atlas sections have a separate navigation bar. The daily brief and its [track record](https://kulraj69.github.io/vivarium/brief.html#performance) share one document.
+
+Run these commands from the repository root after editing the interface. The rebuild uses Pandoc for the handbook. The check can run without Pandoc.
+
+```sh
+python scripts/sync_interface.py
+python scripts/sync_interface.py --check
+```
+
+The rebuild embeds assets in the portable Atlas and handbook, updates the other four pages and versions their asset URLs. Commit the generated files together with the source changes. The [browser checks](scripts/check_desk_ui.cjs) compare navigation, content width, heading size and background at five viewport widths. They also test the track record deep link.
+
+## Atlas credits
+
 The map uses [Natural Earth 1:110m land](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson). Coordinates in [coasts.json](vivarium_core/coasts.json) are flattened longitude and latitude pairs in hundredths of a degree. The embedded fonts are subsets of [EB Garamond](https://github.com/google/fonts/tree/main/ofl/ebgaramond) under the [SIL Open Font License](vivarium_core/fonts/OFL.txt). See the [launch notes](docs/LAUNCH.md) for the first reader experiment and sample posts.
 
 ## Mood and emotion

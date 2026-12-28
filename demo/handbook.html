@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rehoboam · Market research handbook</title>
+<meta name="theme-color" content="#102b29"><title>Market research handbook · Rehoboam</title>
 <style>
 :root{--ink:#30261a;--wine:#872e21;--rule:#c9b698;--pine:#23594f}
 *{box-sizing:border-box}body{background:#f8f1df;color:var(--ink);margin:0;border-top:5px solid var(--wine);font:17px/1.65 Arial,sans-serif}
@@ -19,8 +19,285 @@ small{color:var(--wine);font:bold 12px/1.6 Arial;letter-spacing:.12em}select{col
 label{display:block;margin:12px 0 6px;font:22px Georgia}#ticks,.study p{font-size:14px}input{width:100%;accent-color:var(--wine);margin:12px 0}#reading{font:24px/1.4 Georgia;color:var(--pine)}
 @media(max-width:820px){main{display:block}nav{position:static;margin-bottom:32px}nav a{display:inline-block;margin:0 14px 0 0;font-size:15px}body{font-size:16px}.study{padding:14px}header{font-size:16px}#reading{font-size:21px}article p:has(svg){overflow:auto}svg{min-width:640px}}
 @media print{nav,header,.study{display:none}main{display:block;width:100%}body{background:white;font-size:12px}svg,table,pre{break-inside:avoid}pre{white-space:pre-wrap}a{color:inherit}}
-</style></head><body><header><b>✦ REHOBOAM</b><a href="https://kulraj69.github.io/vivarium/#oil">Open oil research</a><a href="https://github.com/Kulraj69/vivarium/tree/main/hft">GitHub</a></header>
-<main><nav aria-label="Contents"><small>FIELD GUIDE</small></nav><article><h1 id="rehoboam--market-research-handbook">Rehoboam · Market research handbook</h1>
+</style><style>/* Shared interface. Keep this last in the cascade on each public page. */
+:root {
+  color-scheme: light;
+  --ink:#142c2d; --muted:#526867; --line:#d9e3e0; --green:#046952;
+  --paper:#f5f7f6; --card:white; --navy:#102b29; --mint:#e7f5ee;
+  --gold:#966524; --red:#993e2b; --round:12px; --frame:min(1320px,92%);
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --serif:Georgia,"Times New Roman",serif;
+  --display:clamp(36px,4vw,52px);
+  /* Public research charts and the standalone reader also use these names. */
+  --pine:var(--green); --lime:var(--green); --rust:var(--green); --wine:var(--green);
+  --fog:var(--muted); --dim:var(--muted); --mono:var(--sans); --rule:var(--line);
+  --hot:var(--red); --cream:var(--card); --bg:var(--paper);
+}
+body {
+  margin:0; border:0; background:var(--paper); color:var(--ink);
+  font:15px/1.5 var(--sans); font-variant-numeric:tabular-nums;
+}
+[hidden]{display:none!important}
+body>main,body>main.wrap,body>footer,.desk-inner,#atlasSections {
+  width:var(--frame); max-width:none; margin-inline:auto;
+}
+body>footer {
+  padding:22px 0 32px; border-top:1px solid var(--line); color:var(--muted);
+  font:13px/1.6 var(--sans); letter-spacing:normal;
+}
+body>footer a, main a {color:var(--green)}
+:focus-visible{outline:3px solid #239b7b;outline-offset:2px}
+
+/* Navigation */
+header.desk {
+  display:block; background:var(--navy); color:white; width:100%; max-width:none;
+  padding:0; min-height:0; margin:0; border:0; font:14px/1.4 var(--sans);
+}
+.desk-inner {display:flex; align-items:center; justify-content:space-between; gap:36px; min-height:68px}
+.desk .identity {
+  display:flex; gap:11px; align-items:center; text-decoration:none;
+  font:500 29px/1 var(--serif); letter-spacing:-1.2px; color:#fffef2;
+}
+.desk .sun {
+  width:31px; height:31px; background:repeating-conic-gradient(#e8c77d 0deg 5deg,transparent 5deg 15deg);
+  border-radius:50%; position:relative;
+}
+.desk .sun:before,.desk .sun:after{content:"";position:absolute;border-radius:50%}
+.desk .sun:before{inset:7px;border:1px solid #e8c77d;background:var(--navy)}
+.desk .sun:after{inset:13px;background:#e8c77d}
+.desk nav,#atlasSections {
+  display:flex; justify-content:flex-start; align-items:stretch; flex-wrap:nowrap;
+  gap:26px; min-width:0; overflow-x:auto; scrollbar-width:none; position:static; order:initial;
+}
+.desk nav{margin:0;padding:0;align-self:stretch;flex:1;width:auto}
+.desk nav a,#atlasSections a {
+  display:flex; align-items:center; color:#c9dbd6; white-space:nowrap; font:500 14px/1.4 var(--sans);
+  position:relative; border:0; padding:0; margin:0; box-shadow:none; text-decoration:none;
+}
+.desk nav a:hover,.desk nav a[aria-current=page]{color:white}
+.desk nav a[aria-current=page]:after {
+  content:""; height:3px; background:#a7ead0; position:absolute; bottom:0; left:0; right:0;
+}
+.desk .code {
+  color:#ecf6f2; text-decoration:none; font:500 13px/1.4 var(--sans);
+  border:1px solid #52746e; padding:8px 13px; border-radius:8px; white-space:nowrap;
+}
+.desk .code:hover{background:#20423f}
+.desk nav a:focus-visible,#atlasSections a:focus-visible,.topic:focus-visible,.market:focus-visible{outline-offset:-3px}
+.desk a:focus-visible{outline-color:#a7ead0}
+.atlas-bar{background:white;border-bottom:1px solid var(--line)}
+#atlasSections{min-height:49px;gap:6px;align-items:center;padding:6px 0}
+#atlasSections a{color:var(--muted);padding:8px 11px;border-radius:7px;font-size:13px}
+#atlasSections a:hover,#atlasSections a[aria-current=page]{background:var(--mint);color:var(--green)}
+#atlasSections a[aria-current=page]{font-weight:650}
+#atlasSections #export{margin-left:auto;white-space:nowrap;padding:7px 12px;font-size:13px}
+
+/* Titles, filters and research cards */
+body main h1,.ms-title h1,#architecture h1,.mast h1 {
+  font:400 var(--display)/1.08 var(--serif);letter-spacing:-.045em;
+  margin:0;text-wrap:balance;
+}
+body main h2,#oil h2 {font:400 clamp(27px,2.55vw,34px)/1.14 var(--serif);letter-spacing:-.036em}
+main h3,main summary,#brief summary {font:600 16px/1.38 var(--sans);letter-spacing:-.012em}
+main>.mast,main>.hero,.ms-head {padding:30px 0 24px;align-items:center;gap:24px}
+.mast>div:first-child p,.hero>div:first-child p,.ms-title p {
+  font:15px/1.5 var(--sans);max-width:65ch;color:var(--muted);margin:8px 0 0;
+}
+.mast>.stamp,.hero>.edition {border:0;padding:0;text-align:right;min-width:0}
+.mast .stamp p,.hero .edition p {font:13px/1.4 var(--sans);margin:0 0 8px;color:var(--muted)}
+.hero>.edition .actions {justify-content:flex-end}
+.hero>.edition label {display:block;margin-bottom:4px}
+.eyebrow,.ms-label,.kicker:not(.alarm){letter-spacing:.08em}
+body:not([data-view=trends]) :is(input:not([type=range]),select,button,.button):not(.market,.indicator,#resync,#pauseOrbit,#closeFeed),.primary,.secondary,.search,select {
+  font:550 14px/1.4 var(--sans);border-radius:8px;
+}
+body:not([data-view=trends]) :is(input:not([type=range]),select,button,.button):not(.market,.indicator,.primary,#refresh,#follow,#resync,#pauseOrbit,#closeFeed) {
+  background:white;color:var(--ink);border:1px solid #cddbd7;padding:9px 13px;
+}
+body select,.filters input,.filters button,.actions button{min-height:42px;max-width:100%}
+body button.primary,body:not([data-view=trends]) #refresh,.ms-follow #follow {
+  background:var(--green);color:white;border:1px solid var(--green);min-height:42px;
+  padding:9px 16px;outline-offset:2px;
+}
+body button.primary:hover,body:not([data-view=trends]) #refresh:hover,.ms-follow #follow:hover{background:#004e3e}
+body select:hover,.filters input:hover,body:not([data-view=trends]) button:not(.indicator,.market):hover{border-color:var(--green)}
+.stats,.source,.detail,.catalog,.card,.native,.eval article,.tablewrap,.study,dialog,.panel,.signal {
+  background:white;border:1px solid var(--line);border-radius:var(--round);
+}
+.stats{padding:18px;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats .stat{min-width:0;padding:0 0 0 18px;overflow-wrap:anywhere}
+.stats .stat:first-child{padding:0}
+.stats .stat b,.stats .stat strong {
+  font:600 clamp(24px,2.5vw,34px)/1.25 var(--sans);letter-spacing:-.035em;color:var(--green);
+}
+.stats .stat small,.stats .stat span{font:13px/1.45 var(--sans);color:var(--muted)}
+.section,.sect{border-top:1px solid var(--line);margin-top:24px}
+.badge,.pill{border-radius:7px}
+.catalog{overflow:hidden}
+.market,.market:hover,.market[aria-pressed=true]{padding:16px}
+.market:hover,.market[aria-pressed=true],.topic[aria-pressed=true]{background:var(--mint)}
+.market[aria-pressed=true],.topic[aria-pressed=true]{box-shadow:inset 3px 0 var(--green)}
+.market .question,.forecast h3{font:600 17px/1.4 var(--sans)}
+.forecast{background:white;padding:17px}.forecast:first-child{border-radius:12px 12px 0 0}
+.track,.track i{border-radius:6px}.track{background:#e2ebe8}
+.warn,.status-bad,.badge.warn,.pill.warn{color:var(--red)!important}
+[data-view=handbook] main nav a{font:500 14px/1.55 var(--sans)}
+[data-view=handbook] main h1{margin:14px 0 20px}
+[data-view=handbook] main h2{border-top:1px solid var(--line)}
+[data-view=handbook] article{font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+
+/* Atlas */
+.ms-head{grid-template-columns:minmax(0,1fr) auto auto;text-align:left;border:0}
+.ms-title{grid-area:1/1}
+.ms-service{text-align:right}
+.ms-follow #follow{margin:0;outline:none}
+.ms-follow #follow:focus-visible {outline:3px solid #239b7b}
+.ms-console{padding:0 0 24px;gap:2%;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr)}
+.ms-left,#brief,.ms-strip,.oil-trial {
+  background:white;border:1px solid var(--line);border-radius:var(--round);min-width:0;
+}
+#brief,.oil-trial{padding:20px}
+.ms-left{overflow:hidden}
+.ms-left .between{border-bottom:1px solid var(--line);padding:14px 16px}
+.indicator{padding-right:14px}
+.indicator:hover,.indicator[aria-pressed=true]{background:var(--mint)}
+.ind-top,.ind-top b {font:600 clamp(16px,1.4vw,20px)/1.3 var(--sans);letter-spacing:-.02em}
+.book-no{font:500 13px/1.4 var(--sans);top:20px}
+.keynote,figcaption{font:13px/1.45 var(--sans);color:var(--muted)}
+.keynote{margin:14px 16px}
+#brief p,article p,.lead,#oilTerms,.ms-strip,.ms-strip a{font:15px/1.5 var(--sans)}
+[data-view=atlas] p,.signal .muted,.signal .mini{color:var(--muted)}
+#brief .note{font-size:13px}
+.verdict strong,.oil-model strong,.signal .prob {font:600 clamp(34px,3.15vw,48px)/1.15 var(--sans);letter-spacing:-.04em}
+.oil-model h3{font-style:normal}
+#oilInputs td:first-child,.oil-record b{font:600 15px/1.45 var(--sans)}
+#orbital #pauseOrbit{background:white;border:1px solid var(--line)}
+#pulse{
+  display:flex;align-items:center;overflow:auto;gap:20px;white-space:nowrap;
+  font:13px/1.4 var(--sans);padding:16px 0;border-bottom:1px solid var(--line);
+}
+#pulse a{color:var(--ink);display:flex;gap:7px;align-items:center;max-width:290px;flex:none}
+#pulse a:first-child,#pulse b{color:var(--green);font-weight:650}
+#pulse span{overflow:hidden;text-overflow:ellipsis}
+.invitation{border-bottom:1px solid var(--line)}
+[data-view=atlas] .block h1{margin:8px 0 16px}
+[data-view=atlas] .scroll{background:white;border-radius:var(--round);border:1px solid var(--line);padding:0 14px}
+[data-view=atlas] dialog{border:1px solid var(--line)}
+#topics button,#layers button {margin-bottom:6px}
+#topics button.active,#layers button[aria-pressed=true]{color:var(--green);background:var(--mint)}
+
+@media(max-width:1020px){
+  .desk-inner{gap:8px;flex-wrap:wrap;padding-top:12px}
+  .desk nav{order:3;flex:0 0 100%;height:44px;gap:22px}
+  .desk .identity{font-size:26px}
+  .desk .code{padding:7px 10px}
+  .ms-head{grid-template-columns:1fr auto;gap:14px}
+  .ms-title{grid-column:1/-1}
+  .ms-service{text-align:left}
+  .ms-console{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+  #brief{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+}
+@media(max-width:790px){
+  main>.mast,main>.hero,.ms-head{padding:22px 0 18px;gap:14px;grid-template-columns:minmax(0,1fr)}
+  .ms-head{grid-template-columns:1fr auto}
+  .mast>.stamp,.hero>.edition{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;flex-wrap:wrap}
+  .mast .stamp p,.hero .edition p{margin:0;flex:1;min-width:140px}
+  .hero>.edition p{flex-basis:100%}
+  .hero>.edition .actions{margin:0!important}
+  .hero>.edition select{width:auto;flex:1;min-width:140px}
+  .hero>.edition label{margin:0}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:14px}
+  .stats .stat{padding-left:10px}
+  .stats .stat:nth-child(odd){padding-left:0;border-left:0}
+  .market,.market:hover,.market[aria-pressed=true]{padding:12px}
+  .ms-console{display:flex;flex-direction:column;gap:14px}
+  .ms-world{order:0;width:min(70%,300px)}
+  .ms-left,#brief{display:block;width:100%;margin:0}
+  #brief,.oil-trial{padding:16px}
+  .ms-follow #follow{padding:9px 10px}
+  #atlasSections{gap:0}
+  .ind-top,.ind-top b{font-size:16px}
+  .indicator{padding-right:6px}
+  .ms-console #channels{column-gap:0}
+}
+@media print{header.desk,.atlas-bar{display:none}body{background:white}}
+
+/* Keep the same metrics, timestamps and table treatments in every report. */
+main .oil-door,main details summary{font:550 14px/1.45 var(--sans);color:var(--green)}
+main .market .bar{background:#dbe9e4;border-radius:4px;overflow:hidden}
+main .market .prob,main .ledger b,.eval b,.kpi b {
+  font:600 clamp(23px,2vw,30px)/1.2 var(--sans);letter-spacing:-.035em;
+}
+main .model .prob,main .native .prob,.detail .big{font:600 clamp(34px,3.15vw,48px)/1.15 var(--sans);letter-spacing:-.04em}
+main .source b{font:600 16px/1.4 var(--sans)}
+main .ledger article{border-radius:var(--round)}
+main .mast #status,.hero .edition #status,.statusLine #status{color:var(--muted);font-size:13px}
+main .mast #status.warn,main .mast #status.status-bad{color:var(--red)}
+.hero>.edition .actions{margin-top:0;gap:10px;align-items:center;flex-wrap:nowrap}
+.hero>.edition select{flex:1;min-width:0;padding-inline:8px}
+.hero>.edition .actions a{font-size:13px;white-space:nowrap}
+.hero>.edition .actions button{white-space:nowrap}
+[data-view=brief] main>.hero{grid-template-columns:minmax(0,1fr) minmax(340px,auto)}
+[data-view=handbook] main nav small{display:block}
+[data-view=handbook] .contents{align-self:start;position:sticky;top:18px}
+[data-view=handbook] .contents summary{padding:8px 0}
+[data-view=handbook] main .contents nav{position:static;margin:0}
+[data-view=handbook] .contents nav a{display:block;margin:0}
+@media(max-width:820px){
+  [data-view=handbook] .contents{position:static;margin-bottom:16px}
+  [data-view=handbook] main{padding-top:16px}
+  [data-view=brief] main>.hero{grid-template-columns:minmax(0,1fr)}
+  .hero>.edition{padding:0;text-align:left}
+  .hero>.edition .actions{width:100%;justify-content:flex-start;flex-wrap:wrap}
+  .hero>.edition select{min-width:130px}
+}
+@media(max-width:540px){
+  .desk-inner{padding:11px 0 7px;gap:9px}
+  .desk nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;height:auto}
+  .desk nav a{justify-content:center;min-height:36px;font-size:13px;border-radius:7px}
+  .desk nav a[aria-current=page]{background:#254c43;color:#cffbe9;font-weight:600}
+  .desk nav a[aria-current=page]:after{content:none}
+  .ms-console #channels{grid-template-columns:1fr}
+  .ms-console .indicator{padding:10px 14px}
+  .ms-console .ind-base svg{display:block;max-height:18px}
+  .ms-console .ind-base{font-size:12px}
+  .ms-console .ind-top b{font-size:18px}
+  .ms-world{width:min(83%,330px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><script>// The brief and its scorecard share a document. Keep deep links visible on narrow screens.
+(() => {
+  const utc = new Intl.DateTimeFormat('en-GB', {
+    timeZone:'UTC', day:'numeric', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit'
+  });
+  window.rehoboamUTC = value => {
+    const date = new Date(value);
+    return value != null && Number.isFinite(date.getTime()) ? utc.format(date)+' UTC' : '—';
+  };
+  function update() {
+    const nav = document.querySelector('.desk nav');
+    if (!nav) return;
+    if (document.body.dataset.view === 'brief') {
+      const page = location.hash === '#performance' ? 'record' : 'brief';
+      for (const item of nav.children) {
+        if (item.dataset.page === page) item.setAttribute('aria-current', 'page');
+        else item.removeAttribute('aria-current');
+      }
+    }
+    for (const container of document.querySelectorAll('.desk nav, #atlasSections')) {
+      const item = container.querySelector('[aria-current="page"]');
+      if (item && container.scrollWidth > container.clientWidth) {
+        const delta = item.getBoundingClientRect().left - container.getBoundingClientRect().left;
+        container.scrollLeft += delta - (container.clientWidth - item.offsetWidth) / 2;
+      }
+    }
+  }
+  window.addEventListener('DOMContentLoaded', update);
+  window.addEventListener('hashchange', () => requestAnimationFrame(update));
+  window.addEventListener('resize', update);
+})();
+</script></head><body data-view="handbook"><header class="desk"><div class="desk-inner"><a class="identity" href="https://kulraj69.github.io/vivarium/"><span class="sun" aria-hidden="true"></span>Rehoboam</a><nav aria-label="Main navigation"><a href="https://kulraj69.github.io/vivarium/" data-page="atlas">Atlas</a><a href="https://kulraj69.github.io/vivarium/trends.html" data-page="trends">Trends</a><a href="https://kulraj69.github.io/vivarium/mood.html" data-page="mood">Mood</a><a href="https://kulraj69.github.io/vivarium/markets.html" data-page="markets" aria-current="page">Markets</a><a href="https://kulraj69.github.io/vivarium/intelligence.html" data-page="forecasts">Forecasts</a><a href="https://kulraj69.github.io/vivarium/brief.html" data-page="brief">Daily brief</a><a href="https://kulraj69.github.io/vivarium/brief.html#performance" data-page="record">Track record</a></nav><a class="code" href="https://github.com/Kulraj69/vivarium">GitHub ↗</a></div></header>
+<main><details class="contents" open><summary>Contents</summary><nav aria-label="Contents"></nav></details><article><h1 id="rehoboam--market-research-handbook">Rehoboam · Market research handbook</h1>
 <p><a href="https://kulraj69.github.io/vivarium/#oil">Live oil research</a> · <a href="https://github.com/Kulraj69/vivarium/tree/main/hft">Code and tests</a> · <a href="https://github.com/Kulraj69/vivarium/blob/main/docs/ENERGY.md">Source register</a> · <a href="https://github.com/Kulraj69/vivarium/blob/main/docs/ARCHITECTURE.md">System design</a></p>
 <p><strong>How much does stale information hurt a short-horizon estimate?</strong> This project gives researchers a reproducible way to answer that question on quote data. A separate experiment asks whether inventories or flows improve a weekly Brent forecast. Both record what information was available when an estimate was made.</p>
 <p>The code runs offline with a generated fixture. The oil dashboard and the historical quote experiment are available now. The order-book workbench pictured below is a proposed interface. There is no exchange connection, order gateway, broker integration, trading recommendation or claim of live trading performance.</p>
@@ -661,11 +938,16 @@ label{display:block;margin:12px 0 6px;font:22px Georgia}#ticks,.study p{font-siz
 </table></div>
 <p><strong>Troubleshooting.</strong> If the ZIP importer rejects a session, check that it contains one matching message and order-book pair. A halt requires explicit session segmentation. Never remove a bad line and silently renumber the remaining data. If an input source is unavailable, inspect the public register and the workflow logs. If the web replay differs from a saved chart, compare the last observation date and Git commit. Historical revisions and rolling windows are expected.</p>
 <p>Rebuild the four figures with <code>python3 scripts/research_charts.py</code>. The script reads the frozen public launch ledger and aggregate quote results. It makes no network requests.</p>
+<h2 id="next-phase-exchange-research">Next-phase exchange research</h2>
+<p>See <a href="https://github.com/Kulraj69/vivarium/blob/main/docs/MARKET_REPLAY.md">Market replay architecture and execution study</a> and the <a href="https://github.com/Kulraj69/vivarium/tree/market-research/hft/results">measured results branch</a>. The research layer adds real L2 adapters, depth-10 historical snapshots and separate feed/order delay with spread and hypothetical costs. The first-stage C++ benchmark remains a separate measurement.</p>
 </article></main>
 <script>
-for(const h of document.querySelectorAll('h2')){
+const smallScreen=matchMedia('(max-width:820px)');
+function setContents(){ document.querySelector('.contents').open=!smallScreen.matches }
+setContents();smallScreen.addEventListener('change',setContents);
+for(const h of document.querySelectorAll('article h2')){
  const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;
- document.querySelector('nav').append(a)
+ document.querySelector('main nav').append(a)
 }
 const results=[{"horizon_ms": 100, "delay_ms": 0, "mid_mae_cents": 0.26701255900953064, "micro_mae_cents": 3.7557912745615107}, {"horizon_ms": 100, "delay_ms": 1, "mid_mae_cents": 0.2705753985926784, "micro_mae_cents": 3.7553166024536}, {"horizon_ms": 100, "delay_ms": 10, "mid_mae_cents": 0.28776609958136634, "micro_mae_cents": 3.758232216328937}, {"horizon_ms": 100, "delay_ms": 50, "mid_mae_cents": 0.3745212434310145, "micro_mae_cents": 3.786018603131725}, {"horizon_ms": 100, "delay_ms": 100, "mid_mae_cents": 0.48076066625100206, "micro_mae_cents": 3.831321916612718}, {"horizon_ms": 1000, "delay_ms": 0, "mid_mae_cents": 1.6790104213057808, "micro_mae_cents": 4.3888279175746066}, {"horizon_ms": 1000, "delay_ms": 1, "mid_mae_cents": 1.6785650663578873, "micro_mae_cents": 4.387504046084228}, {"horizon_ms": 1000, "delay_ms": 10, "mid_mae_cents": 1.688140197737597, "micro_mae_cents": 4.393391425208527}, {"horizon_ms": 1000, "delay_ms": 50, "mid_mae_cents": 1.7447893471096463, "micro_mae_cents": 4.421251133467277}, {"horizon_ms": 1000, "delay_ms": 100, "mid_mae_cents": 1.810991360114011, "micro_mae_cents": 4.458796033978806}];
 const delay=document.querySelector('#delay'),horizon=document.querySelector('#horizon');

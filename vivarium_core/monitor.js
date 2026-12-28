@@ -19,7 +19,7 @@ let data=payload.stress,chosen='energy',savedOnly=true;
 const anim=$('planet'),ctx=anim.getContext('2d'),PI=Math.PI,T=2*PI;
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 let angle=-.56,paused=motion.matches,pressed=null,prev=0;
-const roman=['I','II','III','IV'],ink='#47301d',gold='#997136',red='#892f25';
+const roman=['I','II','III','IV'],ink='#173a38',gold='#997136',red='#892f25';
 const R=348,tilt=.34,st=Math.sin(tilt),ct=Math.cos(tilt);
 const arc=(r,a,b,col,width=1)=>{ctx.beginPath();ctx.arc(0,0,r,a,b);ctx.strokeStyle=col;ctx.lineWidth=width;ctx.stroke()};
 const dot=(x,y,r,col)=>{ctx.beginPath();ctx.arc(x,y,r,0,T);ctx.fillStyle=col;ctx.fill()};
@@ -52,14 +52,14 @@ function engraving(){
   const shade=Math.floor(38*(1-z)+23*(a+b)+seed/2147483647*28);
   const hatch=(x+y)%6<2?37:0, waves=(y+Math.round(1.1*Math.cos(x*.06)))%7===0?29:0;
   const v=Math.max(0,shade+waves),u=Math.max(0,shade+hatch);
-  ocean[i]=rgb(245-v,234-v,199-v);land[i]=rgb(202-u,163-u,Math.max(25,102-u))
+  ocean[i]=rgb(236-v,246-v,243-v);land[i]=rgb(Math.max(12,133-u),192-u,170-u)
  }
  return ()=>{
   const offset=(Math.round(-angle*W/T)%W+W)%W;
   for(let i=0;i<pos.length;i++){
    const p=pos[i];if(p<0)continue;
    const val=mask[p+offset-(p%W+offset>=W?W:0)];
-   pixels[i]=val===2?rgb(90,62,31):val?land[i]:ocean[i]
+   pixels[i]=val===2?rgb(24,79,71):val?land[i]:ocean[i]
   }
   ctx.putImageData(img,500-R,500-R)
  }
@@ -72,7 +72,7 @@ function rose(x,y,r){
   ctx.rotate(PI/8);
   for(const side of [-1,1]){
    ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(side*r*.1,-r*.12);ctx.lineTo(0,-h);ctx.closePath();
-   ctx.strokeStyle=gold;ctx.stroke();ctx.fillStyle=side>0?ink:'#f3dfb2';ctx.fill()
+   ctx.strokeStyle=gold;ctx.stroke();ctx.fillStyle=side>0?ink:'#e8c77d';ctx.fill()
   }
  }
  dot(0,0,r*.085,red);ctx.restore()
@@ -91,13 +91,13 @@ function earth(){
    if(z<0){pen=false;continue}
    if(pen)ctx.lineTo(x,y);else ctx.moveTo(x,y);pen=true
   }
-  ctx.lineWidth=k===29?2:1.25;ctx.strokeStyle=k===29?'#832d2288':'#51361276';ctx.stroke()
+  ctx.lineWidth=k===29?2:1.25;ctx.strokeStyle=k===29?'#832d2288':'#144e4676';ctx.stroke()
  }
  for(const [lon,lat,name] of [[17,11,'A F R I C A'],[22,51,'E U R O P A'],[82,42,'A S I A'],[-58,-13,'A M E R I C A'],[-100,43,'A M E R I C A'],[134,-26,'A U S T R A L I A'],[72,-14,'I N D I C U S'],[-149,8,'P A C I F I C U S'],[-34,21,'A T L A N T I C U S']]){
   const [x,y,z]=project(angle+lon*PI/180,lat*PI/180);
   if(z<.56)continue;
   ctx.save();ctx.translate(x,y);ctx.rotate(.19*x/R);ctx.globalAlpha=Math.min(1,(z-.56)*6);
-  ctx.shadowBlur=4;ctx.shadowColor='#fff7de';label(name,0,0,20,'#311e0c');ctx.restore()
+  ctx.shadowBlur=4;ctx.shadowColor='#f5f7f6';label(name,0,0,20,'#173a38');ctx.restore()
  }
  for(const r of [348,353,363,382,389,414,422,436,440])arc(r,0,T,r%2?gold:ink,r===348||r===440?3:1.4);
  for(let j=0;j<360;j++){
@@ -112,11 +112,11 @@ function earth(){
   if(r){
    const a=start+(end-start)*r.p;
    arc(401,start,end,col+'23',19);arc(401,start,a,col,17);
-   dot(Math.cos(a)*401,Math.sin(a)*401,7,'#fae9c1')
+   dot(Math.cos(a)*401,Math.sin(a)*401,7,'#e4f2ed')
   }
   const x=464*Math.cos(center),y=464*Math.sin(center);
-  dot(x,y,27,ink);dot(x,y,25,k===chosen?red:'#f3e5c7');
-  label(roman[i],x,y,26,k===chosen?'#fff0d6':ink)
+  dot(x,y,27,ink);dot(x,y,25,k===chosen?red:'#eef5f2');
+  label(roman[i],x,y,26,k===chosen?'#eef8f6':ink)
  });
  ['N','E','S','W'].forEach((s,i)=>{
   const a=i*PI/2;rose(409*Math.sin(a),-409*Math.cos(a),43);
@@ -201,7 +201,7 @@ function render(){
  const healthy=keys.filter(k=>data.feeds[k].status==='ok').length;
  put('net',savedOnly?'Saved report':stale?'Updates delayed':healthy===4?'Monitoring · 4 sources':healthy+' of 4 sources current');
  $('net').parentNode.style.color=savedOnly||stale||healthy<4?'var(--hot)':'#315848';
- put('polled',dt(stamp(data.checked).slice(0,10))+' · '+stamp(data.checked).slice(-5)+' UTC');
+ put('polled',window.rehoboamUTC(data.checked*1000));
  const feed=data.feeds[chosen],m=info[chosen],box=$('brief');
  const f=target&&!feed.rows.some(row=>row.target===target)&&archive?.[chosen]||feed;
  const index=target?f.rows.findIndex(row=>row.target===target):f.rows.length-1;
@@ -245,7 +245,7 @@ function render(){
   const graph=el('div','');
   graph.innerHTML='<svg class="ms-trend" viewBox="0 0 302 92" role="img" aria-label="Observed history with dashed forecast thresholds"><defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="var(--tone)" stop-opacity=".23"/><stop offset="1" stop-color="var(--tone)" stop-opacity="0"/></linearGradient></defs>'+
     [5,32,59,86].map(v=>'<path d="M0 '+v+'H302" stroke="#92744740"/>').join('')+
-    limits.map(v=>'<path d="M0 '+Y(v)+'H302" stroke="#705531" stroke-dasharray="3 5"/>').join('')+
+    limits.map(v=>'<path d="M0 '+Y(v)+'H302" stroke="#365c56" stroke-dasharray="3 5"/>').join('')+
     '<path d="'+d+'V92H0Z" fill="url(#mist)"/><path d="'+d+'" stroke="var(--tone)" fill="none" stroke-width="1.8" stroke-linejoin="round"/><circle cx="302" cy="'+Y(a.at(-1)[1])+'" r="3" fill="var(--tone)"/></svg>';
   const dates=node('div','plot-label');dates.append(el('span',dt(a[0][0])),el('span',dt(a.at(-1)[0])));
   chartBox.append(graph,dates,node('span','stamp','Dashed threshold · '+limits.map(v=>amount(chosen,v)).join(' / ')));

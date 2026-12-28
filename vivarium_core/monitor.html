@@ -3,8 +3,8 @@
   <div class="ms-service"><div class="ms-label"><i class="lamp"></i><span id="net" role="status">Reading public ledger</span></div>
    <div><span id="polled"></span> <button id="resync" aria-label="Refresh crisis forecasts" title="Refresh forecasts">↻</button></div>
   </div>
-  <div class="ms-title"><div class="ms-label">Rehoboam &nbsp; · &nbsp; Observatory</div>
-   <h1>The Forecast <em>Atlas</em></h1>
+  <div class="ms-title">
+   <h1>Forecast atlas</h1>
    <p>Track four global indicators from forecast to outcome.</p></div>
   <div class="ms-follow"><button id="follow">Follow forecasts <span>+</span></button></div>
  </div>
@@ -27,11 +27,32 @@
     <canvas width="1000" height="1000" id="planet" aria-label="Rotating globe. Each numbered arc shows an indicator’s probability. Drag to rotate."></canvas>
     <button id="pauseOrbit" title="Pause or resume rotation" aria-label="Pause rotation"></button>
    </div>
-   <figcaption>Fig. I &nbsp; · &nbsp; Each arc shows a probability.</figcaption>
+   <figcaption>Each arc shows a forecast probability.</figcaption>
   </figure>
   <div class="ms-right" id="brief" aria-live="polite"></div>
  </div>
  <div id="compare" class="ms-strip"></div>
+<div id="pulse"><a href="https://kulraj69.github.io/vivarium/trends.html">Regional trends ↗</a></div>
+<script>
+(async()=>{
+ const strip=document.getElementById('pulse');
+ try{
+  const response=await fetch('https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/attention/latest.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(11000)});
+  if(!response.ok)return;
+  const d=await response.json();
+  if(d.schema!==1||!Array.isArray(d.feeds)||!Number.isFinite(Date.parse(d.published_at))||Date.now()-Date.parse(d.published_at)>21600000)return;
+  for(const [source,geo,label] of [['google','IN','India'],['google','US','US'],['mastodon','ALL','Mastodon'],['hn','ALL','HN']]){
+    const f=d.feeds.find(x=>x.source===source&&x.geo===geo&&x.status==='ok');
+    if(!f?.rows?.length)continue;
+    const r=f.rows.reduce((a,b)=>(b.value??-1)>(a.value??-1)?b:a);
+    const l=document.createElement('a'),b=document.createElement('b'),v=document.createElement('span');
+    l.href='https://kulraj69.github.io/vivarium/trends.html?'+new URLSearchParams({geo,source,topic:r.id});
+    l.title=r.title;b.textContent=label;v.textContent=r.title;l.append(b,v);strip.append(l);
+  }
+  const time=document.createElement('time');time.textContent=d.published_at.slice(0,16).replace('T',' ')+' UTC';strip.append(time);
+ }catch{}
+})();
+</script>
  <section class="ms-log">
   <div class="row"><div><div class="ms-label">Forecast audit</div><h2>Forecast ledger</h2></div>
   <div class="tools"><select id="filterDomain" aria-label="Filter predictions by domain"><option value="">All domains</option></select>
