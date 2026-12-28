@@ -22,12 +22,12 @@ widget='''<section class="study" aria-label="Explore the recorded AAPL results">
 <div id="reading" aria-live="polite"></div>
 <p>Both estimates use the same 22,454 decision times. The slider selects measured cases without interpolation.</p></section>'''
 doc=doc.replace('<table>', '<div class="scroll"><table>').replace('</table>','</table></div>')
-doc=doc.replace('Each entry is mean absolute error', 'Each entry is mean absolute error')
+doc=doc.replace('href="MARKET_REPLAY.md"', 'href="https://github.com/Kulraj69/vivarium/blob/main/docs/MARKET_REPLAY.md"')
 loc=doc.index('<div class="scroll">',doc.index('How delay changes forecast error'))
 doc=doc[:loc]+widget+doc[loc:]
 html='''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rehoboam · Market research handbook</title>
+<meta name="theme-color" content="#102b29"><title>Market research handbook · Rehoboam</title>
 <style>
 :root{--ink:#30261a;--wine:#872e21;--rule:#c9b698;--pine:#23594f}
 *{box-sizing:border-box}body{background:#f8f1df;color:var(--ink);margin:0;border-top:5px solid var(--wine);font:17px/1.65 Arial,sans-serif}
@@ -47,9 +47,12 @@ label{display:block;margin:12px 0 6px;font:22px Georgia}#ticks,.study p{font-siz
 @media(max-width:820px){main{display:block}nav{position:static;margin-bottom:32px}nav a{display:inline-block;margin:0 14px 0 0;font-size:15px}body{font-size:16px}.study{padding:14px}header{font-size:16px}#reading{font-size:21px}article p:has(svg){overflow:auto}svg{min-width:640px}}
 @media print{nav,header,.study{display:none}main{display:block;width:100%}body{background:white;font-size:12px}svg,table,pre{break-inside:avoid}pre{white-space:pre-wrap}a{color:inherit}}
 </style>__DESK_HEAD__</head><body data-view="handbook">__DESK_HEADER__
-<main><nav aria-label="Contents"><small>CONTENTS</small></nav><article><a href="https://github.com/Kulraj69/vivarium/tree/main/hft">Research code ↗</a> · <a href="https://kulraj69.github.io/vivarium/#oil">Oil research</a>'''+doc+'''</article></main>
+<main><details class="contents" open><summary>Contents</summary><nav aria-label="Contents"></nav></details><article>'''+doc+'''</article></main>
 <script>
-for(const h of document.querySelectorAll('h2')){
+const smallScreen=matchMedia('(max-width:820px)');
+function setContents(){ document.querySelector('.contents').open=!smallScreen.matches }
+setContents();smallScreen.addEventListener('change',setContents);
+for(const h of document.querySelectorAll('article h2')){
  const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;
  document.querySelector('main nav').append(a)
 }

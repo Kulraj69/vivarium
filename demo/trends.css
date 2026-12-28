@@ -108,3 +108,11 @@ dialog p{font-size:14px;margin:15px 0}dialog a{font-size:14px}
 @media(prefers-reduced-motion:no-preference){.primary,.topic,.activity{transition:background .14s ease,border-color .14s ease}}
 
 .topic .value,.change,.metrics b{overflow-wrap:anywhere;white-space:normal}.story{text-align:left}.top{justify-content:flex-start}.topic .title{unicode-bidi:plaintext}
+@media(max-width:710px){
+  .switch{flex-wrap:wrap;gap:6px;border:0}
+  .switch button{font:550 13px/1.4 var(--sans);padding:8px 10px;border-radius:8px;background:white;border:1px solid var(--line)}
+  .switch button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}
+  .availability{font-size:10px}
+  .controlRow .search{padding-inline:10px;font-size:14px;font-weight:400}
+  .search input{font-weight:400}
+}

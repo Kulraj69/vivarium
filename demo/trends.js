@@ -22,7 +22,7 @@ function link(label,url,cls='secondary'){
 function option(value,text){const o=el('option','',text);o.value=value;return o}
 function key(s){return String(s||'').normalize('NFKC').toLowerCase().trim().replace(/^#+/,'').replace(/\s+/g,' ')}
 function count(n){return Number.isFinite(n)?n.toLocaleString('en-US'):'—'}
-function date(s){const d=new Date(s);return Number.isFinite(+d)?d.toLocaleString('en-GB',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC':'—'}
+const date=window.rehoboamUTC;
 function when(s){const hours=(Date.now()-Date.parse(s))/3600000;if(!Number.isFinite(hours)||hours<0||hours>36)return date(s);return hours<1?Math.floor(hours*60)+'m ago':Math.floor(hours)+'h ago'}
 const labels={google:'Google Trends',x:'X / Twitter',mastodon:'Mastodon',hn:'Hacker News',ads:'Google Ads'};
 const units={google:'Est. searches',x:'Posts',mastodon:'Tag uses',hn:'Comments',ads:'Avg. monthly'};
@@ -77,7 +77,7 @@ function controls(){
   if(source!=='ads')$('sort').append(option('rising','Rank gain'));
   if(source==='ads')$('sort').append(option('bid','High bid'));
   if(!rowData().some(r=>r.compared))$('sort').querySelector('[value=rising]')?.remove();
-  $('q').placeholder=source==='google'?'Search topics and headlines…':source==='ads'?'Find a keyword…':'Search topics…';
+  $('q').placeholder=source==='google'?'Search topics…':source==='ads'?'Find a keyword…':'Search topics…';
   for(const b of $('tabs').children){
     const s=b.dataset.source;
     b.setAttribute('aria-pressed',s===source);

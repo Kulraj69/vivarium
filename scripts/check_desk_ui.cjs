@@ -38,6 +38,7 @@ const pages={
         });
         console.log(width,page,layout.measurements);
         assert.deepEqual(layout.links,['Atlas','Trends','Markets','Forecasts','Daily brief','Track record']);
+        assert(await p.locator('.desk nav').evaluate(e=>e.scrollWidth<=e.clientWidth+1),'Clipped destinations '+page+' '+width);
         assert(layout.visible,'Active link off screen '+page+' '+width);
         assert(layout.overflow<=1,'Overflow '+page+' '+width+' '+JSON.stringify(layout.offscreen));
         if(!reference)reference=layout.measurements;

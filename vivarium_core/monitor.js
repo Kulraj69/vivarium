@@ -201,7 +201,7 @@ function render(){
  const healthy=keys.filter(k=>data.feeds[k].status==='ok').length;
  put('net',savedOnly?'Saved report':stale?'Updates delayed':healthy===4?'Monitoring · 4 sources':healthy+' of 4 sources current');
  $('net').parentNode.style.color=savedOnly||stale||healthy<4?'var(--hot)':'#315848';
- put('polled',dt(stamp(data.checked).slice(0,10))+' · '+stamp(data.checked).slice(-5)+' UTC');
+ put('polled',window.rehoboamUTC(data.checked*1000));
  const feed=data.feeds[chosen],m=info[chosen],box=$('brief');
  const f=target&&!feed.rows.some(row=>row.target===target)&&archive?.[chosen]||feed;
  const index=target?f.rows.findIndex(row=>row.target===target):f.rows.length-1;

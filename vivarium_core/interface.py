@@ -1,6 +1,7 @@
 """Shared public navigation, baked into the HTML so links work without JS."""
 from pathlib import Path
 import re
+import hashlib
 
 DEMO = Path(__file__).resolve().parents[1] / "demo"
 SITE = "https://kulraj69.github.io/vivarium/"
@@ -42,4 +43,9 @@ def apply_interface(html, page):
     html, matched = re.subn(r'<header\b.*?</header>', header(page), html, count=1, flags=re.S)
     if not matched:
         raise ValueError(f"No header on {page}")
-    return html
+    def asset(match):
+        name = match.group(2)
+        revision = hashlib.sha256((DEMO / name).read_bytes()).hexdigest()[:12]
+        return f'{match.group(1)}="{name}?v={revision}"'
+
+    return re.sub(r'(href|src)="((?:desk|trends)\.(?:css|js))(?:\?v=[0-9a-f]+)?"', asset, html)
