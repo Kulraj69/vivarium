@@ -1,0 +1,1855 @@
+{
+ "attention_published": "2026-12-28T21:26:39Z",
+ "checked": 1798500198,
+ "curiosity": {
+  "articles": [
+   {
+    "title": ".xxx",
+    "url": "https://en.wikipedia.org/wiki/.xxx",
+    "views": 525713
+   },
+   {
+    "title": "King (2026 film)",
+    "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+    "views": 461954
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+    "views": 438901
+   },
+   {
+    "title": "Harry Potter (TV series)",
+    "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+    "views": 382687
+   },
+   {
+    "title": "Werwulf",
+    "url": "https://en.wikipedia.org/wiki/Werwulf",
+    "views": 320848
+   },
+   {
+    "title": "Clint Eastwood",
+    "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+    "views": 200954
+   },
+   {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+    "views": 185452
+   },
+   {
+    "title": "Dune: Part Three",
+    "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+    "views": 177691
+   },
+   {
+    "title": "Aakasamlo Oka Tara",
+    "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+    "views": 160797
+   },
+   {
+    "title": "Irandu Vaanam",
+    "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+    "views": 140748
+   },
+   {
+    "title": "Deaths in 2026",
+    "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+    "views": 140611
+   },
+   {
+    "title": "Bel Powley",
+    "url": "https://en.wikipedia.org/wiki/Bel_Powley",
+    "views": 138593
+   },
+   {
+    "title": "XXX: State of the Union",
+    "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
+    "views": 130230
+   },
+   {
+    "title": "Dominic McLaughlin",
+    "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
+    "views": 129529
+   },
+   {
+    "title": "Beau Greaves",
+    "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
+    "views": 125964
+   }
+  ],
+  "day": "2026-12-27",
+  "status": "ok"
+ },
+ "emotions": [
+  "anger",
+  "disgust",
+  "fear",
+  "joy",
+  "sadness",
+  "surprise",
+  "neutral"
+ ],
+ "history": [],
+ "indicators": {
+  "consumer_sentiment": {
+   "asof": "2026-11-01",
+   "info": "https://fred.stlouisfed.org/series/UMCSENT",
+   "name": "Consumer sentiment",
+   "note": "Monthly survey of US households; 1966 Q1 = 100",
+   "series": [
+    98.2,
+    98.4,
+    89.8,
+    93.2,
+    95.5,
+    96.8,
+    99.3,
+    99.8,
+    101.0,
+    89.1,
+    71.8,
+    72.3,
+    78.1,
+    72.5,
+    74.1,
+    80.4,
+    81.8,
+    76.9,
+    80.7,
+    79.0,
+    76.8,
+    84.9,
+    88.3,
+    82.9,
+    85.5,
+    81.2,
+    70.3,
+    72.8,
+    71.7,
+    67.4,
+    70.6,
+    67.2,
+    62.8,
+    59.4,
+    65.2,
+    58.4,
+    50.0,
+    51.5,
+    58.2,
+    58.6,
+    59.9,
+    56.7,
+    59.8,
+    64.9,
+    66.9,
+    62.0,
+    63.7,
+    59.0,
+    64.2,
+    71.5,
+    69.4,
+    67.8,
+    63.8,
+    61.3,
+    69.7,
+    79.0,
+    76.9,
+    79.4,
+    77.2,
+    69.1,
+    68.2,
+    66.4,
+    67.9,
+    70.1,
+    70.5,
+    71.8,
+    74.0,
+    71.7,
+    64.7,
+    57.0,
+    52.2,
+    52.2,
+    60.7,
+    61.7,
+    58.2,
+    55.1,
+    53.6,
+    51.0,
+    52.9,
+    56.4,
+    56.6,
+    53.3,
+    49.8,
+    44.8,
+    49.5,
+    55.2,
+    51.7,
+    48.1,
+    48.0,
+    51.5
+   ],
+   "series_from": "2019-06-01",
+   "source": "University of Michigan via FRED",
+   "status": "ok",
+   "unit": "index",
+   "value": 51.5
+  },
+  "crypto_fear_greed": {
+   "asof": "2026-12-28",
+   "info": "https://alternative.me/crypto/fear-and-greed-index/",
+   "label": "Extreme Fear",
+   "name": "Crypto Fear & Greed",
+   "note": "Composite of crypto volatility, momentum, volume and social signals",
+   "series": [
+    71.0,
+    74.0,
+    72.0,
+    67.0,
+    65.0,
+    70.0,
+    73.0,
+    71.0,
+    64.0,
+    59.0,
+    64.0,
+    61.0,
+    69.0,
+    57.0,
+    62.0,
+    53.0,
+    63.0,
+    55.0,
+    53.0,
+    59.0,
+    55.0,
+    63.0,
+    68.0,
+    50.0,
+    51.0,
+    54.0,
+    50.0,
+    48.0,
+    51.0,
+    51.0,
+    30.0,
+    30.0,
+    34.0,
+    37.0,
+    26.0,
+    34.0,
+    50.0,
+    28.0,
+    25.0,
+    28.0,
+    29.0,
+    32.0,
+    29.0,
+    28.0,
+    20.0,
+    13.0,
+    10.0,
+    10.0,
+    12.0,
+    11.0,
+    10.0,
+    12.0,
+    12.0,
+    11.0,
+    11.0,
+    11.0,
+    13.0,
+    11.0,
+    12.0,
+    10.0,
+    11.0,
+    19.0,
+    12.0,
+    12.0,
+    13.0,
+    6.0,
+    9.0,
+    8.0,
+    6.0,
+    7.0,
+    5.0,
+    5.0,
+    5.0,
+    7.0,
+    7.0,
+    6.0,
+    5.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    13.0,
+    14.0,
+    12.0,
+    10.0,
+    13.0,
+    15.0,
+    15.0,
+    16.0,
+    13.0
+   ],
+   "series_from": "2026-09-30",
+   "source": "Alternative.me",
+   "status": "ok",
+   "unit": "0\u2013100",
+   "value": 13.0
+  },
+  "news_tone": {
+   "status": "HTTPError"
+  },
+  "policy_uncertainty": {
+   "asof": "2026-12-27",
+   "info": "https://fred.stlouisfed.org/series/USEPUINDXD",
+   "name": "Economic policy uncertainty",
+   "note": "Daily count of US newspaper articles about policy uncertainty; noisy day to day",
+   "series": [
+    190.66,
+    164.67,
+    155.78,
+    158.49,
+    487.5,
+    249.48,
+    401.22,
+    579.15,
+    289.86,
+    303.13,
+    248.72,
+    145.67,
+    232.23,
+    236.44,
+    247.51,
+    244.8,
+    124.03,
+    401.55,
+    235.92,
+    478.84,
+    278.24,
+    263.76,
+    236.39,
+    248.71,
+    293.19,
+    330.89,
+    412.76,
+    200.49,
+    213.11,
+    195.41,
+    328.14,
+    248.39,
+    222.96,
+    480.4,
+    715.04,
+    553.9,
+    684.67,
+    358.19,
+    780.11,
+    669.0,
+    714.11,
+    318.82,
+    779.36,
+    418.62,
+    395.75,
+    504.54,
+    496.12,
+    975.1,
+    362.45,
+    672.21,
+    566.89,
+    561.4,
+    440.28,
+    252.36,
+    565.69,
+    342.13,
+    336.56,
+    445.53,
+    455.74,
+    265.25,
+    178.32,
+    682.53,
+    219.45,
+    729.35,
+    407.31,
+    189.97,
+    290.41,
+    854.15,
+    455.57,
+    438.61,
+    291.44,
+    366.66,
+    537.9,
+    320.45,
+    544.45,
+    642.47,
+    378.57,
+    305.42,
+    375.38,
+    624.05,
+    371.33,
+    809.45,
+    631.65,
+    453.74,
+    271.16,
+    576.49,
+    348.21,
+    439.51,
+    327.7,
+    558.52
+   ],
+   "series_from": "2026-09-29",
+   "source": "Baker, Bloom and Davis via FRED",
+   "status": "ok",
+   "unit": "index",
+   "value": 558.52
+  }
+ },
+ "model": {
+  "data": "GoEmotions (Apache 2.0)",
+  "licence": "MIT",
+  "repo": "SamLowe/roberta-base-go_emotions-onnx",
+  "revision": "90ee0c1c4796d370e68968687b8ba51fc11224f4"
+ },
+ "overall": {
+  "dominant": "joy",
+  "n": 3,
+  "polarity": 0.0085,
+  "shares": {
+   "anger": 0.0684,
+   "disgust": 0.0097,
+   "fear": 0.0035,
+   "joy": 0.1052,
+   "neutral": 0.7507,
+   "sadness": 0.015,
+   "surprise": 0.0474
+  },
+  "texts": 254
+ },
+ "regions": {
+  "AE": {
+   "dominant": "joy",
+   "n": 4,
+   "name": "United Arab Emirates",
+   "polarity": 0.009,
+   "shares": {
+    "anger": 0.0871,
+    "disgust": 0.0163,
+    "fear": 0.0031,
+    "joy": 0.1276,
+    "neutral": 0.7239,
+    "sadness": 0.0122,
+    "surprise": 0.0299
+   },
+   "topics": 4
+  },
+  "AU": {
+   "dominant": "joy",
+   "n": 10,
+   "name": "Australia",
+   "polarity": 0.0203,
+   "shares": {
+    "anger": 0.0554,
+    "disgust": 0.0116,
+    "fear": 0.0023,
+    "joy": 0.0981,
+    "neutral": 0.7964,
+    "sadness": 0.0085,
+    "surprise": 0.0277
+   },
+   "topics": 10
+  },
+  "CA": {
+   "dominant": "joy",
+   "n": 10,
+   "name": "Canada",
+   "polarity": 0.0381,
+   "shares": {
+    "anger": 0.0373,
+    "disgust": 0.0092,
+    "fear": 0.0019,
+    "joy": 0.0939,
+    "neutral": 0.8204,
+    "sadness": 0.0074,
+    "surprise": 0.0299
+   },
+   "topics": 10
+  },
+  "GB": {
+   "dominant": "joy",
+   "n": 10,
+   "name": "United Kingdom",
+   "polarity": 0.0487,
+   "shares": {
+    "anger": 0.0433,
+    "disgust": 0.0118,
+    "fear": 0.0028,
+    "joy": 0.1155,
+    "neutral": 0.7867,
+    "sadness": 0.0089,
+    "surprise": 0.031
+   },
+   "topics": 10
+  },
+  "IN": {
+   "dominant": "joy",
+   "n": 9,
+   "name": "India",
+   "polarity": 0.0585,
+   "shares": {
+    "anger": 0.0571,
+    "disgust": 0.01,
+    "fear": 0.0022,
+    "joy": 0.1361,
+    "neutral": 0.7356,
+    "sadness": 0.0083,
+    "surprise": 0.0508
+   },
+   "topics": 9
+  },
+  "SG": {
+   "dominant": "joy",
+   "n": 10,
+   "name": "Singapore",
+   "polarity": 0.0319,
+   "shares": {
+    "anger": 0.0585,
+    "disgust": 0.0139,
+    "fear": 0.0027,
+    "joy": 0.1157,
+    "neutral": 0.7722,
+    "sadness": 0.0088,
+    "surprise": 0.0282
+   },
+   "topics": 10
+  },
+  "US": {
+   "dominant": "joy",
+   "n": 10,
+   "name": "United States",
+   "polarity": -0.0086,
+   "shares": {
+    "anger": 0.0713,
+    "disgust": 0.012,
+    "fear": 0.0029,
+    "joy": 0.099,
+    "neutral": 0.7625,
+    "sadness": 0.0214,
+    "surprise": 0.0309
+   },
+   "topics": 10
+  },
+  "ZA": {
+   "dominant": "joy",
+   "n": 10,
+   "name": "South Africa",
+   "polarity": 0.0075,
+   "shares": {
+    "anger": 0.0487,
+    "disgust": 0.0109,
+    "fear": 0.0022,
+    "joy": 0.0781,
+    "neutral": 0.8289,
+    "sadness": 0.0088,
+    "surprise": 0.0223
+   },
+   "topics": 10
+  }
+ },
+ "sources": {
+  "hn": {
+   "dominant": "joy",
+   "n": 16,
+   "name": "Hacker News titles",
+   "polarity": 0.0107,
+   "shares": {
+    "anger": 0.0602,
+    "disgust": 0.0103,
+    "fear": 0.0028,
+    "joy": 0.0946,
+    "neutral": 0.7747,
+    "sadness": 0.0105,
+    "surprise": 0.0468
+   },
+   "status": "ok"
+  },
+  "mastodon": {
+   "dominant": "joy",
+   "n": 35,
+   "name": "Mastodon trending posts",
+   "polarity": -0.0111,
+   "shares": {
+    "anger": 0.0896,
+    "disgust": 0.0072,
+    "fear": 0.0053,
+    "joy": 0.115,
+    "neutral": 0.6945,
+    "sadness": 0.024,
+    "surprise": 0.0644
+   },
+   "status": "ok"
+  },
+  "news": {
+   "dominant": "joy",
+   "n": 212,
+   "name": "Trending-search headlines",
+   "polarity": 0.0258,
+   "shares": {
+    "anger": 0.0555,
+    "disgust": 0.0117,
+    "fear": 0.0025,
+    "joy": 0.1059,
+    "neutral": 0.783,
+    "sadness": 0.0105,
+    "surprise": 0.0309
+   },
+   "status": "ok"
+  }
+ },
+ "topics": [
+  {
+   "dominant": "joy",
+   "geo": "AE",
+   "n": 3,
+   "polarity": 0.0036,
+   "shares": {
+    "anger": 0.0877,
+    "disgust": 0.0159,
+    "fear": 0.003,
+    "joy": 0.1217,
+    "neutral": 0.7403,
+    "sadness": 0.0115,
+    "surprise": 0.0199
+   },
+   "topic": "al ahly vs al ittihad",
+   "value": 2000
+  },
+  {
+   "dominant": "joy",
+   "geo": "AE",
+   "n": 3,
+   "polarity": -0.002,
+   "shares": {
+    "anger": 0.0475,
+    "disgust": 0.0176,
+    "fear": 0.0043,
+    "joy": 0.0794,
+    "neutral": 0.7981,
+    "sadness": 0.0119,
+    "surprise": 0.0411
+   },
+   "topic": "ronit kanuga",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "AE",
+   "n": 3,
+   "polarity": 0.0515,
+   "shares": {
+    "anger": 0.0763,
+    "disgust": 0.0226,
+    "fear": 0.0027,
+    "joy": 0.1627,
+    "neutral": 0.6969,
+    "sadness": 0.0097,
+    "surprise": 0.0292
+   },
+   "topic": "porto vs nacional",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "AE",
+   "n": 3,
+   "polarity": -0.0169,
+   "shares": {
+    "anger": 0.1367,
+    "disgust": 0.0089,
+    "fear": 0.0022,
+    "joy": 0.1466,
+    "neutral": 0.6605,
+    "sadness": 0.0157,
+    "surprise": 0.0294
+   },
+   "topic": "marco jansen",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": 0.0124,
+   "shares": {
+    "anger": 0.0228,
+    "disgust": 0.0038,
+    "fear": 0.0018,
+    "joy": 0.0478,
+    "neutral": 0.9048,
+    "sadness": 0.0069,
+    "surprise": 0.0121
+   },
+   "topic": "roma",
+   "value": 1000
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": 0.0384,
+   "shares": {
+    "anger": 0.1102,
+    "disgust": 0.0208,
+    "fear": 0.0033,
+    "joy": 0.1836,
+    "neutral": 0.6466,
+    "sadness": 0.0109,
+    "surprise": 0.0246
+   },
+   "topic": "gta patch",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": 0.0524,
+   "shares": {
+    "anger": 0.0391,
+    "disgust": 0.007,
+    "fear": 0.002,
+    "joy": 0.1072,
+    "neutral": 0.8176,
+    "sadness": 0.0068,
+    "surprise": 0.0205
+   },
+   "topic": "connections hint",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": 0.0264,
+   "shares": {
+    "anger": 0.0488,
+    "disgust": 0.0076,
+    "fear": 0.0022,
+    "joy": 0.0927,
+    "neutral": 0.8182,
+    "sadness": 0.0078,
+    "surprise": 0.0227
+   },
+   "topic": "west aussie millionaire medley winner",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": 0.0034,
+   "shares": {
+    "anger": 0.0337,
+    "disgust": 0.0059,
+    "fear": 0.0014,
+    "joy": 0.0515,
+    "neutral": 0.8845,
+    "sadness": 0.007,
+    "surprise": 0.0159
+   },
+   "topic": "2026",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": 0.0446,
+   "shares": {
+    "anger": 0.0624,
+    "disgust": 0.0269,
+    "fear": 0.0027,
+    "joy": 0.1483,
+    "neutral": 0.723,
+    "sadness": 0.0118,
+    "surprise": 0.0249
+   },
+   "topic": "porto vs nacional",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": 0.0179,
+   "shares": {
+    "anger": 0.0718,
+    "disgust": 0.0144,
+    "fear": 0.0025,
+    "joy": 0.1166,
+    "neutral": 0.7522,
+    "sadness": 0.0099,
+    "surprise": 0.0326
+   },
+   "topic": "economy",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": 0.0265,
+   "shares": {
+    "anger": 0.0614,
+    "disgust": 0.0109,
+    "fear": 0.0022,
+    "joy": 0.1089,
+    "neutral": 0.7846,
+    "sadness": 0.0078,
+    "surprise": 0.0241
+   },
+   "topic": "ramco camping accident",
+   "value": 200
+  },
+  {
+   "dominant": "surprise",
+   "geo": "AU",
+   "n": 3,
+   "polarity": -0.0055,
+   "shares": {
+    "anger": 0.0496,
+    "disgust": 0.0111,
+    "fear": 0.0035,
+    "joy": 0.0677,
+    "neutral": 0.7815,
+    "sadness": 0.0089,
+    "surprise": 0.0777
+   },
+   "topic": "rockstar games gta vi",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "AU",
+   "n": 3,
+   "polarity": -0.0139,
+   "shares": {
+    "anger": 0.0544,
+    "disgust": 0.0077,
+    "fear": 0.0017,
+    "joy": 0.0569,
+    "neutral": 0.8505,
+    "sadness": 0.007,
+    "surprise": 0.0218
+   },
+   "topic": "weather adelaide",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 3,
+   "polarity": 0.0318,
+   "shares": {
+    "anger": 0.0259,
+    "disgust": 0.0087,
+    "fear": 0.0031,
+    "joy": 0.0757,
+    "neutral": 0.8493,
+    "sadness": 0.0061,
+    "surprise": 0.0312
+   },
+   "topic": "rockstar games gta vi",
+   "value": 1000
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 3,
+   "polarity": 0.0421,
+   "shares": {
+    "anger": 0.0375,
+    "disgust": 0.0082,
+    "fear": 0.0017,
+    "joy": 0.0949,
+    "neutral": 0.8349,
+    "sadness": 0.0055,
+    "surprise": 0.0174
+   },
+   "topic": "zac brown",
+   "value": 1000
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 3,
+   "polarity": 0.0322,
+   "shares": {
+    "anger": 0.0463,
+    "disgust": 0.0127,
+    "fear": 0.0023,
+    "joy": 0.1041,
+    "neutral": 0.7953,
+    "sadness": 0.0106,
+    "surprise": 0.0288
+   },
+   "topic": "vancouver international airport",
+   "value": 1000
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 3,
+   "polarity": 0.0526,
+   "shares": {
+    "anger": 0.0398,
+    "disgust": 0.0081,
+    "fear": 0.0013,
+    "joy": 0.1073,
+    "neutral": 0.8225,
+    "sadness": 0.0055,
+    "surprise": 0.0155
+   },
+   "topic": "porto vs nacional",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 3,
+   "polarity": -0.0077,
+   "shares": {
+    "anger": 0.0344,
+    "disgust": 0.0128,
+    "fear": 0.0014,
+    "joy": 0.0487,
+    "neutral": 0.8818,
+    "sadness": 0.0077,
+    "surprise": 0.0132
+   },
+   "topic": "demar derozan",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 2,
+   "polarity": 0.0623,
+   "shares": {
+    "anger": 0.0403,
+    "disgust": 0.0109,
+    "fear": 0.0017,
+    "joy": 0.1235,
+    "neutral": 0.7965,
+    "sadness": 0.0083,
+    "surprise": 0.0188
+   },
+   "topic": "michael garron hospital",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 3,
+   "polarity": 0.0854,
+   "shares": {
+    "anger": 0.0471,
+    "disgust": 0.0113,
+    "fear": 0.0019,
+    "joy": 0.1529,
+    "neutral": 0.7559,
+    "sadness": 0.0071,
+    "surprise": 0.0237
+   },
+   "topic": "guy ritchie",
+   "value": 200
+  },
+  {
+   "dominant": "surprise",
+   "geo": "CA",
+   "n": 3,
+   "polarity": 0.0514,
+   "shares": {
+    "anger": 0.0405,
+    "disgust": 0.0067,
+    "fear": 0.0019,
+    "joy": 0.1074,
+    "neutral": 0.7175,
+    "sadness": 0.0071,
+    "surprise": 0.119
+   },
+   "topic": "mexico",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 3,
+   "polarity": 0.0157,
+   "shares": {
+    "anger": 0.0202,
+    "disgust": 0.0046,
+    "fear": 0.0017,
+    "joy": 0.0496,
+    "neutral": 0.9052,
+    "sadness": 0.0073,
+    "surprise": 0.0113
+   },
+   "topic": "brennan othmann",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "CA",
+   "n": 2,
+   "polarity": 0.0148,
+   "shares": {
+    "anger": 0.0413,
+    "disgust": 0.0082,
+    "fear": 0.0022,
+    "joy": 0.0749,
+    "neutral": 0.8452,
+    "sadness": 0.0084,
+    "surprise": 0.0198
+   },
+   "topic": "daniel lillford",
+   "value": 100
+  },
+  {
+   "dominant": "surprise",
+   "geo": "GB",
+   "n": 3,
+   "polarity": 0.0171,
+   "shares": {
+    "anger": 0.0388,
+    "disgust": 0.0067,
+    "fear": 0.0021,
+    "joy": 0.0717,
+    "neutral": 0.7692,
+    "sadness": 0.0068,
+    "surprise": 0.1046
+   },
+   "topic": "weather forecast",
+   "value": 20000
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 3,
+   "polarity": -0.0127,
+   "shares": {
+    "anger": 0.0506,
+    "disgust": 0.0054,
+    "fear": 0.0011,
+    "joy": 0.0536,
+    "neutral": 0.8671,
+    "sadness": 0.0091,
+    "surprise": 0.013
+   },
+   "topic": "a tale of two cities 2026",
+   "value": 5000
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 3,
+   "polarity": 0.0286,
+   "shares": {
+    "anger": 0.0435,
+    "disgust": 0.0082,
+    "fear": 0.0014,
+    "joy": 0.0882,
+    "neutral": 0.8364,
+    "sadness": 0.0066,
+    "surprise": 0.0158
+   },
+   "topic": "rockstar games gta vi",
+   "value": 1000
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 3,
+   "polarity": 0.0137,
+   "shares": {
+    "anger": 0.0375,
+    "disgust": 0.0271,
+    "fear": 0.0034,
+    "joy": 0.0926,
+    "neutral": 0.7964,
+    "sadness": 0.0109,
+    "surprise": 0.032
+   },
+   "topic": "gian van veen",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 3,
+   "polarity": 0.1588,
+   "shares": {
+    "anger": 0.035,
+    "disgust": 0.0073,
+    "fear": 0.0052,
+    "joy": 0.2148,
+    "neutral": 0.7103,
+    "sadness": 0.0085,
+    "surprise": 0.019
+   },
+   "topic": "michael film",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 3,
+   "polarity": 0.0673,
+   "shares": {
+    "anger": 0.0346,
+    "disgust": 0.0072,
+    "fear": 0.0015,
+    "joy": 0.1165,
+    "neutral": 0.8185,
+    "sadness": 0.006,
+    "surprise": 0.0158
+   },
+   "topic": "daryl gurney",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 1,
+   "polarity": -0.0015,
+   "shares": {
+    "anger": 0.0227,
+    "disgust": 0.0048,
+    "fear": 0.0021,
+    "joy": 0.0341,
+    "neutral": 0.9178,
+    "sadness": 0.006,
+    "surprise": 0.0125
+   },
+   "topic": "rebecca ferguson",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 2,
+   "polarity": 0.1996,
+   "shares": {
+    "anger": 0.0536,
+    "disgust": 0.0123,
+    "fear": 0.003,
+    "joy": 0.2766,
+    "neutral": 0.619,
+    "sadness": 0.0081,
+    "surprise": 0.0273
+   },
+   "topic": "baywatch 2027",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 3,
+   "polarity": 0.0141,
+   "shares": {
+    "anger": 0.0653,
+    "disgust": 0.0226,
+    "fear": 0.0029,
+    "joy": 0.1163,
+    "neutral": 0.7527,
+    "sadness": 0.0113,
+    "surprise": 0.0289
+   },
+   "topic": "porto - nacional",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "GB",
+   "n": 3,
+   "polarity": 0.0021,
+   "shares": {
+    "anger": 0.0518,
+    "disgust": 0.0165,
+    "fear": 0.0051,
+    "joy": 0.0907,
+    "neutral": 0.78,
+    "sadness": 0.0152,
+    "surprise": 0.0407
+   },
+   "topic": "baywatch",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "IN",
+   "n": 3,
+   "polarity": 0.1084,
+   "shares": {
+    "anger": 0.0367,
+    "disgust": 0.0072,
+    "fear": 0.0018,
+    "joy": 0.1619,
+    "neutral": 0.7597,
+    "sadness": 0.0078,
+    "surprise": 0.0249
+   },
+   "topic": "porto vs nacional",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "IN",
+   "n": 3,
+   "polarity": 0.0789,
+   "shares": {
+    "anger": 0.0691,
+    "disgust": 0.0095,
+    "fear": 0.002,
+    "joy": 0.1675,
+    "neutral": 0.6133,
+    "sadness": 0.008,
+    "surprise": 0.1305
+   },
+   "topic": "mammootty",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "IN",
+   "n": 3,
+   "polarity": 0.0935,
+   "shares": {
+    "anger": 0.0442,
+    "disgust": 0.0085,
+    "fear": 0.0021,
+    "joy": 0.1561,
+    "neutral": 0.7585,
+    "sadness": 0.0078,
+    "surprise": 0.0228
+   },
+   "topic": "once upon a time in hollywood",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "IN",
+   "n": 3,
+   "polarity": 0.1014,
+   "shares": {
+    "anger": 0.1165,
+    "disgust": 0.0257,
+    "fear": 0.0037,
+    "joy": 0.2624,
+    "neutral": 0.5374,
+    "sadness": 0.0152,
+    "surprise": 0.0391
+   },
+   "topic": "viral video",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "IN",
+   "n": 3,
+   "polarity": 0.0794,
+   "shares": {
+    "anger": 0.0264,
+    "disgust": 0.0043,
+    "fear": 0.0015,
+    "joy": 0.1175,
+    "neutral": 0.8284,
+    "sadness": 0.0059,
+    "surprise": 0.0161
+   },
+   "topic": "roma",
+   "value": 200
+  },
+  {
+   "dominant": "surprise",
+   "geo": "IN",
+   "n": 3,
+   "polarity": -0.0241,
+   "shares": {
+    "anger": 0.062,
+    "disgust": 0.0087,
+    "fear": 0.0024,
+    "joy": 0.0577,
+    "neutral": 0.7879,
+    "sadness": 0.0087,
+    "surprise": 0.0727
+   },
+   "topic": "rahul gandhi",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "IN",
+   "n": 3,
+   "polarity": -0.022,
+   "shares": {
+    "anger": 0.0788,
+    "disgust": 0.0144,
+    "fear": 0.0024,
+    "joy": 0.0824,
+    "neutral": 0.7888,
+    "sadness": 0.0088,
+    "surprise": 0.0244
+   },
+   "topic": "dubai",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "IN",
+   "n": 3,
+   "polarity": 0.0566,
+   "shares": {
+    "anger": 0.0474,
+    "disgust": 0.0046,
+    "fear": 0.0021,
+    "joy": 0.117,
+    "neutral": 0.7182,
+    "sadness": 0.0062,
+    "surprise": 0.1045
+   },
+   "topic": "stranger things",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "IN",
+   "n": 3,
+   "polarity": 0.0544,
+   "shares": {
+    "anger": 0.0327,
+    "disgust": 0.0068,
+    "fear": 0.0018,
+    "joy": 0.102,
+    "neutral": 0.8279,
+    "sadness": 0.0062,
+    "surprise": 0.0225
+   },
+   "topic": "daniel radcliffe",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.0071,
+   "shares": {
+    "anger": 0.0842,
+    "disgust": 0.0187,
+    "fear": 0.0037,
+    "joy": 0.1237,
+    "neutral": 0.7352,
+    "sadness": 0.01,
+    "surprise": 0.0245
+   },
+   "topic": "china",
+   "value": 2000
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": -0.001,
+   "shares": {
+    "anger": 0.0662,
+    "disgust": 0.0195,
+    "fear": 0.0034,
+    "joy": 0.1008,
+    "neutral": 0.7569,
+    "sadness": 0.0127,
+    "surprise": 0.0405
+   },
+   "topic": "lao huo tang founder lawsuit",
+   "value": 1000
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.0182,
+   "shares": {
+    "anger": 0.0553,
+    "disgust": 0.0172,
+    "fear": 0.0041,
+    "joy": 0.1036,
+    "neutral": 0.7899,
+    "sadness": 0.0088,
+    "surprise": 0.0211
+   },
+   "topic": "standard chartered online banking disruption",
+   "value": 1000
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.0925,
+   "shares": {
+    "anger": 0.035,
+    "disgust": 0.0092,
+    "fear": 0.0017,
+    "joy": 0.1447,
+    "neutral": 0.7809,
+    "sadness": 0.0064,
+    "surprise": 0.0222
+   },
+   "topic": "singapore data breaches cybersecurity workload",
+   "value": 1000
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.0052,
+   "shares": {
+    "anger": 0.0593,
+    "disgust": 0.008,
+    "fear": 0.0017,
+    "joy": 0.0848,
+    "neutral": 0.8181,
+    "sadness": 0.0105,
+    "surprise": 0.0175
+   },
+   "topic": "andy lau saves jj lin",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.015,
+   "shares": {
+    "anger": 0.0308,
+    "disgust": 0.0045,
+    "fear": 0.0018,
+    "joy": 0.0582,
+    "neutral": 0.8856,
+    "sadness": 0.0061,
+    "surprise": 0.013
+   },
+   "topic": "yang di-pertuan agong",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.0121,
+   "shares": {
+    "anger": 0.1066,
+    "disgust": 0.0192,
+    "fear": 0.0037,
+    "joy": 0.151,
+    "neutral": 0.6378,
+    "sadness": 0.0094,
+    "surprise": 0.0722
+   },
+   "topic": "wet start to 2027",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.066,
+   "shares": {
+    "anger": 0.0398,
+    "disgust": 0.007,
+    "fear": 0.0018,
+    "joy": 0.1211,
+    "neutral": 0.8023,
+    "sadness": 0.0065,
+    "surprise": 0.0215
+   },
+   "topic": "politics",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.0474,
+   "shares": {
+    "anger": 0.0819,
+    "disgust": 0.0294,
+    "fear": 0.0036,
+    "joy": 0.1733,
+    "neutral": 0.6687,
+    "sadness": 0.011,
+    "surprise": 0.0321
+   },
+   "topic": "cuaca besok",
+   "value": 100
+  },
+  {
+   "dominant": "joy",
+   "geo": "SG",
+   "n": 3,
+   "polarity": 0.0563,
+   "shares": {
+    "anger": 0.0254,
+    "disgust": 0.0062,
+    "fear": 0.0019,
+    "joy": 0.0962,
+    "neutral": 0.8462,
+    "sadness": 0.0065,
+    "surprise": 0.0175
+   },
+   "topic": "downtown line",
+   "value": 100
+  },
+  {
+   "dominant": "anger",
+   "geo": "US",
+   "n": 3,
+   "polarity": -0.1358,
+   "shares": {
+    "anger": 0.1844,
+    "disgust": 0.0221,
+    "fear": 0.0024,
+    "joy": 0.0896,
+    "neutral": 0.6656,
+    "sadness": 0.0166,
+    "surprise": 0.0194
+   },
+   "topic": "duke vs arizona",
+   "value": 10000
+  },
+  {
+   "dominant": "joy",
+   "geo": "US",
+   "n": 3,
+   "polarity": 0.0253,
+   "shares": {
+    "anger": 0.0488,
+    "disgust": 0.0098,
+    "fear": 0.0025,
+    "joy": 0.0949,
+    "neutral": 0.8109,
+    "sadness": 0.0087,
+    "surprise": 0.0245
+   },
+   "topic": "kate middleton red manicure christmas",
+   "value": 5000
+  },
+  {
+   "dominant": "joy",
+   "geo": "US",
+   "n": 3,
+   "polarity": 0.0928,
+   "shares": {
+    "anger": 0.0705,
+    "disgust": 0.0215,
+    "fear": 0.002,
+    "joy": 0.1944,
+    "neutral": 0.678,
+    "sadness": 0.0077,
+    "surprise": 0.0259
+   },
+   "topic": "is amon ra st brown playing tonight",
+   "value": 5000
+  },
+  {
+   "dominant": "joy",
+   "geo": "US",
+   "n": 3,
+   "polarity": 0.0326,
+   "shares": {
+    "anger": 0.0208,
+    "disgust": 0.0043,
+    "fear": 0.0026,
+    "joy": 0.0684,
+    "neutral": 0.873,
+    "sadness": 0.0081,
+    "surprise": 0.0228
+   },
+   "topic": "bears path to top seed",
+   "value": 2000
+  },
+  {
+   "dominant": "joy",
+   "geo": "US",
+   "n": 3,
+   "polarity": -0.0012,
+   "shares": {
+    "anger": 0.0569,
+    "disgust": 0.0126,
+    "fear": 0.0017,
+    "joy": 0.0778,
+    "neutral": 0.8273,
+    "sadness": 0.0078,
+    "surprise": 0.0159
+   },
+   "topic": "porto fc",
+   "value": 500
+  },
+  {
+   "dominant": "anger",
+   "geo": "US",
+   "n": 3,
+   "polarity": -0.0333,
+   "shares": {
+    "anger": 0.0574,
+    "disgust": 0.0072,
+    "fear": 0.0027,
+    "joy": 0.0419,
+    "neutral": 0.8706,
+    "sadness": 0.0078,
+    "surprise": 0.0122
+   },
+   "topic": "karl-anthony towns victor wembanyama defense",
+   "value": 500
+  },
+  {
+   "dominant": "joy",
+   "geo": "US",
+   "n": 3,
+   "polarity": 0.0316,
+   "shares": {
+    "anger": 0.0646,
+    "disgust": 0.0147,
+    "fear": 0.003,
+    "joy": 0.122,
+    "neutral": 0.7682,
+    "sadness": 0.0081,
+    "surprise": 0.0194
+   },
+   "topic": "fc porto",
+   "value": 200
+  },
+  {
+   "dominant": "sadness",
+   "geo": "US",
+   "n": 3,
+   "polarity": -0.1588,
+   "shares": {
+    "anger": 0.113,
+    "disgust": 0.008,
+    "fear": 0.0057,
+    "joy": 0.0971,
+    "neutral": 0.5879,
+    "sadness": 0.1291,
+    "surprise": 0.0591
+   },
+   "topic": "stock market index",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "US",
+   "n": 1,
+   "polarity": 0.0431,
+   "shares": {
+    "anger": 0.0415,
+    "disgust": 0.0096,
+    "fear": 0.0037,
+    "joy": 0.1082,
+    "neutral": 0.7372,
+    "sadness": 0.0103,
+    "surprise": 0.0896
+   },
+   "topic": "julia garner",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "US",
+   "n": 3,
+   "polarity": 0.0177,
+   "shares": {
+    "anger": 0.0549,
+    "disgust": 0.0107,
+    "fear": 0.0023,
+    "joy": 0.0952,
+    "neutral": 0.8068,
+    "sadness": 0.0096,
+    "surprise": 0.0205
+   },
+   "topic": "homelessness",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": 0.041,
+   "shares": {
+    "anger": 0.0898,
+    "disgust": 0.0351,
+    "fear": 0.0028,
+    "joy": 0.1792,
+    "neutral": 0.6114,
+    "sadness": 0.0105,
+    "surprise": 0.0712
+   },
+   "topic": "highest paid ceo south africa",
+   "value": 10000
+  },
+  {
+   "dominant": "joy",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": 0.0806,
+   "shares": {
+    "anger": 0.0306,
+    "disgust": 0.0048,
+    "fear": 0.0011,
+    "joy": 0.1221,
+    "neutral": 0.8226,
+    "sadness": 0.005,
+    "surprise": 0.0139
+   },
+   "topic": "porto vs nacional",
+   "value": 2000
+  },
+  {
+   "dominant": "joy",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": 0.0019,
+   "shares": {
+    "anger": 0.0304,
+    "disgust": 0.0043,
+    "fear": 0.0022,
+    "joy": 0.0451,
+    "neutral": 0.8962,
+    "sadness": 0.0063,
+    "surprise": 0.0155
+   },
+   "topic": "porto fc",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": -0.0072,
+   "shares": {
+    "anger": 0.0725,
+    "disgust": 0.0156,
+    "fear": 0.0027,
+    "joy": 0.0944,
+    "neutral": 0.7836,
+    "sadness": 0.0108,
+    "surprise": 0.0203
+   },
+   "topic": "gta",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": -0.0039,
+   "shares": {
+    "anger": 0.0392,
+    "disgust": 0.0112,
+    "fear": 0.0028,
+    "joy": 0.0587,
+    "neutral": 0.8619,
+    "sadness": 0.0093,
+    "surprise": 0.0168
+   },
+   "topic": "fc porto",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": 0.0158,
+   "shares": {
+    "anger": 0.0272,
+    "disgust": 0.0037,
+    "fear": 0.0013,
+    "joy": 0.0533,
+    "neutral": 0.894,
+    "sadness": 0.0053,
+    "surprise": 0.0151
+   },
+   "topic": "globe soccer awards",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": 0.0087,
+   "shares": {
+    "anger": 0.0607,
+    "disgust": 0.0108,
+    "fear": 0.0023,
+    "joy": 0.0951,
+    "neutral": 0.791,
+    "sadness": 0.0125,
+    "surprise": 0.0276
+   },
+   "topic": "gil vicente vs arouca",
+   "value": 200
+  },
+  {
+   "dominant": "joy",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": 0.0107,
+   "shares": {
+    "anger": 0.0277,
+    "disgust": 0.0064,
+    "fear": 0.0017,
+    "joy": 0.053,
+    "neutral": 0.8925,
+    "sadness": 0.0065,
+    "surprise": 0.0121
+   },
+   "topic": "cody gakpo",
+   "value": 100
+  },
+  {
+   "dominant": "anger",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": -0.0478,
+   "shares": {
+    "anger": 0.0558,
+    "disgust": 0.01,
+    "fear": 0.0029,
+    "joy": 0.0348,
+    "neutral": 0.8655,
+    "sadness": 0.0139,
+    "surprise": 0.0171
+   },
+   "topic": "johannesburg metropolitan police department",
+   "value": 100
+  },
+  {
+   "dominant": "anger",
+   "geo": "ZA",
+   "n": 3,
+   "polarity": -0.0247,
+   "shares": {
+    "anger": 0.053,
+    "disgust": 0.0072,
+    "fear": 0.0021,
+    "joy": 0.0457,
+    "neutral": 0.8703,
+    "sadness": 0.0082,
+    "surprise": 0.0136
+   },
+   "topic": "siwelele new coaches",
+   "value": 100
+  }
+ ],
+ "version": "mood-v1"
+}
