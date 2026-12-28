@@ -2,7 +2,7 @@ name: Prediction observatory interface
 on:
   push:
     branches: [main]
-    paths: ['demo/markets.html','demo/intelligence.html','demo/brief.html','scripts/check_research_ui.cjs','scripts/check_intelligence_ui.cjs','scripts/check_prediction_ui.cjs','.github/workflows/prediction-interface.yml']
+    paths: ['demo/trends.*','scripts/check_trends_ui.cjs','demo/markets.html','demo/intelligence.html','demo/brief.html','scripts/check_research_ui.cjs','scripts/check_intelligence_ui.cjs','scripts/check_prediction_ui.cjs','.github/workflows/prediction-interface.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,6 +23,7 @@ jobs:
       - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_prediction_ui.cjs actual-observations/markets/latest.json
       - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_intelligence_ui.cjs actual-observations/intelligence/latest.json
       - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_research_ui.cjs actual-observations/research/latest.json
+      - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_trends_ui.cjs actual-observations/attention/latest.json
       - uses: actions/upload-artifact@v4
         with:
           name: prediction-observatory-screens
@@ -30,4 +31,5 @@ jobs:
             /tmp/prediction-markets*.png
             /tmp/intelligence*.png
             /tmp/research-*.png
+            /tmp/trends-*.png
           retention-days: 7
