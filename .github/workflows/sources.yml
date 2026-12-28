@@ -24,8 +24,10 @@ jobs:
       - name: Fetch and parse every pulse feed without writing
         if: ${{ !cancelled() }}
         run: python -m rehoboam.pulse --inspect
-      - name: Probe mood sources (temporary)
+      - name: Score mood on the live trends snapshot without writing (temporary)
         if: ${{ !cancelled() }}
         run: |
-          pip install --quiet onnxruntime tokenizers numpy
-          python scripts/probe_mood.py
+          pip install --quiet -r requirements-mood.txt
+          curl -sSf -o /tmp/attention.json https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/attention/latest.json
+          python -m unittest core_tests.test_mood
+          python -m rehoboam.mood --inspect --attention /tmp/attention.json --model /tmp/model
