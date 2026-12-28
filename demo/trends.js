@@ -37,7 +37,7 @@ const info={
 const globalSources=['mastodon','hn'];
 const params=new URLSearchParams(location.search);
 let source=Object.hasOwn(labels,params.get('source'))?params.get('source'):'google';
-let geo=params.get('geo')||'IN',current=params.get('topic'),limit=25;
+let geo=params.get('geo')||'IN',current=params.get('topic'),limit=25,activity="all";
 let snapshot=null,planner=[],fileRegion='',loadError=false;
 const nameOf=g=>snapshot?.regions.find(r=>r.geo===g)?.name||g;
 const feeds=()=>snapshot?.feeds||[];
@@ -63,7 +63,7 @@ function route(){
   history.replaceState(null,'',location.pathname+'?'+p.toString());
 }
 function choose(s,id=null){
-  source=s;current=id;limit=25;$('q').value='';
+  source=s;current=id;limit=25;activity='all';$('q').value='';
   controls();render();
 }
 function controls(){
@@ -78,19 +78,48 @@ function controls(){
   if(source==='ads')$('sort').append(option('bid','High bid'));
   if(!rowData().some(r=>r.compared))$('sort').querySelector('[value=rising]')?.remove();
   $('q').placeholder=source==='google'?'Search topics and headlines…':source==='ads'?'Find a keyword…':'Search topics…';
-  for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.source===source);
-}
-function highlights(){
-  const box=$('highlights');box.replaceChildren();
-  const choices=[['google',geo==='ALL'?'Search spotlight':nameOf(geo)+' searches'],['mastodon','Most used · Mastodon'],['hn','Most discussed · HN']];
-  for(const [s,title] of choices){
-    const r=highest(rowData(s,geo));if(!r)continue;
-    const b=button('focus','',()=>{choose(s,r.id);if(matchMedia('(max-width:790px)').matches)$('detail').scrollIntoView({block:'start'});else $('tabs').scrollIntoView({block:'nearest'})});
-    const line=el('div','subline');
-    line.append(el('strong','',value(r)),el('span','',s==='google'?'Est. searches · '+r.geo:s==='hn'?'Comments in thread':'Uses · '+r.days.at(-1).day.slice(5)));
-    const top=badge(s,title);top.className='top';
-    b.append(top,el('b','',r.title),line);box.append(b);
+  for(const b of $('tabs').children){
+    const s=b.dataset.source;
+    b.setAttribute('aria-pressed',s===source);
+    b.replaceChildren(labels[s]);
+    if(snapshot&&s==='x'&&!rowData(s).length)b.append(el('span','availability','Unavailable'));
+    if(s==='ads'&&!planner.length)b.append(el('span','availability','Import'));
+    if(s===source){
+      const nav=$('tabs');
+      nav.scrollLeft+=b.getBoundingClientRect().left-nav.getBoundingClientRect().left-(nav.clientWidth-b.offsetWidth)/2;
+    }
   }
+}
+// Rank changes only make sense when the provider returned a prior regional sample.
+function highlights(rows){
+  const box=$('highlights');box.replaceChildren();
+  box.hidden=!rows.length||source==='ads';
+  if(box.hidden){activity='all';return rows}
+  const choices=[['all',geo==='ALL'&&!globalView()?'All entries':'All topics',rows]];
+  if(rows.some(r=>r.compared)){
+    choices.push(['new','New entries',rows.filter(r=>r.compared&&diff(r)===null)],
+                 ['up','Climbing',rows.filter(r=>r.compared&&diff(r)>0)]);
+  }
+  if(!globalView()){
+    const countries=new Map();
+    for(const r of rowData(source,'ALL')){
+      const title=key(r.title);
+      if(!countries.has(title))countries.set(title,new Set());
+      countries.get(title).add(r.geo);
+    }
+    choices.push(['multi','Multi-country',rows.filter(r=>countries.get(key(r.title)).size>1)]);
+  }
+  box.hidden=choices.length===1;
+  if(!choices.some(([id,,list])=>id===activity&&list.length))activity='all';
+  for(const [id,label,list] of choices){
+    const b=button('activity','',()=>{
+      activity=id;current=null;limit=25;render();
+      box.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
+    });
+    b.dataset.activity=id;b.setAttribute('aria-pressed',id===activity);b.disabled=!list.length;
+    b.append(el('span','',label),el('strong','',count(list.length)));box.append(b);
+  }
+  return choices.find(([id])=>id===activity)[2];
 }
 function regionSelect(){
   $('fileGeo').replaceChildren(...(snapshot?.regions||[]).map(r=>option(r.geo,r.name)));
@@ -136,9 +165,9 @@ function emptyState(){
 }
 function diff(r){return Number.isFinite(r.prior_rank)?r.prior_rank-r.rank:null}
 function render(){
-  highlights();
   const q=key($('q').value),sort=$('sort').value;
-  const rows=rowData().filter(r=>!q||key(r.title).includes(q)||r.news?.some(n=>key(n.title).includes(q)));
+  const matches=rowData().filter(r=>!q||key(r.title).includes(q)||r.news?.some(n=>key(n.title).includes(q)));
+  const rows=highlights(matches);
   const withRank=rows.some(r=>r.compared);
   rows.sort((a,b)=>{
     if(sort==='az')return a.title.localeCompare(b.title);
@@ -216,7 +245,22 @@ function detail(r){
   }
   if(['google','x','ads'].includes(s)){
     const related=rowData(s==='ads'?'google':s,'ALL').filter(o=>key(o.title)===key(r.title)&&o.id!==r.id);
-    if(related.length){const b=section(s==='ads'?'Same search in Google Trends':'Also appearing in');for(const o of related)b.append(place(nameOf(o.geo),value(o)+' · #'+o.rank));p.append(b)}
+    if(related.length){
+      const b=section(s==='ads'?'Same search in Google Trends':'Across countries');
+      const others=s==='ads'?related:[r,...related.filter(o=>o.geo!==r.geo)];
+      const max=Math.max(1,...others.map(o=>o.value||0));
+      for(const o of others.sort((a,b)=>(b.value||0)-(a.value||0))){
+        const item=button('country','',()=>{geo=o.geo;choose(o.source,o.id);$('detail').scrollIntoView({block:'nearest'})});
+        item.append(el('span','',nameOf(o.geo)),el('strong','',value(o)+' · #'+o.rank));
+        if(s!=='x'&&o.value){
+          const meter=el('span','meter'),fill=el('i');
+          fill.style.width=(100*o.value/max)+'%';meter.append(fill);item.append(meter);
+        }
+        if(o===r){item.setAttribute('aria-current','true');item.disabled=true}
+        b.append(item);
+      }
+      p.append(b);
+    }
     const ad=s==='ads'?r:planner.find(a=>a.geo===r.geo&&key(a.title)===key(r.title));
     if(ad){
       const b=section('Keyword Planner · '+nameOf(ad.geo));
@@ -317,7 +361,7 @@ async function refresh(){
 }
 $('geo').onchange=()=>{if($('geo').value!=='GLOBAL'){geo=$('geo').value;choose(globalView()?'google':source)}};
 $('tabs').onclick=e=>{const b=e.target.closest('[data-source]');if(b)choose(b.dataset.source)};
-$('q').oninput=()=>{limit=25;current=null;render()};
+$('q').oninput=()=>{activity='all';limit=25;current=null;render()};
 $('sort').onchange=()=>{limit=25;current=null;render()};
 $('openImport').onclick=openImport;$('apply').onclick=importFile;$('dismiss').onclick=()=>$('importer').close();
 $('refresh').onclick=refresh;

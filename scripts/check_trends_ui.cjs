@@ -18,6 +18,18 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
   assert.equal(await p.locator('#geo option').count(),data.regions.length+1);
   assert.equal(await p.locator('#list .topic').count(),feed('IN')?.rows.length||0);
   await p.screenshot({path:'/tmp/trends-desktop.png'});
+  if(feed('IN')?.rows.length){
+    assert.equal(await p.locator('[data-activity=all] strong').innerText(),String(feed('IN').rows.length));
+    for(const tile of await p.locator('.activity:enabled').all()){
+      const n=Number(await tile.locator('strong').innerText());
+      await tile.click();
+      assert.equal(await p.locator('.topic').count(),n);
+    }
+    await p.fill('#q','test-nonexistent-filter-439198');
+    assert(await p.locator('#highlights').isHidden());
+    await p.fill('#q','');
+    assert.equal(await p.locator('.activity[aria-pressed=true]').getAttribute('data-activity'),'all');
+  }
   await p.selectOption('#geo','US');
   if(feed('US')){
     const rows=feed('US').rows;

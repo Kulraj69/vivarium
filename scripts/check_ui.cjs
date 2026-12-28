@@ -62,7 +62,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await p.fill('#search','unknownzzz');assert.match(await p.locator('#article').textContent(),/No topics/);
  await p.goto('file://'+process.cwd()+'/demo/handbook.html');
  assert.equal(await p.locator('article svg').count(),4);
- assert.equal(await p.locator('nav a').count(),7);
+ assert.equal(await p.locator('main nav a').count(),7);
  assert.match(await p.locator('#reading').textContent(),/0\.2670/);
  await p.locator('#delay').press('End');
  await p.selectOption('#horizon','1000');

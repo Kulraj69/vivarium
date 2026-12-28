@@ -41,4 +41,5 @@ def render_watch(offline):
     for face in ("book", "book-Italic", "OFL"):
         filename = face + (".txt" if face == "OFL" else ".b64")
         template = template.replace(f"__{face}__", (ROOT / "fonts" / filename).read_text().strip())
-    return template.replace("__WATCH__", raw)
+    from .interface import apply_interface
+    return apply_interface(template, "atlas").replace("__WATCH__", raw)

@@ -2,8 +2,12 @@
 from pathlib import Path
 import json
 import subprocess
+import sys
 
 root = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(root))
+from vivarium_core.interface import apply_interface
+
 doc = subprocess.check_output(['pandoc','docs/HFT.md','-f','gfm','-t','html5','--wrap=none'],cwd=root,text=True)
 for path in (root/'docs/figures').glob('*.svg'):
     start=doc.index('<img src="figures/'+path.name+'"')
@@ -42,12 +46,12 @@ small{color:var(--wine);font:bold 12px/1.6 Arial;letter-spacing:.12em}select{col
 label{display:block;margin:12px 0 6px;font:22px Georgia}#ticks,.study p{font-size:14px}input{width:100%;accent-color:var(--wine);margin:12px 0}#reading{font:24px/1.4 Georgia;color:var(--pine)}
 @media(max-width:820px){main{display:block}nav{position:static;margin-bottom:32px}nav a{display:inline-block;margin:0 14px 0 0;font-size:15px}body{font-size:16px}.study{padding:14px}header{font-size:16px}#reading{font-size:21px}article p:has(svg){overflow:auto}svg{min-width:640px}}
 @media print{nav,header,.study{display:none}main{display:block;width:100%}body{background:white;font-size:12px}svg,table,pre{break-inside:avoid}pre{white-space:pre-wrap}a{color:inherit}}
-</style></head><body><header><b>✦ REHOBOAM</b><a href="https://kulraj69.github.io/vivarium/#oil">Open oil research</a><a href="https://github.com/Kulraj69/vivarium/tree/main/hft">GitHub</a></header>
-<main><nav aria-label="Contents"><small>FIELD GUIDE</small></nav><article>'''+doc+'''</article></main>
+</style>__DESK_HEAD__</head><body data-view="handbook">__DESK_HEADER__
+<main><nav aria-label="Contents"><small>CONTENTS</small></nav><article><a href="https://github.com/Kulraj69/vivarium/tree/main/hft">Research code ↗</a> · <a href="https://kulraj69.github.io/vivarium/#oil">Oil research</a>'''+doc+'''</article></main>
 <script>
 for(const h of document.querySelectorAll('h2')){
  const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;
- document.querySelector('nav').append(a)
+ document.querySelector('main nav').append(a)
 }
 const results='''+json.dumps(data['results'])+''';
 const delay=document.querySelector('#delay'),horizon=document.querySelector('#horizon');
@@ -58,4 +62,4 @@ function draw(){
 }
 delay.oninput=draw;horizon.onchange=draw;draw()
 </script></body></html>'''
-(root/'demo/handbook.html').write_text(html)
+(root/'demo/handbook.html').write_text(apply_interface(html, "handbook"), encoding="utf-8")

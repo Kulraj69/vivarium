@@ -9,20 +9,15 @@
 <title>Trends · Rehoboam</title>
 <link rel="stylesheet" href="trends.css">
 <script src="trends.js" defer></script>
-</head>
-<body>
-<header><div class="wrap bar">
-<a class="wordmark" href="./"><span class="seal" aria-hidden="true"></span>Rehoboam</a>
-<nav aria-label="Main navigation"><a href="./#monitor">Atlas</a><a href="trends.html" aria-current="page">Trends</a><a href="markets.html">Markets</a><a href="intelligence.html">Forecasts</a><a href="brief.html">Daily brief</a><a href="brief.html#performance">Track record</a></nav>
-<a class="repo" href="https://github.com/Kulraj69/vivarium">GitHub ↗</a>
-</div></header>
+<link rel="stylesheet" href="desk.css"><script src="desk.js" defer></script></head>
+<body data-view="trends">
+<header class="desk"><div class="desk-inner"><a class="identity" href="./"><span class="sun" aria-hidden="true"></span>Rehoboam</a><nav aria-label="Main navigation"><a href="./#monitor" data-page="atlas">Atlas</a><a href="trends.html" data-page="trends" aria-current="page">Trends</a><a href="markets.html" data-page="markets">Markets</a><a href="intelligence.html" data-page="forecasts">Forecasts</a><a href="brief.html" data-page="brief">Daily brief</a><a href="brief.html#performance" data-page="record">Track record</a></nav><a class="code" href="https://github.com/Kulraj69/vivarium">GitHub ↗</a></div></header>
 <main class="wrap">
 <section class="mast">
  <div><h1>What’s trending</h1><div class="statusLine"><span class="dot" id="dot"></span><span id="status" role="status">Loading regional feeds…</span><button id="refresh" aria-label="Refresh trends" title="Reload latest snapshot">↻</button></div></div>
  <div class="tools"><label class="selectWrap"><span class="globe" aria-hidden="true"></span><select id="geo" aria-label="Region"><option value="IN">India</option></select></label>
  <button id="openImport" class="primary">Import Google Ads</button></div>
 </section>
-<div id="highlights" aria-label="Selected topics from public feeds"></div>
 <div class="switch" aria-label="Topic sources" id="tabs">
  <button data-source="google" aria-pressed="true">Google Trends</button>
  <button data-source="x">X / Twitter</button>
@@ -30,6 +25,7 @@
  <button data-source="hn">Hacker News</button>
  <button data-source="ads">Google Ads</button>
 </div>
+<div id="highlights" role="group" aria-label="Filter by activity"></div>
 <div class="controlRow">
  <label class="search"><span class="magnify" aria-hidden="true"></span><input id="q" type="search" aria-label="Search topics and headlines" placeholder="Search topics and headlines…" autocomplete="off" maxlength="125"></label>
  <select id="sort" aria-label="Sort topics"></select>
@@ -44,7 +40,7 @@
 </div>
 <div class="bottom"><div><strong>Coverage</strong><p id="health"></p></div><a href="https://github.com/Kulraj69/vivarium/blob/main/docs/TRENDS.md">Sources &amp; methods ↗</a></div>
 </main>
-<footer><div class="wrap bar"><span>Rehoboam · Open forecasting research</span><a href="https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/attention/latest.json">Public data ↗</a></div></footer>
+<footer><div class="bar"><span>Rehoboam · Open forecasting research</span><a href="https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/attention/latest.json">Public data ↗</a></div></footer>
 <dialog id="importer" aria-labelledby="importTitle">
  <div class="bar"><h2 id="importTitle">Import Google Ads</h2><button id="dismiss" aria-label="Close import dialog">×</button></div>
  <p>Export historical metrics from Keyword Planner with English column names. Choose the country you targeted in Google Ads.</p>
