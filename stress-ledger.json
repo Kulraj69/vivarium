@@ -1,5 +1,5 @@
 {
- "checked": 1798397836,
+ "checked": 1798416041,
  "feeds": {
   "economy": {
    "asof": "2026-12-19",
@@ -1126,7 +1126,7 @@
      181000.0
     ]
    ],
-   "received": 1798397835,
+   "received": 1798416040,
    "replay": {
     "baseline": 8.899964400142399e-05,
     "events": 0,
@@ -2308,7 +2308,7 @@
      87.2
     ]
    ],
-   "received": 1798397836,
+   "received": 1798416041,
    "replay": {
     "baseline": 0.3407505408439905,
     "events": 22,
@@ -3522,7 +3522,7 @@
      ]
     }
    ],
-   "status": "ok"
+   "status": "release overdue"
   },
   "supply": {
    "asof": "2026-11-30",
@@ -4649,7 +4649,7 @@
      1.0786709071374387
     ]
    ],
-   "received": 1798397836,
+   "received": 1798416041,
    "replay": {
     "baseline": 0.19964103476919426,
     "events": 7,
