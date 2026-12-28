@@ -76,6 +76,7 @@ function controls(){
   if(['google','hn'].includes(source))$('sort').append(option('recent','Most recent'));
   if(source!=='ads')$('sort').append(option('rising','Rank gain'));
   if(source==='ads')$('sort').append(option('bid','High bid'));
+  if(!rowData().some(r=>r.compared))$('sort').querySelector('[value=rising]')?.remove();
   $('q').placeholder=source==='google'?'Search topics and headlines…':source==='ads'?'Find a keyword…':'Search topics…';
   for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.source===source);
 }
@@ -228,8 +229,8 @@ function detail(r){
   if(s==='hn'&&r.article)links.append(link('Original article ↗',r.article));
   if(s==='ads')links.append(link('Keyword Planner ↗','https://ads.google.com/aw/keywordplanner/home','primary'));
   if(s==='google'||s==='mastodon')links.append(xLink(r.title));
-  if(s==='google'||s==='x')links.append(link('Find markets ↗','markets.html?q='+encodeURIComponent(r.title)));
-  if(s==='google'&&!planner.length)links.append(button('secondary','Add ad metrics',openImport));
+  if(s==='google'||s==='x')links.append(link('Find markets ↗','markets.html?q='+encodeURIComponent(r.title)+'#questions'));
+  if(s==='google'&&!planner.length)links.append(button('secondary','Add ad metrics',()=>{openImport();$('fileGeo').value=r.geo}));
   p.append(links);
   if(matchMedia('(max-width:790px)').matches)p.append(button('story','↑ Back to topics',()=>$('tabs').scrollIntoView({block:'start'})));
 }
@@ -279,13 +280,15 @@ function parseAds(text,g){
 }
 async function importFile(){
   const file=$('file').files[0],g=$('fileGeo').value;
+  $('apply').disabled=true;$('importMsg').textContent='';
   try{
     if(!file||!file.size||file.size>5*1024*1024)throw Error('Choose a CSV or TSV up to 5 MB.');
     const bytes=new Uint8Array(await file.arrayBuffer());
     const encoding=bytes[0]===255&&bytes[1]===254?'utf-16le':bytes[0]===254&&bytes[1]===255?'utf-16be':'utf-8';
     const rows=parseAds(new TextDecoder(encoding,{fatal:true}).decode(bytes),g);
+    if(!$('importer').open||$('file').files[0]!==file||$('fileGeo').value!==g)return;
     planner=rows;fileRegion=g;geo=g;$('importer').close();choose('ads');
-  }catch(e){$('importMsg').textContent=e.message}
+  }catch(e){$('importMsg').textContent=e.message}finally{$('apply').disabled=false}
 }
 async function refresh(){
   $('refresh').disabled=true;

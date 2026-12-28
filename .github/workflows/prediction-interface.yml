@@ -2,7 +2,7 @@ name: Prediction observatory interface
 on:
   push:
     branches: [main]
-    paths: ['demo/trends.*','scripts/check_trends_ui.cjs','demo/markets.html','demo/intelligence.html','demo/brief.html','scripts/check_research_ui.cjs','scripts/check_intelligence_ui.cjs','scripts/check_prediction_ui.cjs','.github/workflows/prediction-interface.yml']
+    paths: ['demo/desk.css','demo/trends.*','scripts/check_trends_ui.cjs','demo/markets.html','demo/intelligence.html','demo/brief.html','scripts/check_research_ui.cjs','scripts/check_intelligence_ui.cjs','scripts/check_prediction_ui.cjs','.github/workflows/prediction-interface.yml']
   workflow_dispatch:
 permissions:
   contents: read

@@ -203,7 +203,7 @@ def collect(previous, now, get=fetch, env=None):
     tasks = []
     for geo, (_, woeid, _, _) in REGIONS.items():
         tasks.append(("google", geo, lambda g=geo: google(get(GOOGLE + g), now)))
-        x_url = "https://api.x.com/2/trends/by/woeid/" + str(woeid) + "?max_trends=20"
+        x_url = "https://api.x.com/2/trends/by/woeid/" + str(woeid) + "?max_trends=20&trend.fields=trend_name,tweet_count"
         x_task = None
         if token and geo in x_regions:
             x_task = lambda g=geo, u=x_url: x_trends(get(u, {"Authorization": "Bearer " + token}), g)
