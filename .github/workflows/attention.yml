@@ -4,12 +4,16 @@ on:
     branches: [main]
     paths: ['rehoboam/attention.py', 'core_tests/test_attention.py', '.github/workflows/attention.yml']
   workflow_dispatch:
+  repository_dispatch:
+    types: [tick]
   schedule:
     - cron: '18 */2 * * *'
 permissions:
   contents: write
+# Its own group: GitHub keeps one pending run per group and cancels the older one,
+# so sharing a group with the market job could silently drop scheduled runs.
 concurrency:
-  group: prediction-markets
+  group: regional-attention
   cancel-in-progress: false
 jobs:
   collect:
@@ -39,5 +43,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- attention/latest.json
+          git diff --cached --quiet && exit 0
           git commit -m "Update regional trends ${{ github.run_id }}-${{ github.run_attempt }}"
-          git push origin HEAD:prediction-data
+          # The market job also pushes here; this job only touches attention/, so a
+          # rebase onto its commits cannot conflict.
+          for attempt in 1 2 3; do
+            git push origin HEAD:prediction-data && exit 0
+            sleep $((attempt * 5))
+            git pull --rebase origin prediction-data
+          done
+          exit 1
