@@ -1,14 +1,5 @@
 @font-face{font-family:Atlas;src:url(data:font/woff;base64,__book__) format("woff");font-weight:100 900}
 @font-face{font-family:Atlas;src:url(data:font/woff;base64,__book-Italic__) format("woff");font-style:italic;font-weight:100 900}
-:root{color-scheme:light;--bg:#f6edd8;--ink:#2e2016;--fog:#645342;--line:#bca681;--lime:#872d20;--hot:#8a311b;--gold:#987637;--serif:Atlas,Georgia,serif;--mono:Arial,sans-serif}
-body{background:radial-gradient(ellipse at 50% 33%,#fffcf0a3,transparent 73%),linear-gradient(90deg,#c9a46125,transparent 13%,transparent 87%,#c9a46125),var(--bg);min-height:100vh;font-family:Arial,sans-serif;border-top:4px solid #462d1b}
-body:after{content:"";position:fixed;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='165' height='165'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.77' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E");mix-blend-mode:multiply}
-header,main,footer{width:min(1370px,92%)}
-header{border-bottom:4px double #765732;min-height:76px}
-.brand{font:500 25px var(--serif);letter-spacing:.09em;gap:10px}.brand svg{color:var(--lime)}
-nav{gap:clamp(12px,2vw,34px);font:18px var(--serif)}
-nav a,a.repo{color:var(--ink)}nav a[aria-current=page]{box-shadow:0 1px var(--lime)}
-.repo{font:17px var(--serif)}a:hover{text-decoration:underline}
 button,select,input,.button,.signal,.panel,dialog{background:#fff9e933;border:1px solid #ac9169;border-radius:1px}
 button:hover,.button:hover,select:hover{background:#e0c99b54}
 button,.button,select{font:17px/1.25 var(--serif)}
@@ -35,8 +26,6 @@ dialog::backdrop{background:#25130093}#closeFeed{float:right}
 dialog h2,.invitation h2{margin-top:10px}dialog input{width:100%;margin:0 0 14px}
 dialog a,td a,.origin{color:var(--lime);text-decoration:underline;text-underline-offset:3px}
 .ms-console{padding:18px 0 24px;position:relative}
-.ms-console:before,.ms-console:after{position:absolute;top:-9px;background:var(--bg);color:var(--gold);font:18px/1 Georgia;content:'✦'}
-.ms-console:after{right:0}
 .between,.ind-top,.ind-base,.plot-label,.verdict,.invitation{display:flex;justify-content:space-between;align-items:center;gap:6px}
 .between{color:var(--fog);border-bottom:3px double #997642;padding-bottom:10px}
 .indicator{position:relative;display:block;padding:16px 8px 16px 43px;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
@@ -70,7 +59,7 @@ figcaption{margin-top:5px}
 #learnMore{border-block:1px solid var(--line);padding:20px 0}#learnMore p{margin-top:16px}
 .invitation{padding:36px 0 26px;flex-wrap:wrap;border-bottom:4px double #8c6c41}
 @media(max-width:1120px){
- nav{order:3;width:100%;justify-content:center}.ms-head,.ms-console{gap:2%;grid-template-columns:1fr 1.36fr 1fr}
+.ms-head,.ms-console{gap:2%;grid-template-columns:1fr 1.36fr 1fr}
  .indicator{padding:14px 4px 14px 32px}.book-no{left:7px;top:17px}.ind-top{font-size:21px}.ms-title p{font-size:17px}.between{font-size:10px}
 }
 @media(max-width:920px){
@@ -82,14 +71,14 @@ figcaption{margin-top:5px}
  .ms-left{width:100%}.ms-title h1{font-size:clamp(39px,11vw,56px)}.ms-title p{font-size:16px}
  .ms-head{gap:10px}.ms-service,.ms-label{font-size:10px;letter-spacing:.055em}.ms-service{letter-spacing:0}.ms-follow button{padding:7px}.ms-follow span{margin:0}
  .ms-console{padding-top:10px}.ind-top{font-size:22px}.ind-base{font-size:12px}.indicator{padding-block:9px}.book-no{top:12px}
- .brand{font-size:21px}.brand svg{height:34px;width:34px}nav{font-size:16px;gap:10px 16px}
+
  .ms-strip{display:block;font-size:18px}.ms-strip .ms-label{display:block;margin-bottom:7px}
  figcaption{font-size:15px}#resync{font-size:17px;padding:4px 2px}.keynote{font-size:16px;margin-top:10px}
 }
 #pauseOrbit{display:grid;place-items:center}
 #pauseOrbit:after{content:"";width:4px;height:12px;border-inline:3px solid currentColor}
 #pauseOrbit[data-paused=true]:after{width:0;height:0;border:6px solid transparent;border-right:0;border-left:10px solid;margin-left:3px}
-.ms-console:before{left:0}
+
 .ms-follow span{font-size:19px}
 .repo:after,.origin:after,td a:after{content:"";height:10px;width:10px;display:inline-block;margin-left:6px;background:currentColor;clip-path:polygon(0 85%,70% 15%,15% 15%,15% 0,100% 0,100% 85%,85% 85%,85% 30%,15% 100%)}
 @media(max-width:759px){
