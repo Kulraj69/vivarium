@@ -36,4 +36,6 @@ jobs:
             /tmp/research-*.png
             /tmp/trends-*.png
             /tmp/desk-*.png
+            /tmp/mood-psychology.png
+            /tmp/mood-phone.png
           retention-days: 7

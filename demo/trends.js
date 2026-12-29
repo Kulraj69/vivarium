@@ -185,7 +185,8 @@ function render(){
   const list=$('list');list.replaceChildren();$('more').replaceChildren();
   $('headings').hidden=!rows.length;
   if(!rows.length){current=null;emptyState();route();return}
-  let active=rows.find(r=>r.id===current)||rows[0];current=active.id;
+  const expired=params.get('from')==='mood'&&current&&current===params.get('topic')&&!rows.some(r=>r.id===current);
+  let active=rows.find(r=>r.id===current)||(expired?null:rows[0]);current=active?.id||null;
   limit=Math.max(limit,Math.ceil((rows.indexOf(active)+1)/25)*25);
   const max=rows.reduce((m,r)=>Math.max(m,r.value||0),0);
   for(const r of rows.slice(0,limit)){
@@ -213,7 +214,13 @@ function render(){
     b.append(el('span','rank',r.rank),title,v,change);list.append(b);
   }
   if(rows.length>limit)$('more').append(button('secondary','Show more',()=>{limit+=25;render()}));
-  detail(active);route();
+  if(expired){
+    const p=$('detail');p.hidden=false;
+    p.replaceChildren(el('h2','','Coverage changed'),el('p','note','This topic is missing from the current feed. Select a current topic or return to Mood.'));
+    const back=el('a','secondary','Back to Mood');
+    back.href='mood.html?'+new URLSearchParams({geo,topic:params.get('topic')})+'#psychology';p.append(back);
+  }else detail(active);
+  route();
 }
 function stat(label,v){const e=el('div');e.append(el('b','',v),el('span','',label));return e}
 function section(name){const e=el('section','block');e.append(el('h3','',name));return e}
@@ -274,6 +281,10 @@ function detail(r){
   if(s==='ads')links.append(link('Keyword Planner ↗','https://ads.google.com/aw/keywordplanner/home','primary'));
   if(s==='google'||s==='mastodon')links.append(xLink(r.title));
   if(s==='google'||s==='x')links.append(link('Find markets ↗','markets.html?q='+encodeURIComponent(r.title)+'#questions'));
+  if(s==='google'){
+    const psych=el('a','secondary','Explore psychology');
+    psych.href='mood.html?'+new URLSearchParams({geo:r.geo,topic:r.id})+'#psychology';links.append(psych);
+  }
   if(s==='google'&&!planner.length)links.append(button('secondary','Add ad metrics',()=>{openImport();$('fileGeo').value=r.geo}));
   p.append(links);
   if(matchMedia('(max-width:790px)').matches)p.append(button('story','↑ Back to topics',()=>$('tabs').scrollIntoView({block:'start'})));

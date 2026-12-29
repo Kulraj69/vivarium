@@ -8,19 +8,57 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://raw.githubusercontent.com; base-uri 'none'; object-src 'none'; form-action 'none'">
 <title>Mood · Rehoboam</title>
 <link rel="stylesheet" href="trends.css?v=d38481f7b69d">
-<link rel="stylesheet" href="mood.css?v=01b048dd82e5">
-<script src="mood.js?v=b549f2bb2bfe" defer></script>
+<link rel="stylesheet" href="mood.css?v=220876f7911f">
+<script src="mood.js?v=6c08898e8601" defer></script>
 <link rel="stylesheet" href="desk.css?v=e9a9c6410300"><script src="desk.js?v=6038c2e79b0c"></script></head>
 <body data-view="mood">
 <header class="desk"><div class="desk-inner"><a class="identity" href="./"><span class="sun" aria-hidden="true"></span>Rehoboam</a><nav aria-label="Main navigation"><a href="./#monitor" data-page="atlas">Atlas</a><a href="trends.html" data-page="trends">Trends</a><a href="mood.html" data-page="mood" aria-current="page">Mood</a><a href="markets.html" data-page="markets">Markets</a><a href="intelligence.html" data-page="forecasts">Forecasts</a><a href="brief.html" data-page="brief">Daily brief</a><a href="brief.html#performance" data-page="record">Track record</a></nav><a class="code" href="https://github.com/Kulraj69/vivarium">GitHub ↗</a></div></header>
 <main class="wrap">
 <section class="mast">
- <div><h1>How people feel</h1><div class="statusLine"><span class="dot" id="dot"></span><span id="status" role="status">Loading the mood snapshot…</span><button id="refresh" aria-label="Refresh mood" title="Reload latest snapshot">↻</button></div></div>
- <p class="lede">Emotions in the headlines behind trending searches, in trending public posts and on Hacker News, beside survey and market measures of sentiment.</p>
+ <div><h1>Mood &amp; psychology</h1><div class="statusLine"><span class="dot" id="dot"></span><span id="status" role="status">Loading the mood snapshot…</span><button id="refresh" aria-label="Refresh mood" title="Reload latest snapshot">↻</button></div></div>
+ <p class="lede">Explore the language of news and public discussion. These signals describe the writing, not the minds of readers.</p>
 </section>
 
+<section id="psychology" aria-labelledby="psychHead" hidden>
+  <div class="psy-toolbar">
+    <div class="psy-presets" role="group" aria-label="Quick signals"></div>
+    <label class="psy-picker">All signals <select id="signal" aria-label="Language signal"></select></label>
+  </div>
+  <div class="psy-grid">
+    <section class="panel psy-card">
+      <div class="psy-head">
+        <h2 id="psychHead">Compare language</h2>
+        <div class="psy-mode" role="group" aria-label="Compare samples">
+          <button data-kind="sources" aria-pressed="true">Sources</button>
+          <button data-kind="regions" aria-pressed="false">Countries</button>
+        </div>
+      </div>
+      <p id="psychMeaning" class="muted"></p>
+      <div id="psychChart"></div>
+      <div id="psychRead" aria-live="polite"></div>
+      <details class="psy-key"><summary>How to read the scores</summary>
+        <p>Each score is the mean strength of one language label on a 0–100 scale. Labels can overlap. A score of 7 does not mean that 7% of people felt that way.</p>
+        <p>Each green dot marks a mean. The gold line spans the means obtained by removing each text in turn. A long line means one item can move the score. This is a sensitivity check, not a confidence interval.</p>
+        <p>Sources contain different kinds of writing. Country comparisons use only headlines from that country's Google Trends feed. Each group needs five distinct texts. Bars use a shared scale within this chart.</p>
+      </details>
+    </section>
+    <section class="panel psy-card psy-topics">
+      <div class="psy-head">
+        <h3 id="psychTopicTitle">Headline signals</h3>
+        <select id="psychGeo" aria-label="Headline country"></select>
+      </div>
+      <p class="muted" id="psychSample"></p>
+      <div id="psychFocus"></div>
+      <div id="psychRank"></div>
+      <p id="psychDate" class="muted"></p>
+    </section>
+  </div>
+  <section id="psychAttention" class="panel psy-card psy-attention" aria-label="Search behavior"></section>
+</section>
+
+<h2 class="section">Overall tone</h2>
 <section class="moodTop panel" aria-labelledby="overallHead">
- <div class="overall"><div class="eyebrow">Right now, across sources</div><h2 id="overallHead"><span id="dominant">—</span></h2><p id="polarity" class="muted"></p></div>
+ <div class="overall"><div class="eyebrow">All available sources</div><h2 id="overallHead"><span id="dominant">—</span></h2><p id="polarity" class="muted"></p></div>
  <div class="mixWrap"><div class="mix" id="overallMix" role="img" aria-label="Emotion mix"></div><ul class="legend" id="legend"></ul></div>
 </section>
 
@@ -33,8 +71,8 @@
    <div class="panelHead"><h2 id="topicsHead">Trending topics by emotion</h2>
     <select id="geoFilter" aria-label="Country"><option value="ALL">All countries</option></select></div>
    <div class="chips" id="chips" aria-label="Filter by emotion"></div>
-   <div class="scroll"><table class="topics"><thead><tr><th>Topic</th><th>Country</th><th>Strongest feeling</th><th>Mix</th><th>Headlines</th></tr></thead><tbody id="topicRows"></tbody></table></div>
-   <p class="note">A topic's feeling comes from the news headlines Google lists beside the search, not from the people searching. English headlines only.</p>
+   <div class="scroll"><table class="topics"><thead><tr><th>Topic</th><th>Country</th><th>Leading emotion</th><th>Mix</th><th>Headlines</th></tr></thead><tbody id="topicRows"></tbody></table></div>
+   <p class="note">The leading emotion excludes neutral. Open a topic to check its current coverage. The country filter also applies to headline signals above.</p>
   </section>
   <section class="panel pad" aria-labelledby="timeHead">
    <h2 id="timeHead">Over time</h2>
@@ -51,8 +89,8 @@
 
 <details class="method panel pad">
  <summary>How this works and what it can't tell you</summary>
- <p>An open classifier (<a href="https://huggingface.co/SamLowe/roberta-base-go_emotions-onnx">RoBERTa trained on GoEmotions</a>, MIT licence, pinned revision) scores each text on 28 emotions. They are grouped into Ekman's seven: joy, sadness, anger, fear, disgust, surprise and neutral, using the grouping published with GoEmotions. Shares are averaged per topic, then per country; sources count equally in the overall mix. Polarity is joy minus anger, disgust, fear and sadness.</p>
- <p>Headlines describe events; they are written by editors, not the public. Mastodon and Hacker News users are not representative of any population. The model reads English only, was trained on Reddit comments, and misses sarcasm and context. Only aggregates are published: no post text, account names or links to individual posts.</p>
+ <p>An open classifier (<a href="https://huggingface.co/SamLowe/roberta-base-go_emotions-onnx">RoBERTa trained on GoEmotions</a>, MIT licence, pinned revision) scores each text on 28 emotions. The psychology chart uses 27 original labels individually. The overall tone chart groups them into six emotions plus neutral. It gives each available source equal weight. The country tone bars give each topic equal weight. Polarity is joy minus anger, disgust, fear and sadness.</p>
+ <p>Editors select and write headlines. Their framing may differ from readers’ reactions. Mastodon and Hacker News users are not representative of any population. The model reads English only, was trained on Reddit comments, and misses sarcasm and context. The published data contains aggregate scores and public trend names. We leave out social post text, authors and post links.</p>
  <p><a href="https://github.com/Kulraj69/vivarium/blob/main/docs/MOOD.md">Method and sources</a> · <a href="https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/mood/latest.json">Latest snapshot</a> · <a href="https://github.com/Kulraj69/vivarium/commits/prediction-data/mood/history.jsonl">History</a></p>
 </details>
 </main>
