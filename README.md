@@ -226,7 +226,7 @@ python -m unittest discover -s core_tests
 
 ## Maintaining the public interface
 
-The six public pages share [navigation markup](vivarium_core/interface.py), [styles](demo/desk.css) and [navigation and UTC formatting](demo/desk.js). Atlas sections have a separate navigation bar. The daily brief and its [track record](https://kulraj69.github.io/vivarium/brief.html#performance) share one document.
+The public pages share [navigation markup](vivarium_core/interface.py), [styles](demo/desk.css) and [navigation and UTC formatting](demo/desk.js). Atlas sections have a separate navigation bar. The daily brief and its [track record](https://kulraj69.github.io/vivarium/brief.html#performance) share one document.
 
 Run these commands from the repository root after editing the interface. The rebuild uses Pandoc for the handbook. The check can run without Pandoc.
 
@@ -235,7 +235,7 @@ python scripts/sync_interface.py
 python scripts/sync_interface.py --check
 ```
 
-The rebuild embeds assets in the portable Atlas and handbook, updates the other four pages and versions their asset URLs. Commit the generated files together with the source changes. The [browser checks](scripts/check_desk_ui.cjs) compare navigation, content width, heading size and background at five viewport widths. They also test the track record deep link.
+The rebuild embeds assets in the portable Atlas and handbook, updates the other four pages and versions their asset URLs. Commit the generated files together with the source changes. The [browser checks](scripts/check_desk_ui.cjs) compare navigation, content width, heading size and background at six viewport widths. They also test the track record deep link.
 
 ## Atlas credits
 

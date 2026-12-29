@@ -365,11 +365,11 @@ body:not([data-view=trends]) :is(input:not([type=range]),select,button,.button):
   background:white;color:var(--ink);border:1px solid #cddbd7;padding:9px 13px;
 }
 body select,.filters input,.filters button,.actions button{min-height:42px;max-width:100%}
-body button.primary,body:not([data-view=trends]) #refresh,.ms-follow #follow {
+body button.primary,body:not([data-view=trends],[data-view=mood]) #refresh,.ms-follow #follow {
   background:var(--green);color:white;border:1px solid var(--green);min-height:42px;
   padding:9px 16px;outline-offset:2px;
 }
-body button.primary:hover,body:not([data-view=trends]) #refresh:hover,.ms-follow #follow:hover{background:#004e3e}
+body button.primary:hover,body:not([data-view=trends],[data-view=mood]) #refresh:hover,.ms-follow #follow:hover{background:#004e3e}
 body select:hover,.filters input:hover,body:not([data-view=trends]) button:not(.indicator,.market):hover{border-color:var(--green)}
 .stats,.source,.detail,.catalog,.card,.native,.eval article,.tablewrap,.study,dialog,.panel,.signal {
   background:white;border:1px solid var(--line);border-radius:var(--round);
@@ -482,6 +482,8 @@ main .model .prob,main .native .prob,.detail .big{font:600 clamp(34px,3.15vw,48p
 main .source b{font:600 16px/1.4 var(--sans)}
 main .ledger article{border-radius:var(--round)}
 main .mast #status,.hero .edition #status,.statusLine #status{color:var(--muted);font-size:13px}
+body .statusLine #refresh{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;padding:0;border-radius:50%;font:20px/1 var(--sans);color:var(--green)}
+body .statusLine #refresh:hover{background:var(--mint)}
 main .mast #status.warn,main .mast #status.status-bad{color:var(--red)}
 .hero>.edition .actions{margin-top:0;gap:10px;align-items:center;flex-wrap:nowrap}
 .hero>.edition select{flex:1;min-width:0;padding-inline:8px}
@@ -501,10 +503,14 @@ main .mast #status.warn,main .mast #status.status-bad{color:var(--red)}
   .hero>.edition .actions{width:100%;justify-content:flex-start;flex-wrap:wrap}
   .hero>.edition select{min-width:130px}
 }
-@media(max-width:540px){
+@media(max-width:640px){
   .desk-inner{padding:11px 0 7px;gap:9px}
   .desk nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;height:auto}
-  .desk nav a{justify-content:center;min-height:36px;font-size:13px;border-radius:7px}
+  /* Four shorter labels above three longer ones when Mood is enabled. */
+  .desk nav:has(a:nth-child(7):last-child){grid-template-columns:repeat(12,minmax(0,1fr))}
+  .desk nav:has(a:nth-child(7):last-child) a{grid-column:span 3}
+  .desk nav:has(a:nth-child(7):last-child) a:nth-child(n+5){grid-column:span 4}
+  .desk nav a{justify-content:center;min-height:38px;font-size:13px;border-radius:7px}
   .desk nav a[aria-current=page]{background:#254c43;color:#cffbe9;font-weight:600}
   .desk nav a[aria-current=page]:after{content:none}
   .ms-console #channels{grid-template-columns:1fr}
