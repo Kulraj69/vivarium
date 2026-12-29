@@ -1,17 +1,14 @@
 {
- "checked": 1798498585,
+ "checked": 1798503444,
  "feeds": {
   "noaa": {
-   "as_of": 1798491600,
+   "as_of": 1798502400,
+   "backups": 0,
    "baseline": 0.2617609663064208,
    "drift": false,
    "loss": 0.2101014713284283,
    "n": 13,
    "observation": [
-    [
-     1797962400,
-     0.67
-    ],
     [
      1797984000,
      0.67
@@ -103,9 +100,13 @@
     [
      1798459200,
      2.67
+    ],
+    [
+     1798480800,
+     2.33
     ]
    ],
-   "received": 1798498585,
+   "received": 1798503444,
    "rows": [
     {
      "actual": 0.33,
@@ -758,7 +759,7 @@
      ]
     }
    ],
-   "source_hash": "2b23901c2b4296b933fc83a9cd58420836ca372e0db1523a4b4110ec5f61786a",
+   "source_hash": "31ecbc46efaf2e51324a59415b945c0589896bf266d033f23bfa3bbe5b21125f",
    "status": "ok",
    "surprises": 1,
    "weights": [
@@ -768,16 +769,13 @@
    ]
   },
   "usgs": {
-   "as_of": 1798498546,
+   "as_of": 1798503415,
+   "backups": 0,
    "baseline": 0.23745572609208973,
    "drift": false,
    "loss": 0.2258856745278745,
    "n": 14,
    "observation": [
-    [
-     1797962400,
-     2
-    ],
     [
      1797984000,
      2
@@ -869,9 +867,13 @@
     [
      1798459200,
      2
+    ],
+    [
+     1798480800,
+     3
     ]
    ],
-   "received": 1798498585,
+   "received": 1798503444,
    "rows": [
     {
      "actual": 4,
@@ -1571,7 +1573,7 @@
      ]
     }
    ],
-   "source_hash": "ab71a0bf35c6231f1f3c9de0f79b72ea404379f27bb8893635dbfeafc0219e85",
+   "source_hash": "10dc2daf674d03bf76de135c76324191faea29ec821d1ddeb85a019a83b4f736",
    "status": "ok",
    "surprises": 1,
    "weights": [
