@@ -49,7 +49,7 @@ const prompts={
   realization:'A change in understanding or a moment of recognition.'
 };
 const presets=['curiosity','confusion','optimism','fear','admiration','disapproval'];
-const sourceNames={news:'News headlines',hn:'Hacker News titles',mastodon:'Mastodon posts'};
+const sourceNames={news:'Trending-search headlines',stories:'Top news stories',hn:'Hacker News titles',mastodon:'Mastodon posts',bluesky:'Bluesky posts',lemmy:'Lemmy posts'};
 const score=v=>v>0&&v<0.00005?'<0.01':(100*v).toFixed(2);
 const selected=t=>geo==='ALL'||geo===t.geo;
 const country=code=>data.regions?.[code]?.name||code;
@@ -242,12 +242,21 @@ function renderSources(){
  }));
 }
 function renderRegions(){
- const rows=Object.entries(data.regions||{});
- if(!rows.length){$('regions').replaceChildren(el('p','empty','No country could be scored this run.'));return}
- rows.sort((a,b)=>a[1].polarity-b[1].polarity);
- $('regions').replaceChildren(...rows.map(([code,r])=>{
-  const d=el('div','region');const a=link(r.name,'https://kulraj69.github.io/vivarium/trends.html?geo='+code);
-  d.append(a,mix(r.shares,true),el('small','',cap(r.dominant)+' · '+r.topics+' topics · polarity '+(r.polarity>0?'+':'')+r.polarity.toFixed(2)));
+ const stories=data.stories||{};
+ const codes=[...new Set([...Object.keys(data.regions||{}),...Object.keys(stories).filter(k=>stories[k].n)])];
+ if(!codes.length){$('regions').replaceChildren(el('p','empty','No country could be scored this run.'));return}
+ const pol=code=>(data.regions?.[code]||stories[code]||{}).polarity??0;
+ codes.sort((a,b)=>pol(a)-pol(b));
+ const sign=p=>(p>0?'+':'')+p.toFixed(2);
+ $('regions').replaceChildren(...codes.map(code=>{
+  const r=data.regions?.[code],s=stories[code];
+  const d=el('div','region');
+  d.append(link(r?.name||s?.name||code,'https://kulraj69.github.io/vivarium/trends.html?geo='+code));
+  if(r){d.append(mix(r.shares,true),el('small','','Trending searches · '+cap(r.dominant)+' · '+r.topics+' topics · polarity '+sign(r.polarity)))}
+  if(s?.n){
+   if(r)d.append(el('span'));
+   d.append(Object.assign(mix(s.shares,true),{className:'mix small stories'}),el('small','','Top stories · '+cap(s.dominant)+' · '+s.n+' headlines · polarity '+sign(s.polarity)));
+  }
   return d;
  }));
 }
@@ -302,6 +311,36 @@ function renderIndicators(){
   return d;
  }));
 }
+function scopeName(i){
+ if(i.scope==='overall')return 'All sources';
+ if(i.scope==='source')return sourceNames[i.key]||data.sources?.[i.key]?.name||i.key;
+ const name=data.regions?.[i.key]?.name||data.stories?.[i.key]?.name||i.key;
+ return i.scope==='stories'?name+' · top stories':name+' · trending searches';
+}
+function renderShifts(){
+ const s=data.shifts,box=$('shifts');
+ if(!s){box.replaceChildren(el('p','empty','Shift detection starts with the next scheduled run.'));return}
+ if(s.status==='collecting'){
+  box.replaceChildren(el('p','empty','Collecting history: '+s.runs+' of '+s.needed+' runs so far. Each run compares every source and country with its own recent range.'));return}
+ if(!s.items.length){box.replaceChildren(el('p','empty','Nothing unusual. Every emotion is within its usual range over the last '+s.runs+' runs.'));return}
+ box.replaceChildren(...s.items.map(i=>{
+  const d=el('div','shift '+(i.z>0?'rise':'fall'));
+  const head=el('div','shiftHead');head.append(swatch(i.emotion),el('b','',cap(i.emotion)+(i.z>0?' unusually high':' unusually low')));
+  d.append(head,el('span','',scopeName(i)),el('small','',pct(i.now)+' now · usually '+pct(i.usual)+' · '+Math.abs(i.z).toFixed(1)+' robust SDs over '+i.runs+' runs'));
+  return d;
+ }));
+}
+function renderBluesky(){
+ const b=data.bluesky_trends;
+ const section=$('bskyPanel');section.hidden=!b;
+ if(!b)return;
+ if(b.status!=='ok'||!b.topics.length){$('bsky').replaceChildren(el('li','empty','Unavailable this run.'));return}
+ $('bsky').replaceChildren(...b.topics.slice(0,15).map(t=>{
+  const li=el('li');li.append(t.url?link(t.topic,t.url):el('span','',t.topic));
+  li.append(el('span','',[t.posts?num(t.posts)+' posts':null,t.category?cap(t.category):null].filter(Boolean).join(' · ')));
+  return li;
+ }));
+}
 function renderWiki(){
  const c=data.curiosity||{};
  $('wikiDay').textContent=c.status==='ok'?'Most-read English Wikipedia pages on '+c.day+'. Top lists can include automated traffic.':'Unavailable this run.';
@@ -319,7 +358,7 @@ function render(){
   $(id).value=geo;
  }
  setupPsych();
- renderTop();renderSources();renderRegions();renderChips();renderTopics();renderTimeline();renderIndicators();renderWiki();
+ renderTop();renderShifts();renderSources();renderRegions();renderBluesky();renderChips();renderTopics();renderTimeline();renderIndicators();renderWiki();
 }
 async function load(){
  if(busy)return;busy=true;$('refresh').disabled=true;

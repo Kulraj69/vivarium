@@ -495,11 +495,14 @@ def collect(attention, classify, now=None, get=fetch, wait=time.sleep, pace=None
     overall = blend([s["shares"] for s in live]) if live else dict(n=0)
     overall["texts"] = len(scored)
 
-    try:
-        day = (datetime.fromtimestamp(now, timezone.utc) - timedelta(days=1)).strftime("%Y/%m/%d")
-        curiosity = dict(status="ok", day=day.replace("/", "-"), articles=wiki_top(get(WIKI_TOP.format(day))))
-    except Exception as exc:
-        curiosity = dict(status=exc.__class__.__name__, articles=[])
+    curiosity = dict(status="unavailable", articles=[])
+    for back in (1, 2):  # yesterday's list is published a few hours into the UTC day
+        try:
+            day = (datetime.fromtimestamp(now, timezone.utc) - timedelta(days=back)).strftime("%Y/%m/%d")
+            curiosity = dict(status="ok", day=day.replace("/", "-"), articles=wiki_top(get(WIKI_TOP.format(day))))
+            break
+        except Exception as exc:
+            curiosity = dict(status=exc.__class__.__name__, articles=[])
 
     return dict(version=VERSION, checked=now, model={k: MODEL[k] for k in ("repo", "revision", "licence", "data")},
                 emotions=EMOTIONS, attention_published=attention.get("published_at"),

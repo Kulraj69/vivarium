@@ -242,6 +242,15 @@ class MoodTests(unittest.TestCase):
         steady = dict(report, overall=dict(n=3, shares=mix(0.06)))
         self.assertEqual(mood.shifts(steady, history)["items"], [])
 
+    def test_wikipedia_falls_back_a_day_when_yesterday_is_not_published(self):
+        base = network()
+        def get(url):
+            if "wikimedia" in url and "2026/12/27" in url:
+                raise HTTPError(url, 404, "not yet", None, None)
+            return base(url)
+        report = mood.collect(attention(), fake_classifier, now=NOW, get=get, wait=lambda s: None)
+        self.assertEqual((report["curiosity"]["status"], report["curiosity"]["day"]), ("ok", "2026-12-26"))
+
     def test_bad_model_outputs_are_not_published(self):
         for bad in ([], [0.1], [float("nan")] * 28, [-1] * 28, [1.1] * 28):
             with self.assertRaises(mood.SourceError):

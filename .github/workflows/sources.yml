@@ -24,11 +24,3 @@ jobs:
       - name: Fetch and parse every pulse feed without writing
         if: ${{ !cancelled() }}
         run: python -m rehoboam.pulse --inspect
-      - name: Score mood with the new sources without writing (temporary)
-        if: ${{ !cancelled() }}
-        run: |
-          git clone -q --depth 1 --branch prediction-data https://github.com/Kulraj69/vivarium.git publication
-          pip install -q -r requirements-mood.txt
-          python -m rehoboam.mood --inspect --attention publication/attention/latest.json --model .model > mood.txt
-          grep -v '^MOODREPORT' mood.txt
-          grep '^MOODREPORT' mood.txt | cut -c12- | gzip -9 | base64 -w0 | sed 's/^/MOODGZ /'; echo

@@ -33,7 +33,12 @@ const server = http.createServer((req, res) => {
     assert.match(await page.textContent('#dominant'), /^Mostly /);
     assert.equal(await page.locator('#sources .card').count(), Object.keys(snapshot.sources).length);
     assert.equal(await page.locator('#topicRows tr').count(), snapshot.topics.length);
-    assert.equal(await page.locator('#regions .region').count(), Object.keys(snapshot.regions).length);
+    const countries=new Set([...Object.keys(snapshot.regions),...Object.keys(snapshot.stories||{}).filter(k=>snapshot.stories[k].n)]);
+    assert.equal(await page.locator('#regions .region').count(), countries.size);
+    assert.equal(await page.locator('#regions .mix.stories').count(), Object.values(snapshot.stories||{}).filter(s=>s.n).length);
+    assert.match(await page.textContent('#shifts'), /Collecting history: 3 of 8 runs/);
+    assert.equal(await page.locator('#bsky li').count(), Math.min(15, snapshot.bluesky_trends.topics.length));
+    assert.equal(await page.locator('#bsky a[href^="https://bsky.app/"]').count(), snapshot.bluesky_trends.topics.slice(0,15).filter(t=>t.url).length);
     assert.equal(await page.locator('#timeline polyline').count(), 6);
     assert.equal(await page.locator('#signal option').count(),27);
     assert.equal(await page.locator('#psychChart .psy-row').count(),
@@ -79,6 +84,17 @@ const server = http.createServer((req, res) => {
     assert.equal(await page.inputValue('#psychGeo'),'US');
     assert.equal(await page.locator('#topicRows a[href^="javascript"]').count(), 0);
     await page.screenshot({ path: '/tmp/mood-desktop.png', fullPage: true });
+    const shifted = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+    await shifted.route(DATA, r => r.fulfill({ json: { ...fresh, shifts: { status: 'ok', runs: 40, needed: 8, threshold: 3.5, items: [
+      { scope: 'stories', key: 'IN', emotion: 'fear', now: 0.12, usual: 0.04, z: 5.2, runs: 40 },
+      { scope: 'source', key: 'bluesky', emotion: 'joy', now: 0.05, usual: 0.14, z: -4.1, runs: 40 }] } } }));
+    await shifted.goto(base);
+    await shifted.waitForSelector('.shift');
+    assert.equal(await shifted.locator('.shift').count(), 2);
+    assert.match(await shifted.innerText('.shift.rise'), /Fear unusually high[\s\S]*India · top stories[\s\S]*12% now · usually 4%/);
+    assert.match(await shifted.innerText('.shift.fall'), /Joy unusually low[\s\S]*Bluesky posts/);
+    await shifted.locator('#shifts').screenshot({ path: '/tmp/mood-shifts.png' });
+    await shifted.close();
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(base);
     await page.waitForSelector('.psy-row');
