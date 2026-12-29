@@ -1485,6 +1485,72 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/8030094",
       "gap_pp": 17.27
+    },
+    "Polymarket:2431413": {
+      "id": "Polymarket:2431413",
+      "title": "Will Anthropic have the best AI model at the end of December 2026?",
+      "domain": "Technology",
+      "close_at": "2027-01-01T04:59:00Z",
+      "terms_hash": "a56b9fa3920b6f79b83be5203dc710b009d4617406c56a8725b775b42ba8be76",
+      "p": 0.515625,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3894999524031782,
+        "domain": 0.5786876383650577,
+        "lexical": 0.5786876383650577
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 107,
+        "domain": 33,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T07:42:37Z",
+      "market_observed_at": "2026-12-29T07:42:13Z",
+      "market_p": 0.009,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/2431413",
+      "gap_pp": 50.663
+    },
+    "Polymarket:8096714": {
+      "id": "Polymarket:8096714",
+      "title": "Will no one dissent the June Fed decision?",
+      "domain": "Economy",
+      "close_at": "2027-06-10T03:59:00Z",
+      "terms_hash": "816a840bda083fcfb46678549c9f938252e810b36a98d4f4d682c07790cedda1",
+      "p": 0.319771,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3894999524031782,
+        "domain": 0.30029997976120143,
+        "lexical": 0.2695120554657113
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 107,
+        "domain": 41,
+        "lexical": 5
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T07:42:37Z",
+      "market_observed_at": "2026-12-29T07:42:14Z",
+      "market_p": 0.64,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8096714",
+      "gap_pp": -32.023
     }
   },
   "resolutions": {},
