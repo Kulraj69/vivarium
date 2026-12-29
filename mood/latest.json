@@ -1,6 +1,6 @@
 {
  "attention_published": "2026-12-29T00:17:04Z",
- "checked": 1798503619,
+ "checked": 1798507422,
  "curiosity": {
   "articles": [],
   "status": "HTTPError"
@@ -130,6 +130,483 @@
     }
    },
    "t": "2026-12-29T00:20:19Z"
+  },
+  {
+   "overall": {
+    "anger": 0.0589,
+    "disgust": 0.0091,
+    "fear": 0.0036,
+    "joy": 0.1114,
+    "neutral": 0.7427,
+    "sadness": 0.0234,
+    "surprise": 0.051
+   },
+   "polarity": 0.0165,
+   "psychology": {
+    "attention": "2026-12-29T00:17:04Z",
+    "regions": {
+     "AE": {
+      "means": {
+       "admiration": 0.003053,
+       "amusement": 0.004205,
+       "anger": 0.009837,
+       "annoyance": 0.038759,
+       "approval": 0.054277,
+       "caring": 0.00229,
+       "confusion": 0.005216,
+       "curiosity": 0.016324,
+       "desire": 0.004082,
+       "disappointment": 0.004558,
+       "disapproval": 0.017141,
+       "disgust": 0.008543,
+       "embarrassment": 0.001416,
+       "excitement": 0.002899,
+       "fear": 0.001754,
+       "gratitude": 0.001896,
+       "grief": 0.000575,
+       "joy": 0.0018,
+       "love": 0.003745,
+       "nervousness": 0.000425,
+       "optimism": 0.004772,
+       "pride": 0.000517,
+       "realization": 0.009595,
+       "relief": 0.000672,
+       "remorse": 0.0004,
+       "sadness": 0.002483,
+       "surprise": 0.002166
+      },
+      "n": 12
+     },
+     "AU": {
+      "means": {
+       "admiration": 0.002664,
+       "amusement": 0.006463,
+       "anger": 0.008322,
+       "annoyance": 0.031177,
+       "approval": 0.046198,
+       "caring": 0.00163,
+       "confusion": 0.004494,
+       "curiosity": 0.008321,
+       "desire": 0.002295,
+       "disappointment": 0.004878,
+       "disapproval": 0.031128,
+       "disgust": 0.01088,
+       "embarrassment": 0.00206,
+       "excitement": 0.003954,
+       "fear": 0.002102,
+       "gratitude": 0.001459,
+       "grief": 0.000548,
+       "joy": 0.002025,
+       "love": 0.002961,
+       "nervousness": 0.000463,
+       "optimism": 0.00337,
+       "pride": 0.000501,
+       "realization": 0.011269,
+       "relief": 0.000632,
+       "remorse": 0.000378,
+       "sadness": 0.002313,
+       "surprise": 0.003384
+      },
+      "n": 30
+     },
+     "CA": {
+      "means": {
+       "admiration": 0.003486,
+       "amusement": 0.00545,
+       "anger": 0.011724,
+       "annoyance": 0.035894,
+       "approval": 0.075596,
+       "caring": 0.001851,
+       "confusion": 0.003215,
+       "curiosity": 0.004942,
+       "desire": 0.00306,
+       "disappointment": 0.004475,
+       "disapproval": 0.008016,
+       "disgust": 0.011333,
+       "embarrassment": 0.001726,
+       "excitement": 0.003908,
+       "fear": 0.00215,
+       "gratitude": 0.002126,
+       "grief": 0.000638,
+       "joy": 0.002275,
+       "love": 0.003649,
+       "nervousness": 0.000491,
+       "optimism": 0.004778,
+       "pride": 0.000701,
+       "realization": 0.011991,
+       "relief": 0.000805,
+       "remorse": 0.000425,
+       "sadness": 0.002481,
+       "surprise": 0.002911
+      },
+      "n": 30
+     },
+     "GB": {
+      "means": {
+       "admiration": 0.00379,
+       "amusement": 0.007462,
+       "anger": 0.008908,
+       "annoyance": 0.029354,
+       "approval": 0.055047,
+       "caring": 0.001901,
+       "confusion": 0.006944,
+       "curiosity": 0.023931,
+       "desire": 0.00319,
+       "disappointment": 0.003736,
+       "disapproval": 0.005504,
+       "disgust": 0.009566,
+       "embarrassment": 0.001773,
+       "excitement": 0.010058,
+       "fear": 0.002483,
+       "gratitude": 0.002266,
+       "grief": 0.000688,
+       "joy": 0.004202,
+       "love": 0.004356,
+       "nervousness": 0.000546,
+       "optimism": 0.004313,
+       "pride": 0.000806,
+       "realization": 0.010803,
+       "relief": 0.000847,
+       "remorse": 0.000432,
+       "sadness": 0.002447,
+       "surprise": 0.004031
+      },
+      "n": 29
+     },
+     "IN": {
+      "means": {
+       "admiration": 0.002994,
+       "amusement": 0.004433,
+       "anger": 0.00932,
+       "annoyance": 0.03281,
+       "approval": 0.056432,
+       "caring": 0.001812,
+       "confusion": 0.002234,
+       "curiosity": 0.002993,
+       "desire": 0.002488,
+       "disappointment": 0.003444,
+       "disapproval": 0.00552,
+       "disgust": 0.009283,
+       "embarrassment": 0.001365,
+       "excitement": 0.003091,
+       "fear": 0.001757,
+       "gratitude": 0.001629,
+       "grief": 0.000477,
+       "joy": 0.001946,
+       "love": 0.004684,
+       "nervousness": 0.000371,
+       "optimism": 0.004069,
+       "pride": 0.000527,
+       "realization": 0.009624,
+       "relief": 0.000623,
+       "remorse": 0.00035,
+       "sadness": 0.001832,
+       "surprise": 0.001997
+      },
+      "n": 12
+     },
+     "SG": {
+      "means": {
+       "admiration": 0.003526,
+       "amusement": 0.005165,
+       "anger": 0.00887,
+       "annoyance": 0.035185,
+       "approval": 0.066307,
+       "caring": 0.001722,
+       "confusion": 0.01128,
+       "curiosity": 0.014805,
+       "desire": 0.002646,
+       "disappointment": 0.003997,
+       "disapproval": 0.024533,
+       "disgust": 0.010532,
+       "embarrassment": 0.001737,
+       "excitement": 0.005225,
+       "fear": 0.002077,
+       "gratitude": 0.002365,
+       "grief": 0.000568,
+       "joy": 0.002251,
+       "love": 0.002839,
+       "nervousness": 0.000476,
+       "optimism": 0.004508,
+       "pride": 0.000637,
+       "realization": 0.012043,
+       "relief": 0.000783,
+       "remorse": 0.000392,
+       "sadness": 0.001979,
+       "surprise": 0.004043
+      },
+      "n": 27
+     },
+     "US": {
+      "means": {
+       "admiration": 0.004081,
+       "amusement": 0.005475,
+       "anger": 0.009373,
+       "annoyance": 0.034405,
+       "approval": 0.074973,
+       "caring": 0.001949,
+       "confusion": 0.005771,
+       "curiosity": 0.010862,
+       "desire": 0.002661,
+       "disappointment": 0.003845,
+       "disapproval": 0.008171,
+       "disgust": 0.011437,
+       "embarrassment": 0.001707,
+       "excitement": 0.003494,
+       "fear": 0.001888,
+       "gratitude": 0.002408,
+       "grief": 0.000595,
+       "joy": 0.002175,
+       "love": 0.003846,
+       "nervousness": 0.000425,
+       "optimism": 0.004385,
+       "pride": 0.000658,
+       "realization": 0.012702,
+       "relief": 0.000842,
+       "remorse": 0.000425,
+       "sadness": 0.002017,
+       "surprise": 0.003099
+      },
+      "n": 30
+     },
+     "ZA": {
+      "means": {
+       "admiration": 0.003076,
+       "amusement": 0.003989,
+       "anger": 0.007382,
+       "annoyance": 0.028384,
+       "approval": 0.04983,
+       "caring": 0.001512,
+       "confusion": 0.002401,
+       "curiosity": 0.002892,
+       "desire": 0.002454,
+       "disappointment": 0.003606,
+       "disapproval": 0.005519,
+       "disgust": 0.007893,
+       "embarrassment": 0.001214,
+       "excitement": 0.003049,
+       "fear": 0.001647,
+       "gratitude": 0.001301,
+       "grief": 0.000462,
+       "joy": 0.001719,
+       "love": 0.002641,
+       "nervousness": 0.000344,
+       "optimism": 0.003827,
+       "pride": 0.000549,
+       "realization": 0.009484,
+       "relief": 0.000573,
+       "remorse": 0.000318,
+       "sadness": 0.001829,
+       "surprise": 0.001828
+      },
+      "n": 30
+     }
+    },
+    "revision": "90ee0c1c4796d370e68968687b8ba51fc11224f4",
+    "sources": {
+     "hn": {
+      "means": {
+       "admiration": 0.003806,
+       "amusement": 0.009059,
+       "anger": 0.011734,
+       "annoyance": 0.039741,
+       "approval": 0.060762,
+       "caring": 0.002738,
+       "confusion": 0.006889,
+       "curiosity": 0.02272,
+       "desire": 0.004076,
+       "disappointment": 0.004561,
+       "disapproval": 0.007934,
+       "disgust": 0.010512,
+       "embarrassment": 0.001754,
+       "excitement": 0.004654,
+       "fear": 0.001926,
+       "gratitude": 0.002846,
+       "grief": 0.000663,
+       "joy": 0.002431,
+       "love": 0.004832,
+       "nervousness": 0.000462,
+       "optimism": 0.006705,
+       "pride": 0.000716,
+       "realization": 0.011551,
+       "relief": 0.00089,
+       "remorse": 0.000461,
+       "sadness": 0.001931,
+       "surprise": 0.005143
+      },
+      "n": 17
+     },
+     "mastodon": {
+      "means": {
+       "admiration": 0.019876,
+       "amusement": 0.007224,
+       "anger": 0.015208,
+       "annoyance": 0.03899,
+       "approval": 0.056043,
+       "caring": 0.004273,
+       "confusion": 0.033811,
+       "curiosity": 0.040966,
+       "desire": 0.002949,
+       "disappointment": 0.024392,
+       "disapproval": 0.018866,
+       "disgust": 0.005628,
+       "embarrassment": 0.001646,
+       "excitement": 0.00334,
+       "fear": 0.003601,
+       "gratitude": 0.050234,
+       "grief": 0.001453,
+       "joy": 0.010299,
+       "love": 0.002174,
+       "nervousness": 0.001803,
+       "optimism": 0.007734,
+       "pride": 0.001591,
+       "realization": 0.021861,
+       "relief": 0.001565,
+       "remorse": 0.000892,
+       "sadness": 0.03397,
+       "surprise": 0.003042
+      },
+      "n": 37
+     },
+     "news": {
+      "means": {
+       "admiration": 0.003404,
+       "amusement": 0.005574,
+       "anger": 0.009148,
+       "annoyance": 0.032592,
+       "approval": 0.060431,
+       "caring": 0.001798,
+       "confusion": 0.005401,
+       "curiosity": 0.010813,
+       "desire": 0.002786,
+       "disappointment": 0.004105,
+       "disapproval": 0.013522,
+       "disgust": 0.010152,
+       "embarrassment": 0.001681,
+       "excitement": 0.004733,
+       "fear": 0.002032,
+       "gratitude": 0.001966,
+       "grief": 0.000581,
+       "joy": 0.002394,
+       "love": 0.003499,
+       "nervousness": 0.000453,
+       "optimism": 0.004221,
+       "pride": 0.000632,
+       "realization": 0.011212,
+       "relief": 0.000739,
+       "remorse": 0.000396,
+       "sadness": 0.002194,
+       "surprise": 0.003095
+      },
+      "n": 196
+     }
+    },
+    "version": 1
+   },
+   "regions": {
+    "AE": {
+     "anger": 0.0663,
+     "disgust": 0.0089,
+     "fear": 0.0022,
+     "joy": 0.0851,
+     "neutral": 0.7944,
+     "sadness": 0.0095,
+     "surprise": 0.0338
+    },
+    "AU": {
+     "anger": 0.0664,
+     "disgust": 0.0117,
+     "fear": 0.0027,
+     "joy": 0.0756,
+     "neutral": 0.8056,
+     "sadness": 0.01,
+     "surprise": 0.028
+    },
+    "CA": {
+     "anger": 0.0563,
+     "disgust": 0.0119,
+     "fear": 0.0027,
+     "joy": 0.1078,
+     "neutral": 0.7878,
+     "sadness": 0.0099,
+     "surprise": 0.0236
+    },
+    "GB": {
+     "anger": 0.0426,
+     "disgust": 0.0096,
+     "fear": 0.0031,
+     "joy": 0.0997,
+     "neutral": 0.7943,
+     "sadness": 0.0091,
+     "surprise": 0.0417
+    },
+    "IN": {
+     "anger": 0.048,
+     "disgust": 0.0097,
+     "fear": 0.0022,
+     "joy": 0.0836,
+     "neutral": 0.8321,
+     "sadness": 0.0075,
+     "surprise": 0.0169
+    },
+    "SG": {
+     "anger": 0.0645,
+     "disgust": 0.0109,
+     "fear": 0.0026,
+     "joy": 0.0992,
+     "neutral": 0.7744,
+     "sadness": 0.0087,
+     "surprise": 0.0398
+    },
+    "US": {
+     "anger": 0.0526,
+     "disgust": 0.0119,
+     "fear": 0.0024,
+     "joy": 0.107,
+     "neutral": 0.7864,
+     "sadness": 0.0087,
+     "surprise": 0.031
+    },
+    "ZA": {
+     "anger": 0.0415,
+     "disgust": 0.008,
+     "fear": 0.002,
+     "joy": 0.0738,
+     "neutral": 0.8508,
+     "sadness": 0.0074,
+     "surprise": 0.0166
+    }
+   },
+   "sources": {
+    "hn": {
+     "anger": 0.0611,
+     "disgust": 0.0112,
+     "fear": 0.0025,
+     "joy": 0.105,
+     "neutral": 0.7668,
+     "sadness": 0.0098,
+     "surprise": 0.0436
+    },
+    "mastodon": {
+     "anger": 0.0612,
+     "disgust": 0.0055,
+     "fear": 0.0058,
+     "joy": 0.1368,
+     "neutral": 0.6594,
+     "sadness": 0.0514,
+     "surprise": 0.08
+    },
+    "news": {
+     "anger": 0.0543,
+     "disgust": 0.0105,
+     "fear": 0.0025,
+     "joy": 0.0925,
+     "neutral": 0.8018,
+     "sadness": 0.0089,
+     "surprise": 0.0295
+    }
+   },
+   "t": "2026-12-29T01:23:42Z"
   }
  ],
  "indicators": {
@@ -537,32 +1014,1632 @@
  "overall": {
   "dominant": "joy",
   "n": 3,
-  "polarity": 0.0092,
+  "polarity": 0.0165,
   "shares": {
-   "anger": 0.0688,
-   "disgust": 0.0086,
-   "fear": 0.0042,
-   "joy": 0.1087,
-   "neutral": 0.7429,
-   "sadness": 0.0179,
-   "surprise": 0.0489
+   "anger": 0.0589,
+   "disgust": 0.0091,
+   "fear": 0.0036,
+   "joy": 0.1114,
+   "neutral": 0.7427,
+   "sadness": 0.0234,
+   "surprise": 0.051
   },
-  "texts": 249
+  "texts": 250
+ },
+ "psychology": {
+  "labels": [
+   "admiration",
+   "amusement",
+   "anger",
+   "annoyance",
+   "approval",
+   "caring",
+   "confusion",
+   "curiosity",
+   "desire",
+   "disappointment",
+   "disapproval",
+   "disgust",
+   "embarrassment",
+   "excitement",
+   "fear",
+   "gratitude",
+   "grief",
+   "joy",
+   "love",
+   "nervousness",
+   "optimism",
+   "pride",
+   "realization",
+   "relief",
+   "remorse",
+   "sadness",
+   "surprise"
+  ],
+  "min_headlines": 2,
+  "min_texts": 5,
+  "regions": {
+   "AE": {
+    "means": {
+     "admiration": 0.003053,
+     "amusement": 0.004205,
+     "anger": 0.009837,
+     "annoyance": 0.038759,
+     "approval": 0.054277,
+     "caring": 0.00229,
+     "confusion": 0.005216,
+     "curiosity": 0.016324,
+     "desire": 0.004082,
+     "disappointment": 0.004558,
+     "disapproval": 0.017141,
+     "disgust": 0.008543,
+     "embarrassment": 0.001416,
+     "excitement": 0.002899,
+     "fear": 0.001754,
+     "gratitude": 0.001896,
+     "grief": 0.000575,
+     "joy": 0.0018,
+     "love": 0.003745,
+     "nervousness": 0.000425,
+     "optimism": 0.004772,
+     "pride": 0.000517,
+     "realization": 0.009595,
+     "relief": 0.000672,
+     "remorse": 0.0004,
+     "sadness": 0.002483,
+     "surprise": 0.002166
+    },
+    "n": 12,
+    "omit_one": {
+     "admiration": [
+      0.002842,
+      0.003172
+     ],
+     "amusement": [
+      0.003702,
+      0.00447
+     ],
+     "anger": [
+      0.009062,
+      0.010506
+     ],
+     "annoyance": [
+      0.033621,
+      0.041375
+     ],
+     "approval": [
+      0.048613,
+      0.058212
+     ],
+     "caring": [
+      0.002066,
+      0.002389
+     ],
+     "confusion": [
+      0.003033,
+      0.005563
+     ],
+     "curiosity": [
+      0.003869,
+      0.017723
+     ],
+     "desire": [
+      0.003582,
+      0.004365
+     ],
+     "disappointment": [
+      0.003725,
+      0.004811
+     ],
+     "disapproval": [
+      0.00657,
+      0.018337
+     ],
+     "disgust": [
+      0.008032,
+      0.009028
+     ],
+     "embarrassment": [
+      0.001301,
+      0.001492
+     ],
+     "excitement": [
+      0.002627,
+      0.003036
+     ],
+     "fear": [
+      0.001663,
+      0.001846
+     ],
+     "gratitude": [
+      0.001607,
+      0.002023
+     ],
+     "grief": [
+      0.000534,
+      0.000607
+     ],
+     "joy": [
+      0.001595,
+      0.001882
+     ],
+     "love": [
+      0.002984,
+      0.003994
+     ],
+     "nervousness": [
+      0.000409,
+      0.000443
+     ],
+     "optimism": [
+      0.004056,
+      0.005076
+     ],
+     "pride": [
+      0.000484,
+      0.000544
+     ],
+     "realization": [
+      0.009063,
+      0.009977
+     ],
+     "relief": [
+      0.000625,
+      0.000708
+     ],
+     "remorse": [
+      0.000374,
+      0.000425
+     ],
+     "sadness": [
+      0.001993,
+      0.002642
+     ],
+     "surprise": [
+      0.001866,
+      0.002289
+     ]
+    }
+   },
+   "AU": {
+    "means": {
+     "admiration": 0.002664,
+     "amusement": 0.006463,
+     "anger": 0.008322,
+     "annoyance": 0.031177,
+     "approval": 0.046198,
+     "caring": 0.00163,
+     "confusion": 0.004494,
+     "curiosity": 0.008321,
+     "desire": 0.002295,
+     "disappointment": 0.004878,
+     "disapproval": 0.031128,
+     "disgust": 0.01088,
+     "embarrassment": 0.00206,
+     "excitement": 0.003954,
+     "fear": 0.002102,
+     "gratitude": 0.001459,
+     "grief": 0.000548,
+     "joy": 0.002025,
+     "love": 0.002961,
+     "nervousness": 0.000463,
+     "optimism": 0.00337,
+     "pride": 0.000501,
+     "realization": 0.011269,
+     "relief": 0.000632,
+     "remorse": 0.000378,
+     "sadness": 0.002313,
+     "surprise": 0.003384
+    },
+    "n": 30,
+    "omit_one": {
+     "admiration": [
+      0.002464,
+      0.002718
+     ],
+     "amusement": [
+      0.005611,
+      0.006648
+     ],
+     "anger": [
+      0.007248,
+      0.008564
+     ],
+     "annoyance": [
+      0.028793,
+      0.032057
+     ],
+     "approval": [
+      0.041268,
+      0.047425
+     ],
+     "caring": [
+      0.001443,
+      0.001664
+     ],
+     "confusion": [
+      0.003679,
+      0.0046
+     ],
+     "curiosity": [
+      0.00544,
+      0.008584
+     ],
+     "desire": [
+      0.002169,
+      0.002352
+     ],
+     "disappointment": [
+      0.004372,
+      0.00499
+     ],
+     "disapproval": [
+      0.018208,
+      0.032138
+     ],
+     "disgust": [
+      0.010015,
+      0.011203
+     ],
+     "embarrassment": [
+      0.001613,
+      0.002114
+     ],
+     "excitement": [
+      0.003651,
+      0.004063
+     ],
+     "fear": [
+      0.001944,
+      0.002153
+     ],
+     "gratitude": [
+      0.001364,
+      0.001498
+     ],
+     "grief": [
+      0.000533,
+      0.000558
+     ],
+     "joy": [
+      0.001848,
+      0.002074
+     ],
+     "love": [
+      0.002699,
+      0.003027
+     ],
+     "nervousness": [
+      0.00044,
+      0.000471
+     ],
+     "optimism": [
+      0.003229,
+      0.003446
+     ],
+     "pride": [
+      0.000482,
+      0.000514
+     ],
+     "realization": [
+      0.009998,
+      0.011518
+     ],
+     "relief": [
+      0.000602,
+      0.000647
+     ],
+     "remorse": [
+      0.000368,
+      0.000386
+     ],
+     "sadness": [
+      0.002133,
+      0.00236
+     ],
+     "surprise": [
+      0.002862,
+      0.00348
+     ]
+    }
+   },
+   "CA": {
+    "means": {
+     "admiration": 0.003486,
+     "amusement": 0.00545,
+     "anger": 0.011724,
+     "annoyance": 0.035894,
+     "approval": 0.075596,
+     "caring": 0.001851,
+     "confusion": 0.003215,
+     "curiosity": 0.004942,
+     "desire": 0.00306,
+     "disappointment": 0.004475,
+     "disapproval": 0.008016,
+     "disgust": 0.011333,
+     "embarrassment": 0.001726,
+     "excitement": 0.003908,
+     "fear": 0.00215,
+     "gratitude": 0.002126,
+     "grief": 0.000638,
+     "joy": 0.002275,
+     "love": 0.003649,
+     "nervousness": 0.000491,
+     "optimism": 0.004778,
+     "pride": 0.000701,
+     "realization": 0.011991,
+     "relief": 0.000805,
+     "remorse": 0.000425,
+     "sadness": 0.002481,
+     "surprise": 0.002911
+    },
+    "n": 30,
+    "omit_one": {
+     "admiration": [
+      0.003122,
+      0.003562
+     ],
+     "amusement": [
+      0.005096,
+      0.005603
+     ],
+     "anger": [
+      0.009301,
+      0.012024
+     ],
+     "annoyance": [
+      0.031638,
+      0.036755
+     ],
+     "approval": [
+      0.067416,
+      0.077877
+     ],
+     "caring": [
+      0.001669,
+      0.001891
+     ],
+     "confusion": [
+      0.003059,
+      0.003295
+     ],
+     "curiosity": [
+      0.004469,
+      0.005089
+     ],
+     "desire": [
+      0.002632,
+      0.003132
+     ],
+     "disappointment": [
+      0.004087,
+      0.004561
+     ],
+     "disapproval": [
+      0.007392,
+      0.008248
+     ],
+     "disgust": [
+      0.010768,
+      0.011606
+     ],
+     "embarrassment": [
+      0.001602,
+      0.00177
+     ],
+     "excitement": [
+      0.00368,
+      0.004004
+     ],
+     "fear": [
+      0.002017,
+      0.002194
+     ],
+     "gratitude": [
+      0.001905,
+      0.002185
+     ],
+     "grief": [
+      0.000604,
+      0.000651
+     ],
+     "joy": [
+      0.00216,
+      0.00233
+     ],
+     "love": [
+      0.003473,
+      0.003737
+     ],
+     "nervousness": [
+      0.000461,
+      0.000502
+     ],
+     "optimism": [
+      0.003722,
+      0.004899
+     ],
+     "pride": [
+      0.000604,
+      0.000718
+     ],
+     "realization": [
+      0.011417,
+      0.012287
+     ],
+     "relief": [
+      0.000748,
+      0.000824
+     ],
+     "remorse": [
+      0.000409,
+      0.000433
+     ],
+     "sadness": [
+      0.002345,
+      0.002531
+     ],
+     "surprise": [
+      0.002768,
+      0.002992
+     ]
+    }
+   },
+   "GB": {
+    "means": {
+     "admiration": 0.00379,
+     "amusement": 0.007462,
+     "anger": 0.008908,
+     "annoyance": 0.029354,
+     "approval": 0.055047,
+     "caring": 0.001901,
+     "confusion": 0.006944,
+     "curiosity": 0.023931,
+     "desire": 0.00319,
+     "disappointment": 0.003736,
+     "disapproval": 0.005504,
+     "disgust": 0.009566,
+     "embarrassment": 0.001773,
+     "excitement": 0.010058,
+     "fear": 0.002483,
+     "gratitude": 0.002266,
+     "grief": 0.000688,
+     "joy": 0.004202,
+     "love": 0.004356,
+     "nervousness": 0.000546,
+     "optimism": 0.004313,
+     "pride": 0.000806,
+     "realization": 0.010803,
+     "relief": 0.000847,
+     "remorse": 0.000432,
+     "sadness": 0.002447,
+     "surprise": 0.004031
+    },
+    "n": 29,
+    "omit_one": {
+     "admiration": [
+      0.003102,
+      0.003889
+     ],
+     "amusement": [
+      0.004281,
+      0.007673
+     ],
+     "anger": [
+      0.007891,
+      0.009141
+     ],
+     "annoyance": [
+      0.027152,
+      0.030149
+     ],
+     "approval": [
+      0.051704,
+      0.056659
+     ],
+     "caring": [
+      0.001783,
+      0.00194
+     ],
+     "confusion": [
+      0.005544,
+      0.007159
+     ],
+     "curiosity": [
+      0.016714,
+      0.024757
+     ],
+     "desire": [
+      0.002923,
+      0.003267
+     ],
+     "disappointment": [
+      0.00354,
+      0.003824
+     ],
+     "disapproval": [
+      0.005193,
+      0.00565
+     ],
+     "disgust": [
+      0.008102,
+      0.009848
+     ],
+     "embarrassment": [
+      0.001347,
+      0.001815
+     ],
+     "excitement": [
+      0.00389,
+      0.010379
+     ],
+     "fear": [
+      0.002171,
+      0.002533
+     ],
+     "gratitude": [
+      0.0018,
+      0.002331
+     ],
+     "grief": [
+      0.000603,
+      0.000703
+     ],
+     "joy": [
+      0.002128,
+      0.00433
+     ],
+     "love": [
+      0.00392,
+      0.004483
+     ],
+     "nervousness": [
+      0.000485,
+      0.000557
+     ],
+     "optimism": [
+      0.003888,
+      0.004407
+     ],
+     "pride": [
+      0.000614,
+      0.00083
+     ],
+     "realization": [
+      0.009884,
+      0.011022
+     ],
+     "relief": [
+      0.00073,
+      0.000868
+     ],
+     "remorse": [
+      0.000367,
+      0.000441
+     ],
+     "sadness": [
+      0.002151,
+      0.002502
+     ],
+     "surprise": [
+      0.003085,
+      0.004139
+     ]
+    }
+   },
+   "IN": {
+    "means": {
+     "admiration": 0.002994,
+     "amusement": 0.004433,
+     "anger": 0.00932,
+     "annoyance": 0.03281,
+     "approval": 0.056432,
+     "caring": 0.001812,
+     "confusion": 0.002234,
+     "curiosity": 0.002993,
+     "desire": 0.002488,
+     "disappointment": 0.003444,
+     "disapproval": 0.00552,
+     "disgust": 0.009283,
+     "embarrassment": 0.001365,
+     "excitement": 0.003091,
+     "fear": 0.001757,
+     "gratitude": 0.001629,
+     "grief": 0.000477,
+     "joy": 0.001946,
+     "love": 0.004684,
+     "nervousness": 0.000371,
+     "optimism": 0.004069,
+     "pride": 0.000527,
+     "realization": 0.009624,
+     "relief": 0.000623,
+     "remorse": 0.00035,
+     "sadness": 0.001832,
+     "surprise": 0.001997
+    },
+    "n": 12,
+    "omit_one": {
+     "admiration": [
+      0.002562,
+      0.003175
+     ],
+     "amusement": [
+      0.003864,
+      0.004661
+     ],
+     "anger": [
+      0.008475,
+      0.00985
+     ],
+     "annoyance": [
+      0.030215,
+      0.034741
+     ],
+     "approval": [
+      0.048647,
+      0.060525
+     ],
+     "caring": [
+      0.001701,
+      0.00191
+     ],
+     "confusion": [
+      0.002045,
+      0.00233
+     ],
+     "curiosity": [
+      0.002607,
+      0.003164
+     ],
+     "desire": [
+      0.002415,
+      0.002598
+     ],
+     "disappointment": [
+      0.003277,
+      0.003562
+     ],
+     "disapproval": [
+      0.005029,
+      0.005752
+     ],
+     "disgust": [
+      0.008109,
+      0.009872
+     ],
+     "embarrassment": [
+      0.001222,
+      0.001422
+     ],
+     "excitement": [
+      0.002929,
+      0.003227
+     ],
+     "fear": [
+      0.001653,
+      0.001835
+     ],
+     "gratitude": [
+      0.001085,
+      0.001718
+     ],
+     "grief": [
+      0.000462,
+      0.000498
+     ],
+     "joy": [
+      0.001716,
+      0.002041
+     ],
+     "love": [
+      0.003778,
+      0.005025
+     ],
+     "nervousness": [
+      0.000358,
+      0.000386
+     ],
+     "optimism": [
+      0.003706,
+      0.004222
+     ],
+     "pride": [
+      0.000502,
+      0.00055
+     ],
+     "realization": [
+      0.0085,
+      0.009993
+     ],
+     "relief": [
+      0.000567,
+      0.000649
+     ],
+     "remorse": [
+      0.000316,
+      0.000369
+     ],
+     "sadness": [
+      0.001745,
+      0.001908
+     ],
+     "surprise": [
+      0.001871,
+      0.002087
+     ]
+    }
+   },
+   "SG": {
+    "means": {
+     "admiration": 0.003526,
+     "amusement": 0.005165,
+     "anger": 0.00887,
+     "annoyance": 0.035185,
+     "approval": 0.066307,
+     "caring": 0.001722,
+     "confusion": 0.01128,
+     "curiosity": 0.014805,
+     "desire": 0.002646,
+     "disappointment": 0.003997,
+     "disapproval": 0.024533,
+     "disgust": 0.010532,
+     "embarrassment": 0.001737,
+     "excitement": 0.005225,
+     "fear": 0.002077,
+     "gratitude": 0.002365,
+     "grief": 0.000568,
+     "joy": 0.002251,
+     "love": 0.002839,
+     "nervousness": 0.000476,
+     "optimism": 0.004508,
+     "pride": 0.000637,
+     "realization": 0.012043,
+     "relief": 0.000783,
+     "remorse": 0.000392,
+     "sadness": 0.001979,
+     "surprise": 0.004043
+    },
+    "n": 27,
+    "omit_one": {
+     "admiration": [
+      0.002999,
+      0.003602
+     ],
+     "amusement": [
+      0.004899,
+      0.005296
+     ],
+     "anger": [
+      0.008299,
+      0.00912
+     ],
+     "annoyance": [
+      0.032744,
+      0.036219
+     ],
+     "approval": [
+      0.06067,
+      0.068399
+     ],
+     "caring": [
+      0.001658,
+      0.001769
+     ],
+     "confusion": [
+      0.004459,
+      0.011683
+     ],
+     "curiosity": [
+      0.006985,
+      0.015334
+     ],
+     "desire": [
+      0.002484,
+      0.002719
+     ],
+     "disappointment": [
+      0.003688,
+      0.004087
+     ],
+     "disapproval": [
+      0.006984,
+      0.025407
+     ],
+     "disgust": [
+      0.009946,
+      0.010876
+     ],
+     "embarrassment": [
+      0.00163,
+      0.00179
+     ],
+     "excitement": [
+      0.003832,
+      0.005376
+     ],
+     "fear": [
+      0.001974,
+      0.002126
+     ],
+     "gratitude": [
+      0.002147,
+      0.002435
+     ],
+     "grief": [
+      0.000549,
+      0.000578
+     ],
+     "joy": [
+      0.002011,
+      0.002298
+     ],
+     "love": [
+      0.002709,
+      0.002917
+     ],
+     "nervousness": [
+      0.000459,
+      0.000486
+     ],
+     "optimism": [
+      0.004227,
+      0.004629
+     ],
+     "pride": [
+      0.000589,
+      0.000657
+     ],
+     "realization": [
+      0.011561,
+      0.012353
+     ],
+     "relief": [
+      0.000754,
+      0.000802
+     ],
+     "remorse": [
+      0.000382,
+      0.000401
+     ],
+     "sadness": [
+      0.001899,
+      0.002015
+     ],
+     "surprise": [
+      0.003282,
+      0.004157
+     ]
+    }
+   },
+   "US": {
+    "means": {
+     "admiration": 0.004081,
+     "amusement": 0.005475,
+     "anger": 0.009373,
+     "annoyance": 0.034405,
+     "approval": 0.074973,
+     "caring": 0.001949,
+     "confusion": 0.005771,
+     "curiosity": 0.010862,
+     "desire": 0.002661,
+     "disappointment": 0.003845,
+     "disapproval": 0.008171,
+     "disgust": 0.011437,
+     "embarrassment": 0.001707,
+     "excitement": 0.003494,
+     "fear": 0.001888,
+     "gratitude": 0.002408,
+     "grief": 0.000595,
+     "joy": 0.002175,
+     "love": 0.003846,
+     "nervousness": 0.000425,
+     "optimism": 0.004385,
+     "pride": 0.000658,
+     "realization": 0.012702,
+     "relief": 0.000842,
+     "remorse": 0.000425,
+     "sadness": 0.002017,
+     "surprise": 0.003099
+    },
+    "n": 30,
+    "omit_one": {
+     "admiration": [
+      0.00379,
+      0.004181
+     ],
+     "amusement": [
+      0.005213,
+      0.005624
+     ],
+     "anger": [
+      0.008296,
+      0.009642
+     ],
+     "annoyance": [
+      0.032205,
+      0.035471
+     ],
+     "approval": [
+      0.068752,
+      0.077152
+     ],
+     "caring": [
+      0.001849,
+      0.001998
+     ],
+     "confusion": [
+      0.003288,
+      0.005925
+     ],
+     "curiosity": [
+      0.004984,
+      0.011192
+     ],
+     "desire": [
+      0.002542,
+      0.002722
+     ],
+     "disappointment": [
+      0.003754,
+      0.003905
+     ],
+     "disapproval": [
+      0.00761,
+      0.008396
+     ],
+     "disgust": [
+      0.010617,
+      0.011779
+     ],
+     "embarrassment": [
+      0.001659,
+      0.001754
+     ],
+     "excitement": [
+      0.003325,
+      0.003571
+     ],
+     "fear": [
+      0.001768,
+      0.001936
+     ],
+     "gratitude": [
+      0.002085,
+      0.002478
+     ],
+     "grief": [
+      0.000577,
+      0.000607
+     ],
+     "joy": [
+      0.002011,
+      0.002215
+     ],
+     "love": [
+      0.003697,
+      0.003949
+     ],
+     "nervousness": [
+      0.000416,
+      0.000435
+     ],
+     "optimism": [
+      0.00415,
+      0.00449
+     ],
+     "pride": [
+      0.000633,
+      0.000676
+     ],
+     "realization": [
+      0.012135,
+      0.012954
+     ],
+     "relief": [
+      0.000801,
+      0.000861
+     ],
+     "remorse": [
+      0.00041,
+      0.000434
+     ],
+     "sadness": [
+      0.001943,
+      0.002061
+     ],
+     "surprise": [
+      0.002912,
+      0.003186
+     ]
+    }
+   },
+   "ZA": {
+    "means": {
+     "admiration": 0.003076,
+     "amusement": 0.003989,
+     "anger": 0.007382,
+     "annoyance": 0.028384,
+     "approval": 0.04983,
+     "caring": 0.001512,
+     "confusion": 0.002401,
+     "curiosity": 0.002892,
+     "desire": 0.002454,
+     "disappointment": 0.003606,
+     "disapproval": 0.005519,
+     "disgust": 0.007893,
+     "embarrassment": 0.001214,
+     "excitement": 0.003049,
+     "fear": 0.001647,
+     "gratitude": 0.001301,
+     "grief": 0.000462,
+     "joy": 0.001719,
+     "love": 0.002641,
+     "nervousness": 0.000344,
+     "optimism": 0.003827,
+     "pride": 0.000549,
+     "realization": 0.009484,
+     "relief": 0.000573,
+     "remorse": 0.000318,
+     "sadness": 0.001829,
+     "surprise": 0.001828
+    },
+    "n": 30,
+    "omit_one": {
+     "admiration": [
+      0.00293,
+      0.003144
+     ],
+     "amusement": [
+      0.003383,
+      0.004082
+     ],
+     "anger": [
+      0.007003,
+      0.007563
+     ],
+     "annoyance": [
+      0.026077,
+      0.029008
+     ],
+     "approval": [
+      0.046071,
+      0.051194
+     ],
+     "caring": [
+      0.001405,
+      0.001541
+     ],
+     "confusion": [
+      0.002307,
+      0.002453
+     ],
+     "curiosity": [
+      0.002448,
+      0.002963
+     ],
+     "desire": [
+      0.002271,
+      0.002509
+     ],
+     "disappointment": [
+      0.003522,
+      0.003679
+     ],
+     "disapproval": [
+      0.005268,
+      0.005638
+     ],
+     "disgust": [
+      0.007359,
+      0.008091
+     ],
+     "embarrassment": [
+      0.00115,
+      0.00124
+     ],
+     "excitement": [
+      0.002862,
+      0.003101
+     ],
+     "fear": [
+      0.001573,
+      0.001683
+     ],
+     "gratitude": [
+      0.001198,
+      0.001328
+     ],
+     "grief": [
+      0.000438,
+      0.00047
+     ],
+     "joy": [
+      0.001625,
+      0.001756
+     ],
+     "love": [
+      0.002487,
+      0.002707
+     ],
+     "nervousness": [
+      0.000333,
+      0.00035
+     ],
+     "optimism": [
+      0.003626,
+      0.003909
+     ],
+     "pride": [
+      0.000496,
+      0.000561
+     ],
+     "realization": [
+      0.009281,
+      0.009661
+     ],
+     "relief": [
+      0.000549,
+      0.000587
+     ],
+     "remorse": [
+      0.0003,
+      0.000325
+     ],
+     "sadness": [
+      0.001758,
+      0.001867
+     ],
+     "surprise": [
+      0.001712,
+      0.001856
+     ]
+    }
+   }
+  },
+  "sources": {
+   "hn": {
+    "means": {
+     "admiration": 0.003806,
+     "amusement": 0.009059,
+     "anger": 0.011734,
+     "annoyance": 0.039741,
+     "approval": 0.060762,
+     "caring": 0.002738,
+     "confusion": 0.006889,
+     "curiosity": 0.02272,
+     "desire": 0.004076,
+     "disappointment": 0.004561,
+     "disapproval": 0.007934,
+     "disgust": 0.010512,
+     "embarrassment": 0.001754,
+     "excitement": 0.004654,
+     "fear": 0.001926,
+     "gratitude": 0.002846,
+     "grief": 0.000663,
+     "joy": 0.002431,
+     "love": 0.004832,
+     "nervousness": 0.000462,
+     "optimism": 0.006705,
+     "pride": 0.000716,
+     "realization": 0.011551,
+     "relief": 0.00089,
+     "remorse": 0.000461,
+     "sadness": 0.001931,
+     "surprise": 0.005143
+    },
+    "n": 17,
+    "omit_one": {
+     "admiration": [
+      0.003535,
+      0.003986
+     ],
+     "amusement": [
+      0.007808,
+      0.009525
+     ],
+     "anger": [
+      0.010577,
+      0.01223
+     ],
+     "annoyance": [
+      0.037089,
+      0.041396
+     ],
+     "approval": [
+      0.057289,
+      0.063894
+     ],
+     "caring": [
+      0.002453,
+      0.002854
+     ],
+     "confusion": [
+      0.003528,
+      0.007211
+     ],
+     "curiosity": [
+      0.004898,
+      0.02406
+     ],
+     "desire": [
+      0.00364,
+      0.004267
+     ],
+     "disappointment": [
+      0.003851,
+      0.004714
+     ],
+     "disapproval": [
+      0.006919,
+      0.008243
+     ],
+     "disgust": [
+      0.009659,
+      0.01105
+     ],
+     "embarrassment": [
+      0.001562,
+      0.001827
+     ],
+     "excitement": [
+      0.003783,
+      0.004877
+     ],
+     "fear": [
+      0.001654,
+      0.002008
+     ],
+     "gratitude": [
+      0.002384,
+      0.002985
+     ],
+     "grief": [
+      0.000573,
+      0.000684
+     ],
+     "joy": [
+      0.002133,
+      0.002536
+     ],
+     "love": [
+      0.004341,
+      0.005056
+     ],
+     "nervousness": [
+      0.000411,
+      0.00048
+     ],
+     "optimism": [
+      0.005601,
+      0.006999
+     ],
+     "pride": [
+      0.00065,
+      0.000752
+     ],
+     "realization": [
+      0.011017,
+      0.011887
+     ],
+     "relief": [
+      0.000815,
+      0.000927
+     ],
+     "remorse": [
+      0.000421,
+      0.00048
+     ],
+     "sadness": [
+      0.001794,
+      0.001989
+     ],
+     "surprise": [
+      0.003182,
+      0.005395
+     ]
+    }
+   },
+   "mastodon": {
+    "means": {
+     "admiration": 0.019876,
+     "amusement": 0.007224,
+     "anger": 0.015208,
+     "annoyance": 0.03899,
+     "approval": 0.056043,
+     "caring": 0.004273,
+     "confusion": 0.033811,
+     "curiosity": 0.040966,
+     "desire": 0.002949,
+     "disappointment": 0.024392,
+     "disapproval": 0.018866,
+     "disgust": 0.005628,
+     "embarrassment": 0.001646,
+     "excitement": 0.00334,
+     "fear": 0.003601,
+     "gratitude": 0.050234,
+     "grief": 0.001453,
+     "joy": 0.010299,
+     "love": 0.002174,
+     "nervousness": 0.001803,
+     "optimism": 0.007734,
+     "pride": 0.001591,
+     "realization": 0.021861,
+     "relief": 0.001565,
+     "remorse": 0.000892,
+     "sadness": 0.03397,
+     "surprise": 0.003042
+    },
+    "n": 37,
+    "omit_one": {
+     "admiration": [
+      0.003684,
+      0.020402
+     ],
+     "amusement": [
+      0.005019,
+      0.007414
+     ],
+     "anger": [
+      0.004798,
+      0.015612
+     ],
+     "annoyance": [
+      0.023619,
+      0.039931
+     ],
+     "approval": [
+      0.051426,
+      0.0574
+     ],
+     "caring": [
+      0.002889,
+      0.004369
+     ],
+     "confusion": [
+      0.026353,
+      0.034736
+     ],
+     "curiosity": [
+      0.024971,
+      0.042091
+     ],
+     "desire": [
+      0.002452,
+      0.003006
+     ],
+     "disappointment": [
+      0.016642,
+      0.025038
+     ],
+     "disapproval": [
+      0.015062,
+      0.019323
+     ],
+     "disgust": [
+      0.004726,
+      0.005756
+     ],
+     "embarrassment": [
+      0.001498,
+      0.001681
+     ],
+     "excitement": [
+      0.002826,
+      0.003415
+     ],
+     "fear": [
+      0.002291,
+      0.003691
+     ],
+     "gratitude": [
+      0.025459,
+      0.051623
+     ],
+     "grief": [
+      0.000761,
+      0.001487
+     ],
+     "joy": [
+      0.002743,
+      0.010565
+     ],
+     "love": [
+      0.002018,
+      0.002223
+     ],
+     "nervousness": [
+      0.001236,
+      0.001849
+     ],
+     "optimism": [
+      0.006461,
+      0.007896
+     ],
+     "pride": [
+      0.000644,
+      0.001633
+     ],
+     "realization": [
+      0.018242,
+      0.022366
+     ],
+     "relief": [
+      0.001258,
+      0.001603
+     ],
+     "remorse": [
+      0.000703,
+      0.000914
+     ],
+     "sadness": [
+      0.010622,
+      0.034896
+     ],
+     "surprise": [
+      0.002788,
+      0.003119
+     ]
+    }
+   },
+   "news": {
+    "means": {
+     "admiration": 0.003404,
+     "amusement": 0.005574,
+     "anger": 0.009148,
+     "annoyance": 0.032592,
+     "approval": 0.060431,
+     "caring": 0.001798,
+     "confusion": 0.005401,
+     "curiosity": 0.010813,
+     "desire": 0.002786,
+     "disappointment": 0.004105,
+     "disapproval": 0.013522,
+     "disgust": 0.010152,
+     "embarrassment": 0.001681,
+     "excitement": 0.004733,
+     "fear": 0.002032,
+     "gratitude": 0.001966,
+     "grief": 0.000581,
+     "joy": 0.002394,
+     "love": 0.003499,
+     "nervousness": 0.000453,
+     "optimism": 0.004221,
+     "pride": 0.000632,
+     "realization": 0.011212,
+     "relief": 0.000739,
+     "remorse": 0.000396,
+     "sadness": 0.002194,
+     "surprise": 0.003095
+    },
+    "n": 196,
+    "omit_one": {
+     "admiration": [
+      0.003304,
+      0.003417
+     ],
+     "amusement": [
+      0.005107,
+      0.005597
+     ],
+     "anger": [
+      0.008774,
+      0.009188
+     ],
+     "annoyance": [
+      0.031942,
+      0.032742
+     ],
+     "approval": [
+      0.059137,
+      0.060692
+     ],
+     "caring": [
+      0.00177,
+      0.001804
+     ],
+     "confusion": [
+      0.004461,
+      0.005424
+     ],
+     "curiosity": [
+      0.009709,
+      0.010865
+     ],
+     "desire": [
+      0.002721,
+      0.002797
+     ],
+     "disappointment": [
+      0.004026,
+      0.00412
+     ],
+     "disapproval": [
+      0.011126,
+      0.013585
+     ],
+     "disgust": [
+      0.009945,
+      0.010196
+     ],
+     "embarrassment": [
+      0.001612,
+      0.001687
+     ],
+     "excitement": [
+      0.00382,
+      0.004753
+     ],
+     "fear": [
+      0.001985,
+      0.002039
+     ],
+     "gratitude": [
+      0.001897,
+      0.001974
+     ],
+     "grief": [
+      0.000568,
+      0.000583
+     ],
+     "joy": [
+      0.002087,
+      0.002403
+     ],
+     "love": [
+      0.003432,
+      0.003514
+     ],
+     "nervousness": [
+      0.000444,
+      0.000455
+     ],
+     "optimism": [
+      0.004061,
+      0.004237
+     ],
+     "pride": [
+      0.000603,
+      0.000635
+     ],
+     "realization": [
+      0.011023,
+      0.011252
+     ],
+     "relief": [
+      0.000722,
+      0.000742
+     ],
+     "remorse": [
+      0.000386,
+      0.000397
+     ],
+     "sadness": [
+      0.002151,
+      0.002202
+     ],
+     "surprise": [
+      0.002955,
+      0.003108
+     ]
+    }
+   }
+  },
+  "version": 1
  },
  "regions": {
   "AE": {
    "dominant": "joy",
    "n": 4,
    "name": "United Arab Emirates",
-   "polarity": 0.0253,
+   "polarity": -0.0019,
    "shares": {
-    "anger": 0.0568,
-    "disgust": 0.0095,
-    "fear": 0.0021,
-    "joy": 0.1022,
-    "neutral": 0.7931,
-    "sadness": 0.0084,
-    "surprise": 0.0278
+    "anger": 0.0663,
+    "disgust": 0.0089,
+    "fear": 0.0022,
+    "joy": 0.0851,
+    "neutral": 0.7944,
+    "sadness": 0.0095,
+    "surprise": 0.0338
    },
    "topics": 4
   },
@@ -570,15 +2647,15 @@
    "dominant": "joy",
    "n": 10,
    "name": "Australia",
-   "polarity": -0.0205,
+   "polarity": -0.0152,
    "shares": {
-    "anger": 0.0753,
-    "disgust": 0.0099,
-    "fear": 0.0026,
-    "joy": 0.0779,
-    "neutral": 0.7967,
-    "sadness": 0.0106,
-    "surprise": 0.0272
+    "anger": 0.0664,
+    "disgust": 0.0117,
+    "fear": 0.0027,
+    "joy": 0.0756,
+    "neutral": 0.8056,
+    "sadness": 0.01,
+    "surprise": 0.028
    },
    "topics": 10
   },
@@ -586,15 +2663,15 @@
    "dominant": "joy",
    "n": 10,
    "name": "Canada",
-   "polarity": 0.0255,
+   "polarity": 0.027,
    "shares": {
-    "anger": 0.0547,
-    "disgust": 0.0122,
+    "anger": 0.0563,
+    "disgust": 0.0119,
     "fear": 0.0027,
-    "joy": 0.1052,
-    "neutral": 0.7907,
-    "sadness": 0.01,
-    "surprise": 0.0246
+    "joy": 0.1078,
+    "neutral": 0.7878,
+    "sadness": 0.0099,
+    "surprise": 0.0236
    },
    "topics": 10
   },
@@ -602,15 +2679,15 @@
    "dominant": "joy",
    "n": 10,
    "name": "United Kingdom",
-   "polarity": 0.0382,
+   "polarity": 0.0354,
    "shares": {
-    "anger": 0.0448,
-    "disgust": 0.0118,
-    "fear": 0.0032,
-    "joy": 0.1076,
-    "neutral": 0.7827,
-    "sadness": 0.0095,
-    "surprise": 0.0403
+    "anger": 0.0426,
+    "disgust": 0.0096,
+    "fear": 0.0031,
+    "joy": 0.0997,
+    "neutral": 0.7943,
+    "sadness": 0.0091,
+    "surprise": 0.0417
    },
    "topics": 10
   },
@@ -618,15 +2695,15 @@
    "dominant": "joy",
    "n": 4,
    "name": "India",
-   "polarity": 0.0285,
+   "polarity": 0.0163,
    "shares": {
-    "anger": 0.0426,
-    "disgust": 0.0079,
-    "fear": 0.0023,
-    "joy": 0.0895,
-    "neutral": 0.83,
-    "sadness": 0.0082,
-    "surprise": 0.0195
+    "anger": 0.048,
+    "disgust": 0.0097,
+    "fear": 0.0022,
+    "joy": 0.0836,
+    "neutral": 0.8321,
+    "sadness": 0.0075,
+    "surprise": 0.0169
    },
    "topics": 4
   },
@@ -634,15 +2711,15 @@
    "dominant": "joy",
    "n": 9,
    "name": "Singapore",
-   "polarity": 0.0136,
+   "polarity": 0.0126,
    "shares": {
-    "anger": 0.0622,
-    "disgust": 0.0113,
-    "fear": 0.0027,
-    "joy": 0.0985,
-    "neutral": 0.7774,
+    "anger": 0.0645,
+    "disgust": 0.0109,
+    "fear": 0.0026,
+    "joy": 0.0992,
+    "neutral": 0.7744,
     "sadness": 0.0087,
-    "surprise": 0.0393
+    "surprise": 0.0398
    },
    "topics": 9
   },
@@ -650,15 +2727,15 @@
    "dominant": "joy",
    "n": 10,
    "name": "United States",
-   "polarity": 0.0296,
+   "polarity": 0.0313,
    "shares": {
-    "anger": 0.0506,
-    "disgust": 0.0117,
-    "fear": 0.0022,
-    "joy": 0.1021,
-    "neutral": 0.7982,
-    "sadness": 0.0079,
-    "surprise": 0.0272
+    "anger": 0.0526,
+    "disgust": 0.0119,
+    "fear": 0.0024,
+    "joy": 0.107,
+    "neutral": 0.7864,
+    "sadness": 0.0087,
+    "surprise": 0.031
    },
    "topics": 10
   },
@@ -666,15 +2743,15 @@
    "dominant": "joy",
    "n": 10,
    "name": "South Africa",
-   "polarity": 0.0152,
+   "polarity": 0.0149,
    "shares": {
-    "anger": 0.0444,
-    "disgust": 0.0088,
+    "anger": 0.0415,
+    "disgust": 0.008,
     "fear": 0.002,
-    "joy": 0.0781,
-    "neutral": 0.8425,
-    "sadness": 0.0077,
-    "surprise": 0.0165
+    "joy": 0.0738,
+    "neutral": 0.8508,
+    "sadness": 0.0074,
+    "surprise": 0.0166
    },
    "topics": 10
   }
@@ -684,31 +2761,31 @@
    "dominant": "joy",
    "n": 17,
    "name": "Hacker News titles",
-   "polarity": -0.005,
+   "polarity": 0.0205,
    "shares": {
-    "anger": 0.0655,
-    "disgust": 0.0092,
+    "anger": 0.0611,
+    "disgust": 0.0112,
     "fear": 0.0025,
-    "joy": 0.0921,
-    "neutral": 0.7788,
-    "sadness": 0.0199,
-    "surprise": 0.032
+    "joy": 0.105,
+    "neutral": 0.7668,
+    "sadness": 0.0098,
+    "surprise": 0.0436
    },
    "status": "ok"
   },
   "mastodon": {
    "dominant": "joy",
-   "n": 36,
+   "n": 37,
    "name": "Mastodon trending posts",
-   "polarity": 0.0146,
+   "polarity": 0.0129,
    "shares": {
-    "anger": 0.0861,
-    "disgust": 0.006,
-    "fear": 0.0077,
-    "joy": 0.1392,
-    "neutral": 0.6499,
-    "sadness": 0.0248,
-    "surprise": 0.0863
+    "anger": 0.0612,
+    "disgust": 0.0055,
+    "fear": 0.0058,
+    "joy": 0.1368,
+    "neutral": 0.6594,
+    "sadness": 0.0514,
+    "surprise": 0.08
    },
    "status": "ok"
   },
@@ -716,15 +2793,15 @@
    "dominant": "joy",
    "n": 200,
    "name": "Trending-search headlines",
-   "polarity": 0.0179,
+   "polarity": 0.0163,
    "shares": {
-    "anger": 0.0547,
-    "disgust": 0.0107,
+    "anger": 0.0543,
+    "disgust": 0.0105,
     "fear": 0.0025,
-    "joy": 0.0948,
-    "neutral": 0.7999,
-    "sadness": 0.009,
-    "surprise": 0.0284
+    "joy": 0.0925,
+    "neutral": 0.8018,
+    "sadness": 0.0089,
+    "surprise": 0.0295
    },
    "status": "ok"
   }
@@ -733,16 +2810,46 @@
   {
    "dominant": "joy",
    "geo": "AE",
+   "id": "5457c584b8f183a23d",
    "n": 3,
-   "polarity": 0.0344,
+   "polarity": 0.0091,
    "shares": {
-    "anger": 0.0733,
-    "disgust": 0.0096,
+    "anger": 0.072,
+    "disgust": 0.0091,
     "fear": 0.0018,
-    "joy": 0.1256,
-    "neutral": 0.7628,
-    "sadness": 0.0065,
-    "surprise": 0.0204
+    "joy": 0.0977,
+    "neutral": 0.7955,
+    "sadness": 0.0057,
+    "surprise": 0.0182
+   },
+   "signals": {
+    "admiration": 0.002465,
+    "amusement": 0.001992,
+    "anger": 0.011565,
+    "annoyance": 0.049257,
+    "approval": 0.069815,
+    "caring": 0.001766,
+    "confusion": 0.003127,
+    "curiosity": 0.004623,
+    "desire": 0.002919,
+    "disappointment": 0.00285,
+    "disapproval": 0.005792,
+    "disgust": 0.008471,
+    "embarrassment": 0.000872,
+    "excitement": 0.002548,
+    "fear": 0.001475,
+    "gratitude": 0.00128,
+    "grief": 0.000322,
+    "joy": 0.001121,
+    "love": 0.002962,
+    "nervousness": 0.000282,
+    "optimism": 0.004263,
+    "pride": 0.000383,
+    "realization": 0.008143,
+    "relief": 0.000455,
+    "remorse": 0.000206,
+    "sadness": 0.001158,
+    "surprise": 0.001541
    },
    "topic": "al ahly sc vs al ittihad alexandria club standings",
    "value": 2000
@@ -750,50 +2857,140 @@
   {
    "dominant": "joy",
    "geo": "AE",
+   "id": "51af22a0cb4c0b69a7",
    "n": 3,
    "polarity": 0.0258,
    "shares": {
-    "anger": 0.0514,
-    "disgust": 0.0091,
-    "fear": 0.0018,
-    "joy": 0.0961,
-    "neutral": 0.8129,
-    "sadness": 0.008,
-    "surprise": 0.0208
+    "anger": 0.0423,
+    "disgust": 0.0082,
+    "fear": 0.0019,
+    "joy": 0.0854,
+    "neutral": 0.8382,
+    "sadness": 0.0072,
+    "surprise": 0.0169
+   },
+   "signals": {
+    "admiration": 0.002469,
+    "amusement": 0.002635,
+    "anger": 0.00654,
+    "annoyance": 0.02776,
+    "approval": 0.056494,
+    "caring": 0.002271,
+    "confusion": 0.002433,
+    "curiosity": 0.002415,
+    "desire": 0.004308,
+    "disappointment": 0.003576,
+    "disapproval": 0.00654,
+    "disgust": 0.007798,
+    "embarrassment": 0.001051,
+    "excitement": 0.002878,
+    "fear": 0.001425,
+    "gratitude": 0.001699,
+    "grief": 0.000441,
+    "joy": 0.001467,
+    "love": 0.00536,
+    "nervousness": 0.000368,
+    "optimism": 0.004031,
+    "pride": 0.000439,
+    "realization": 0.01015,
+    "relief": 0.000631,
+    "remorse": 0.000317,
+    "sadness": 0.001771,
+    "surprise": 0.001769
    },
    "topic": "porto vs nacional",
    "value": 500
   },
   {
-   "dominant": "joy",
+   "dominant": "surprise",
    "geo": "AE",
+   "id": "05ee07841c1233b8f3",
    "n": 3,
-   "polarity": 0.0057,
+   "polarity": -0.0041,
    "shares": {
-    "anger": 0.0306,
-    "disgust": 0.0086,
-    "fear": 0.0029,
-    "joy": 0.0579,
-    "neutral": 0.8489,
-    "sadness": 0.01,
-    "surprise": 0.0411
+    "anger": 0.0325,
+    "disgust": 0.0077,
+    "fear": 0.0032,
+    "joy": 0.0513,
+    "neutral": 0.8198,
+    "sadness": 0.012,
+    "surprise": 0.0735
+   },
+   "signals": {
+    "admiration": 0.004257,
+    "amusement": 0.00372,
+    "anger": 0.008987,
+    "annoyance": 0.019205,
+    "approval": 0.029735,
+    "caring": 0.002075,
+    "confusion": 0.010971,
+    "curiosity": 0.052194,
+    "desire": 0.001601,
+    "disappointment": 0.003917,
+    "disapproval": 0.005013,
+    "disgust": 0.00766,
+    "embarrassment": 0.001776,
+    "excitement": 0.002415,
+    "fear": 0.002678,
+    "gratitude": 0.001207,
+    "grief": 0.000908,
+    "joy": 0.001758,
+    "love": 0.002227,
+    "nervousness": 0.000561,
+    "optimism": 0.002214,
+    "pride": 0.000541,
+    "realization": 0.007416,
+    "relief": 0.000545,
+    "remorse": 0.000581,
+    "sadness": 0.00505,
+    "surprise": 0.002389
    },
    "topic": "ronit kanuga",
    "value": 500
   },
   {
-   "dominant": "joy",
+   "dominant": "anger",
    "geo": "AE",
+   "id": "a1f5000a13d258026a",
    "n": 3,
-   "polarity": 0.0354,
+   "polarity": -0.0381,
    "shares": {
-    "anger": 0.072,
-    "disgust": 0.0109,
-    "fear": 0.0019,
-    "joy": 0.1294,
-    "neutral": 0.7477,
-    "sadness": 0.0092,
-    "surprise": 0.029
+    "anger": 0.1183,
+    "disgust": 0.0106,
+    "fear": 0.002,
+    "joy": 0.1058,
+    "neutral": 0.724,
+    "sadness": 0.0131,
+    "surprise": 0.0264
+   },
+   "signals": {
+    "admiration": 0.003022,
+    "amusement": 0.008474,
+    "anger": 0.012257,
+    "annoyance": 0.058813,
+    "approval": 0.061063,
+    "caring": 0.003047,
+    "confusion": 0.004332,
+    "curiosity": 0.006064,
+    "desire": 0.007498,
+    "disappointment": 0.007888,
+    "disapproval": 0.051218,
+    "disgust": 0.010244,
+    "embarrassment": 0.001964,
+    "excitement": 0.003756,
+    "fear": 0.001439,
+    "gratitude": 0.003398,
+    "grief": 0.000629,
+    "joy": 0.002852,
+    "love": 0.004431,
+    "nervousness": 0.000487,
+    "optimism": 0.008579,
+    "pride": 0.000707,
+    "realization": 0.012672,
+    "relief": 0.001057,
+    "remorse": 0.000494,
+    "sadness": 0.001954,
+    "surprise": 0.002966
    },
    "topic": "marco jansen",
    "value": 100
@@ -801,16 +2998,46 @@
   {
    "dominant": "joy",
    "geo": "AU",
+   "id": "511712818dc69b601a",
    "n": 3,
-   "polarity": 0.0211,
+   "polarity": 0.0173,
    "shares": {
-    "anger": 0.0419,
-    "disgust": 0.0063,
-    "fear": 0.0022,
-    "joy": 0.0801,
-    "neutral": 0.839,
-    "sadness": 0.0085,
-    "surprise": 0.0219
+    "anger": 0.0313,
+    "disgust": 0.0055,
+    "fear": 0.0017,
+    "joy": 0.0614,
+    "neutral": 0.873,
+    "sadness": 0.0056,
+    "surprise": 0.0215
+   },
+   "signals": {
+    "admiration": 0.001453,
+    "amusement": 0.005577,
+    "anger": 0.005646,
+    "annoyance": 0.021818,
+    "approval": 0.032281,
+    "caring": 0.001646,
+    "confusion": 0.003352,
+    "curiosity": 0.007201,
+    "desire": 0.003789,
+    "disappointment": 0.00246,
+    "disapproval": 0.003592,
+    "disgust": 0.005422,
+    "embarrassment": 0.000895,
+    "excitement": 0.00362,
+    "fear": 0.001273,
+    "gratitude": 0.001373,
+    "grief": 0.000442,
+    "joy": 0.001891,
+    "love": 0.003736,
+    "nervousness": 0.000374,
+    "optimism": 0.00544,
+    "pride": 0.0003,
+    "realization": 0.008596,
+    "relief": 0.000484,
+    "remorse": 0.000254,
+    "sadness": 0.001466,
+    "surprise": 0.002196
    },
    "topic": "blue star donuts",
    "value": 500
@@ -818,16 +3045,46 @@
   {
    "dominant": "joy",
    "geo": "AU",
+   "id": "6b7c6a94289b8e96b7",
    "n": 3,
-   "polarity": 0.0196,
+   "polarity": 0.0254,
    "shares": {
-    "anger": 0.0386,
-    "disgust": 0.0094,
-    "fear": 0.0024,
-    "joy": 0.0767,
-    "neutral": 0.829,
-    "sadness": 0.0068,
-    "surprise": 0.0372
+    "anger": 0.0327,
+    "disgust": 0.0066,
+    "fear": 0.0025,
+    "joy": 0.0741,
+    "neutral": 0.8441,
+    "sadness": 0.0069,
+    "surprise": 0.0331
+   },
+   "signals": {
+    "admiration": 0.002736,
+    "amusement": 0.00254,
+    "anger": 0.005833,
+    "annoyance": 0.024248,
+    "approval": 0.05476,
+    "caring": 0.001657,
+    "confusion": 0.003415,
+    "curiosity": 0.003838,
+    "desire": 0.002302,
+    "disappointment": 0.003494,
+    "disapproval": 0.004803,
+    "disgust": 0.007002,
+    "embarrassment": 0.001152,
+    "excitement": 0.004664,
+    "fear": 0.002056,
+    "gratitude": 0.000825,
+    "grief": 0.000484,
+    "joy": 0.001949,
+    "love": 0.002188,
+    "nervousness": 0.000575,
+    "optimism": 0.004813,
+    "pride": 0.000646,
+    "realization": 0.023901,
+    "relief": 0.000749,
+    "remorse": 0.000338,
+    "sadness": 0.001798,
+    "surprise": 0.004369
    },
    "topic": "upcoming australian law changes 1 january",
    "value": 200
@@ -835,16 +3092,46 @@
   {
    "dominant": "joy",
    "geo": "AU",
+   "id": "ef22c6babd759707d9",
    "n": 3,
-   "polarity": -0.014,
+   "polarity": -0.0149,
    "shares": {
-    "anger": 0.0443,
-    "disgust": 0.0105,
-    "fear": 0.0023,
+    "anger": 0.0457,
+    "disgust": 0.0107,
+    "fear": 0.0024,
     "joy": 0.0555,
-    "neutral": 0.8618,
-    "sadness": 0.0124,
-    "surprise": 0.0131
+    "neutral": 0.8608,
+    "sadness": 0.0115,
+    "surprise": 0.0134
+   },
+   "signals": {
+    "admiration": 0.003172,
+    "amusement": 0.003318,
+    "anger": 0.007662,
+    "annoyance": 0.033825,
+    "approval": 0.038173,
+    "caring": 0.001202,
+    "confusion": 0.002089,
+    "curiosity": 0.002142,
+    "desire": 0.001567,
+    "disappointment": 0.00584,
+    "disapproval": 0.00644,
+    "disgust": 0.011095,
+    "embarrassment": 0.001504,
+    "excitement": 0.002864,
+    "fear": 0.002076,
+    "gratitude": 0.001346,
+    "grief": 0.000587,
+    "joy": 0.001606,
+    "love": 0.002107,
+    "nervousness": 0.000379,
+    "optimism": 0.001883,
+    "pride": 0.000539,
+    "realization": 0.008209,
+    "relief": 0.000536,
+    "remorse": 0.000345,
+    "sadness": 0.003759,
+    "surprise": 0.001557
    },
    "topic": "raptors vs pelicans",
    "value": 200
@@ -852,16 +3139,46 @@
   {
    "dominant": "anger",
    "geo": "AU",
+   "id": "3e2f6728563e892ba8",
    "n": 3,
-   "polarity": -0.1489,
+   "polarity": -0.1101,
    "shares": {
-    "anger": 0.1827,
-    "disgust": 0.0041,
-    "fear": 0.002,
-    "joy": 0.0505,
-    "neutral": 0.7365,
-    "sadness": 0.0107,
-    "surprise": 0.0135
+    "anger": 0.1403,
+    "disgust": 0.0037,
+    "fear": 0.0018,
+    "joy": 0.0466,
+    "neutral": 0.7826,
+    "sadness": 0.011,
+    "surprise": 0.014
+   },
+   "signals": {
+    "admiration": 0.001657,
+    "amusement": 0.002395,
+    "anger": 0.004939,
+    "annoyance": 0.026299,
+    "approval": 0.034011,
+    "caring": 0.001515,
+    "confusion": 0.00257,
+    "curiosity": 0.002649,
+    "desire": 0.001839,
+    "disappointment": 0.008235,
+    "disapproval": 0.137781,
+    "disgust": 0.003909,
+    "embarrassment": 0.000994,
+    "excitement": 0.002249,
+    "fear": 0.001495,
+    "gratitude": 0.000992,
+    "grief": 0.000418,
+    "joy": 0.001217,
+    "love": 0.001386,
+    "nervousness": 0.000355,
+    "optimism": 0.002936,
+    "pride": 0.00032,
+    "realization": 0.008472,
+    "relief": 0.000433,
+    "remorse": 0.000346,
+    "sadness": 0.002293,
+    "surprise": 0.001336
    },
    "topic": "goodman digital realty bid nextdc",
    "value": 200
@@ -869,16 +3186,46 @@
   {
    "dominant": "joy",
    "geo": "AU",
+   "id": "c85209f9f5ae2c3cc7",
    "n": 3,
-   "polarity": 0.0023,
+   "polarity": 0.0368,
    "shares": {
-    "anger": 0.0651,
-    "disgust": 0.0092,
-    "fear": 0.0023,
-    "joy": 0.0859,
-    "neutral": 0.8063,
-    "sadness": 0.007,
-    "surprise": 0.0242
+    "anger": 0.0535,
+    "disgust": 0.0089,
+    "fear": 0.0021,
+    "joy": 0.1081,
+    "neutral": 0.7956,
+    "sadness": 0.0068,
+    "surprise": 0.025
+   },
+   "signals": {
+    "admiration": 0.002842,
+    "amusement": 0.002898,
+    "anger": 0.011392,
+    "annoyance": 0.032832,
+    "approval": 0.074523,
+    "caring": 0.001576,
+    "confusion": 0.004824,
+    "curiosity": 0.006031,
+    "desire": 0.002282,
+    "disappointment": 0.002645,
+    "disapproval": 0.006675,
+    "disgust": 0.008349,
+    "embarrassment": 0.00145,
+    "excitement": 0.002375,
+    "fear": 0.001686,
+    "gratitude": 0.002045,
+    "grief": 0.00048,
+    "joy": 0.001217,
+    "love": 0.003062,
+    "nervousness": 0.00037,
+    "optimism": 0.003052,
+    "pride": 0.000426,
+    "realization": 0.010097,
+    "relief": 0.000511,
+    "remorse": 0.000376,
+    "sadness": 0.001663,
+    "surprise": 0.002284
    },
    "topic": "kyle jamieson",
    "value": 200
@@ -886,16 +3233,46 @@
   {
    "dominant": "anger",
    "geo": "AU",
+   "id": "797e7df3cec14b41cd",
    "n": 3,
-   "polarity": -0.0994,
+   "polarity": -0.1088,
    "shares": {
-    "anger": 0.1708,
-    "disgust": 0.0111,
-    "fear": 0.0024,
-    "joy": 0.0967,
-    "neutral": 0.6685,
-    "sadness": 0.0119,
-    "surprise": 0.0387
+    "anger": 0.1691,
+    "disgust": 0.0262,
+    "fear": 0.0039,
+    "joy": 0.1046,
+    "neutral": 0.6226,
+    "sadness": 0.0143,
+    "surprise": 0.0593
+   },
+   "signals": {
+    "admiration": 0.004409,
+    "amusement": 0.016689,
+    "anger": 0.011784,
+    "annoyance": 0.048356,
+    "approval": 0.043118,
+    "caring": 0.001201,
+    "confusion": 0.009844,
+    "curiosity": 0.017262,
+    "desire": 0.002567,
+    "disappointment": 0.007695,
+    "disapproval": 0.119591,
+    "disgust": 0.019648,
+    "embarrassment": 0.003029,
+    "excitement": 0.007241,
+    "fear": 0.002469,
+    "gratitude": 0.001654,
+    "grief": 0.000595,
+    "joy": 0.002332,
+    "love": 0.003735,
+    "nervousness": 0.000535,
+    "optimism": 0.002664,
+    "pride": 0.000527,
+    "realization": 0.011284,
+    "relief": 0.000676,
+    "remorse": 0.000394,
+    "sadness": 0.001771,
+    "surprise": 0.009672
    },
    "topic": "kit harington",
    "value": 200
@@ -903,16 +3280,46 @@
   {
    "dominant": "joy",
    "geo": "AU",
+   "id": "04a374e4feedf93d68",
    "n": 3,
-   "polarity": -0.0305,
+   "polarity": -0.0264,
    "shares": {
-    "anger": 0.0399,
-    "disgust": 0.0094,
-    "fear": 0.0041,
-    "joy": 0.0422,
-    "neutral": 0.8684,
-    "sadness": 0.0192,
-    "surprise": 0.0168
+    "anger": 0.0359,
+    "disgust": 0.0087,
+    "fear": 0.0035,
+    "joy": 0.039,
+    "neutral": 0.8796,
+    "sadness": 0.0173,
+    "surprise": 0.016
+   },
+   "signals": {
+    "admiration": 0.002215,
+    "amusement": 0.004714,
+    "anger": 0.00437,
+    "annoyance": 0.022567,
+    "approval": 0.021479,
+    "caring": 0.001037,
+    "confusion": 0.00227,
+    "curiosity": 0.002309,
+    "desire": 0.001396,
+    "disappointment": 0.007573,
+    "disapproval": 0.01118,
+    "disgust": 0.00895,
+    "embarrassment": 0.005739,
+    "excitement": 0.002579,
+    "fear": 0.003026,
+    "gratitude": 0.000974,
+    "grief": 0.000664,
+    "joy": 0.001855,
+    "love": 0.001295,
+    "nervousness": 0.000618,
+    "optimism": 0.002529,
+    "pride": 0.000508,
+    "realization": 0.010175,
+    "relief": 0.000618,
+    "remorse": 0.000495,
+    "sadness": 0.003565,
+    "surprise": 0.001969
    },
    "topic": "mark webber",
    "value": 200
@@ -920,16 +3327,46 @@
   {
    "dominant": "anger",
    "geo": "AU",
+   "id": "0a58c8998a662d6bdb",
    "n": 3,
-   "polarity": -0.0303,
+   "polarity": -0.0227,
    "shares": {
-    "anger": 0.0669,
-    "disgust": 0.0092,
-    "fear": 0.0021,
-    "joy": 0.0546,
-    "neutral": 0.7984,
-    "sadness": 0.0069,
-    "surprise": 0.0621
+    "anger": 0.0675,
+    "disgust": 0.0129,
+    "fear": 0.0024,
+    "joy": 0.0662,
+    "neutral": 0.7933,
+    "sadness": 0.0062,
+    "surprise": 0.0516
+   },
+   "signals": {
+    "admiration": 0.002398,
+    "amusement": 0.00605,
+    "anger": 0.016379,
+    "annoyance": 0.044994,
+    "approval": 0.042051,
+    "caring": 0.001528,
+    "confusion": 0.012032,
+    "curiosity": 0.034995,
+    "desire": 0.001873,
+    "disappointment": 0.002648,
+    "disapproval": 0.006445,
+    "disgust": 0.012528,
+    "embarrassment": 0.001495,
+    "excitement": 0.003611,
+    "fear": 0.001921,
+    "gratitude": 0.000713,
+    "grief": 0.00038,
+    "joy": 0.002531,
+    "love": 0.002041,
+    "nervousness": 0.000393,
+    "optimism": 0.003195,
+    "pride": 0.000395,
+    "realization": 0.005898,
+    "relief": 0.000452,
+    "remorse": 0.00027,
+    "sadness": 0.00135,
+    "surprise": 0.002718
    },
    "topic": "matt henry",
    "value": 100
@@ -937,16 +3374,46 @@
   {
    "dominant": "joy",
    "geo": "AU",
+   "id": "0d040c4fbd6c0a98da",
    "n": 3,
-   "polarity": 0.0567,
+   "polarity": 0.0218,
    "shares": {
-    "anger": 0.0441,
-    "disgust": 0.0182,
-    "fear": 0.0029,
-    "joy": 0.1306,
-    "neutral": 0.7698,
-    "sadness": 0.0088,
-    "surprise": 0.0257
+    "anger": 0.0414,
+    "disgust": 0.0204,
+    "fear": 0.0034,
+    "joy": 0.0965,
+    "neutral": 0.8032,
+    "sadness": 0.0095,
+    "surprise": 0.0256
+   },
+   "signals": {
+    "admiration": 0.002322,
+    "amusement": 0.013143,
+    "anger": 0.006422,
+    "annoyance": 0.026666,
+    "approval": 0.055646,
+    "caring": 0.001502,
+    "confusion": 0.002562,
+    "curiosity": 0.003961,
+    "desire": 0.002083,
+    "disappointment": 0.003041,
+    "disapproval": 0.005881,
+    "disgust": 0.018679,
+    "embarrassment": 0.002584,
+    "excitement": 0.004697,
+    "fear": 0.002741,
+    "gratitude": 0.001891,
+    "grief": 0.000636,
+    "joy": 0.001878,
+    "love": 0.002666,
+    "nervousness": 0.0005,
+    "optimism": 0.003283,
+    "pride": 0.000573,
+    "realization": 0.012223,
+    "relief": 0.000742,
+    "remorse": 0.00045,
+    "sadness": 0.002271,
+    "surprise": 0.004797
    },
    "topic": "cristiano ronaldo",
    "value": 100
@@ -954,16 +3421,46 @@
   {
    "dominant": "joy",
    "geo": "AU",
+   "id": "2361b00c9f6b75bb3e",
    "n": 3,
-   "polarity": 0.019,
+   "polarity": 0.0298,
    "shares": {
-    "anger": 0.0584,
-    "disgust": 0.0116,
-    "fear": 0.0031,
-    "joy": 0.1057,
-    "neutral": 0.7889,
-    "sadness": 0.0136,
-    "surprise": 0.0187
+    "anger": 0.0468,
+    "disgust": 0.0133,
+    "fear": 0.0028,
+    "joy": 0.1037,
+    "neutral": 0.8015,
+    "sadness": 0.0111,
+    "surprise": 0.021
+   },
+   "signals": {
+    "admiration": 0.003433,
+    "amusement": 0.007308,
+    "anger": 0.008792,
+    "annoyance": 0.030162,
+    "approval": 0.065936,
+    "caring": 0.003441,
+    "confusion": 0.001977,
+    "curiosity": 0.002825,
+    "desire": 0.003248,
+    "disappointment": 0.005154,
+    "disapproval": 0.008889,
+    "disgust": 0.013219,
+    "embarrassment": 0.00176,
+    "excitement": 0.005644,
+    "fear": 0.002281,
+    "gratitude": 0.002776,
+    "grief": 0.000798,
+    "joy": 0.003773,
+    "love": 0.007396,
+    "nervousness": 0.000526,
+    "optimism": 0.003901,
+    "pride": 0.000773,
+    "realization": 0.013837,
+    "relief": 0.00112,
+    "remorse": 0.000515,
+    "sadness": 0.003191,
+    "surprise": 0.002939
    },
    "topic": "denosh bennett",
    "value": 100
@@ -971,16 +3468,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "2e322f801d07a121c3",
    "n": 3,
-   "polarity": -0.0068,
+   "polarity": -0.0185,
    "shares": {
-    "anger": 0.0787,
-    "disgust": 0.0135,
-    "fear": 0.0038,
-    "joy": 0.1054,
-    "neutral": 0.7442,
-    "sadness": 0.0162,
-    "surprise": 0.0382
+    "anger": 0.0865,
+    "disgust": 0.0137,
+    "fear": 0.0034,
+    "joy": 0.101,
+    "neutral": 0.7444,
+    "sadness": 0.0159,
+    "surprise": 0.0351
+   },
+   "signals": {
+    "admiration": 0.003569,
+    "amusement": 0.011778,
+    "anger": 0.020313,
+    "annoyance": 0.054998,
+    "approval": 0.055655,
+    "caring": 0.002208,
+    "confusion": 0.004855,
+    "curiosity": 0.007748,
+    "desire": 0.003778,
+    "disappointment": 0.006765,
+    "disapproval": 0.007942,
+    "disgust": 0.01273,
+    "embarrassment": 0.002534,
+    "excitement": 0.006167,
+    "fear": 0.002508,
+    "gratitude": 0.001447,
+    "grief": 0.00107,
+    "joy": 0.004141,
+    "love": 0.003574,
+    "nervousness": 0.000779,
+    "optimism": 0.005033,
+    "pride": 0.001027,
+    "realization": 0.015501,
+    "relief": 0.001109,
+    "remorse": 0.000583,
+    "sadness": 0.004296,
+    "surprise": 0.005146
    },
    "topic": "pelicans vs raptors",
    "value": 2000
@@ -988,16 +3515,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "58761b16c598a60cb6",
    "n": 3,
-   "polarity": 0.0387,
+   "polarity": 0.0928,
    "shares": {
-    "anger": 0.025,
-    "disgust": 0.0044,
-    "fear": 0.0015,
-    "joy": 0.076,
-    "neutral": 0.8705,
-    "sadness": 0.0063,
-    "surprise": 0.0164
+    "anger": 0.0261,
+    "disgust": 0.0043,
+    "fear": 0.0014,
+    "joy": 0.1299,
+    "neutral": 0.8133,
+    "sadness": 0.0053,
+    "surprise": 0.0197
+   },
+   "signals": {
+    "admiration": 0.003423,
+    "amusement": 0.002701,
+    "anger": 0.003973,
+    "annoyance": 0.015776,
+    "approval": 0.122584,
+    "caring": 0.001532,
+    "confusion": 0.002605,
+    "curiosity": 0.00244,
+    "desire": 0.00144,
+    "disappointment": 0.002634,
+    "disapproval": 0.008839,
+    "disgust": 0.00464,
+    "embarrassment": 0.000901,
+    "excitement": 0.002327,
+    "fear": 0.001247,
+    "gratitude": 0.000869,
+    "grief": 0.0004,
+    "joy": 0.002231,
+    "love": 0.003487,
+    "nervousness": 0.000297,
+    "optimism": 0.002719,
+    "pride": 0.00056,
+    "realization": 0.015384,
+    "relief": 0.000705,
+    "remorse": 0.00029,
+    "sadness": 0.001495,
+    "surprise": 0.001119
    },
    "topic": "travel",
    "value": 2000
@@ -1005,16 +3562,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "ffec293103a5a43e0d",
    "n": 3,
-   "polarity": -0.0048,
+   "polarity": -0.016,
    "shares": {
-    "anger": 0.0697,
-    "disgust": 0.0213,
-    "fear": 0.0031,
-    "joy": 0.1003,
-    "neutral": 0.7686,
-    "sadness": 0.011,
-    "surprise": 0.026
+    "anger": 0.0748,
+    "disgust": 0.0201,
+    "fear": 0.0029,
+    "joy": 0.0937,
+    "neutral": 0.7701,
+    "sadness": 0.0119,
+    "surprise": 0.0266
+   },
+   "signals": {
+    "admiration": 0.003847,
+    "amusement": 0.004637,
+    "anger": 0.012953,
+    "annoyance": 0.053099,
+    "approval": 0.067849,
+    "caring": 0.00239,
+    "confusion": 0.004913,
+    "curiosity": 0.0098,
+    "desire": 0.003021,
+    "disappointment": 0.005202,
+    "disapproval": 0.011845,
+    "disgust": 0.020459,
+    "embarrassment": 0.002975,
+    "excitement": 0.002467,
+    "fear": 0.00249,
+    "gratitude": 0.002877,
+    "grief": 0.000729,
+    "joy": 0.001187,
+    "love": 0.002965,
+    "nervousness": 0.000479,
+    "optimism": 0.004413,
+    "pride": 0.000539,
+    "realization": 0.009883,
+    "relief": 0.000654,
+    "remorse": 0.000617,
+    "sadness": 0.00267,
+    "surprise": 0.002711
    },
    "topic": "vancouver airport us customs refusal",
    "value": 1000
@@ -1022,16 +3609,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "68bb4adf7370d25d02",
    "n": 3,
-   "polarity": -0.0003,
+   "polarity": 0.0137,
    "shares": {
-    "anger": 0.0418,
-    "disgust": 0.009,
-    "fear": 0.0022,
-    "joy": 0.0638,
-    "neutral": 0.8532,
-    "sadness": 0.0112,
-    "surprise": 0.0188
+    "anger": 0.0329,
+    "disgust": 0.0077,
+    "fear": 0.0021,
+    "joy": 0.0661,
+    "neutral": 0.8652,
+    "sadness": 0.0098,
+    "surprise": 0.0162
+   },
+   "signals": {
+    "admiration": 0.002508,
+    "amusement": 0.002599,
+    "anger": 0.005208,
+    "annoyance": 0.022383,
+    "approval": 0.051828,
+    "caring": 0.001347,
+    "confusion": 0.00273,
+    "curiosity": 0.002267,
+    "desire": 0.001665,
+    "disappointment": 0.00459,
+    "disapproval": 0.006786,
+    "disgust": 0.007939,
+    "embarrassment": 0.001601,
+    "excitement": 0.001843,
+    "fear": 0.001822,
+    "gratitude": 0.001276,
+    "grief": 0.000587,
+    "joy": 0.001337,
+    "love": 0.002215,
+    "nervousness": 0.000405,
+    "optimism": 0.002016,
+    "pride": 0.000462,
+    "realization": 0.010464,
+    "relief": 0.000604,
+    "remorse": 0.000435,
+    "sadness": 0.002948,
+    "surprise": 0.001424
    },
    "topic": "beckett hamilton",
    "value": 1000
@@ -1039,16 +3656,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "53b6f6543537922234",
    "n": 3,
-   "polarity": 0.0515,
+   "polarity": 0.0308,
    "shares": {
-    "anger": 0.0386,
-    "disgust": 0.0141,
-    "fear": 0.002,
-    "joy": 0.1135,
-    "neutral": 0.7975,
-    "sadness": 0.0073,
-    "surprise": 0.0271
+    "anger": 0.0351,
+    "disgust": 0.0129,
+    "fear": 0.0021,
+    "joy": 0.0876,
+    "neutral": 0.8318,
+    "sadness": 0.0069,
+    "surprise": 0.0237
+   },
+   "signals": {
+    "admiration": 0.002991,
+    "amusement": 0.005157,
+    "anger": 0.006196,
+    "annoyance": 0.021267,
+    "approval": 0.055063,
+    "caring": 0.001127,
+    "confusion": 0.002842,
+    "curiosity": 0.007941,
+    "desire": 0.002749,
+    "disappointment": 0.002709,
+    "disapproval": 0.004951,
+    "disgust": 0.011758,
+    "embarrassment": 0.001411,
+    "excitement": 0.003475,
+    "fear": 0.001626,
+    "gratitude": 0.001734,
+    "grief": 0.000409,
+    "joy": 0.001752,
+    "love": 0.00432,
+    "nervousness": 0.000298,
+    "optimism": 0.00252,
+    "pride": 0.000378,
+    "realization": 0.008662,
+    "relief": 0.000499,
+    "remorse": 0.000291,
+    "sadness": 0.001579,
+    "surprise": 0.002677
    },
    "topic": "cole reschny",
    "value": 200
@@ -1056,16 +3703,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "e34f4ef83278e4c5f9",
    "n": 3,
-   "polarity": 0.0387,
+   "polarity": 0.0232,
    "shares": {
-    "anger": 0.0988,
-    "disgust": 0.0096,
-    "fear": 0.0033,
-    "joy": 0.1601,
-    "neutral": 0.6974,
-    "sadness": 0.0098,
-    "surprise": 0.0211
+    "anger": 0.1019,
+    "disgust": 0.0107,
+    "fear": 0.0036,
+    "joy": 0.15,
+    "neutral": 0.7003,
+    "sadness": 0.0105,
+    "surprise": 0.0229
+   },
+   "signals": {
+    "admiration": 0.006931,
+    "amusement": 0.003473,
+    "anger": 0.030657,
+    "annoyance": 0.0645,
+    "approval": 0.119525,
+    "caring": 0.003131,
+    "confusion": 0.003218,
+    "curiosity": 0.003443,
+    "desire": 0.002488,
+    "disappointment": 0.00516,
+    "disapproval": 0.011106,
+    "disgust": 0.01053,
+    "embarrassment": 0.001611,
+    "excitement": 0.005154,
+    "fear": 0.002894,
+    "gratitude": 0.001783,
+    "grief": 0.000777,
+    "joy": 0.002745,
+    "love": 0.0028,
+    "nervousness": 0.000646,
+    "optimism": 0.004674,
+    "pride": 0.00147,
+    "realization": 0.01309,
+    "relief": 0.001102,
+    "remorse": 0.000378,
+    "sadness": 0.002614,
+    "surprise": 0.003206
    },
    "topic": "predators vs panthers",
    "value": 200
@@ -1073,16 +3750,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "5188e2740731c7b7d1",
    "n": 3,
-   "polarity": 0.0358,
+   "polarity": 0.0325,
    "shares": {
-    "anger": 0.0384,
-    "disgust": 0.01,
-    "fear": 0.0025,
-    "joy": 0.0947,
-    "neutral": 0.8273,
-    "sadness": 0.008,
+    "anger": 0.0455,
+    "disgust": 0.0109,
+    "fear": 0.0026,
+    "joy": 0.1,
+    "neutral": 0.8133,
+    "sadness": 0.0086,
     "surprise": 0.0192
+   },
+   "signals": {
+    "admiration": 0.00307,
+    "amusement": 0.004308,
+    "anger": 0.008994,
+    "annoyance": 0.026333,
+    "approval": 0.069817,
+    "caring": 0.001497,
+    "confusion": 0.003061,
+    "curiosity": 0.004198,
+    "desire": 0.00218,
+    "disappointment": 0.003978,
+    "disapproval": 0.00858,
+    "disgust": 0.010095,
+    "embarrassment": 0.001172,
+    "excitement": 0.003369,
+    "fear": 0.002054,
+    "gratitude": 0.001873,
+    "grief": 0.000539,
+    "joy": 0.002372,
+    "love": 0.004135,
+    "nervousness": 0.000413,
+    "optimism": 0.003267,
+    "pride": 0.000579,
+    "realization": 0.009469,
+    "relief": 0.000703,
+    "remorse": 0.000335,
+    "sadness": 0.002414,
+    "surprise": 0.001789
    },
    "topic": "lhjmq",
    "value": 100
@@ -1090,16 +3797,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "8b313e2be401423edc",
    "n": 3,
-   "polarity": 0.0242,
+   "polarity": 0.0216,
    "shares": {
-    "anger": 0.0541,
-    "disgust": 0.01,
-    "fear": 0.0042,
-    "joy": 0.1067,
-    "neutral": 0.7867,
-    "sadness": 0.0143,
-    "surprise": 0.024
+    "anger": 0.0568,
+    "disgust": 0.0106,
+    "fear": 0.004,
+    "joy": 0.1075,
+    "neutral": 0.7807,
+    "sadness": 0.0145,
+    "surprise": 0.0259
+   },
+   "signals": {
+    "admiration": 0.002345,
+    "amusement": 0.00443,
+    "anger": 0.009101,
+    "annoyance": 0.036795,
+    "approval": 0.064351,
+    "caring": 0.002134,
+    "confusion": 0.003788,
+    "curiosity": 0.003686,
+    "desire": 0.006574,
+    "disappointment": 0.007758,
+    "disapproval": 0.01023,
+    "disgust": 0.010441,
+    "embarrassment": 0.001624,
+    "excitement": 0.003914,
+    "fear": 0.003131,
+    "gratitude": 0.004209,
+    "grief": 0.00085,
+    "joy": 0.002438,
+    "love": 0.002897,
+    "nervousness": 0.000734,
+    "optimism": 0.014465,
+    "pride": 0.000779,
+    "realization": 0.014565,
+    "relief": 0.001145,
+    "remorse": 0.00055,
+    "sadness": 0.003261,
+    "surprise": 0.003261
    },
    "topic": "homelessness",
    "value": 100
@@ -1107,16 +3844,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "5d951978201ba79fbb",
    "n": 3,
-   "polarity": 0.0416,
+   "polarity": 0.0517,
    "shares": {
-    "anger": 0.0387,
-    "disgust": 0.0121,
-    "fear": 0.0024,
-    "joy": 0.1026,
-    "neutral": 0.8006,
-    "sadness": 0.0078,
-    "surprise": 0.0359
+    "anger": 0.0316,
+    "disgust": 0.01,
+    "fear": 0.0026,
+    "joy": 0.1034,
+    "neutral": 0.8166,
+    "sadness": 0.0075,
+    "surprise": 0.0283
+   },
+   "signals": {
+    "admiration": 0.002195,
+    "amusement": 0.008088,
+    "anger": 0.005315,
+    "annoyance": 0.020105,
+    "approval": 0.053681,
+    "caring": 0.001481,
+    "confusion": 0.002033,
+    "curiosity": 0.004874,
+    "desire": 0.004717,
+    "disappointment": 0.002723,
+    "disapproval": 0.002603,
+    "disgust": 0.008977,
+    "embarrassment": 0.001663,
+    "excitement": 0.006351,
+    "fear": 0.001852,
+    "gratitude": 0.001244,
+    "grief": 0.000481,
+    "joy": 0.002793,
+    "love": 0.006283,
+    "nervousness": 0.00054,
+    "optimism": 0.005032,
+    "pride": 0.000488,
+    "realization": 0.013471,
+    "relief": 0.000769,
+    "remorse": 0.00034,
+    "sadness": 0.001621,
+    "surprise": 0.005064
    },
    "topic": "hakeem jeffries",
    "value": 100
@@ -1124,16 +3891,46 @@
   {
    "dominant": "joy",
    "geo": "CA",
+   "id": "0ef33d2fd8c94cba9f",
    "n": 3,
-   "polarity": 0.037,
+   "polarity": 0.0381,
    "shares": {
-    "anger": 0.0633,
-    "disgust": 0.0178,
-    "fear": 0.0022,
-    "joy": 0.1285,
-    "neutral": 0.7608,
-    "sadness": 0.0083,
-    "surprise": 0.0191
+    "anger": 0.0718,
+    "disgust": 0.0177,
+    "fear": 0.0024,
+    "joy": 0.1385,
+    "neutral": 0.7424,
+    "sadness": 0.0085,
+    "surprise": 0.0186
+   },
+   "signals": {
+    "admiration": 0.003979,
+    "amusement": 0.007324,
+    "anger": 0.014531,
+    "annoyance": 0.043682,
+    "approval": 0.095605,
+    "caring": 0.001664,
+    "confusion": 0.002103,
+    "curiosity": 0.003026,
+    "desire": 0.001984,
+    "disappointment": 0.003229,
+    "disapproval": 0.007276,
+    "disgust": 0.015763,
+    "embarrassment": 0.00177,
+    "excitement": 0.00401,
+    "fear": 0.001876,
+    "gratitude": 0.003952,
+    "grief": 0.000538,
+    "joy": 0.00175,
+    "love": 0.003814,
+    "nervousness": 0.000321,
+    "optimism": 0.003643,
+    "pride": 0.000729,
+    "realization": 0.009424,
+    "relief": 0.000755,
+    "remorse": 0.000432,
+    "sadness": 0.001912,
+    "surprise": 0.002716
    },
    "topic": "qmjhl",
    "value": 100
@@ -1141,16 +3938,46 @@
   {
    "dominant": "joy",
    "geo": "GB",
+   "id": "89b80025a1184647a8",
    "n": 3,
-   "polarity": 0.0662,
+   "polarity": 0.0508,
    "shares": {
-    "anger": 0.0387,
-    "disgust": 0.0071,
-    "fear": 0.002,
-    "joy": 0.1214,
-    "neutral": 0.8087,
-    "sadness": 0.0074,
-    "surprise": 0.0147
+    "anger": 0.0299,
+    "disgust": 0.0052,
+    "fear": 0.0019,
+    "joy": 0.0938,
+    "neutral": 0.8482,
+    "sadness": 0.0061,
+    "surprise": 0.015
+   },
+   "signals": {
+    "admiration": 0.003569,
+    "amusement": 0.002874,
+    "anger": 0.004889,
+    "annoyance": 0.021577,
+    "approval": 0.069484,
+    "caring": 0.001524,
+    "confusion": 0.002042,
+    "curiosity": 0.002653,
+    "desire": 0.001895,
+    "disappointment": 0.002911,
+    "disapproval": 0.00424,
+    "disgust": 0.005223,
+    "embarrassment": 0.000794,
+    "excitement": 0.004092,
+    "fear": 0.001566,
+    "gratitude": 0.001877,
+    "grief": 0.000426,
+    "joy": 0.001974,
+    "love": 0.003783,
+    "nervousness": 0.000303,
+    "optimism": 0.003763,
+    "pride": 0.000514,
+    "realization": 0.008874,
+    "relief": 0.00059,
+    "remorse": 0.000295,
+    "sadness": 0.001722,
+    "surprise": 0.001723
    },
    "topic": "darts results today",
    "value": 2000
@@ -1158,16 +3985,46 @@
   {
    "dominant": "joy",
    "geo": "GB",
+   "id": "7ebd18fc7e3359bac8",
    "n": 2,
-   "polarity": 0.075,
+   "polarity": 0.0533,
    "shares": {
-    "anger": 0.0315,
-    "disgust": 0.0072,
-    "fear": 0.0021,
-    "joy": 0.1237,
-    "neutral": 0.8099,
-    "sadness": 0.008,
-    "surprise": 0.0177
+    "anger": 0.0387,
+    "disgust": 0.0078,
+    "fear": 0.002,
+    "joy": 0.11,
+    "neutral": 0.8171,
+    "sadness": 0.0082,
+    "surprise": 0.0162
+   },
+   "signals": {
+    "admiration": 0.005226,
+    "amusement": 0.004407,
+    "anger": 0.007479,
+    "annoyance": 0.026312,
+    "approval": 0.080842,
+    "caring": 0.002025,
+    "confusion": 0.002034,
+    "curiosity": 0.002374,
+    "desire": 0.002743,
+    "disappointment": 0.003964,
+    "disapproval": 0.006174,
+    "disgust": 0.007961,
+    "embarrassment": 0.001222,
+    "excitement": 0.003432,
+    "fear": 0.001715,
+    "gratitude": 0.003022,
+    "grief": 0.000638,
+    "joy": 0.002332,
+    "love": 0.005714,
+    "nervousness": 0.00035,
+    "optimism": 0.00448,
+    "pride": 0.000808,
+    "realization": 0.010328,
+    "relief": 0.000928,
+    "remorse": 0.000378,
+    "sadness": 0.002178,
+    "surprise": 0.001859
    },
    "topic": "patrick stewart",
    "value": 2000
@@ -1175,16 +4032,46 @@
   {
    "dominant": "joy",
    "geo": "GB",
+   "id": "fb237e0dba0bebf376",
    "n": 3,
-   "polarity": 0.0122,
+   "polarity": 0.0088,
    "shares": {
-    "anger": 0.0162,
-    "disgust": 0.004,
-    "fear": 0.0025,
-    "joy": 0.0417,
-    "neutral": 0.9104,
+    "anger": 0.0169,
+    "disgust": 0.0039,
+    "fear": 0.0023,
+    "joy": 0.0388,
+    "neutral": 0.9152,
     "sadness": 0.0068,
-    "surprise": 0.0184
+    "surprise": 0.0161
+   },
+   "signals": {
+    "admiration": 0.002431,
+    "amusement": 0.003799,
+    "anger": 0.003773,
+    "annoyance": 0.011138,
+    "approval": 0.013751,
+    "caring": 0.001366,
+    "confusion": 0.003647,
+    "curiosity": 0.004115,
+    "desire": 0.002908,
+    "disappointment": 0.002985,
+    "disapproval": 0.002436,
+    "disgust": 0.00402,
+    "embarrassment": 0.000946,
+    "excitement": 0.004722,
+    "fear": 0.001923,
+    "gratitude": 0.001289,
+    "grief": 0.000603,
+    "joy": 0.002302,
+    "love": 0.004388,
+    "nervousness": 0.000465,
+    "optimism": 0.00292,
+    "pride": 0.000378,
+    "realization": 0.006709,
+    "relief": 0.000417,
+    "remorse": 0.000363,
+    "sadness": 0.002133,
+    "surprise": 0.002189
    },
    "topic": "russian missile finland",
    "value": 1000
@@ -1192,16 +4079,46 @@
   {
    "dominant": "joy",
    "geo": "GB",
+   "id": "c3257d8984d6f85e95",
    "n": 3,
-   "polarity": 0.0154,
+   "polarity": 0.0064,
    "shares": {
-    "anger": 0.0571,
-    "disgust": 0.0187,
-    "fear": 0.004,
-    "joy": 0.1081,
-    "neutral": 0.7196,
-    "sadness": 0.013,
-    "surprise": 0.0796
+    "anger": 0.0472,
+    "disgust": 0.0112,
+    "fear": 0.0032,
+    "joy": 0.0808,
+    "neutral": 0.7748,
+    "sadness": 0.0127,
+    "surprise": 0.07
+   },
+   "signals": {
+    "admiration": 0.003124,
+    "amusement": 0.003477,
+    "anger": 0.01055,
+    "annoyance": 0.03407,
+    "approval": 0.060871,
+    "caring": 0.001945,
+    "confusion": 0.011325,
+    "curiosity": 0.050073,
+    "desire": 0.003083,
+    "disappointment": 0.005287,
+    "disapproval": 0.006639,
+    "disgust": 0.011827,
+    "embarrassment": 0.001659,
+    "excitement": 0.002518,
+    "fear": 0.002872,
+    "gratitude": 0.001027,
+    "grief": 0.000892,
+    "joy": 0.001771,
+    "love": 0.004125,
+    "nervousness": 0.000525,
+    "optimism": 0.004,
+    "pride": 0.00048,
+    "realization": 0.013217,
+    "relief": 0.000694,
+    "remorse": 0.000432,
+    "sadness": 0.005165,
+    "surprise": 0.003926
    },
    "topic": "ana gabriela",
    "value": 1000
@@ -1209,16 +4126,46 @@
   {
    "dominant": "joy",
    "geo": "GB",
+   "id": "52294fe9f3846d72b6",
    "n": 3,
-   "polarity": 0.0291,
+   "polarity": 0.0333,
    "shares": {
-    "anger": 0.076,
-    "disgust": 0.0164,
+    "anger": 0.0708,
+    "disgust": 0.0178,
     "fear": 0.0031,
-    "joy": 0.1355,
-    "neutral": 0.7334,
-    "sadness": 0.0109,
-    "surprise": 0.0246
+    "joy": 0.1357,
+    "neutral": 0.7366,
+    "sadness": 0.0107,
+    "surprise": 0.0254
+   },
+   "signals": {
+    "admiration": 0.003143,
+    "amusement": 0.005077,
+    "anger": 0.012425,
+    "annoyance": 0.049869,
+    "approval": 0.10171,
+    "caring": 0.002792,
+    "confusion": 0.004052,
+    "curiosity": 0.00592,
+    "desire": 0.005043,
+    "disappointment": 0.004851,
+    "disapproval": 0.009251,
+    "disgust": 0.017676,
+    "embarrassment": 0.002262,
+    "excitement": 0.003227,
+    "fear": 0.002524,
+    "gratitude": 0.003664,
+    "grief": 0.000695,
+    "joy": 0.001978,
+    "love": 0.003811,
+    "nervousness": 0.00055,
+    "optimism": 0.006994,
+    "pride": 0.000823,
+    "realization": 0.012899,
+    "relief": 0.001193,
+    "remorse": 0.000531,
+    "sadness": 0.002282,
+    "surprise": 0.002513
    },
    "topic": "parkinson",
    "value": 500
@@ -1226,16 +4173,46 @@
   {
    "dominant": "surprise",
    "geo": "GB",
+   "id": "d2cff3f1cff7af6afb",
    "n": 3,
-   "polarity": 0.011,
+   "polarity": 0.0041,
    "shares": {
-    "anger": 0.023,
-    "disgust": 0.0036,
-    "fear": 0.0022,
+    "anger": 0.0284,
+    "disgust": 0.0042,
+    "fear": 0.0024,
     "joy": 0.0454,
-    "neutral": 0.8551,
-    "sadness": 0.0056,
-    "surprise": 0.0651
+    "neutral": 0.8282,
+    "sadness": 0.0064,
+    "surprise": 0.085
+   },
+   "signals": {
+    "admiration": 0.001684,
+    "amusement": 0.003454,
+    "anger": 0.005669,
+    "annoyance": 0.020037,
+    "approval": 0.024385,
+    "caring": 0.001879,
+    "confusion": 0.017022,
+    "curiosity": 0.069767,
+    "desire": 0.002638,
+    "disappointment": 0.002892,
+    "disapproval": 0.004299,
+    "disgust": 0.004343,
+    "embarrassment": 0.000962,
+    "excitement": 0.004405,
+    "fear": 0.001991,
+    "gratitude": 0.001199,
+    "grief": 0.000532,
+    "joy": 0.001738,
+    "love": 0.002402,
+    "nervousness": 0.000565,
+    "optimism": 0.00412,
+    "pride": 0.000324,
+    "realization": 0.007683,
+    "relief": 0.000465,
+    "remorse": 0.000324,
+    "sadness": 0.001972,
+    "surprise": 0.003154
    },
    "topic": "stephen bunting",
    "value": 200
@@ -1243,16 +4220,46 @@
   {
    "dominant": "joy",
    "geo": "GB",
+   "id": "6819dc6d11e117100e",
    "n": 3,
-   "polarity": 0.0589,
+   "polarity": 0.0669,
    "shares": {
-    "anger": 0.0447,
-    "disgust": 0.0103,
-    "fear": 0.0021,
-    "joy": 0.1237,
-    "neutral": 0.7951,
-    "sadness": 0.0077,
-    "surprise": 0.0164
+    "anger": 0.0322,
+    "disgust": 0.0078,
+    "fear": 0.0019,
+    "joy": 0.1148,
+    "neutral": 0.8215,
+    "sadness": 0.006,
+    "surprise": 0.0159
+   },
+   "signals": {
+    "admiration": 0.003033,
+    "amusement": 0.002689,
+    "anger": 0.00593,
+    "annoyance": 0.020754,
+    "approval": 0.088966,
+    "caring": 0.002061,
+    "confusion": 0.001728,
+    "curiosity": 0.001815,
+    "desire": 0.002193,
+    "disappointment": 0.002556,
+    "disapproval": 0.005652,
+    "disgust": 0.007781,
+    "embarrassment": 0.001365,
+    "excitement": 0.004116,
+    "fear": 0.001539,
+    "gratitude": 0.001886,
+    "grief": 0.00038,
+    "joy": 0.001854,
+    "love": 0.005906,
+    "nervousness": 0.000302,
+    "optimism": 0.002941,
+    "pride": 0.000626,
+    "realization": 0.011286,
+    "relief": 0.000693,
+    "remorse": 0.000342,
+    "sadness": 0.001402,
+    "surprise": 0.001179
    },
    "topic": "fabian rieder",
    "value": 200
@@ -1260,16 +4267,46 @@
   {
    "dominant": "surprise",
    "geo": "GB",
+   "id": "3ec0e82c3420bb1f36",
    "n": 3,
-   "polarity": 0.0113,
+   "polarity": -0.0029,
    "shares": {
-    "anger": 0.0395,
-    "disgust": 0.0082,
-    "fear": 0.0017,
-    "joy": 0.0668,
-    "neutral": 0.7915,
-    "sadness": 0.006,
-    "surprise": 0.0862
+    "anger": 0.038,
+    "disgust": 0.0062,
+    "fear": 0.0016,
+    "joy": 0.0492,
+    "neutral": 0.8121,
+    "sadness": 0.0063,
+    "surprise": 0.0866
+   },
+   "signals": {
+    "admiration": 0.002409,
+    "amusement": 0.004182,
+    "anger": 0.00797,
+    "annoyance": 0.028379,
+    "approval": 0.03212,
+    "caring": 0.001134,
+    "confusion": 0.016779,
+    "curiosity": 0.076717,
+    "desire": 0.002153,
+    "disappointment": 0.003162,
+    "disapproval": 0.005702,
+    "disgust": 0.006555,
+    "embarrassment": 0.001207,
+    "excitement": 0.002784,
+    "fear": 0.001404,
+    "gratitude": 0.000871,
+    "grief": 0.000428,
+    "joy": 0.001379,
+    "love": 0.00217,
+    "nervousness": 0.000336,
+    "optimism": 0.002774,
+    "pride": 0.000316,
+    "realization": 0.00681,
+    "relief": 0.000363,
+    "remorse": 0.000278,
+    "sadness": 0.001609,
+    "surprise": 0.003384
    },
    "topic": "emily in paris cast",
    "value": 200
@@ -1277,16 +4314,46 @@
   {
    "dominant": "joy",
    "geo": "GB",
+   "id": "da0ed7f55301af9a96",
    "n": 3,
-   "polarity": -0.0108,
+   "polarity": -0.0177,
    "shares": {
-    "anger": 0.0413,
-    "disgust": 0.0093,
-    "fear": 0.0027,
-    "joy": 0.0495,
-    "neutral": 0.8651,
-    "sadness": 0.007,
-    "surprise": 0.0251
+    "anger": 0.0527,
+    "disgust": 0.008,
+    "fear": 0.0026,
+    "joy": 0.0531,
+    "neutral": 0.8492,
+    "sadness": 0.0075,
+    "surprise": 0.0269
+   },
+   "signals": {
+    "admiration": 0.002588,
+    "amusement": 0.004733,
+    "anger": 0.016083,
+    "annoyance": 0.035833,
+    "approval": 0.027542,
+    "caring": 0.001491,
+    "confusion": 0.005905,
+    "curiosity": 0.011683,
+    "desire": 0.0034,
+    "disappointment": 0.003545,
+    "disapproval": 0.004199,
+    "disgust": 0.00834,
+    "embarrassment": 0.001355,
+    "excitement": 0.004533,
+    "fear": 0.002268,
+    "gratitude": 0.000845,
+    "grief": 0.000527,
+    "joy": 0.00233,
+    "love": 0.004487,
+    "nervousness": 0.000443,
+    "optimism": 0.00352,
+    "pride": 0.000551,
+    "realization": 0.007683,
+    "relief": 0.000465,
+    "remorse": 0.000322,
+    "sadness": 0.002067,
+    "surprise": 0.002872
    },
    "topic": "jaafar jackson",
    "value": 200
@@ -1294,16 +4361,46 @@
   {
    "dominant": "joy",
    "geo": "GB",
+   "id": "aceaa3232512c99f17",
    "n": 3,
-   "polarity": 0.1134,
+   "polarity": 0.1506,
    "shares": {
-    "anger": 0.0804,
-    "disgust": 0.0336,
-    "fear": 0.01,
-    "joy": 0.2603,
-    "neutral": 0.5377,
-    "sadness": 0.0229,
-    "surprise": 0.0551
+    "anger": 0.0709,
+    "disgust": 0.0237,
+    "fear": 0.0102,
+    "joy": 0.2754,
+    "neutral": 0.5397,
+    "sadness": 0.0199,
+    "surprise": 0.0601
+   },
+   "signals": {
+    "admiration": 0.011176,
+    "amusement": 0.038908,
+    "anger": 0.013832,
+    "annoyance": 0.044555,
+    "approval": 0.0594,
+    "caring": 0.002834,
+    "confusion": 0.003269,
+    "curiosity": 0.007014,
+    "desire": 0.00569,
+    "disappointment": 0.005287,
+    "disapproval": 0.006668,
+    "disgust": 0.021398,
+    "embarrassment": 0.00577,
+    "excitement": 0.064539,
+    "fear": 0.006768,
+    "gratitude": 0.007234,
+    "grief": 0.001744,
+    "joy": 0.023736,
+    "love": 0.007224,
+    "nervousness": 0.001556,
+    "optimism": 0.007674,
+    "pride": 0.003243,
+    "realization": 0.02238,
+    "relief": 0.00269,
+    "remorse": 0.001039,
+    "sadness": 0.003847,
+    "surprise": 0.016786
    },
    "topic": "sienna miller",
    "value": 100
@@ -1311,16 +4408,46 @@
   {
    "dominant": "joy",
    "geo": "IN",
+   "id": "e2385fed457158a1d1",
    "n": 3,
-   "polarity": 0.0576,
+   "polarity": 0.0208,
    "shares": {
-    "anger": 0.0262,
-    "disgust": 0.0066,
-    "fear": 0.0024,
-    "joy": 0.1007,
-    "neutral": 0.8379,
-    "sadness": 0.0079,
-    "surprise": 0.0184
+    "anger": 0.0347,
+    "disgust": 0.0112,
+    "fear": 0.0028,
+    "joy": 0.0784,
+    "neutral": 0.8486,
+    "sadness": 0.009,
+    "surprise": 0.0154
+   },
+   "signals": {
+    "admiration": 0.003612,
+    "amusement": 0.003207,
+    "anger": 0.007281,
+    "annoyance": 0.020531,
+    "approval": 0.046451,
+    "caring": 0.001407,
+    "confusion": 0.002425,
+    "curiosity": 0.003494,
+    "desire": 0.001908,
+    "disappointment": 0.003818,
+    "disapproval": 0.005902,
+    "disgust": 0.010347,
+    "embarrassment": 0.001669,
+    "excitement": 0.004189,
+    "fear": 0.002302,
+    "gratitude": 0.003227,
+    "grief": 0.000576,
+    "joy": 0.002166,
+    "love": 0.004123,
+    "nervousness": 0.000416,
+    "optimism": 0.003322,
+    "pride": 0.000629,
+    "realization": 0.006284,
+    "relief": 0.000686,
+    "remorse": 0.000471,
+    "sadness": 0.00231,
+    "surprise": 0.002651
    },
    "topic": "lottery sangbad",
    "value": 50000
@@ -1328,16 +4455,46 @@
   {
    "dominant": "joy",
    "geo": "IN",
+   "id": "6a55cc5084291fed30",
    "n": 3,
-   "polarity": 0.0066,
+   "polarity": 0.0382,
    "shares": {
-    "anger": 0.0456,
+    "anger": 0.0493,
     "disgust": 0.006,
-    "fear": 0.0018,
-    "joy": 0.0683,
-    "neutral": 0.8521,
-    "sadness": 0.0083,
-    "surprise": 0.018
+    "fear": 0.0016,
+    "joy": 0.1022,
+    "neutral": 0.815,
+    "sadness": 0.0072,
+    "surprise": 0.0188
+   },
+   "signals": {
+    "admiration": 0.003918,
+    "amusement": 0.003154,
+    "anger": 0.009589,
+    "annoyance": 0.035909,
+    "approval": 0.079375,
+    "caring": 0.002552,
+    "confusion": 0.002443,
+    "curiosity": 0.00255,
+    "desire": 0.002919,
+    "disappointment": 0.004058,
+    "disapproval": 0.006971,
+    "disgust": 0.006288,
+    "embarrassment": 0.000948,
+    "excitement": 0.002527,
+    "fear": 0.001279,
+    "gratitude": 0.001078,
+    "grief": 0.000466,
+    "joy": 0.002293,
+    "love": 0.006762,
+    "nervousness": 0.000372,
+    "optimism": 0.005639,
+    "pride": 0.000563,
+    "realization": 0.013552,
+    "relief": 0.000772,
+    "remorse": 0.000326,
+    "sadness": 0.001801,
+    "surprise": 0.00139
    },
    "topic": "weather patna",
    "value": 100
@@ -1345,16 +4502,46 @@
   {
    "dominant": "joy",
    "geo": "IN",
+   "id": "ced20c3b13dcb79d01",
    "n": 3,
-   "polarity": 0.0163,
+   "polarity": -0.0005,
    "shares": {
-    "anger": 0.0437,
-    "disgust": 0.0108,
-    "fear": 0.0024,
-    "joy": 0.0806,
-    "neutral": 0.835,
-    "sadness": 0.0075,
-    "surprise": 0.0201
+    "anger": 0.0578,
+    "disgust": 0.0113,
+    "fear": 0.0021,
+    "joy": 0.0779,
+    "neutral": 0.825,
+    "sadness": 0.0072,
+    "surprise": 0.0187
+   },
+   "signals": {
+    "admiration": 0.001935,
+    "amusement": 0.006872,
+    "anger": 0.010521,
+    "annoyance": 0.038608,
+    "approval": 0.047487,
+    "caring": 0.00139,
+    "confusion": 0.00242,
+    "curiosity": 0.003965,
+    "desire": 0.002444,
+    "disappointment": 0.002769,
+    "disapproval": 0.004153,
+    "disgust": 0.010184,
+    "embarrassment": 0.001442,
+    "excitement": 0.002771,
+    "fear": 0.001647,
+    "gratitude": 0.001155,
+    "grief": 0.000433,
+    "joy": 0.001741,
+    "love": 0.003663,
+    "nervousness": 0.000349,
+    "optimism": 0.003758,
+    "pride": 0.00039,
+    "realization": 0.009224,
+    "relief": 0.000494,
+    "remorse": 0.000336,
+    "sadness": 0.001725,
+    "surprise": 0.002057
    },
    "topic": "videos",
    "value": 100
@@ -1362,16 +4549,46 @@
   {
    "dominant": "joy",
    "geo": "IN",
+   "id": "ac43a35dc169263ca3",
    "n": 3,
-   "polarity": 0.0335,
+   "polarity": 0.0066,
    "shares": {
-    "anger": 0.0549,
-    "disgust": 0.0083,
-    "fear": 0.0026,
-    "joy": 0.1084,
-    "neutral": 0.795,
-    "sadness": 0.0091,
-    "surprise": 0.0217
+    "anger": 0.0503,
+    "disgust": 0.0102,
+    "fear": 0.0021,
+    "joy": 0.0759,
+    "neutral": 0.84,
+    "sadness": 0.0066,
+    "surprise": 0.0149
+   },
+   "signals": {
+    "admiration": 0.00251,
+    "amusement": 0.004498,
+    "anger": 0.00989,
+    "annoyance": 0.036191,
+    "approval": 0.052417,
+    "caring": 0.001901,
+    "confusion": 0.001648,
+    "curiosity": 0.001961,
+    "desire": 0.00268,
+    "disappointment": 0.003132,
+    "disapproval": 0.005056,
+    "disgust": 0.010312,
+    "embarrassment": 0.0014,
+    "excitement": 0.002878,
+    "fear": 0.001801,
+    "gratitude": 0.001055,
+    "grief": 0.000434,
+    "joy": 0.001586,
+    "love": 0.004186,
+    "nervousness": 0.000346,
+    "optimism": 0.003556,
+    "pride": 0.000527,
+    "realization": 0.009438,
+    "relief": 0.000539,
+    "remorse": 0.000267,
+    "sadness": 0.00149,
+    "surprise": 0.00189
    },
    "topic": "windy",
    "value": 100
@@ -1379,16 +4596,46 @@
   {
    "dominant": "surprise",
    "geo": "SG",
+   "id": "3e4b099dfe83ed1a57",
    "n": 3,
-   "polarity": 0.0247,
+   "polarity": 0.035,
    "shares": {
-    "anger": 0.0506,
-    "disgust": 0.0126,
-    "fear": 0.0033,
-    "joy": 0.0999,
-    "neutral": 0.7228,
-    "sadness": 0.0087,
-    "surprise": 0.1021
+    "anger": 0.0411,
+    "disgust": 0.0105,
+    "fear": 0.0028,
+    "joy": 0.0971,
+    "neutral": 0.7314,
+    "sadness": 0.0077,
+    "surprise": 0.1093
+   },
+   "signals": {
+    "admiration": 0.002887,
+    "amusement": 0.008162,
+    "anger": 0.005497,
+    "annoyance": 0.030574,
+    "approval": 0.051459,
+    "caring": 0.001762,
+    "confusion": 0.013629,
+    "curiosity": 0.077228,
+    "desire": 0.003224,
+    "disappointment": 0.003049,
+    "disapproval": 0.005247,
+    "disgust": 0.010533,
+    "embarrassment": 0.002177,
+    "excitement": 0.016205,
+    "fear": 0.002109,
+    "gratitude": 0.002074,
+    "grief": 0.000574,
+    "joy": 0.004126,
+    "love": 0.002575,
+    "nervousness": 0.000696,
+    "optimism": 0.004716,
+    "pride": 0.000554,
+    "realization": 0.011436,
+    "relief": 0.000911,
+    "remorse": 0.000408,
+    "sadness": 0.00159,
+    "surprise": 0.009639
    },
    "topic": "weather",
    "value": 5000
@@ -1396,16 +4643,46 @@
   {
    "dominant": "anger",
    "geo": "SG",
+   "id": "28c22bbd3c0738b7d2",
    "n": 3,
-   "polarity": -0.085,
+   "polarity": -0.1173,
    "shares": {
-    "anger": 0.1442,
-    "disgust": 0.006,
-    "fear": 0.0016,
-    "joy": 0.0756,
-    "neutral": 0.6829,
-    "sadness": 0.0089,
-    "surprise": 0.0809
+    "anger": 0.1589,
+    "disgust": 0.0076,
+    "fear": 0.002,
+    "joy": 0.0607,
+    "neutral": 0.6851,
+    "sadness": 0.0095,
+    "surprise": 0.0763
+   },
+   "signals": {
+    "admiration": 0.003425,
+    "amusement": 0.003035,
+    "anger": 0.006424,
+    "annoyance": 0.035301,
+    "approval": 0.044117,
+    "caring": 0.001302,
+    "confusion": 0.06521,
+    "curiosity": 0.022153,
+    "desire": 0.001414,
+    "disappointment": 0.006614,
+    "disapproval": 0.164353,
+    "disgust": 0.007732,
+    "embarrassment": 0.001409,
+    "excitement": 0.002187,
+    "fear": 0.001625,
+    "gratitude": 0.001315,
+    "grief": 0.000465,
+    "joy": 0.001421,
+    "love": 0.002052,
+    "nervousness": 0.000467,
+    "optimism": 0.002617,
+    "pride": 0.000409,
+    "realization": 0.010571,
+    "relief": 0.000506,
+    "remorse": 0.000346,
+    "sadness": 0.001969,
+    "surprise": 0.002951
    },
    "topic": "retirement",
    "value": 1000
@@ -1413,16 +4690,46 @@
   {
    "dominant": "joy",
    "geo": "SG",
+   "id": "171e2b1ebc41eb6559",
    "n": 3,
-   "polarity": 0.0235,
+   "polarity": 0.0145,
    "shares": {
-    "anger": 0.0434,
-    "disgust": 0.013,
-    "fear": 0.0029,
-    "joy": 0.0924,
-    "neutral": 0.8161,
-    "sadness": 0.0096,
-    "surprise": 0.0226
+    "anger": 0.0608,
+    "disgust": 0.0119,
+    "fear": 0.0026,
+    "joy": 0.0998,
+    "neutral": 0.7893,
+    "sadness": 0.01,
+    "surprise": 0.0256
+   },
+   "signals": {
+    "admiration": 0.003065,
+    "amusement": 0.005758,
+    "anger": 0.011346,
+    "annoyance": 0.042863,
+    "approval": 0.067257,
+    "caring": 0.001786,
+    "confusion": 0.002404,
+    "curiosity": 0.003191,
+    "desire": 0.00306,
+    "disappointment": 0.004519,
+    "disapproval": 0.006492,
+    "disgust": 0.011585,
+    "embarrassment": 0.002344,
+    "excitement": 0.004939,
+    "fear": 0.002135,
+    "gratitude": 0.001726,
+    "grief": 0.000657,
+    "joy": 0.002338,
+    "love": 0.003492,
+    "nervousness": 0.00048,
+    "optimism": 0.005884,
+    "pride": 0.000761,
+    "realization": 0.014763,
+    "relief": 0.000856,
+    "remorse": 0.000477,
+    "sadness": 0.001941,
+    "surprise": 0.005145
    },
    "topic": "maybank cyber breach branch visits",
    "value": 1000
@@ -1430,16 +4737,46 @@
   {
    "dominant": "joy",
    "geo": "SG",
+   "id": "d30b691f9161717188",
    "n": 3,
-   "polarity": -0.0104,
+   "polarity": 0.0147,
    "shares": {
-    "anger": 0.0639,
-    "disgust": 0.0145,
-    "fear": 0.0037,
-    "joy": 0.0806,
-    "neutral": 0.8071,
-    "sadness": 0.009,
-    "surprise": 0.0212
+    "anger": 0.0631,
+    "disgust": 0.0138,
+    "fear": 0.003,
+    "joy": 0.1035,
+    "neutral": 0.7825,
+    "sadness": 0.0089,
+    "surprise": 0.0252
+   },
+   "signals": {
+    "admiration": 0.00222,
+    "amusement": 0.004242,
+    "anger": 0.014232,
+    "annoyance": 0.034923,
+    "approval": 0.071454,
+    "caring": 0.001996,
+    "confusion": 0.003596,
+    "curiosity": 0.004681,
+    "desire": 0.00289,
+    "disappointment": 0.003542,
+    "disapproval": 0.010914,
+    "disgust": 0.012948,
+    "embarrassment": 0.001696,
+    "excitement": 0.003295,
+    "fear": 0.002414,
+    "gratitude": 0.002383,
+    "grief": 0.000638,
+    "joy": 0.001715,
+    "love": 0.00326,
+    "nervousness": 0.000477,
+    "optimism": 0.003947,
+    "pride": 0.000547,
+    "realization": 0.012431,
+    "relief": 0.000748,
+    "remorse": 0.000444,
+    "sadness": 0.002437,
+    "surprise": 0.003473
    },
    "topic": "sultan ibrahim anwar ibrahim meeting",
    "value": 500
@@ -1447,16 +4784,46 @@
   {
    "dominant": "joy",
    "geo": "SG",
+   "id": "f7f39d26c50b8ee788",
    "n": 3,
-   "polarity": 0.0064,
+   "polarity": 0.0115,
    "shares": {
-    "anger": 0.0751,
-    "disgust": 0.0191,
-    "fear": 0.0027,
-    "joy": 0.1138,
-    "neutral": 0.7496,
-    "sadness": 0.0104,
-    "surprise": 0.0293
+    "anger": 0.0628,
+    "disgust": 0.0145,
+    "fear": 0.0025,
+    "joy": 0.1007,
+    "neutral": 0.7846,
+    "sadness": 0.0094,
+    "surprise": 0.0256
+   },
+   "signals": {
+    "admiration": 0.00336,
+    "amusement": 0.003933,
+    "anger": 0.008503,
+    "annoyance": 0.043761,
+    "approval": 0.073504,
+    "caring": 0.001829,
+    "confusion": 0.004569,
+    "curiosity": 0.005313,
+    "desire": 0.002197,
+    "disappointment": 0.004421,
+    "disapproval": 0.008997,
+    "disgust": 0.013879,
+    "embarrassment": 0.001694,
+    "excitement": 0.00211,
+    "fear": 0.001998,
+    "gratitude": 0.002405,
+    "grief": 0.000534,
+    "joy": 0.001301,
+    "love": 0.002438,
+    "nervousness": 0.000404,
+    "optimism": 0.004757,
+    "pride": 0.000498,
+    "realization": 0.012586,
+    "relief": 0.000667,
+    "remorse": 0.000402,
+    "sadness": 0.002048,
+    "surprise": 0.00243
    },
    "topic": "srinagar",
    "value": 200
@@ -1464,16 +4831,46 @@
   {
    "dominant": "joy",
    "geo": "SG",
+   "id": "7eb4b36b09a0c58a71",
    "n": 3,
-   "polarity": 0.0141,
+   "polarity": 0.0129,
    "shares": {
-    "anger": 0.028,
-    "disgust": 0.0058,
-    "fear": 0.0021,
-    "joy": 0.0561,
-    "neutral": 0.8911,
-    "sadness": 0.0062,
-    "surprise": 0.0108
+    "anger": 0.0359,
+    "disgust": 0.0093,
+    "fear": 0.0022,
+    "joy": 0.0677,
+    "neutral": 0.8621,
+    "sadness": 0.0073,
+    "surprise": 0.0154
+   },
+   "signals": {
+    "admiration": 0.008232,
+    "amusement": 0.004947,
+    "anger": 0.006068,
+    "annoyance": 0.02321,
+    "approval": 0.032501,
+    "caring": 0.000904,
+    "confusion": 0.002189,
+    "curiosity": 0.003272,
+    "desire": 0.001043,
+    "disappointment": 0.002853,
+    "disapproval": 0.002579,
+    "disgust": 0.008249,
+    "embarrassment": 0.001687,
+    "excitement": 0.004354,
+    "fear": 0.001755,
+    "gratitude": 0.003377,
+    "grief": 0.000428,
+    "joy": 0.001725,
+    "love": 0.001775,
+    "nervousness": 0.000262,
+    "optimism": 0.002628,
+    "pride": 0.000888,
+    "realization": 0.006182,
+    "relief": 0.000534,
+    "remorse": 0.000281,
+    "sadness": 0.001412,
+    "surprise": 0.002626
    },
    "topic": "virgil van dijk",
    "value": 200
@@ -1481,16 +4878,46 @@
   {
    "dominant": "joy",
    "geo": "SG",
+   "id": "6e892457c4b0ba5444",
    "n": 3,
-   "polarity": 0.0826,
+   "polarity": 0.0735,
    "shares": {
-    "anger": 0.0533,
-    "disgust": 0.0113,
-    "fear": 0.0021,
-    "joy": 0.1574,
-    "neutral": 0.7433,
-    "sadness": 0.008,
-    "surprise": 0.0245
+    "anger": 0.064,
+    "disgust": 0.0128,
+    "fear": 0.0023,
+    "joy": 0.161,
+    "neutral": 0.7263,
+    "sadness": 0.0084,
+    "surprise": 0.0252
+   },
+   "signals": {
+    "admiration": 0.003052,
+    "amusement": 0.006014,
+    "anger": 0.009501,
+    "annoyance": 0.041875,
+    "approval": 0.12091,
+    "caring": 0.002474,
+    "confusion": 0.004024,
+    "curiosity": 0.006306,
+    "desire": 0.004497,
+    "disappointment": 0.003801,
+    "disapproval": 0.010939,
+    "disgust": 0.012335,
+    "embarrassment": 0.001652,
+    "excitement": 0.004145,
+    "fear": 0.001746,
+    "gratitude": 0.004391,
+    "grief": 0.000537,
+    "joy": 0.002539,
+    "love": 0.003642,
+    "nervousness": 0.000447,
+    "optimism": 0.006528,
+    "pride": 0.000737,
+    "realization": 0.011977,
+    "relief": 0.00107,
+    "remorse": 0.000453,
+    "sadness": 0.001789,
+    "surprise": 0.002152
    },
    "topic": "insurance",
    "value": 200
@@ -1498,16 +4925,46 @@
   {
    "dominant": "joy",
    "geo": "SG",
+   "id": "26156f19b161eef5c6",
    "n": 3,
-   "polarity": -0.0039,
+   "polarity": 0.0013,
    "shares": {
-    "anger": 0.0489,
-    "disgust": 0.0101,
-    "fear": 0.0023,
-    "joy": 0.0649,
-    "neutral": 0.8495,
+    "anger": 0.0471,
+    "disgust": 0.0095,
+    "fear": 0.0022,
+    "joy": 0.0677,
+    "neutral": 0.8474,
     "sadness": 0.0075,
-    "surprise": 0.0168
+    "surprise": 0.0186
+   },
+   "signals": {
+    "admiration": 0.002502,
+    "amusement": 0.003955,
+    "anger": 0.00843,
+    "annoyance": 0.031526,
+    "approval": 0.046911,
+    "caring": 0.001095,
+    "confusion": 0.002248,
+    "curiosity": 0.001897,
+    "desire": 0.001908,
+    "disappointment": 0.003579,
+    "disapproval": 0.007324,
+    "disgust": 0.009405,
+    "embarrassment": 0.001391,
+    "excitement": 0.002767,
+    "fear": 0.001891,
+    "gratitude": 0.001213,
+    "grief": 0.000464,
+    "joy": 0.001486,
+    "love": 0.001857,
+    "nervousness": 0.000357,
+    "optimism": 0.003291,
+    "pride": 0.000537,
+    "realization": 0.012098,
+    "relief": 0.000509,
+    "remorse": 0.000314,
+    "sadness": 0.001877,
+    "surprise": 0.002409
    },
    "topic": "australia vs new zealand",
    "value": 100
@@ -1515,16 +4972,46 @@
   {
    "dominant": "joy",
    "geo": "SG",
+   "id": "d59189f6e2e56386d9",
    "n": 3,
-   "polarity": 0.0704,
+   "polarity": 0.0667,
    "shares": {
-    "anger": 0.0524,
-    "disgust": 0.0091,
+    "anger": 0.0464,
+    "disgust": 0.0084,
     "fear": 0.0038,
-    "joy": 0.1454,
-    "neutral": 0.734,
-    "sadness": 0.0097,
-    "surprise": 0.0456
+    "joy": 0.1347,
+    "neutral": 0.7606,
+    "sadness": 0.0093,
+    "surprise": 0.0367
+   },
+   "signals": {
+    "admiration": 0.002993,
+    "amusement": 0.006441,
+    "anger": 0.00983,
+    "annoyance": 0.032633,
+    "approval": 0.088651,
+    "caring": 0.00235,
+    "confusion": 0.003652,
+    "curiosity": 0.009208,
+    "desire": 0.00358,
+    "disappointment": 0.003591,
+    "disapproval": 0.00395,
+    "disgust": 0.008118,
+    "embarrassment": 0.001585,
+    "excitement": 0.007022,
+    "fear": 0.003016,
+    "gratitude": 0.002406,
+    "grief": 0.000816,
+    "joy": 0.003611,
+    "love": 0.004461,
+    "nervousness": 0.00069,
+    "optimism": 0.006203,
+    "pride": 0.000803,
+    "realization": 0.01634,
+    "relief": 0.001245,
+    "remorse": 0.000401,
+    "sadness": 0.002744,
+    "surprise": 0.005558
    },
    "topic": "porto vs nacional",
    "value": 100
@@ -1532,16 +5019,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "20bc6320b3b7c975fb",
    "n": 3,
-   "polarity": 0.0321,
+   "polarity": 0.0559,
    "shares": {
-    "anger": 0.0457,
-    "disgust": 0.0099,
-    "fear": 0.0019,
-    "joy": 0.0972,
-    "neutral": 0.8131,
-    "sadness": 0.0076,
-    "surprise": 0.0247
+    "anger": 0.0419,
+    "disgust": 0.0092,
+    "fear": 0.0023,
+    "joy": 0.1181,
+    "neutral": 0.7915,
+    "sadness": 0.0088,
+    "surprise": 0.0281
+   },
+   "signals": {
+    "admiration": 0.00363,
+    "amusement": 0.003496,
+    "anger": 0.005901,
+    "annoyance": 0.028647,
+    "approval": 0.098568,
+    "caring": 0.001499,
+    "confusion": 0.00301,
+    "curiosity": 0.002248,
+    "desire": 0.001916,
+    "disappointment": 0.004439,
+    "disapproval": 0.009074,
+    "disgust": 0.009454,
+    "embarrassment": 0.001732,
+    "excitement": 0.002532,
+    "fear": 0.001955,
+    "gratitude": 0.001539,
+    "grief": 0.000577,
+    "joy": 0.001989,
+    "love": 0.004333,
+    "nervousness": 0.000449,
+    "optimism": 0.003066,
+    "pride": 0.000742,
+    "realization": 0.021639,
+    "relief": 0.001018,
+    "remorse": 0.00037,
+    "sadness": 0.001979,
+    "surprise": 0.002315
    },
    "topic": "chow chow",
    "value": 10000
@@ -1549,16 +5066,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "cfec5a0c326d257650",
    "n": 3,
-   "polarity": 0.0115,
+   "polarity": -0.0006,
    "shares": {
-    "anger": 0.107,
+    "anger": 0.1175,
     "disgust": 0.0167,
-    "fear": 0.005,
-    "joy": 0.1525,
-    "neutral": 0.6731,
-    "sadness": 0.0123,
-    "surprise": 0.0334
+    "fear": 0.003,
+    "joy": 0.1487,
+    "neutral": 0.6688,
+    "sadness": 0.0122,
+    "surprise": 0.0331
+   },
+   "signals": {
+    "admiration": 0.004428,
+    "amusement": 0.007249,
+    "anger": 0.024704,
+    "annoyance": 0.080159,
+    "approval": 0.105903,
+    "caring": 0.003667,
+    "confusion": 0.005107,
+    "curiosity": 0.007597,
+    "desire": 0.004637,
+    "disappointment": 0.005737,
+    "disapproval": 0.014524,
+    "disgust": 0.016648,
+    "embarrassment": 0.002436,
+    "excitement": 0.004111,
+    "fear": 0.002319,
+    "gratitude": 0.002892,
+    "grief": 0.000836,
+    "joy": 0.002283,
+    "love": 0.003876,
+    "nervousness": 0.000621,
+    "optimism": 0.009053,
+    "pride": 0.000954,
+    "realization": 0.016504,
+    "relief": 0.001293,
+    "remorse": 0.000596,
+    "sadness": 0.00248,
+    "surprise": 0.003945
    },
    "topic": "elizabeth holmes",
    "value": 5000
@@ -1566,16 +5113,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "3e8e9ea4da81d5a3cc",
    "n": 3,
-   "polarity": 0.0332,
+   "polarity": 0.0153,
    "shares": {
-    "anger": 0.041,
-    "disgust": 0.0083,
-    "fear": 0.0021,
-    "joy": 0.0925,
-    "neutral": 0.8237,
-    "sadness": 0.0079,
-    "surprise": 0.0245
+    "anger": 0.0282,
+    "disgust": 0.0048,
+    "fear": 0.0015,
+    "joy": 0.0558,
+    "neutral": 0.8815,
+    "sadness": 0.0059,
+    "surprise": 0.0223
+   },
+   "signals": {
+    "admiration": 0.002219,
+    "amusement": 0.002787,
+    "anger": 0.004228,
+    "annoyance": 0.017742,
+    "approval": 0.041325,
+    "caring": 0.001277,
+    "confusion": 0.004417,
+    "curiosity": 0.008402,
+    "desire": 0.001165,
+    "disappointment": 0.002909,
+    "disapproval": 0.007178,
+    "disgust": 0.004915,
+    "embarrassment": 0.001192,
+    "excitement": 0.002267,
+    "fear": 0.001291,
+    "gratitude": 0.000977,
+    "grief": 0.000371,
+    "joy": 0.001208,
+    "love": 0.001995,
+    "nervousness": 0.000263,
+    "optimism": 0.00238,
+    "pride": 0.000293,
+    "realization": 0.008129,
+    "relief": 0.000423,
+    "remorse": 0.000242,
+    "sadness": 0.001389,
+    "surprise": 0.002321
    },
    "topic": "grand theft auto",
    "value": 5000
@@ -1583,16 +5160,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "9888a3f889c614f29b",
    "n": 3,
-   "polarity": 0.01,
+   "polarity": 0.0711,
    "shares": {
-    "anger": 0.0787,
-    "disgust": 0.0274,
-    "fear": 0.0021,
-    "joy": 0.1267,
-    "neutral": 0.6806,
-    "sadness": 0.0085,
-    "surprise": 0.0761
+    "anger": 0.084,
+    "disgust": 0.0239,
+    "fear": 0.0038,
+    "joy": 0.1937,
+    "neutral": 0.5784,
+    "sadness": 0.0109,
+    "surprise": 0.1054
+   },
+   "signals": {
+    "admiration": 0.00521,
+    "amusement": 0.00667,
+    "anger": 0.01361,
+    "annoyance": 0.048075,
+    "approval": 0.132193,
+    "caring": 0.001979,
+    "confusion": 0.029628,
+    "curiosity": 0.066402,
+    "desire": 0.003464,
+    "disappointment": 0.004318,
+    "disapproval": 0.013802,
+    "disgust": 0.02047,
+    "embarrassment": 0.00235,
+    "excitement": 0.004461,
+    "fear": 0.002823,
+    "gratitude": 0.006025,
+    "grief": 0.00072,
+    "joy": 0.002051,
+    "love": 0.004005,
+    "nervousness": 0.000602,
+    "optimism": 0.005589,
+    "pride": 0.000873,
+    "realization": 0.014393,
+    "relief": 0.001196,
+    "remorse": 0.000533,
+    "sadness": 0.001877,
+    "surprise": 0.006963
    },
    "topic": "gardner-webb vs kentucky",
    "value": 1000
@@ -1600,16 +5207,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "6ed6d05b1385dcf586",
    "n": 3,
-   "polarity": 0.0174,
+   "polarity": 0.0324,
    "shares": {
-    "anger": 0.0275,
-    "disgust": 0.006,
-    "fear": 0.0022,
-    "joy": 0.0595,
-    "neutral": 0.8747,
-    "sadness": 0.0063,
-    "surprise": 0.0237
+    "anger": 0.033,
+    "disgust": 0.0057,
+    "fear": 0.0018,
+    "joy": 0.0795,
+    "neutral": 0.8477,
+    "sadness": 0.0066,
+    "surprise": 0.0257
+   },
+   "signals": {
+    "admiration": 0.002577,
+    "amusement": 0.003527,
+    "anger": 0.005133,
+    "annoyance": 0.023647,
+    "approval": 0.055888,
+    "caring": 0.001154,
+    "confusion": 0.003784,
+    "curiosity": 0.005067,
+    "desire": 0.003082,
+    "disappointment": 0.00333,
+    "disapproval": 0.004669,
+    "disgust": 0.0057,
+    "embarrassment": 0.000935,
+    "excitement": 0.003232,
+    "fear": 0.001468,
+    "gratitude": 0.001019,
+    "grief": 0.000461,
+    "joy": 0.001336,
+    "love": 0.002941,
+    "nervousness": 0.000352,
+    "optimism": 0.006434,
+    "pride": 0.000403,
+    "realization": 0.014525,
+    "relief": 0.000485,
+    "remorse": 0.000285,
+    "sadness": 0.001697,
+    "surprise": 0.002803
    },
    "topic": "2027 haircut trends",
    "value": 1000
@@ -1617,16 +5254,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "ffa487774a39b85d3b",
    "n": 3,
-   "polarity": 0.0511,
+   "polarity": 0.0377,
    "shares": {
-    "anger": 0.0228,
-    "disgust": 0.0051,
-    "fear": 0.0014,
-    "joy": 0.0875,
-    "neutral": 0.8591,
-    "sadness": 0.0071,
-    "surprise": 0.0169
+    "anger": 0.0155,
+    "disgust": 0.0052,
+    "fear": 0.0015,
+    "joy": 0.0661,
+    "neutral": 0.891,
+    "sadness": 0.0063,
+    "surprise": 0.0144
+   },
+   "signals": {
+    "admiration": 0.006693,
+    "amusement": 0.008321,
+    "anger": 0.002958,
+    "annoyance": 0.010025,
+    "approval": 0.034614,
+    "caring": 0.000958,
+    "confusion": 0.002124,
+    "curiosity": 0.003278,
+    "desire": 0.001236,
+    "disappointment": 0.002461,
+    "disapproval": 0.002352,
+    "disgust": 0.005109,
+    "embarrassment": 0.001264,
+    "excitement": 0.004824,
+    "fear": 0.001189,
+    "gratitude": 0.001025,
+    "grief": 0.000421,
+    "joy": 0.003944,
+    "love": 0.003555,
+    "nervousness": 0.000305,
+    "optimism": 0.002023,
+    "pride": 0.000482,
+    "realization": 0.006982,
+    "relief": 0.000467,
+    "remorse": 0.000387,
+    "sadness": 0.001711,
+    "surprise": 0.002073
    },
    "topic": "elizabeth holmes documentary",
    "value": 500
@@ -1634,16 +5301,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "b4cc2144f42ddbc7e8",
    "n": 3,
-   "polarity": 0.0743,
+   "polarity": 0.0562,
    "shares": {
-    "anger": 0.0207,
-    "disgust": 0.0042,
-    "fear": 0.0013,
-    "joy": 0.1061,
-    "neutral": 0.841,
-    "sadness": 0.0056,
-    "surprise": 0.0211
+    "anger": 0.0327,
+    "disgust": 0.0095,
+    "fear": 0.002,
+    "joy": 0.1083,
+    "neutral": 0.8141,
+    "sadness": 0.0078,
+    "surprise": 0.0256
+   },
+   "signals": {
+    "admiration": 0.003815,
+    "amusement": 0.005178,
+    "anger": 0.004245,
+    "annoyance": 0.024609,
+    "approval": 0.080594,
+    "caring": 0.001983,
+    "confusion": 0.002426,
+    "curiosity": 0.004068,
+    "desire": 0.002719,
+    "disappointment": 0.003549,
+    "disapproval": 0.005132,
+    "disgust": 0.009705,
+    "embarrassment": 0.001618,
+    "excitement": 0.005284,
+    "fear": 0.00158,
+    "gratitude": 0.001618,
+    "grief": 0.000621,
+    "joy": 0.003018,
+    "love": 0.005027,
+    "nervousness": 0.000461,
+    "optimism": 0.004101,
+    "pride": 0.000786,
+    "realization": 0.015921,
+    "relief": 0.00107,
+    "remorse": 0.000421,
+    "sadness": 0.001879,
+    "surprise": 0.004133
    },
    "topic": "amd chip export law january",
    "value": 500
@@ -1651,16 +5348,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "10c4f003b5b5eb559f",
    "n": 3,
-   "polarity": 0.0028,
+   "polarity": 0.0127,
    "shares": {
-    "anger": 0.0658,
-    "disgust": 0.0191,
+    "anger": 0.062,
+    "disgust": 0.0177,
     "fear": 0.0022,
-    "joy": 0.0984,
-    "neutral": 0.7905,
-    "sadness": 0.0085,
-    "surprise": 0.0155
+    "joy": 0.1035,
+    "neutral": 0.7885,
+    "sadness": 0.0089,
+    "surprise": 0.0172
+   },
+   "signals": {
+    "admiration": 0.006093,
+    "amusement": 0.004055,
+    "anger": 0.012205,
+    "annoyance": 0.039073,
+    "approval": 0.070703,
+    "caring": 0.002153,
+    "confusion": 0.002571,
+    "curiosity": 0.003898,
+    "desire": 0.002565,
+    "disappointment": 0.003898,
+    "disapproval": 0.009504,
+    "disgust": 0.017003,
+    "embarrassment": 0.001982,
+    "excitement": 0.001962,
+    "fear": 0.00183,
+    "gratitude": 0.003975,
+    "grief": 0.000564,
+    "joy": 0.001279,
+    "love": 0.004202,
+    "nervousness": 0.000316,
+    "optimism": 0.003016,
+    "pride": 0.000712,
+    "realization": 0.008283,
+    "relief": 0.000724,
+    "remorse": 0.000432,
+    "sadness": 0.00183,
+    "surprise": 0.001852
    },
    "topic": "cavaliers vs celtics",
    "value": 200
@@ -1668,16 +5395,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "1482a7a53fc49e23cd",
    "n": 3,
-   "polarity": 0.0312,
+   "polarity": 0.0318,
    "shares": {
-    "anger": 0.0393,
-    "disgust": 0.0061,
-    "fear": 0.0014,
-    "joy": 0.0838,
-    "neutral": 0.849,
-    "sadness": 0.0058,
-    "surprise": 0.0148
+    "anger": 0.0457,
+    "disgust": 0.0057,
+    "fear": 0.0016,
+    "joy": 0.0916,
+    "neutral": 0.8317,
+    "sadness": 0.0069,
+    "surprise": 0.0168
+   },
+   "signals": {
+    "admiration": 0.002175,
+    "amusement": 0.002102,
+    "anger": 0.008239,
+    "annoyance": 0.032785,
+    "approval": 0.071788,
+    "caring": 0.002846,
+    "confusion": 0.002548,
+    "curiosity": 0.005116,
+    "desire": 0.003177,
+    "disappointment": 0.003375,
+    "disapproval": 0.006611,
+    "disgust": 0.005885,
+    "embarrassment": 0.000998,
+    "excitement": 0.002315,
+    "fear": 0.001336,
+    "gratitude": 0.001383,
+    "grief": 0.000465,
+    "joy": 0.001184,
+    "love": 0.003461,
+    "nervousness": 0.00032,
+    "optimism": 0.005309,
+    "pride": 0.000394,
+    "realization": 0.008319,
+    "relief": 0.00054,
+    "remorse": 0.000389,
+    "sadness": 0.001895,
+    "surprise": 0.001419
    },
    "topic": "syracuse vs duke",
    "value": 200
@@ -1685,16 +5442,46 @@
   {
    "dominant": "joy",
    "geo": "US",
+   "id": "e23750a8653d5fd5c9",
    "n": 3,
-   "polarity": 0.0321,
+   "polarity": 0.0005,
    "shares": {
-    "anger": 0.0576,
-    "disgust": 0.0146,
-    "fear": 0.0029,
-    "joy": 0.1169,
-    "neutral": 0.7769,
-    "sadness": 0.0098,
-    "surprise": 0.0214
+    "anger": 0.0654,
+    "disgust": 0.0211,
+    "fear": 0.0041,
+    "joy": 0.1042,
+    "neutral": 0.7704,
+    "sadness": 0.013,
+    "surprise": 0.0218
+   },
+   "signals": {
+    "admiration": 0.003973,
+    "amusement": 0.011363,
+    "anger": 0.012507,
+    "annoyance": 0.039288,
+    "approval": 0.058155,
+    "caring": 0.001975,
+    "confusion": 0.002093,
+    "curiosity": 0.002539,
+    "desire": 0.002648,
+    "disappointment": 0.004438,
+    "disapproval": 0.008866,
+    "disgust": 0.019484,
+    "embarrassment": 0.002562,
+    "excitement": 0.003949,
+    "fear": 0.003092,
+    "gratitude": 0.00363,
+    "grief": 0.000913,
+    "joy": 0.003459,
+    "love": 0.005066,
+    "nervousness": 0.00056,
+    "optimism": 0.002874,
+    "pride": 0.000937,
+    "realization": 0.012324,
+    "relief": 0.001206,
+    "remorse": 0.000592,
+    "sadness": 0.003435,
+    "surprise": 0.00317
    },
    "topic": "bobby valli",
    "value": 200
@@ -1702,16 +5489,46 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "c7446639056a60b0db",
    "n": 3,
-   "polarity": 0.0344,
+   "polarity": 0.0091,
    "shares": {
-    "anger": 0.0733,
-    "disgust": 0.0096,
+    "anger": 0.072,
+    "disgust": 0.0091,
     "fear": 0.0018,
-    "joy": 0.1256,
-    "neutral": 0.7628,
-    "sadness": 0.0065,
-    "surprise": 0.0204
+    "joy": 0.0977,
+    "neutral": 0.7955,
+    "sadness": 0.0057,
+    "surprise": 0.0182
+   },
+   "signals": {
+    "admiration": 0.002465,
+    "amusement": 0.001992,
+    "anger": 0.011565,
+    "annoyance": 0.049257,
+    "approval": 0.069815,
+    "caring": 0.001766,
+    "confusion": 0.003127,
+    "curiosity": 0.004623,
+    "desire": 0.002919,
+    "disappointment": 0.00285,
+    "disapproval": 0.005792,
+    "disgust": 0.008471,
+    "embarrassment": 0.000872,
+    "excitement": 0.002548,
+    "fear": 0.001475,
+    "gratitude": 0.00128,
+    "grief": 0.000322,
+    "joy": 0.001121,
+    "love": 0.002962,
+    "nervousness": 0.000282,
+    "optimism": 0.004263,
+    "pride": 0.000383,
+    "realization": 0.008143,
+    "relief": 0.000455,
+    "remorse": 0.000206,
+    "sadness": 0.001158,
+    "surprise": 0.001541
    },
    "topic": "al ahly sc vs al ittihad alexandria club standings",
    "value": 5000
@@ -1719,16 +5536,46 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "424b43c4ab4c3c7de3",
    "n": 3,
-   "polarity": 0.0161,
+   "polarity": 0.0193,
    "shares": {
-    "anger": 0.0377,
-    "disgust": 0.0067,
-    "fear": 0.0019,
-    "joy": 0.0703,
-    "neutral": 0.8563,
-    "sadness": 0.0081,
-    "surprise": 0.0192
+    "anger": 0.0298,
+    "disgust": 0.0055,
+    "fear": 0.0015,
+    "joy": 0.0635,
+    "neutral": 0.8742,
+    "sadness": 0.0073,
+    "surprise": 0.0182
+   },
+   "signals": {
+    "admiration": 0.003082,
+    "amusement": 0.003618,
+    "anger": 0.005019,
+    "annoyance": 0.017579,
+    "approval": 0.041877,
+    "caring": 0.001238,
+    "confusion": 0.003033,
+    "curiosity": 0.002456,
+    "desire": 0.001884,
+    "disappointment": 0.003425,
+    "disapproval": 0.006778,
+    "disgust": 0.005521,
+    "embarrassment": 0.000976,
+    "excitement": 0.002232,
+    "fear": 0.001249,
+    "gratitude": 0.001496,
+    "grief": 0.000504,
+    "joy": 0.001743,
+    "love": 0.002508,
+    "nervousness": 0.000262,
+    "optimism": 0.0033,
+    "pride": 0.000445,
+    "realization": 0.010665,
+    "relief": 0.000525,
+    "remorse": 0.000307,
+    "sadness": 0.001879,
+    "surprise": 0.001754
    },
    "topic": "porto vs nacional",
    "value": 2000
@@ -1736,33 +5583,93 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "8594dbbc211caf5c5a",
    "n": 3,
-   "polarity": 0.0105,
+   "polarity": 0.0212,
    "shares": {
-    "anger": 0.0436,
+    "anger": 0.0443,
     "disgust": 0.0108,
     "fear": 0.0019,
-    "joy": 0.0754,
-    "neutral": 0.8365,
-    "sadness": 0.0085,
-    "surprise": 0.0231
+    "joy": 0.0871,
+    "neutral": 0.824,
+    "sadness": 0.0089,
+    "surprise": 0.023
+   },
+   "signals": {
+    "admiration": 0.003024,
+    "amusement": 0.006987,
+    "anger": 0.006579,
+    "annoyance": 0.029084,
+    "approval": 0.053852,
+    "caring": 0.00149,
+    "confusion": 0.002981,
+    "curiosity": 0.006199,
+    "desire": 0.003423,
+    "disappointment": 0.004075,
+    "disapproval": 0.006765,
+    "disgust": 0.010023,
+    "embarrassment": 0.001711,
+    "excitement": 0.003538,
+    "fear": 0.001472,
+    "gratitude": 0.002025,
+    "grief": 0.000521,
+    "joy": 0.002476,
+    "love": 0.002203,
+    "nervousness": 0.000424,
+    "optimism": 0.00467,
+    "pride": 0.000583,
+    "realization": 0.010826,
+    "relief": 0.000728,
+    "remorse": 0.000467,
+    "sadness": 0.001914,
+    "surprise": 0.002249
    },
    "topic": "fc porto vs c.d. nacional standings",
    "value": 500
   },
   {
-   "dominant": "anger",
+   "dominant": "joy",
    "geo": "ZA",
+   "id": "1c46dc0baf40b5deb7",
    "n": 3,
-   "polarity": -0.0311,
+   "polarity": -0.0123,
    "shares": {
-    "anger": 0.0552,
-    "disgust": 0.0088,
-    "fear": 0.0023,
-    "joy": 0.0406,
-    "neutral": 0.8779,
-    "sadness": 0.0055,
-    "surprise": 0.0097
+    "anger": 0.0398,
+    "disgust": 0.0079,
+    "fear": 0.0022,
+    "joy": 0.0427,
+    "neutral": 0.8922,
+    "sadness": 0.0051,
+    "surprise": 0.0102
+   },
+   "signals": {
+    "admiration": 0.002696,
+    "amusement": 0.00198,
+    "anger": 0.01115,
+    "annoyance": 0.025375,
+    "approval": 0.026192,
+    "caring": 0.001175,
+    "confusion": 0.001887,
+    "curiosity": 0.001573,
+    "desire": 0.00169,
+    "disappointment": 0.002425,
+    "disapproval": 0.003689,
+    "disgust": 0.007878,
+    "embarrassment": 0.000717,
+    "excitement": 0.002582,
+    "fear": 0.001921,
+    "gratitude": 0.000672,
+    "grief": 0.000317,
+    "joy": 0.001056,
+    "love": 0.001692,
+    "nervousness": 0.000278,
+    "optimism": 0.002827,
+    "pride": 0.000392,
+    "realization": 0.005626,
+    "relief": 0.000289,
+    "remorse": 0.000193,
+    "sadness": 0.001447,
+    "surprise": 0.001165
    },
    "topic": "fc porto",
    "value": 500
@@ -1770,16 +5677,46 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "8a7353e0341caeec63",
    "n": 3,
-   "polarity": 0.0486,
+   "polarity": 0.0312,
    "shares": {
-    "anger": 0.0353,
-    "disgust": 0.0059,
-    "fear": 0.0022,
-    "joy": 0.1008,
-    "neutral": 0.8323,
-    "sadness": 0.0088,
-    "surprise": 0.0146
+    "anger": 0.0387,
+    "disgust": 0.006,
+    "fear": 0.0023,
+    "joy": 0.0868,
+    "neutral": 0.8418,
+    "sadness": 0.0085,
+    "surprise": 0.0158
+   },
+   "signals": {
+    "admiration": 0.001818,
+    "amusement": 0.002987,
+    "anger": 0.005478,
+    "annoyance": 0.029458,
+    "approval": 0.068226,
+    "caring": 0.002028,
+    "confusion": 0.001853,
+    "curiosity": 0.001734,
+    "desire": 0.002493,
+    "disappointment": 0.004309,
+    "disapproval": 0.005284,
+    "disgust": 0.006171,
+    "embarrassment": 0.001083,
+    "excitement": 0.002108,
+    "fear": 0.001979,
+    "gratitude": 0.00151,
+    "grief": 0.000533,
+    "joy": 0.001462,
+    "love": 0.001672,
+    "nervousness": 0.000425,
+    "optimism": 0.004828,
+    "pride": 0.000501,
+    "realization": 0.011295,
+    "relief": 0.000743,
+    "remorse": 0.000338,
+    "sadness": 0.002629,
+    "surprise": 0.001465
    },
    "topic": "gta",
    "value": 200
@@ -1787,16 +5724,46 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "0f6090841c6fcc46c4",
    "n": 3,
-   "polarity": 0.0048,
+   "polarity": 0.0127,
    "shares": {
-    "anger": 0.0538,
-    "disgust": 0.0152,
-    "fear": 0.0033,
-    "joy": 0.0893,
-    "neutral": 0.807,
-    "sadness": 0.0123,
-    "surprise": 0.0192
+    "anger": 0.0445,
+    "disgust": 0.0112,
+    "fear": 0.0031,
+    "joy": 0.0822,
+    "neutral": 0.8293,
+    "sadness": 0.0108,
+    "surprise": 0.019
+   },
+   "signals": {
+    "admiration": 0.004423,
+    "amusement": 0.010114,
+    "anger": 0.009793,
+    "annoyance": 0.030559,
+    "approval": 0.046612,
+    "caring": 0.001644,
+    "confusion": 0.001813,
+    "curiosity": 0.00247,
+    "desire": 0.002779,
+    "disappointment": 0.004626,
+    "disapproval": 0.004748,
+    "disgust": 0.01119,
+    "embarrassment": 0.002331,
+    "excitement": 0.005073,
+    "fear": 0.002565,
+    "gratitude": 0.001644,
+    "grief": 0.000757,
+    "joy": 0.0031,
+    "love": 0.004028,
+    "nervousness": 0.000497,
+    "optimism": 0.003554,
+    "pride": 0.000966,
+    "realization": 0.011346,
+    "relief": 0.000844,
+    "remorse": 0.000502,
+    "sadness": 0.002553,
+    "surprise": 0.00335
    },
    "topic": "cody gakpo",
    "value": 200
@@ -1804,16 +5771,46 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "9b3ec4b3f3abfd58a3",
    "n": 3,
-   "polarity": 0.0215,
+   "polarity": 0.0171,
    "shares": {
-    "anger": 0.026,
-    "disgust": 0.0035,
-    "fear": 0.0014,
-    "joy": 0.058,
-    "neutral": 0.8931,
-    "sadness": 0.0057,
-    "surprise": 0.0123
+    "anger": 0.0235,
+    "disgust": 0.0042,
+    "fear": 0.0015,
+    "joy": 0.0528,
+    "neutral": 0.8971,
+    "sadness": 0.0066,
+    "surprise": 0.0144
+   },
+   "signals": {
+    "admiration": 0.004598,
+    "amusement": 0.003056,
+    "anger": 0.003141,
+    "annoyance": 0.014495,
+    "approval": 0.027672,
+    "caring": 0.001132,
+    "confusion": 0.002315,
+    "curiosity": 0.001622,
+    "desire": 0.002105,
+    "disappointment": 0.003701,
+    "disapproval": 0.006421,
+    "disgust": 0.004254,
+    "embarrassment": 0.000909,
+    "excitement": 0.004455,
+    "fear": 0.001269,
+    "gratitude": 0.001435,
+    "grief": 0.000415,
+    "joy": 0.002031,
+    "love": 0.001569,
+    "nervousness": 0.000279,
+    "optimism": 0.005123,
+    "pride": 0.000929,
+    "realization": 0.008712,
+    "relief": 0.000653,
+    "remorse": 0.000302,
+    "sadness": 0.001374,
+    "surprise": 0.002039
    },
    "topic": "globe soccer awards",
    "value": 200
@@ -1821,16 +5818,46 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "0d5354e6d516ed2ca2",
    "n": 3,
-   "polarity": 0.0214,
+   "polarity": 0.022,
    "shares": {
-    "anger": 0.0505,
-    "disgust": 0.0112,
-    "fear": 0.0019,
-    "joy": 0.0933,
-    "neutral": 0.8178,
-    "sadness": 0.0084,
-    "surprise": 0.017
+    "anger": 0.0416,
+    "disgust": 0.0063,
+    "fear": 0.0015,
+    "joy": 0.0778,
+    "neutral": 0.852,
+    "sadness": 0.0064,
+    "surprise": 0.0143
+   },
+   "signals": {
+    "admiration": 0.002609,
+    "amusement": 0.003038,
+    "anger": 0.006079,
+    "annoyance": 0.030206,
+    "approval": 0.056039,
+    "caring": 0.001238,
+    "confusion": 0.002258,
+    "curiosity": 0.002434,
+    "desire": 0.002907,
+    "disappointment": 0.00338,
+    "disapproval": 0.005682,
+    "disgust": 0.006282,
+    "embarrassment": 0.000857,
+    "excitement": 0.002888,
+    "fear": 0.001234,
+    "gratitude": 0.001113,
+    "grief": 0.000366,
+    "joy": 0.00148,
+    "love": 0.002804,
+    "nervousness": 0.000322,
+    "optimism": 0.00425,
+    "pride": 0.000423,
+    "realization": 0.008308,
+    "relief": 0.000498,
+    "remorse": 0.000241,
+    "sadness": 0.001619,
+    "surprise": 0.001527
    },
    "topic": "gil vicente vs arouca",
    "value": 200
@@ -1838,16 +5865,46 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "4f61dfe79a6d14405a",
    "n": 3,
-   "polarity": 0.0247,
+   "polarity": 0.0179,
    "shares": {
-    "anger": 0.0377,
-    "disgust": 0.0082,
-    "fear": 0.0021,
-    "joy": 0.0795,
-    "neutral": 0.8499,
-    "sadness": 0.0069,
-    "surprise": 0.0158
+    "anger": 0.047,
+    "disgust": 0.0108,
+    "fear": 0.0023,
+    "joy": 0.0856,
+    "neutral": 0.8297,
+    "sadness": 0.0075,
+    "surprise": 0.0171
+   },
+   "signals": {
+    "admiration": 0.002174,
+    "amusement": 0.003358,
+    "anger": 0.008698,
+    "annoyance": 0.033867,
+    "approval": 0.066776,
+    "caring": 0.002197,
+    "confusion": 0.002597,
+    "curiosity": 0.003661,
+    "desire": 0.002119,
+    "disappointment": 0.003312,
+    "disapproval": 0.005347,
+    "disgust": 0.010907,
+    "embarrassment": 0.0016,
+    "excitement": 0.00251,
+    "fear": 0.00196,
+    "gratitude": 0.000721,
+    "grief": 0.000449,
+    "joy": 0.001236,
+    "love": 0.002929,
+    "nervousness": 0.000385,
+    "optimism": 0.002744,
+    "pride": 0.000399,
+    "realization": 0.009382,
+    "relief": 0.000508,
+    "remorse": 0.000327,
+    "sadness": 0.001934,
+    "surprise": 0.001775
    },
    "topic": "johannesburg metropolitan police department",
    "value": 100
@@ -1855,16 +5912,46 @@
   {
    "dominant": "joy",
    "geo": "ZA",
+   "id": "119c40386fa63749e6",
    "n": 3,
-   "polarity": 0.0015,
+   "polarity": 0.0105,
    "shares": {
-    "anger": 0.0309,
-    "disgust": 0.0079,
+    "anger": 0.0339,
+    "disgust": 0.0081,
     "fear": 0.0016,
-    "joy": 0.0484,
-    "neutral": 0.8912,
-    "sadness": 0.0065,
-    "surprise": 0.0135
+    "joy": 0.0615,
+    "neutral": 0.8718,
+    "sadness": 0.0074,
+    "surprise": 0.0158
+   },
+   "signals": {
+    "admiration": 0.003867,
+    "amusement": 0.002758,
+    "anger": 0.006314,
+    "annoyance": 0.023961,
+    "approval": 0.041244,
+    "caring": 0.001208,
+    "confusion": 0.002144,
+    "curiosity": 0.00215,
+    "desire": 0.002225,
+    "disappointment": 0.003963,
+    "disapproval": 0.004681,
+    "disgust": 0.008232,
+    "embarrassment": 0.001088,
+    "excitement": 0.002555,
+    "fear": 0.001343,
+    "gratitude": 0.001114,
+    "grief": 0.000435,
+    "joy": 0.001487,
+    "love": 0.00404,
+    "nervousness": 0.000283,
+    "optimism": 0.002715,
+    "pride": 0.00047,
+    "realization": 0.010532,
+    "relief": 0.000489,
+    "remorse": 0.000297,
+    "sadness": 0.001785,
+    "surprise": 0.001421
    },
    "topic": "siwelele new coaches",
    "value": 100
