@@ -115,6 +115,48 @@ class MoodTests(unittest.TestCase):
             saved = json.loads((Path(tmp) / "mood" / "latest.json").read_text())
             self.assertEqual(saved["history"][-1]["t"], "2026-12-28T03:00:00Z")
 
+    def test_independent_signals_and_omission_bounds(self):
+        # Two simultaneous labels must not dilute each other.
+        vectors = {f"sample {k}": [x if label == "curiosity" else 0.8 if label == "confusion" else 0
+                                 for label in mood.LABELS] for k, x in enumerate([0, 0.1, 0.2, 0.3, 0.9])}
+        rows = list(vectors)
+        p = mood.profile(rows + rows[:2], vectors)
+        self.assertEqual(p["n"], 5)
+        self.assertEqual(len(p["means"]), 27)
+        self.assertAlmostEqual(p["means"]["curiosity"], 0.3)
+        self.assertAlmostEqual(p["means"]["confusion"], 0.8)
+        self.assertEqual(p["omit_one"]["curiosity"], [0.15, 0.375])
+        self.assertEqual(mood.profile(rows[:4], vectors), {"n": 4})
+        self.assertEqual(mood.profile(rows[:1], vectors, topic=True), {"n": 1})
+
+    def test_psychology_scope_and_history(self):
+        a = attention()
+        first = a["feeds"][0]["rows"][0]
+        first["id"] = "cricket-id"
+        first["news"].extend({"title": "Excitement around the new match " + str(i)} for i in range(4))
+        report = mood.collect(a, fake_classifier, now=NOW, get=network(), wait=lambda s: None)
+        p = report["psychology"]
+        self.assertEqual(p["regions"]["IN"]["n"], 7)
+        self.assertEqual(p["regions"]["US"], {"n": 1})
+        self.assertEqual(p["sources"]["news"]["n"], 8)
+        self.assertEqual(p["sources"]["mastodon"], {"n": 1})
+        cricket = next(t for t in report["topics"] if t["id"] == "cricket-id")
+        self.assertIn("optimism", cricket["signals"])
+        self.assertIsNone(next(t for t in report["topics"] if t["geo"] == "US")["signals"])
+        with tempfile.TemporaryDirectory() as tmp:
+            saved = mood.publish(tmp, report)
+            h = saved["history"][-1]["psychology"]
+            self.assertEqual(h["regions"]["IN"]["means"], p["regions"]["IN"]["means"])
+            self.assertNotIn("US", h["regions"])
+            self.assertNotIn("omit_one", json.dumps(h))
+            self.assertNotIn(SECRET_POST, json.dumps(saved))
+            self.assertNotIn("Excitement around", json.dumps(saved))
+
+    def test_bad_model_outputs_are_not_published(self):
+        for bad in ([], [0.1], [float("nan")] * 28, [-1] * 28, [1.1] * 28):
+            with self.assertRaises(mood.SourceError):
+                mood.collect(attention(), lambda texts: [bad] * len(texts), now=NOW, get=network())
+
     def test_text_cleanup(self):
         self.assertEqual(mood.plain("<p>Hi&amp;bye <a href='x'>https://x.y/z</a></p>"), "Hi&bye")
         self.assertFalse(mood.english("短い"))

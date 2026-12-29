@@ -63,6 +63,11 @@ WIKI_TOP = "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia
 UA = {"User-Agent": "Rehoboam/1.0 (+https://github.com/Kulraj69/vivarium)"}
 MAX_BYTES = 4_000_000
 HISTORY = 240
+# Preserve independent model outputs for the psychology view. These are scores
+# of written language, never a percentage of people or a psychological diagnosis.
+SIGNALS = tuple(label for label in LABELS if label != "neutral")
+MIN_TEXTS = 5
+MIN_HEADLINES = 2
 
 
 class SourceError(ValueError):
@@ -105,6 +110,26 @@ def ekman(probs):
     raw = {e: 1 - math.prod(1 - min(max(p[l], 0.0), 1.0) for l in labels) for e, labels in EKMAN.items()}
     total = sum(raw.values()) or 1.0
     return {e: v / total for e, v in raw.items()}
+
+
+def profile(items, scores, *, topic=False):
+    """Average each sigmoid independently. Quantify the effect of one omission."""
+    unique = list(dict.fromkeys(items))
+    n = len(unique)
+    if n < (MIN_HEADLINES if topic else MIN_TEXTS):
+        return {"n": n}
+    means, bounds = {}, {}
+    for i, label in enumerate(SIGNALS):
+        values = [scores[text][i] for text in unique]
+        total = math.fsum(values)
+        means[label] = round(total / n, 6)
+        if not topic:
+            bounds[label] = [round((total - max(values)) / (n - 1), 6),
+                             round((total - min(values)) / (n - 1), 6)]
+    result = dict(n=n, means=means)
+    if not topic:
+        result["omit_one"] = bounds
+    return result
 
 
 def blend(shares, weights=None):
@@ -168,7 +193,7 @@ def download_model(folder, get=fetch):
 # ----- text sources --------------------------------------------------------------
 
 def headline_topics(attention):
-    """(geo, topic, search value, [English headlines]) for each scored trending search."""
+    """Geography, topic, search value, headlines and the stable Trends row ID."""
     out = []
     for feed in attention.get("feeds", []):
         if feed.get("source") != "google" or feed.get("geo") not in ENGLISH_REGIONS or feed.get("status") != "ok":
@@ -177,7 +202,7 @@ def headline_topics(attention):
             heads = list(dict.fromkeys(t for t in (plain(n.get("title"), 300) for n in row.get("news", []))
                                        if english(t)))
             if heads:
-                out.append((feed["geo"], plain(row.get("title"), 120), row.get("value"), heads[:6]))
+                out.append((feed["geo"], plain(row.get("title"), 120), row.get("value"), heads[:6], row.get("id")))
     return out
 
 
@@ -307,7 +332,7 @@ def collect(attention, classify, now=None, get=fetch, wait=time.sleep):
     now = int(now or time.time())
     sources = {}
     topics = headline_topics(attention)
-    news_texts = [h for _, _, _, heads in topics for h in heads]
+    news_texts = [h for _, _, _, heads, _ in topics for h in heads]
     hn = hn_titles(attention)
     try:
         social = mastodon_posts(get(MASTODON))
@@ -315,25 +340,36 @@ def collect(attention, classify, now=None, get=fetch, wait=time.sleep):
         social = []
         sources["mastodon"] = dict(status=str(exc) if isinstance(exc, SourceError) else exc.__class__.__name__)
     texts = list(dict.fromkeys(news_texts + hn + social))
-    scored = dict(zip(texts, map(ekman, classify(texts)))) if texts else {}
+    vectors = list(classify(texts)) if texts else []
+    check(len(vectors) == len(texts) and all(
+        len(row) == len(LABELS) and all(math.isfinite(v) and 0 <= v <= 1 for v in row)
+        for row in vectors), "invalid emotion model output")
+    scores = dict(zip(texts, vectors))
+    scored = {text: ekman(values) for text, values in scores.items()}
+    psychology = dict(version=1, labels=SIGNALS, min_texts=MIN_TEXTS,
+                      min_headlines=MIN_HEADLINES, sources={}, regions={})
 
     def group(items):
         return blend([scored[t] for t in items if t in scored])
     labels = dict(news="Trending-search headlines", mastodon="Mastodon trending posts", hn="Hacker News titles")
     for key, items in (("news", news_texts), ("mastodon", social), ("hn", hn)):
+        psychology["sources"][key] = profile(items, scores)
         if key in sources:
             sources[key].update(name=labels[key])
             continue
         sources[key] = dict(name=labels[key], status="ok" if items else "no text", **group(items))
 
     topic_rows, regions = [], {}
-    for geo, title, value, heads in topics:
+    for geo, title, value, heads, row_id in topics:
         g = group(heads)
         if g["n"]:
-            topic_rows.append(dict(geo=geo, topic=title, value=value, **g))
+            topic_rows.append(dict(geo=geo, topic=title, value=value, id=row_id,
+                                   signals=profile(heads, scores, topic=True).get("means"), **g))
     for geo in ENGLISH_REGIONS:
         rows = [t for t in topic_rows if t["geo"] == geo]
         if rows:
+            texts_here = [h for code, _, _, heads, _ in topics if code == geo for h in heads]
+            psychology["regions"][geo] = profile(texts_here, scores)
             regions[geo] = dict(topics=len(rows), **blend([r["shares"] for r in rows]))
     live = [s for s in sources.values() if s.get("n")]
     overall = blend([s["shares"] for s in live]) if live else dict(n=0)
@@ -348,7 +384,7 @@ def collect(attention, classify, now=None, get=fetch, wait=time.sleep):
     names = {r["geo"]: r["name"] for r in attention.get("regions", [])}
     return dict(version=VERSION, checked=now, model={k: MODEL[k] for k in ("repo", "revision", "licence", "data")},
                 emotions=EMOTIONS, attention_published=attention.get("published_at"),
-                overall=overall, sources=sources,
+                overall=overall, sources=sources, psychology=psychology,
                 regions={g: dict(name=names.get(g, g), **r) for g, r in regions.items()},
                 topics=sorted(topic_rows, key=lambda t: (t["geo"], -(t["value"] or 0))),
                 indicators=indicators(get, now, wait), curiosity=curiosity)
@@ -362,6 +398,14 @@ def publish(root, report):
                 polarity=report["overall"].get("polarity"),
                 sources={k: s.get("shares") for k, s in report["sources"].items() if s.get("n")},
                 regions={k: r["shares"] for k, r in report["regions"].items()})
+    # Only save cohort means in the timeline. Never archive posts or their identifiers.
+    if report.get("psychology"):
+        psy = report["psychology"]
+        line["psychology"] = dict(
+            version=psy["version"], revision=report["model"]["revision"],
+            attention=report.get("attention_published"),
+            **{kind: {k: dict(n=v["n"], means=v["means"]) for k, v in psy[kind].items()
+                     if v.get("means")} for kind in ("sources", "regions")})
     history_path = folder / "history.jsonl"
     if report["overall"].get("n"):
         with history_path.open("a", encoding="utf-8") as f:
