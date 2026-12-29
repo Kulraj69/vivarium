@@ -241,6 +241,8 @@ The rebuild embeds assets in the portable Atlas and handbook, updates the other 
 
 The map uses [Natural Earth 1:110m land](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson). Coordinates in [coasts.json](vivarium_core/coasts.json) are flattened longitude and latitude pairs in hundredths of a degree. The embedded fonts are subsets of [EB Garamond](https://github.com/google/fonts/tree/main/ofl/ebgaramond) under the [SIL Open Font License](vivarium_core/fonts/OFL.txt). See the [launch notes](docs/LAUNCH.md) for the first reader experiment and sample posts.
 
-## Mood and emotion
+## Mood and psychology
+
+[Explore the psychology of public attention](https://kulraj69.github.io/vivarium/mood.html?signal=curiosity&compare=sources&geo=ALL#psychology). Compare 27 language signals across sources or regional news feeds, see how one text can shift a score, and test whether higher search activity coincides with stronger language. These are measurements of sampled writing. They cannot tell us how a population feels.
 
 [Mood](https://kulraj69.github.io/vivarium/mood.html) shows how public writing feels: the headlines behind each country's trending searches, trending Mastodon posts and Hacker News titles, scored by an open GoEmotions classifier into joy, sadness, anger, fear, disgust, surprise and neutral. Beside them sit consumer sentiment, economic policy uncertainty, the crypto Fear & Greed index, news tone and Wikipedia's most-read pages. Only aggregates are published. [Method and limits](docs/MOOD.md).

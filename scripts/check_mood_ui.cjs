@@ -39,13 +39,20 @@ const server = http.createServer((req, res) => {
     assert.equal(await page.locator('#psychChart .psy-row').count(),
       Object.values(snapshot.psychology.sources).filter(r=>r.means).length);
     assert.equal(await page.inputValue('#signal'),'curiosity');
-    assert.match(await page.textContent('#psychRead'), /points above|nearly identical|At least two/);
+    assert.match(await page.textContent('#psychRead'), /points\.|nearly identical|At least two/);
     const pairs=snapshot.topics.flatMap(a=>snapshot.topics.filter(b=>a.signals&&b.signals&&
       a.geo===b.geo&&a.value>0&&b.value>0&&a.value>b.value).map(b=>a.signals.curiosity>b.signals.curiosity));
     if(pairs.length)assert.equal(await page.textContent('.psy-share span'),pairs.filter(Boolean).length+' of '+pairs.length+' pairs');
+    const selectedShade = () => page.locator('.psy-presets button').evaluateAll(nodes => {
+      const selected=nodes.filter(n=>n.getAttribute('aria-pressed')==='true');
+      return selected.length===1 && nodes.filter(n=>n!==selected[0]).every(n=>
+        getComputedStyle(n).backgroundColor!==getComputedStyle(selected[0]).backgroundColor);
+    });
+    assert(await selectedShade(),'Selected signal must be visually distinct');
     await page.screenshot({ path:'/tmp/mood-psychology.png' });
     await page.click('[data-signal="confusion"]');
     assert.equal(await page.inputValue('#signal'),'confusion');
+    assert(await selectedShade());
     await page.selectOption('#signal','optimism');
     await page.click('[data-kind="regions"]');
     assert.equal(await page.locator('.psy-row').count(),Object.values(snapshot.psychology.regions).filter(r=>r.means).length);
@@ -100,6 +107,23 @@ const server = http.createServer((req, res) => {
     assert.match(await thin.innerText('#psychRead'),/At least two/);
     assert.match(await thin.innerText('#psychAttention'),/needs two/);
 
+    const trends=await browser.newPage();
+    const matching = {id:india[0].id,title:india[0].topic,value:10,label:'10+',rank:2,news:[]};
+    await trends.route('**/attention/latest.json', r=>r.fulfill({json:{
+      schema:1, published_at:new Date().toISOString(),regions:[{geo:'IN',name:'India'}],
+      feeds:[{source:'google',geo:'IN',status:'ok',rows:[{...matching,id:'other',title:'Different topic',rank:1},matching]}]
+    }}));
+    const target=new URL('trends.html?source=google&geo=IN&from=mood',base);
+    target.searchParams.set('topic',india[0].id);
+    await trends.goto(target.href);
+    await trends.waitForSelector('#detail h2');
+    assert.equal(await trends.innerText('#detail h2'),india[0].topic);
+    assert.equal(new URL(await trends.getByText('Explore psychology').getAttribute('href'),base).searchParams.get('topic'),india[0].id);
+    target.searchParams.set('topic','expired');
+    await trends.goto(target.href);
+    await trends.waitForSelector('#detail h2');
+    assert.equal(await trends.innerText('#detail h2'),'Coverage changed');
+    assert.equal(await trends.locator('.topic[aria-pressed=true]').count(),0);
     const missing = await browser.newPage();
     await missing.route(DATA, r => r.fulfill({ status: 404, body: '404' }));
     await missing.goto(base);
