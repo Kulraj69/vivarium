@@ -1,17 +1,17 @@
 {
-  "runs": 5,
+  "runs": 6,
   "venues": {
     "kraken": {
-      "attempts": 10,
-      "sealed": 10,
-      "updates": 11346,
-      "bytes": 3416540
+      "attempts": 12,
+      "sealed": 12,
+      "updates": 17053,
+      "bytes": 5128451
     },
     "coinbase": {
-      "attempts": 10,
-      "sealed": 10,
-      "updates": 4615,
-      "bytes": 59801534
+      "attempts": 12,
+      "sealed": 12,
+      "updates": 5561,
+      "bytes": 73097609
     }
   }
 }
