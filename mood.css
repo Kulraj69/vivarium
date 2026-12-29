@@ -46,3 +46,97 @@ table.topics{width:100%;border-collapse:collapse;font-size:14px}
 .method summary{cursor:pointer;font-weight:600}
 .empty{color:var(--dim);font-size:14px;padding:12px 0}
 @media(max-width:820px){h1{font-size:32px}.moodTop{grid-template-columns:1fr;gap:14px;padding:18px}.topics td:nth-child(4),.topics th:nth-child(4){display:none}.region{grid-template-columns:96px minmax(0,1fr)}}
+
+/* Local controls override the shared form defaults and keep their pressed state visible. */
+#psychology{scroll-margin-top:12px}
+.psy-toolbar,.psy-head,.psy-picker,.psy-presets,.psy-mode,.psy-line,.psy-row-top,.psy-topic-top{
+ display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.psy-toolbar{margin:0 0 16px}
+.psy-presets{gap:7px;justify-content:flex-start}
+.psy-picker{font-size:13px;color:var(--muted);gap:10px}
+body[data-view=mood] main.wrap #psychology button{color:var(--muted);font-size:14px;min-height:38px;padding:8px 13px;border-radius:9px}
+body[data-view=mood] main.wrap #psychology button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}
+body[data-view=mood] main.wrap #psychology select{font-size:14px;min-height:39px;max-width:100%;padding:8px 10px}
+body[data-view=mood] main.wrap #psychology button:hover{border-color:var(--green)}
+.psy-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+.psy-card{padding:22px 24px;min-width:0}
+.psy-head{margin-bottom:9px}
+.psy-head h2,.psy-head h3{margin:0}
+.psy-head h3{font:400 26px/1.2 var(--serif);letter-spacing:-.03em}
+.psy-mode{gap:2px;border-radius:9px;background:#eef2f0;padding:3px}
+body[data-view=mood] main.wrap #psychology .psy-mode button{border:0;background:none;font-size:13px;padding:6px 11px;min-height:32px}
+body[data-view=mood] main.wrap #psychology .psy-mode button[aria-pressed=true]{background:white;color:var(--green);box-shadow:0 1px 3px #102b2925}
+#psychMeaning{font-size:14px;max-width:66ch}
+#psychChart{margin:18px 0}
+.psy-line{color:var(--muted);font-size:12px;gap:4px}
+.psy-row{padding:14px 0 9px}
+.psy-row-top{font-size:14px;line-height:1.45;gap:6px}
+.psy-row-top strong{font-size:17px;color:var(--green);letter-spacing:-.03em}
+.psy-row-top span{color:var(--muted);font-size:12px}
+.psy-row-top b{font-weight:600;margin-right:auto}
+.psy-row-top span{margin-right:8px}
+.psy-track{height:6px;background:#e6efeb;border-radius:8px;position:relative;margin:9px 6px 8px}
+.psy-track i,.psy-track span,.psy-track b{display:block;position:absolute}
+.psy-track i{height:100%;background:#9dd7c5;border-radius:6px}
+.psy-track span{background:#b57c26;height:3px;top:1px;border-radius:3px}
+.psy-track b{height:13px;width:13px;border:2px solid white;box-shadow:0 0 0 1px var(--green);background:var(--green);top:50%;transform:translate(-50%,-50%);border-radius:100%}
+#psychRead{background:#eaf5ef;color:#164d40;padding:14px 16px;border-radius:10px;font-size:14px;line-height:1.55}
+#psychRead strong{display:block;margin-bottom:3px}
+.psy-key{margin-top:15px}
+.psy-key p{margin-top:9px;font-size:13px;color:var(--muted)}
+.psy-topics .psy-head select{max-width:52%}
+#psychSample,#psychDate{font-size:13px;margin:8px 0}
+#psychDate{margin:12px 0 0}
+#psychRank{margin-top:14px}
+body[data-view=mood] main.wrap #psychology button.psy-pick{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;text-align:left;min-height:48px;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:10px 2px;color:var(--ink)}
+body[data-view=mood] main.wrap #psychology button.psy-pick:hover{background:#f4faf7}
+.psy-pick span{overflow-wrap:anywhere;font-size:15px}
+.psy-pick small{display:block;color:var(--muted);font-size:12px;font-weight:400;margin-top:3px}
+.psy-pick strong{color:var(--green);white-space:nowrap}
+#psychFocus:not(:empty){background:#f3f7f5;padding:14px;border-radius:10px;margin:14px 0 0;overflow-wrap:anywhere}
+#psychFocus h4{font-size:18px;line-height:1.3;margin:0 0 5px}
+#psychFocus p{font-size:13px;margin-bottom:8px}
+#psychFocus a{font-size:13px;font-weight:600}
+body[data-view=mood] main.wrap #psychology button.psy-clear{float:right;border:none;padding:0 5px;min-height:22px;font-size:19px;background:none}
+body[data-view=mood] main.wrap #psychology button.psy-show{width:100%;font-size:13px}
+.psy-delta{font-size:12px;color:var(--muted);margin-top:10px}
+body[data-view=mood] main.wrap #chips button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}
+body[data-view=mood] main.wrap #chips button{font-size:13px;padding:6px 9px}
+body[data-view=mood] .section{padding-top:21px}
+body[data-view=mood] .topics td:first-child{overflow-wrap:anywhere;max-width:280px}
+@media(max-width:900px){
+ .psy-grid{grid-template-columns:1fr;gap:14px}
+ .psy-card{padding:17px}
+ .psy-toolbar{gap:9px}
+ body[data-view=mood] main.wrap #psychology .psy-presets button{font-size:13px;padding:7px 10px}
+}
+@media(max-width:570px){
+ .psy-head{gap:10px}
+ .psy-presets{display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ body[data-view=mood] main.wrap #psychology .psy-presets button{font-size:12px;padding:6px 2px}
+ .psy-picker{width:100%}
+ .psy-picker select{flex:1;min-width:0}
+ .psy-row-top b{flex-basis:100%}
+ .psy-row-top{gap:2px}
+ .psy-head h3{font-size:23px}
+ .psy-card{padding:15px}
+ #psychRead{padding:12px}
+}
+.psy-attention{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(130px,.68fr) minmax(0,1.95fr);gap:25px;margin-top:18px;align-items:center}
+.psy-attention h3{font:400 26px/1.16 var(--serif);letter-spacing:-.03em}
+.psy-share{display:grid;gap:3px;color:var(--green)}
+.psy-share strong{font:600 36px/1.15 var(--sans);letter-spacing:-.04em}
+.psy-share span,.psy-explain .muted{font-size:13px}
+.psy-explain{font-size:14px}
+.psy-explain p+p{margin-top:6px}
+.psy-explain .psy-key{margin-top:9px}
+.psy-explain .psy-line{padding:5px 0;border-bottom:1px solid var(--line);font-size:13px}
+.psy-ratio{height:7px;border-radius:6px;background:#deeae5;position:relative;margin:7px 0;max-width:230px}
+.psy-ratio div{height:100%;background:var(--green);border-radius:6px}
+.psy-ratio:after{content:'';position:absolute;left:50%;top:-3px;height:13px;background:#9a6f2a;width:2px}
+@media(max-width:790px){
+ .psy-attention{grid-template-columns:1fr;gap:12px}
+ .psy-share{grid-template-columns:auto 1fr;align-items:center;column-gap:12px}
+ .psy-ratio{grid-column:1/-1;max-width:100%}
+}
