@@ -1,0 +1,4 @@
+.pulse-table td:nth-child(3){width:132px}.pulse-table svg{display:block;width:120px;height:28px;margin-left:auto}
+.pulse-table td:first-child a{color:var(--ink)}.pulse-table td:first-child small{display:block;color:var(--fog);font-size:12px}
+.pulse-table .flag{color:var(--hot)}.pulse-table .quiet{color:var(--fog)}
+@media(max-width:820px){.pulse-table td:nth-child(3),.pulse-table th:nth-child(3),.pulse-table td:nth-child(5),.pulse-table th:nth-child(5){display:none}}

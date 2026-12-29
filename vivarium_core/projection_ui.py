@@ -30,11 +30,12 @@ def render_watch(offline):
                "oil": json.loads(case.with_name("energy-ledger.json").read_text(encoding="utf-8")),
                "coasts": json.loads((ROOT / "coasts.json").read_text(encoding="ascii")),
                "snapshot": json.loads(case.with_name("first-live.json").read_text(encoding="utf-8")),
+               "pulse": json.loads(case.with_name("pulse.json").read_text(encoding="utf-8")),
                "guide": docs.read_text(encoding="utf-8"),
                "calibration": summary(), "offline": offline}
     raw = json.dumps(payload, separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
     template = (ROOT / "watch.html").read_text(encoding="utf-8")
-    for module in ("monitor", "oil"):
+    for module in ("monitor", "oil", "pulse"):
         for ext in ("css", "html", "js"):
             part = (ROOT / f"{module}.{ext}").read_text(encoding="utf-8")
             template = template.replace(f"__{module.upper()}_{ext.upper()}__", part)

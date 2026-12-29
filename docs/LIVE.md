@@ -13,9 +13,10 @@ These are experimental aggregate thresholds. Kp 3 is a modeling choice. A global
 
 ## Clock and data contract
 
-An hourly GitHub Actions schedule requests a check at minute 37. Actual start times depend on runner availability. Each cycle retrieves both public feeds, normalizes the latest 24 closed blocks and commits one transaction to the forecast-data branch. The dashboard reads live.json, a compact view of ledger.json. If a refresh fails, the interface marks its last readable report as saved. If a report is more than three hours old it shows a delay. A separately downloaded HTML copy starts with the first dated snapshot.
+A GitHub Actions schedule requests a check at minutes 07 and 37 of every hour. GitHub runs scheduled jobs on a best-effort basis: between 22 and 24 December 2026 it started the job only 9 times in 59 hours, with gaps of up to eight hours. The backup forecasts below exist for that reason. Each cycle retrieves both public feeds, normalizes the latest 24 closed blocks and commits one transaction to the forecast-data branch. The dashboard reads live.json, a compact view of ledger.json. If a refresh fails, the interface marks its last readable report as saved. If a report is more than three hours old it shows a delay. A separately downloaded HTML copy starts with the first dated snapshot.
 
-- UTC windows start at 00, 06, 12 and 18. Forecasts for the next window can be issued from two hours after the current window opens until 15 minutes before it ends. One published record per feed per window. Missed windows are never backfilled.
+- UTC windows start at 00, 06, 12 and 18. The primary forecast for the next window can be issued from two hours after the current window opens until 15 minutes before it ends. One published record per feed per window. Missed windows are never backfilled.
+- Each run also issues backup forecasts for the two windows after that, from the same observations, and stores them separately under `early`. If a window reaches 15 minutes before its start without a primary forecast, the most recent backup becomes its published record, keeping its original issue time and its `gap`. Backups that are not needed stay archived and are never scored. Primary records are unchanged by this, so the primary history stays comparable with earlier results. `backups` in live.json counts scored records that came from a backup.
 - For example, a run at 08:37 uses completed blocks through 06:00, excludes the in-progress block and targets 12:00–18:00. The earliest resolution is 20:00. A retry at 09:37 cannot alter the 08:37 probabilities.
 - NOAA needs two distinct completed samples per included block. USGS needs a fresh weekly bulletin with matching feature count and unique event identities after deduplication. An unavailable or rejected feed cannot settle outcomes or issue a new prediction. The other feed continues. A missing outcome ages out without a label when the corresponding block falls outside the retained series.
 - The first eligible valid reading fixes the label. Later catalog changes can affect future model inputs. A revised observation never rewrites a previously resolved label. Late additions and incomplete reporting can therefore affect the interpretation of results.
@@ -23,11 +24,11 @@ An hourly GitHub Actions schedule requests a check at minute 37. Actual start ti
 
 ## Learning rule
 
-For a target starting at block t, the latest usable block is t−2. Convert the last 20 complete blocks to binary outcomes using the feed threshold. Every expert uses the smoothed probability (hits + 1) / (cases + 2).
+For a primary target starting at block t, the latest usable block is t−2. A backup issued g blocks ahead uses t−g, and records g as `gap`. Convert the last 20 complete blocks to binary outcomes using the feed threshold. Every expert uses the smoothed probability (hits + 1) / (cases + 2).
 
 1. **Five-day frequency** uses all 20 observations and serves as the baseline.
 2. **Recent frequency** uses the most recent four observations.
-3. **Conditional frequency** considers each historical pair two blocks apart whose earlier value matches the latest available binary value. Estimate the frequency of a positive later value in these pairs.
+3. **Conditional frequency** considers each historical pair `gap` blocks apart (two for primary forecasts) whose earlier value matches the latest available binary value. Estimate the frequency of a positive later value in these pairs.
 
 All experts start equally weighted. For each expert, sum squared probability errors over the last 60 resolved forecasts for this feed. Its new weight is proportional to exp(−sum of errors). Normalize the three weights to sum to one. The published probability is the weighted mean. Errors can move the weights in either direction. This is online ensemble learning with fixed component definitions. There is no model training from generated outcomes.
 
