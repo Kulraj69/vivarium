@@ -1,0 +1,54 @@
+name: Mood and emotion
+on:
+  schedule:
+    - cron: '43 */3 * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [tick]
+  push:
+    branches: [main]
+    paths: ['rehoboam/mood.py', 'core_tests/test_mood.py', 'requirements-mood.txt', '.github/workflows/mood.yml']
+permissions:
+  contents: write
+concurrency:
+  group: mood
+  cancel-in-progress: false
+jobs:
+  score:
+    if: github.repository == 'Kulraj69/vivarium' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest core_tests.test_mood
+      - uses: actions/cache@v4
+        with:
+          path: .model
+          key: goemotions-90ee0c1c4796d370e68968687b8ba51fc11224f4
+      - run: pip install --quiet -r requirements-mood.txt
+      - uses: actions/checkout@v5
+        with:
+          ref: prediction-data
+          path: publication
+      - name: Score public writing and refresh sentiment measures
+        run: python -m rehoboam.mood publication --attention publication/attention/latest.json --model .model
+      - name: Publish
+        working-directory: publication
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- mood
+          git diff --cached --quiet && exit 0
+          git commit -m "Update mood and emotion ${{ github.run_id }}-${{ github.run_attempt }}"
+          # Other jobs push to this branch; this one only touches mood/, so a rebase cannot conflict.
+          for attempt in 1 2 3; do
+            git push origin HEAD:prediction-data && exit 0
+            sleep $((attempt * 5))
+            git pull --rebase origin prediction-data
+          done
+          exit 1

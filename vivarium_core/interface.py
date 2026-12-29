@@ -5,10 +5,11 @@ import hashlib
 
 DEMO = Path(__file__).resolve().parents[1] / "demo"
 SITE = "https://kulraj69.github.io/vivarium/"
-PAGES = {"trends": "trends", "markets": "markets", "intelligence": "forecasts", "brief": "brief"}
+PAGES = {"trends": "trends", "mood": "mood", "markets": "markets", "intelligence": "forecasts", "brief": "brief"}
 LINKS = (
     ("atlas", "./#monitor", "Atlas"),
     ("trends", "trends.html", "Trends"),
+    ("mood", "mood.html", "Mood"),
     ("markets", "markets.html", "Markets"),
     ("forecasts", "intelligence.html", "Forecasts"),
     ("brief", "brief.html", "Daily brief"),
@@ -48,4 +49,4 @@ def apply_interface(html, page):
         revision = hashlib.sha256((DEMO / name).read_bytes()).hexdigest()[:12]
         return f'{match.group(1)}="{name}?v={revision}"'
 
-    return re.sub(r'(href|src)="((?:desk|trends)\.(?:css|js))(?:\?v=[0-9a-f]+)?"', asset, html)
+    return re.sub(r'(href|src)="((?:desk|trends|mood)\.(?:css|js))(?:\?v=[0-9a-f]+)?"', asset, html)

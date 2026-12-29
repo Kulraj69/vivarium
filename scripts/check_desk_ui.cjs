@@ -2,7 +2,7 @@
 const {chromium}=require('playwright');
 const fs=require('node:fs'), assert=require('node:assert/strict');
 const pages={
-  'Rehoboam.html':'atlas','trends.html':'trends','markets.html':'markets',
+  'Rehoboam.html':'atlas','trends.html':'trends','mood.html':'mood','markets.html':'markets',
   'intelligence.html':'forecasts','brief.html':'brief','brief.html#performance':'record','handbook.html':'markets'
 };
 (async()=>{
@@ -13,8 +13,8 @@ const pages={
     p.setDefaultTimeout(6500);
     p.on('pageerror',error=>errors.push(error.message));
     await p.route(/^https?:/,route=>{
-      const key=new URL(route.request().url()).pathname.match(/\/prediction-data\/((?:research|attention|markets|intelligence)\/latest\.json)$/);
-      return key?route.fulfill({contentType:'application/json',body:fs.readFileSync('actual-observations/'+key[1])}):route.abort();
+      const key=new URL(route.request().url()).pathname.match(/\/prediction-data\/((?:research|attention|markets|intelligence|mood)\/latest\.json)$/);
+      return key?route.fulfill({contentType:'application/json',body:fs.readFileSync(key[1].startsWith('mood/')?'rehoboam_examples/mood.json':'actual-observations/'+key[1])}):route.abort();
     });
     for(const width of [1440,1024,768,390,320]){
       await p.setViewportSize({width,height:900});
@@ -37,7 +37,7 @@ const pages={
           };
         });
         console.log(width,page,layout.measurements);
-        assert.deepEqual(layout.links,['Atlas','Trends','Markets','Forecasts','Daily brief','Track record']);
+        assert.deepEqual(layout.links,['Atlas','Trends','Mood','Markets','Forecasts','Daily brief','Track record']);
         assert(await p.locator('.desk nav').evaluate(e=>e.scrollWidth<=e.clientWidth+1),'Clipped destinations '+page+' '+width);
         assert(layout.visible,'Active link off screen '+page+' '+width);
         assert(layout.overflow<=1,'Overflow '+page+' '+width+' '+JSON.stringify(layout.offscreen));
