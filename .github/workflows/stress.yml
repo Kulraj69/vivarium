@@ -59,6 +59,14 @@ jobs:
               if source['status'] != 'ok':
                   print('::warning::Check source', source['code'])
           feeds = json.load(open('observations/stress.json'))['feeds']
-          if not all(f['status']=='ok' for f in feeds.values()):
-              raise SystemExit('Check source status in the published report')
+          # A late release is the provider's delay, not a fault here: warn and keep the
+          # job green. Format or content errors still fail it.
+          broken = []
+          for key, f in feeds.items():
+              if f['status'] == 'release overdue':
+                  print('::warning::' + key + ' release overdue; forecasts wait for the next release')
+              elif f['status'] != 'ok':
+                  broken.append(key + ': ' + f['status'])
+          if broken:
+              raise SystemExit('Check source status: ' + '; '.join(broken))
           PY
