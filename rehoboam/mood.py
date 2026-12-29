@@ -16,6 +16,8 @@ Wikipedia's most-read articles as a record of what people looked up.
 """
 import argparse
 import csv
+import statistics
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from hashlib import sha256
 import html
@@ -59,10 +61,18 @@ FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={}"
 FNG = "https://api.alternative.me/fng/?limit=120&format=json"
 GDELT_TONE = ("https://api.gdeltproject.org/api/v2/doc/doc?query=sourcelang:english"
               "&mode=timelinetone&timespan=3m&format=json")
+GNEWS = "https://news.google.com/rss?hl=en-{0}&gl={0}&ceid={0}:en"
+BSKY_HOT = ("https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed="
+            "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/whats-hot&limit=60")
+BSKY_TRENDS = "https://public.api.bsky.app/xrpc/app.bsky.unspecced.getTrends?limit=25"
+LEMMY = "https://lemmy.world/api/v3/post/list?sort=TopDay&limit=50&type_=All"
 WIKI_TOP = "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{}"
 UA = {"User-Agent": "Rehoboam/1.0 (+https://github.com/Kulraj69/vivarium)"}
 MAX_BYTES = 4_000_000
 HISTORY = 240
+SHIFT_WINDOW = 56   # runs compared, about a week at one run every three hours
+SHIFT_MIN_RUNS = 8
+SHIFT_Z = 3.5
 # Preserve independent model outputs for the psychology view. These are scores
 # of written language, never a percentage of people or a psychological diagnosis.
 SIGNALS = tuple(label for label in LABELS if label != "neutral")
@@ -225,6 +235,72 @@ def mastodon_posts(raw):
     return list(dict.fromkeys(texts))
 
 
+def top_stories(raw):
+    """Google News top-story titles for one country, publisher suffix removed."""
+    root = ET.fromstring(raw)
+    items = root.findall("./channel/item")
+    check(items, "no Google News items")
+    titles = []
+    for item in items:
+        t = plain(item.findtext("title"), 300)
+        source = plain(item.findtext("source"), 120)
+        if source and t.endswith(" - " + source):
+            t = t[: -len(source) - 3]
+        elif " - " in t:
+            t = t.rsplit(" - ", 1)[0]
+        if english(t):
+            titles.append(t)
+    return list(dict.fromkeys(titles))[:40]
+
+
+def bluesky_posts(raw):
+    """English, unlabelled posts from Bluesky's public What's Hot feed. Text is scored, never kept."""
+    feed = json.loads(raw).get("feed")
+    check(isinstance(feed, list), "not a Bluesky feed")
+    texts = []
+    for item in feed:
+        post = item.get("post") or {}
+        record = post.get("record") or {}
+        langs = record.get("langs") or []
+        if post.get("labels") or not any(str(l).lower().startswith("en") for l in langs):
+            continue
+        t = plain(record.get("text"))
+        if english(t):
+            texts.append(t)
+    return list(dict.fromkeys(texts))
+
+
+def bluesky_trends(raw):
+    """Trending topic names and post counts only; no accounts."""
+    trends = json.loads(raw).get("trends")
+    check(isinstance(trends, list), "no Bluesky trends")
+    out = []
+    for t in trends:
+        name = plain(t.get("displayName") or t.get("topic"), 80)
+        link = str(t.get("link") or "")
+        if not name:
+            continue
+        out.append(dict(topic=name, posts=t.get("postCount") if isinstance(t.get("postCount"), int) else None,
+                        category=plain(t.get("category"), 40) or None, started=t.get("startedAt"),
+                        url="https://bsky.app" + link if link.startswith("/") else None))
+    return out
+
+
+def lemmy_titles(raw):
+    """Top post titles of the day on lemmy.world, skipping anything marked NSFW."""
+    posts = json.loads(raw).get("posts")
+    check(isinstance(posts, list), "not a Lemmy post list")
+    texts = []
+    for p in posts:
+        post, community = p.get("post") or {}, p.get("community") or {}
+        if post.get("nsfw") or community.get("nsfw"):
+            continue
+        t = plain(post.get("name"), 300)
+        if english(t):
+            texts.append(t)
+    return list(dict.fromkeys(texts))
+
+
 # ----- context indicators ---------------------------------------------------------
 
 def fred_series(raw, code, now):
@@ -328,18 +404,52 @@ def indicators(get, now, wait=time.sleep):
 
 # ----- assembly --------------------------------------------------------------
 
-def collect(attention, classify, now=None, get=fetch, wait=time.sleep):
+def gather_stories(get, wait):
+    """Top stories per country, fetched one at a time; one patient retry on HTTP 429."""
+    stories, errors = {}, {}
+    for i, geo in enumerate(ENGLISH_REGIONS):
+        if i:
+            wait(2)
+        for attempt in range(2):
+            try:
+                stories[geo] = top_stories(get(GNEWS.format(geo)))
+                break
+            except Exception as exc:
+                if attempt == 0 and "429" in str(exc):
+                    wait(12)
+                    continue
+                errors[geo] = str(exc) if isinstance(exc, SourceError) else exc.__class__.__name__
+                break
+    return stories, errors
+
+
+def collect(attention, classify, now=None, get=fetch, wait=time.sleep, pace=None):
     now = int(now or time.time())
+    pace = pace or wait
     sources = {}
+
+    def social_source(key, url, parse):
+        try:
+            return parse(get(url))
+        except Exception as exc:
+            sources[key] = dict(status=str(exc) if isinstance(exc, SourceError) else exc.__class__.__name__)
+            print(f"::warning::mood source {key}: {sources[key]['status']}", file=sys.stderr)
+            return []
     topics = headline_topics(attention)
     news_texts = [h for _, _, _, heads, _ in topics for h in heads]
     hn = hn_titles(attention)
+    social = social_source("mastodon", MASTODON, mastodon_posts)
+    bsky = social_source("bluesky", BSKY_HOT, bluesky_posts)
+    lemmy = social_source("lemmy", LEMMY, lemmy_titles)
+    stories, story_errors = gather_stories(get, pace)
+    story_texts = [t for geo in ENGLISH_REGIONS for t in stories.get(geo, [])]
+    if not stories:
+        sources["stories"] = dict(status="unavailable in every country")
     try:
-        social = mastodon_posts(get(MASTODON))
+        trends_bsky = dict(status="ok", topics=bluesky_trends(get(BSKY_TRENDS)))
     except Exception as exc:
-        social = []
-        sources["mastodon"] = dict(status=str(exc) if isinstance(exc, SourceError) else exc.__class__.__name__)
-    texts = list(dict.fromkeys(news_texts + hn + social))
+        trends_bsky = dict(status=str(exc) if isinstance(exc, SourceError) else exc.__class__.__name__, topics=[])
+    texts = list(dict.fromkeys(news_texts + story_texts + hn + social + bsky + lemmy))
     vectors = list(classify(texts)) if texts else []
     check(len(vectors) == len(texts) and all(
         len(row) == len(LABELS) and all(math.isfinite(v) and 0 <= v <= 1 for v in row)
@@ -351,8 +461,10 @@ def collect(attention, classify, now=None, get=fetch, wait=time.sleep):
 
     def group(items):
         return blend([scored[t] for t in items if t in scored])
-    labels = dict(news="Trending-search headlines", mastodon="Mastodon trending posts", hn="Hacker News titles")
-    for key, items in (("news", news_texts), ("mastodon", social), ("hn", hn)):
+    labels = dict(news="Trending-search headlines", stories="Top news stories", mastodon="Mastodon trending posts",
+                  bluesky="Bluesky popular posts", lemmy="Lemmy top posts", hn="Hacker News titles")
+    for key, items in (("news", news_texts), ("stories", story_texts), ("mastodon", social),
+                       ("bluesky", bsky), ("lemmy", lemmy), ("hn", hn)):
         psychology["sources"][key] = profile(items, scores)
         if key in sources:
             sources[key].update(name=labels[key])
@@ -371,6 +483,14 @@ def collect(attention, classify, now=None, get=fetch, wait=time.sleep):
             texts_here = [h for code, _, _, heads, _ in topics if code == geo for h in heads]
             psychology["regions"][geo] = profile(texts_here, scores)
             regions[geo] = dict(topics=len(rows), **blend([r["shares"] for r in rows]))
+    names = {r["geo"]: r["name"] for r in attention.get("regions", [])}
+    story_mood = {}
+    for geo in ENGLISH_REGIONS:
+        if geo in stories:
+            g = group(stories[geo])
+            story_mood[geo] = dict(name=names.get(geo, geo), status="ok" if g["n"] else "no text", **g)
+        elif geo in story_errors:
+            story_mood[geo] = dict(name=names.get(geo, geo), status=story_errors[geo], n=0)
     live = [s for s in sources.values() if s.get("n")]
     overall = blend([s["shares"] for s in live]) if live else dict(n=0)
     overall["texts"] = len(scored)
@@ -381,13 +501,52 @@ def collect(attention, classify, now=None, get=fetch, wait=time.sleep):
     except Exception as exc:
         curiosity = dict(status=exc.__class__.__name__, articles=[])
 
-    names = {r["geo"]: r["name"] for r in attention.get("regions", [])}
     return dict(version=VERSION, checked=now, model={k: MODEL[k] for k in ("repo", "revision", "licence", "data")},
                 emotions=EMOTIONS, attention_published=attention.get("published_at"),
                 overall=overall, sources=sources, psychology=psychology,
                 regions={g: dict(name=names.get(g, g), **r) for g, r in regions.items()},
                 topics=sorted(topic_rows, key=lambda t: (t["geo"], -(t["value"] or 0))),
+                stories=story_mood, bluesky_trends=trends_bsky,
                 indicators=indicators(get, now, wait), curiosity=curiosity)
+
+
+def shifts(report, history):
+    """Flag emotions far from their recent range, using median and MAD of past runs."""
+    past = history[-SHIFT_WINDOW:]
+    if len(past) < SHIFT_MIN_RUNS:
+        return dict(status="collecting", runs=len(past), needed=SHIFT_MIN_RUNS, items=[])
+    scopes = [("overall", "overall", report["overall"].get("shares") if report["overall"].get("n") else None,
+               lambda h: h.get("overall"))]
+    for k, src in report["sources"].items():
+        if src.get("n", 0) >= MIN_TEXTS:
+            scopes.append(("source", k, src["shares"], lambda h, k=k: (h.get("sources") or {}).get(k)))
+    for k, reg in report["regions"].items():
+        scopes.append(("country", k, reg["shares"], lambda h, k=k: (h.get("regions") or {}).get(k)))
+    for k, st in report.get("stories", {}).items():
+        if st.get("n", 0) >= MIN_TEXTS:
+            scopes.append(("stories", k, st["shares"], lambda h, k=k: (h.get("stories") or {}).get(k)))
+    items = []
+    for scope, key, now_shares, pick in scopes:
+        if not now_shares:
+            continue
+        rows = [pick(h) for h in past]
+        rows = [r for r in rows if r]
+        if len(rows) < SHIFT_MIN_RUNS:
+            continue
+        for e in EMOTIONS:
+            if e == "neutral":
+                continue
+            values = [r[e] for r in rows if isinstance(r.get(e), (int, float))]
+            if len(values) < SHIFT_MIN_RUNS:
+                continue
+            med = statistics.median(values)
+            mad = max(statistics.median(abs(v - med) for v in values) * 1.4826, 0.005)
+            z = (now_shares[e] - med) / mad
+            if abs(z) >= SHIFT_Z:
+                items.append(dict(scope=scope, key=key, emotion=e, now=round(now_shares[e], 4),
+                                  usual=round(med, 4), z=round(z, 1), runs=len(values)))
+    items.sort(key=lambda i: -abs(i["z"]))
+    return dict(status="ok", runs=len(past), needed=SHIFT_MIN_RUNS, threshold=SHIFT_Z, items=items[:12])
 
 
 def publish(root, report):
@@ -397,7 +556,8 @@ def publish(root, report):
     line = dict(t=stamp(report["checked"]), overall=report["overall"].get("shares"),
                 polarity=report["overall"].get("polarity"),
                 sources={k: s.get("shares") for k, s in report["sources"].items() if s.get("n")},
-                regions={k: r["shares"] for k, r in report["regions"].items()})
+                regions={k: r["shares"] for k, r in report["regions"].items()},
+                stories={k: s["shares"] for k, s in report.get("stories", {}).items() if s.get("n")})
     # Only save cohort means in the timeline. Never archive posts or their identifiers.
     if report.get("psychology"):
         psy = report["psychology"]
@@ -407,6 +567,8 @@ def publish(root, report):
             **{kind: {k: dict(n=v["n"], means=v["means"]) for k, v in psy[kind].items()
                      if v.get("means")} for kind in ("sources", "regions")})
     history_path = folder / "history.jsonl"
+    earlier = [json.loads(l) for l in history_path.read_text().splitlines() if l] if history_path.exists() else []
+    report = dict(report, shifts=shifts(report, earlier))
     if report["overall"].get("n"):
         with history_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(line, sort_keys=True, separators=(",", ":"), allow_nan=False) + "\n")
@@ -436,6 +598,9 @@ def main():
         print(f"  {key:9} {s.get('status'):10} n={s.get('n')} dominant={s.get('dominant')} polarity={s.get('polarity')}")
     for key, r in report["regions"].items():
         print(f"  {key:3} topics={r['topics']} dominant={r['dominant']} polarity={r['polarity']}")
+    for key, st in report.get("stories", {}).items():
+        print(f"  stories {key:3} {st.get('status')} n={st.get('n')} dominant={st.get('dominant')}")
+    print(f"  bluesky trends {report['bluesky_trends']['status']} {len(report['bluesky_trends']['topics'])}")
     for key, i in report["indicators"].items():
         print(f"  {key:20} {i.get('status')} {i.get('asof')} {i.get('value')}")
     if args.inspect:
