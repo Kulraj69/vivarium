@@ -1551,6 +1551,237 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/8096714",
       "gap_pp": -32.023
+    },
+    "Polymarket:1243902": {
+      "id": "Polymarket:1243902",
+      "title": "Will Brazil’s Annual Inflation in 2026 be between 5.50% and 5.99%?",
+      "domain": "Economy",
+      "close_at": "2027-01-13T04:59:00Z",
+      "terms_hash": "a0a88040054efd272cb278d7653a67bd7af50b20fe97613d0d61fec4f58ba34e",
+      "p": 0.276926,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3311240153713272,
+        "domain": 0.2866770767330346,
+        "lexical": 0.21297769464018257
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 86,
+        "domain": 43,
+        "lexical": 7
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:27Z",
+      "market_p": 0.0125,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1243902",
+      "gap_pp": 26.443
+    },
+    "Polymarket:8096705": {
+      "id": "Polymarket:8096705",
+      "title": "Will one person dissent the March Fed decision?",
+      "domain": "Economy",
+      "close_at": "2027-03-18T03:59:00Z",
+      "terms_hash": "0a0e7ae25034f7909bfb48f8dffd9149a79df856513f5bda79bdbd4aa983ab35",
+      "p": 0.286722,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3311240153713272,
+        "domain": 0.2866770767330346,
+        "lexical": 0.24236630245231208
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 86,
+        "domain": 43,
+        "lexical": 5
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:28Z",
+      "market_p": 0.19,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8096705",
+      "gap_pp": 9.672
+    },
+    "Polymarket:2657590": {
+      "id": "Polymarket:2657590",
+      "title": "Will 2 Fed rate hikes happen in 2026?",
+      "domain": "Economy",
+      "close_at": "2026-12-31T23:59:00Z",
+      "terms_hash": "d6dc573ad556887978fa0198471e60c205e9b7ba39f6208f84976c487a379fd7",
+      "p": 0.305699,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3311240153713272,
+        "domain": 0.2866770767330346,
+        "lexical": 0.2992946371997439
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 86,
+        "domain": 43,
+        "lexical": 1
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:28Z",
+      "market_p": 0.998,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/2657590",
+      "gap_pp": -69.23
+    },
+    "Polymarket:8100750": {
+      "id": "Polymarket:8100750",
+      "title": "Will US crude oil reserves fall to 250M by January 29, 2027?",
+      "domain": "Energy",
+      "close_at": "2027-01-30T04:59:00Z",
+      "terms_hash": "76b92c7d323380c2c3f1c02f31339870e826f404bee3eefd6cd2985d0f50ac8c",
+      "p": 0.254377,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3311240153713272,
+        "domain": 0.16593022734599794,
+        "lexical": 0.2660775152101317
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 86,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:29Z",
+      "market_p": 0.945,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100750",
+      "gap_pp": -69.062
+    },
+    "Polymarket:8100751": {
+      "id": "Polymarket:8100751",
+      "title": "Will US crude oil reserves fall to 245M by January 29, 2027?",
+      "domain": "Energy",
+      "close_at": "2027-01-30T04:59:00Z",
+      "terms_hash": "07b6e72c512ba66cfd06920fe55a9d065a36102eea3902f4dfc7116cae7eee3e",
+      "p": 0.254377,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3311240153713272,
+        "domain": 0.16593022734599794,
+        "lexical": 0.2660775152101317
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 86,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:29Z",
+      "market_p": 0.77,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100751",
+      "gap_pp": -51.562
+    },
+    "Polymarket:8039585": {
+      "id": "Polymarket:8039585",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "cfc0eb72bc747e4be43735b412f4396fc9f5ad075c56ab08e20802afecb90297",
+      "p": 0.207167,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3311240153713272,
+        "domain": 0.16593022734599794,
+        "lexical": 0.12444767050949845
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 86,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:29Z",
+      "market_p": 0.57,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8039585",
+      "gap_pp": -36.283
+    },
+    "Polymarket:8096704": {
+      "id": "Polymarket:8096704",
+      "title": "Will no one dissent the March Fed decision?",
+      "domain": "Economy",
+      "close_at": "2027-03-18T03:59:00Z",
+      "terms_hash": "fb322922d7360e9888b62f2b0c34c9e92043d6cddcb8aa3a6d522775f671058c",
+      "p": 0.293113,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3311240153713272,
+        "domain": 0.2866770767330346,
+        "lexical": 0.2615376732053209
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 86,
+        "domain": 43,
+        "lexical": 5
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:32Z",
+      "market_p": 0.685,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8096704",
+      "gap_pp": -39.189
     }
   },
   "resolutions": {},
