@@ -1649,7 +1649,72 @@
       "issued_at": "2026-12-28T07:28:23Z",
       "source_hash": "47ba740b452d6fad4169eb36621b41a1d3ae9cd5255d2d2cb6ba00a13b5fcb63",
       "frequency": "daily"
+    },
+    "Coinbase Exchange:btc:2026-12-30": {
+      "id": "Coinbase Exchange:btc:2026-12-30",
+      "stream": "Coinbase Exchange:btc",
+      "title": "BTC-USD daily close above the latest recorded value?",
+      "threshold": 48964.52,
+      "threshold_date": "2026-12-28",
+      "unit": "USD",
+      "target_date": "2026-12-30",
+      "p": 0.5232381107470225,
+      "experts": {
+        "long": 0.46131805157593125,
+        "recent": 0.5909090909090909
+      },
+      "weights": {
+        "long": 0.5221887293310161,
+        "recent": 0.4778112706689839
+      },
+      "prior_scored": 1,
+      "historical_samples": 347,
+      "issued_at": "2026-12-29T00:17:43Z",
+      "source_hash": "ac5efec7dd161d72606ab4617f7a16446f9584796c307828c59ead9bce018571",
+      "frequency": "daily"
+    },
+    "USGS:quakes:2026-12-30": {
+      "id": "USGS:quakes:2026-12-30",
+      "stream": "USGS:quakes",
+      "title": "Global M4.5+ earthquake count above the latest recorded value?",
+      "threshold": 12.0,
+      "threshold_date": "2026-12-28",
+      "unit": "events/day",
+      "target_date": "2026-12-30",
+      "p": 0.4822053711337654,
+      "experts": {
+        "long": 0.4642857142857143,
+        "recent": 0.5
+      },
+      "weights": {
+        "long": 0.49824960825456993,
+        "recent": 0.5017503917454301
+      },
+      "prior_scored": 1,
+      "historical_samples": 26,
+      "issued_at": "2026-12-29T00:17:43Z",
+      "source_hash": "b2f1e70f1efe8b1d49988b774f359d34cdd30cb484839781fd2b37024c917b17",
+      "frequency": "daily"
     }
   },
-  "native_resolutions": {}
+  "native_resolutions": {
+    "Coinbase Exchange:btc:2026-12-28": {
+      "status": "scored",
+      "outcome": 0,
+      "actual": 48964.52,
+      "observed_at": "2026-12-29T00:17:43Z",
+      "loss": 0.3299737841246401,
+      "baseline_loss": 0.25,
+      "resolution_hash": "ac5efec7dd161d72606ab4617f7a16446f9584796c307828c59ead9bce018571"
+    },
+    "USGS:quakes:2026-12-28": {
+      "status": "scored",
+      "outcome": 1,
+      "actual": 12.0,
+      "observed_at": "2026-12-29T00:17:43Z",
+      "loss": 0.3588321175577669,
+      "baseline_loss": 0.25,
+      "resolution_hash": "b2f1e70f1efe8b1d49988b774f359d34cdd30cb484839781fd2b37024c917b17"
+    }
+  }
 }

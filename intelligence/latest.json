@@ -4,26 +4,26 @@
   "native": {
     "active": [
       {
-        "id": "Coinbase Exchange:btc:2026-12-29",
+        "id": "Coinbase Exchange:btc:2026-12-30",
         "stream": "Coinbase Exchange:btc",
         "title": "BTC-USD daily close above the latest recorded value?",
-        "threshold": 49249.08,
-        "threshold_date": "2026-12-27",
+        "threshold": 48964.52,
+        "threshold_date": "2026-12-28",
         "unit": "USD",
-        "target_date": "2026-12-29",
-        "p": 0.5502735087262308,
+        "target_date": "2026-12-30",
+        "p": 0.5232381107470225,
         "experts": {
-          "long": 0.46418338108882523,
-          "recent": 0.6363636363636364
+          "long": 0.46131805157593125,
+          "recent": 0.5909090909090909
         },
         "weights": {
-          "long": 0.5,
-          "recent": 0.5
+          "long": 0.5221887293310161,
+          "recent": 0.4778112706689839
         },
-        "prior_scored": 0,
+        "prior_scored": 1,
         "historical_samples": 347,
-        "issued_at": "2026-12-28T07:28:23Z",
-        "source_hash": "439484b29482ebdc1b5b6d6d681296c3d2051605afd53d1bac2184e138393294",
+        "issued_at": "2026-12-29T00:17:43Z",
+        "source_hash": "ac5efec7dd161d72606ab4617f7a16446f9584796c307828c59ead9bce018571",
         "frequency": "daily"
       },
       {
@@ -96,37 +96,37 @@
         "frequency": "monthly"
       },
       {
-        "id": "USGS:quakes:2026-12-29",
+        "id": "USGS:quakes:2026-12-30",
         "stream": "USGS:quakes",
         "title": "Global M4.5+ earthquake count above the latest recorded value?",
-        "threshold": 18.0,
-        "threshold_date": "2026-12-27",
+        "threshold": 12.0,
+        "threshold_date": "2026-12-28",
         "unit": "events/day",
-        "target_date": "2026-12-29",
-        "p": 0.44155844155844154,
+        "target_date": "2026-12-30",
+        "p": 0.4822053711337654,
         "experts": {
-          "long": 0.42857142857142855,
-          "recent": 0.45454545454545453
-        },
-        "weights": {
-          "long": 0.5,
+          "long": 0.4642857142857143,
           "recent": 0.5
         },
-        "prior_scored": 0,
+        "weights": {
+          "long": 0.49824960825456993,
+          "recent": 0.5017503917454301
+        },
+        "prior_scored": 1,
         "historical_samples": 26,
-        "issued_at": "2026-12-28T07:28:23Z",
-        "source_hash": "47ba740b452d6fad4169eb36621b41a1d3ae9cd5255d2d2cb6ba00a13b5fcb63",
+        "issued_at": "2026-12-29T00:17:43Z",
+        "source_hash": "b2f1e70f1efe8b1d49988b774f359d34cdd30cb484839781fd2b37024c917b17",
         "frequency": "daily"
       }
     ],
-    "locked": 7,
-    "settled": 0,
-    "brier": null,
-    "baseline": null
+    "locked": 9,
+    "settled": 2,
+    "brier": 0.34440295084120354,
+    "baseline": 0.25
   },
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52404206463",
-  "identity": "52404206463-1",
-  "published_at": "2026-12-28T23:01:36Z",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52415502771",
+  "identity": "52415502771-1",
+  "published_at": "2026-12-29T00:17:43Z",
   "source_status": [
     {
       "provider": "Coinbase Exchange",
@@ -138,13 +138,9 @@
           "unit": "USD",
           "kind": "observed",
           "status": "ok",
-          "as_of": "2026-12-27",
-          "value": 49249.08,
+          "as_of": "2026-12-28",
+          "value": 48964.52,
           "series": [
-            [
-              "2026-01-13",
-              95384.23
-            ],
             [
               "2026-01-14",
               96955.16
@@ -1536,16 +1532,20 @@
             [
               "2026-12-27",
               49249.08
+            ],
+            [
+              "2026-12-28",
+              48964.52
             ]
           ]
         }
       },
-      "retrieved_at": "2026-12-28T23:01:10Z",
-      "sha256": "2951efd89aefe8e5987bdc2181a1ec5a3b8f1001f3af405b28f0f049068f6fda"
+      "retrieved_at": "2026-12-29T00:17:23Z",
+      "sha256": "ac5efec7dd161d72606ab4617f7a16446f9584796c307828c59ead9bce018571"
     },
     {
       "provider": "Copernicus Sentinel-1",
-      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+ContentDate%2FStart+gt+2026-12-21T23%3A01%3A09Z&%24orderby=ContentDate%2FStart+desc&%24top=40&%24select=Id%2CName%2CContentDate",
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+ContentDate%2FStart+gt+2026-12-22T00%3A17%3A23Z&%24orderby=ContentDate%2FStart+desc&%24top=40&%24select=Id%2CName%2CContentDate",
       "status": "ok",
       "metrics": {
         "catalogue": {
@@ -1554,53 +1554,53 @@
           "kind": "acquisition metadata only",
           "status": "ok",
           "value": 40,
-          "as_of": "2026-12-28T21:51:25.269323Z",
+          "as_of": "2026-12-28T23:31:04.079460Z",
           "product_ids": [
-            "0b31a038-7c6c-4780-8820-8763a37fabfc",
-            "106c77b6-408a-41cd-9df9-848e74f3ae1e",
-            "19deb397-a10a-46f9-9f2a-16614346b842",
-            "1ac6bd07-a60b-45d8-836f-e299ca4f0507",
-            "1b24dfb7-5972-4436-aa77-807ddd94b458",
-            "257b7013-bc49-4b9d-8d83-d2c2176f3448",
-            "2a92ca62-b9ef-480b-a588-619a9bf90553",
-            "32751017-142d-4933-9151-d98134925a7f",
-            "35e8337e-5afb-49e6-bd7c-3c1e16dbb639",
-            "36462fe6-4403-4209-a973-2f6394f5946f",
-            "5392bb04-60cd-4ebd-9503-6007d4abcae2",
-            "568766b9-131d-492a-aeb2-77cc75e22cd8",
-            "5a9fbd59-b070-4743-bb67-1d0a23ea9719",
-            "69d864ca-8873-4a79-ae76-1bdfaa49c7a5",
-            "71f4ee62-af3a-4e86-b428-0ff91fa5b643",
-            "75dc4d44-3065-4f86-b61f-fec295042feb",
-            "8fd4ca1f-824c-48da-9f24-e5c2a2555227",
-            "98144b84-eb2d-426a-907c-3eda0e5ac7ed",
-            "98800000-df27-4726-952d-3c8bd831173f",
-            "9e51af91-f81b-4d00-89bc-7b13f4ac9cd3",
-            "9f0373c8-6876-4fea-8964-9e79be6b1179",
-            "ac0609fe-15e9-4d8b-beb9-4c942a415723",
-            "b4df576f-74a5-43b4-b264-d562fc119e10",
-            "b7e8291c-9821-455c-a899-cf7f589e7fb2",
-            "b878f689-f3f4-4661-92ec-5b5b048c9e8b",
-            "c708939d-7907-465a-984d-ebcca9dc3ac3",
-            "ca904c86-17c3-4f54-8dcd-f3ad46f762f5",
-            "cada428c-ab81-4b24-bd16-581b9483aa66",
-            "ce4274f1-870c-4493-ab28-43da2155d020",
-            "d1afe9e5-79a0-40b1-a509-5da6cbe0926f",
-            "d89e4bdf-f529-4ee8-a0e4-c6ad4b9ce469",
-            "daed1535-68dc-4f9e-a8ac-331ced563140",
-            "df56e6b3-08e8-4f9c-856d-5233ddd3d016",
-            "e6989846-3f7b-447e-ad06-015f7225108a",
-            "eba6671b-94fe-4974-9b6e-118c18ba45ef",
-            "ec2f46b9-6097-4de3-8445-6da49207fa9a",
-            "eef1e813-bab1-4052-9ecc-ce77b6f7785b",
-            "f3be4fb1-4fa6-43f4-a224-9ade49e613fb",
-            "fbadcbe9-aabb-4a54-96da-f788eebf23a0",
-            "fcb66ee9-7631-4976-aac0-1e88db1e3f09"
+            "0546fe5c-9c90-4ff2-9eab-04e65d83b703",
+            "130bcefe-a13c-4d09-8649-831d1b12704c",
+            "1e35dc30-ad8d-4795-9557-4cc7a7294133",
+            "368decf6-428c-48d7-a61d-cb05e550b612",
+            "39913e1d-2410-4c29-b0be-7974058dd1ef",
+            "39ec9661-f2b7-42ef-a869-89a038ea6c32",
+            "4151c5b4-89a6-4759-bc38-669a965cbd68",
+            "44fe6840-fec8-4357-abad-cbf774697e8e",
+            "45b3123c-af1e-4469-93a3-7390d604978d",
+            "4a35b3ac-a1c4-43e2-9ff6-028f0696f162",
+            "5462bac9-32c3-4280-8b75-8f68da8f3970",
+            "54a4e108-6915-4bc8-b0c7-0de60f534896",
+            "555fad45-d897-4dde-8b44-4abff97f82c4",
+            "55e13b09-0e50-4718-a902-07ea66f2536f",
+            "584e0d68-7409-46b9-b8f3-5cfa47482f46",
+            "67ad0163-776b-426b-af13-0785f38e2dd6",
+            "6cc17150-760e-4d83-8f93-d5a4e2488197",
+            "7cd8116d-dfa2-49aa-ae21-ef85cc32c2b7",
+            "8a995d0c-55b4-4d5a-a8cc-313bdafdc1f4",
+            "8d9eb100-e004-4cf5-a1f2-f68c34781014",
+            "8db0e403-0369-4e5b-833e-15742d2b9217",
+            "8f5cda43-e685-4018-b2bb-e2a5ec97ff5d",
+            "925007b0-8101-476d-8596-4a98c78f31bd",
+            "99458723-c028-433a-9b2f-ab77633ae221",
+            "997784e5-53ed-4886-8079-6d0c288f10d1",
+            "a744f438-33ee-44fd-af0c-f55fafb78271",
+            "aacb3dda-f6d6-4f1c-b662-c29ee57620a5",
+            "b18517d9-9fd0-4b74-b39a-3bbc07423bdf",
+            "bfa82924-62fa-423a-b0b6-8944024e06af",
+            "c349e3c4-07b7-49f7-87bd-efbedd0b9197",
+            "ca00e078-a919-497f-9907-9831e16114f0",
+            "cf6b94e2-3190-497e-acc7-2d03458fc64e",
+            "d3b386f6-f97b-4e8b-9b37-74475b1044e9",
+            "dc1a3885-a6a4-4666-aedf-94254ba14687",
+            "eaaeb1d7-793c-485b-a063-5466b88c3438",
+            "ee74a3fe-e1b7-4528-8735-b041d896015b",
+            "f1c7de37-0ebb-4c65-9021-f85a49b0500e",
+            "f71b14c1-67fd-45a0-a8b7-ce9ded33a146",
+            "f7c8daec-c2c1-42a9-b99a-240c164ea35f",
+            "fc7b2854-2176-4bd3-9e16-6ecf7599b259"
           ]
         }
       },
-      "retrieved_at": "2026-12-28T23:01:11Z",
-      "sha256": "e5d650a91f05a33edd29d13295baccf24a284d1ee766ef7f49bd6270f257bd4b"
+      "retrieved_at": "2026-12-29T00:17:24Z",
+      "sha256": "39afccaf8f862a5638b8fc049b0b53dc936098f5dc751d07513265a3008f07de"
     },
     {
       "provider": "EIA",
@@ -2738,7 +2738,7 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-28T23:01:10Z",
+      "retrieved_at": "2026-12-29T00:17:23Z",
       "sha256": "2e06460eb7c2c02779823645cbf09e6dcdfb38006b553b9f6d87fa25660a5a5d"
     },
     {
@@ -2751,13 +2751,9 @@
           "unit": "%",
           "kind": "observed",
           "status": "ok",
-          "as_of": "2026-12-27",
+          "as_of": "2026-12-28",
           "value": 4.25,
           "series": [
-            [
-              "2016-01-15",
-              0.5
-            ],
             [
               "2016-01-16",
               0.5
@@ -18752,6 +18748,10 @@
             ],
             [
               "2026-12-27",
+              4.25
+            ],
+            [
+              "2026-12-28",
               4.25
             ]
           ]
@@ -39146,7 +39146,7 @@
         "DCOILWTICO": "709d751fcced6edc3c4a8b97cba43dab3ac2ee356b5613a9638bdf3e815ce198"
       },
       "errors": {},
-      "retrieved_at": "2026-12-28T23:01:10Z",
+      "retrieved_at": "2026-12-29T00:17:23Z",
       "sha256": "393ef1bed2d7af12cb44bca44e5f0477416641f5abb639580125adb4c566d9bc"
     },
     {
@@ -39166,7 +39166,7 @@
           "unit": "% annual",
           "kind": "IMF estimate/projection",
           "status": "ok",
-          "as_of": "Retrieved 2026-12-28",
+          "as_of": "Retrieved 2026-12-29",
           "value": 2.3,
           "projections": [
             [
@@ -39196,7 +39196,7 @@
           "unit": "% annual",
           "kind": "IMF estimate/projection",
           "status": "ok",
-          "as_of": "Retrieved 2026-12-28",
+          "as_of": "Retrieved 2026-12-29",
           "value": 4.5,
           "projections": [
             [
@@ -39226,7 +39226,7 @@
           "unit": "% annual",
           "kind": "IMF estimate/projection",
           "status": "ok",
-          "as_of": "Retrieved 2026-12-28",
+          "as_of": "Retrieved 2026-12-29",
           "value": 7.0,
           "projections": [
             [
@@ -39256,7 +39256,7 @@
           "unit": "% annual",
           "kind": "IMF estimate/projection",
           "status": "ok",
-          "as_of": "Retrieved 2026-12-28",
+          "as_of": "Retrieved 2026-12-29",
           "value": 3.1,
           "projections": [
             [
@@ -39282,7 +39282,7 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-28T23:01:10Z",
+      "retrieved_at": "2026-12-29T00:17:23Z",
       "sha256": "428f3e58534ac017d58e43bbda87d613f94c673171c102d5b64ee97f86f3cc61"
     },
     {
@@ -39308,7 +39308,7 @@
     },
     {
       "provider": "Statistics Canada",
-      "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690973%22&startRefPeriod=2010-01-01&endReferencePeriod=2026-12-28",
+      "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690973%22&startRefPeriod=2010-01-01&endReferencePeriod=2026-12-29",
       "status": "ok",
       "metrics": {
         "cpi_nsa": {
@@ -40134,7 +40134,7 @@
           ]
         }
       },
-      "retrieved_at": "2026-12-28T23:01:09Z",
+      "retrieved_at": "2026-12-29T00:17:23Z",
       "sha256": "0a75c7688ce928d2ef6ddcdda73f9b9e0e517d8f09d28b48aeb7da4d01140355"
     },
     {
@@ -40147,13 +40147,9 @@
           "unit": "events/day",
           "kind": "observed",
           "status": "ok",
-          "as_of": "2026-12-27",
-          "value": 19.0,
+          "as_of": "2026-12-28",
+          "value": 12.0,
           "series": [
-            [
-              "2026-11-30",
-              48.0
-            ],
             [
               "2026-12-01",
               15.0
@@ -40261,19 +40257,321 @@
             [
               "2026-12-27",
               19.0
+            ],
+            [
+              "2026-12-28",
+              12.0
             ]
           ]
         }
       },
-      "retrieved_at": "2026-12-28T23:01:10Z",
-      "sha256": "222bd4be3d49ad674f75613f1d1e658cff3254f4b04c30d94f216e0086f7fc17"
+      "retrieved_at": "2026-12-29T00:17:23Z",
+      "sha256": "b2f1e70f1efe8b1d49988b774f359d34cdd30cb484839781fd2b37024c917b17"
     },
     {
       "provider": "World Bank",
       "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100&date=2010:2026",
-      "status": "unavailable",
-      "metrics": {},
-      "reason": "TimeoutError"
+      "status": "ok",
+      "metrics": {
+        "USA": {
+          "name": "USA real GDP growth",
+          "unit": "% annual",
+          "kind": "observed",
+          "status": "ok",
+          "as_of": "2025-12-31",
+          "value": 2.16138195623856,
+          "series": [
+            [
+              "2010-12-31",
+              2.69519258673525
+            ],
+            [
+              "2011-12-31",
+              1.56440685205419
+            ],
+            [
+              "2012-12-31",
+              2.28911339009767
+            ],
+            [
+              "2013-12-31",
+              2.11783009443471
+            ],
+            [
+              "2014-12-31",
+              2.52381981757846
+            ],
+            [
+              "2015-12-31",
+              2.94555045227337
+            ],
+            [
+              "2016-12-31",
+              1.81945147909089
+            ],
+            [
+              "2017-12-31",
+              2.45762230126449
+            ],
+            [
+              "2018-12-31",
+              2.96650506701943
+            ],
+            [
+              "2019-12-31",
+              2.58382533052225
+            ],
+            [
+              "2020-12-31",
+              -2.081375977796
+            ],
+            [
+              "2021-12-31",
+              6.15202247867526
+            ],
+            [
+              "2022-12-31",
+              2.52421385073222
+            ],
+            [
+              "2023-12-31",
+              2.93436322440155
+            ],
+            [
+              "2024-12-31",
+              2.79318715363841
+            ],
+            [
+              "2025-12-31",
+              2.16138195623856
+            ]
+          ]
+        },
+        "CHN": {
+          "name": "CHN real GDP growth",
+          "unit": "% annual",
+          "kind": "observed",
+          "status": "ok",
+          "as_of": "2025-12-31",
+          "value": 4.95994886238805,
+          "series": [
+            [
+              "2010-12-31",
+              10.5916903885952
+            ],
+            [
+              "2011-12-31",
+              9.46205248312279
+            ],
+            [
+              "2012-12-31",
+              7.85782014795997
+            ],
+            [
+              "2013-12-31",
+              7.77842954759387
+            ],
+            [
+              "2014-12-31",
+              7.46100735777804
+            ],
+            [
+              "2015-12-31",
+              6.98162255571715
+            ],
+            [
+              "2016-12-31",
+              6.77368868675883
+            ],
+            [
+              "2017-12-31",
+              6.89123916631016
+            ],
+            [
+              "2018-12-31",
+              6.75780614239527
+            ],
+            [
+              "2019-12-31",
+              6.06737806330284
+            ],
+            [
+              "2020-12-31",
+              2.33950385202921
+            ],
+            [
+              "2021-12-31",
+              8.57038414986226
+            ],
+            [
+              "2022-12-31",
+              3.13385438389491
+            ],
+            [
+              "2023-12-31",
+              5.41600334493752
+            ],
+            [
+              "2024-12-31",
+              4.95830378787745
+            ],
+            [
+              "2025-12-31",
+              4.95994886238805
+            ]
+          ]
+        },
+        "IND": {
+          "name": "IND real GDP growth",
+          "unit": "% annual",
+          "kind": "observed",
+          "status": "ok",
+          "as_of": "2025-12-31",
+          "value": 7.81882437165595,
+          "series": [
+            [
+              "2010-12-31",
+              8.49758470165625
+            ],
+            [
+              "2011-12-31",
+              5.24131620024293
+            ],
+            [
+              "2012-12-31",
+              5.45638755164772
+            ],
+            [
+              "2013-12-31",
+              6.38610640091713
+            ],
+            [
+              "2014-12-31",
+              7.41022760516977
+            ],
+            [
+              "2015-12-31",
+              7.99625378567987
+            ],
+            [
+              "2016-12-31",
+              8.25630550176662
+            ],
+            [
+              "2017-12-31",
+              6.79538341902422
+            ],
+            [
+              "2018-12-31",
+              6.45385134495295
+            ],
+            [
+              "2019-12-31",
+              3.87143694070524
+            ],
+            [
+              "2020-12-31",
+              -5.77772470687303
+            ],
+            [
+              "2021-12-31",
+              9.68959249191741
+            ],
+            [
+              "2022-12-31",
+              7.85399867475213
+            ],
+            [
+              "2023-12-31",
+              7.32458491438675
+            ],
+            [
+              "2024-12-31",
+              7.19386279098725
+            ],
+            [
+              "2025-12-31",
+              7.81882437165595
+            ]
+          ]
+        },
+        "WLD": {
+          "name": "WLD real GDP growth",
+          "unit": "% annual",
+          "kind": "observed",
+          "status": "ok",
+          "as_of": "2025-12-31",
+          "value": 2.94930181793272,
+          "series": [
+            [
+              "2010-12-31",
+              4.51921282095714
+            ],
+            [
+              "2011-12-31",
+              3.32354227346367
+            ],
+            [
+              "2012-12-31",
+              2.7455975335198
+            ],
+            [
+              "2013-12-31",
+              2.90270191345074
+            ],
+            [
+              "2014-12-31",
+              3.17189923327108
+            ],
+            [
+              "2015-12-31",
+              3.1532288652316
+            ],
+            [
+              "2016-12-31",
+              2.79841528816081
+            ],
+            [
+              "2017-12-31",
+              3.47596437997014
+            ],
+            [
+              "2018-12-31",
+              3.29469378794866
+            ],
+            [
+              "2019-12-31",
+              2.68721363448334
+            ],
+            [
+              "2020-12-31",
+              -2.8729835314235
+            ],
+            [
+              "2021-12-31",
+              6.49508547243994
+            ],
+            [
+              "2022-12-31",
+              3.45755895562081
+            ],
+            [
+              "2023-12-31",
+              2.86043018935295
+            ],
+            [
+              "2024-12-31",
+              2.98309191782802
+            ],
+            [
+              "2025-12-31",
+              2.94930181793272
+            ]
+          ]
+        }
+      },
+      "retrieved_at": "2026-12-29T00:17:23Z",
+      "sha256": "8176417ddb2b0341277e6c502742471b0ffa8423e502c664b3bc7a3c1a971609"
     }
   ],
   "history": {
@@ -40515,39 +40813,6 @@
       "gap_pp": 28.555
     },
     {
-      "id": "Polymarket:7547642",
-      "title": "Will Crude Oil reach a new all-time high by December 31, 2027?",
-      "domain": "Energy",
-      "close_at": "2028-01-01T04:59:00Z",
-      "terms_hash": "ee6355500b5c95b0bfd8e1b538b9e189de9ae6b91c54d2cdd03951178b1f9019",
-      "p": 0.287051,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.33611461313997326,
-        "domain": 0.21943800288836404,
-        "lexical": 0.30559953069365886
-      },
-      "weights": {
-        "global_": 0.3333333333333333,
-        "domain": 0.3333333333333333,
-        "lexical": 0.3333333333333333
-      },
-      "prior_scored": 0,
-      "support": {
-        "global_": 141,
-        "domain": 53,
-        "lexical": 15
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2026-12-27T08:39:26Z",
-      "market_observed_at": "2026-12-27T08:38:58Z",
-      "market_p": 0.205,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/7547642",
-      "gap_pp": 8.205
-    },
-    {
       "id": "Polymarket:7780500",
       "title": "Will WTI Crude Oil (WTI) hit (HIGH) $100 in December?",
       "domain": "Energy",
@@ -40579,6 +40844,39 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/7780500",
       "gap_pp": 18.952
+    },
+    {
+      "id": "Polymarket:7547642",
+      "title": "Will Crude Oil reach a new all-time high by December 31, 2027?",
+      "domain": "Energy",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "ee6355500b5c95b0bfd8e1b538b9e189de9ae6b91c54d2cdd03951178b1f9019",
+      "p": 0.287051,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.33611461313997326,
+        "domain": 0.21943800288836404,
+        "lexical": 0.30559953069365886
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 141,
+        "domain": 53,
+        "lexical": 15
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T08:39:26Z",
+      "market_observed_at": "2026-12-27T08:38:58Z",
+      "market_p": 0.205,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7547642",
+      "gap_pp": 8.205
     },
     {
       "id": "Polymarket:7780499",
@@ -40944,39 +41242,6 @@
       "gap_pp": 7.833
     },
     {
-      "id": "Polymarket:1132794",
-      "title": "Will China's annual inflation in 2026 be between 0.1% and 0.5%?",
-      "domain": "Economy",
-      "close_at": "2027-01-10T00:00:00Z",
-      "terms_hash": "b963ef1f40e8bae7d02fccd9867e428f2a17daa56aca818015388c009708fd57",
-      "p": 0.279976,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.3399929929119219,
-        "domain": 0.27789912840467207,
-        "lexical": 0.22203713446812023
-      },
-      "weights": {
-        "global_": 0.3333333333333333,
-        "domain": 0.3333333333333333,
-        "lexical": 0.3333333333333333
-      },
-      "prior_scored": 0,
-      "support": {
-        "global_": 148,
-        "domain": 43,
-        "lexical": 4
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2026-12-27T21:57:54Z",
-      "market_observed_at": "2026-12-27T21:57:29Z",
-      "market_p": 0.6565,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/1132794",
-      "gap_pp": -37.652
-    },
-    {
       "id": "Polymarket:680951",
       "title": "Will inflation reach more than 5% in 2026?",
       "domain": "Economy",
@@ -41008,6 +41273,39 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/680951",
       "gap_pp": 32.084
+    },
+    {
+      "id": "Polymarket:1132794",
+      "title": "Will China's annual inflation in 2026 be between 0.1% and 0.5%?",
+      "domain": "Economy",
+      "close_at": "2027-01-10T00:00:00Z",
+      "terms_hash": "b963ef1f40e8bae7d02fccd9867e428f2a17daa56aca818015388c009708fd57",
+      "p": 0.279976,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3399929929119219,
+        "domain": 0.27789912840467207,
+        "lexical": 0.22203713446812023
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 148,
+        "domain": 43,
+        "lexical": 4
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "market_observed_at": "2026-12-27T21:57:29Z",
+      "market_p": 0.6565,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1132794",
+      "gap_pp": -37.652
     },
     {
       "id": "Polymarket:8030094",

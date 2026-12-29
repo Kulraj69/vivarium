@@ -1,8 +1,8 @@
 # Rehoboam · prediction market observatory
 
-[Live dashboard](https://kulraj69.github.io/vivarium/markets.html) · [Acquisition run](https://github.com/Kulraj69/vivarium/actions/runs/52404206463) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/PREDICTION_MARKETS.md)
+[Live dashboard](https://kulraj69.github.io/vivarium/markets.html) · [Acquisition run](https://github.com/Kulraj69/vivarium/actions/runs/52415502771) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/PREDICTION_MARKETS.md)
 
-Observed 2026-12-28T23:01:08Z · 72 selected active questions · 10 immutable snapshots · 1 recent probability moves ≥10 pp.
+Observed 2026-12-29T00:17:22Z · 72 selected active questions · 11 immutable snapshots · 1 recent probability moves ≥10 pp.
 
 | Source | Status | Eligible | Confirmed |
 |---|---|---:|---:|
