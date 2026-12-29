@@ -115,7 +115,7 @@ function renderWiki(){
 function render(){
  const age=(Date.now()/1000-data.checked)/3600;
  $('dot').className='dot '+(age<=6?'ok':'stale');
- $('status').textContent='Updated '+new Date(data.checked*1000).toISOString().slice(0,16).replace('T',' ')+' UTC'+(age>6?' · over six hours old':'');
+ $('status').textContent='Updated '+window.rehoboamUTC(data.checked*1000)+(age>6?' · over six hours old':'');
  const sel=$('geoFilter');
  if(sel.options.length===1)for(const[code,r]of Object.entries(data.regions||{})){const o=el('option','',r.name);o.value=code;sel.append(o)}
  renderTop();renderSources();renderRegions();renderChips();renderTopics();renderTimeline();renderIndicators();renderWiki();
