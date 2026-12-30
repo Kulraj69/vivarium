@@ -1782,6 +1782,105 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/8096704",
       "gap_pp": -39.189
+    },
+    "Polymarket:8100752": {
+      "id": "Polymarket:8100752",
+      "title": "Will US crude oil reserves fall to 240M by January 29, 2027?",
+      "domain": "Energy",
+      "close_at": "2027-01-30T04:59:00Z",
+      "terms_hash": "82ca915a01a8b839ad223aef30080f118464e491ace312b809e697d5c22765d4",
+      "p": 0.256674,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.1673655102907302,
+        "lexical": 0.2672257415659175
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-30T07:22:16Z",
+      "market_observed_at": "2026-12-30T07:21:41Z",
+      "market_p": 0.06,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100752",
+      "gap_pp": 19.667
+    },
+    "Polymarket:8100748": {
+      "id": "Polymarket:8100748",
+      "title": "Will US crude oil reserves fall to 255M by January 29, 2027?",
+      "domain": "Energy",
+      "close_at": "2027-01-30T04:59:00Z",
+      "terms_hash": "8854e2954475a8d93e7e197668286d82de328edfc5d441ab4e91f1bb5d7510df",
+      "p": 0.256674,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.1673655102907302,
+        "lexical": 0.2672257415659175
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-30T07:22:16Z",
+      "market_observed_at": "2026-12-30T07:21:42Z",
+      "market_p": 0.973,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100748",
+      "gap_pp": -71.633
+    },
+    "Polymarket:2431423": {
+      "id": "Polymarket:2431423",
+      "title": "Will Meta have the best AI model at the end of December 2026?",
+      "domain": "Technology",
+      "close_at": "2027-01-01T04:59:00Z",
+      "terms_hash": "5921a4419a0ea74dacb533ca1a3fdad87b497df084604009a8bf5d18d3fc0433",
+      "p": 0.466501,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.5320361990770714,
+        "lexical": 0.5320361990770714
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 10,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-30T07:22:16Z",
+      "market_observed_at": "2026-12-30T07:21:44Z",
+      "market_p": 0.0005,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/2431423",
+      "gap_pp": 46.6
     }
   },
   "resolutions": {},
@@ -1992,6 +2091,52 @@
       "issued_at": "2026-12-29T00:17:43Z",
       "source_hash": "b2f1e70f1efe8b1d49988b774f359d34cdd30cb484839781fd2b37024c917b17",
       "frequency": "daily"
+    },
+    "Coinbase Exchange:btc:2026-12-31": {
+      "id": "Coinbase Exchange:btc:2026-12-31",
+      "stream": "Coinbase Exchange:btc",
+      "title": "BTC-USD daily close above the latest recorded value?",
+      "threshold": 48029.25,
+      "threshold_date": "2026-12-29",
+      "unit": "USD",
+      "target_date": "2026-12-31",
+      "p": 0.5000913666757844,
+      "experts": {
+        "long": 0.46131805157593125,
+        "recent": 0.5454545454545454
+      },
+      "weights": {
+        "long": 0.5391617440608787,
+        "recent": 0.46083825593912126
+      },
+      "prior_scored": 2,
+      "historical_samples": 347,
+      "issued_at": "2026-12-30T07:22:16Z",
+      "source_hash": "48536bbeb4dd233c2ea8f34f1656c54aceac0ddb6d543780936ec970ec5e971d",
+      "frequency": "daily"
+    },
+    "USGS:quakes:2026-12-31": {
+      "id": "USGS:quakes:2026-12-31",
+      "stream": "USGS:quakes",
+      "title": "Global M4.5+ earthquake count above the latest recorded value?",
+      "threshold": 8.0,
+      "threshold_date": "2026-12-29",
+      "unit": "events/day",
+      "target_date": "2026-12-31",
+      "p": 0.4594186431342824,
+      "experts": {
+        "long": 0.4642857142857143,
+        "recent": 0.45454545454545453
+      },
+      "weights": {
+        "long": 0.5003140284529882,
+        "recent": 0.4996859715470119
+      },
+      "prior_scored": 2,
+      "historical_samples": 26,
+      "issued_at": "2026-12-30T07:22:16Z",
+      "source_hash": "7ede0863e0a9f6a80465b82868e26b50a6c0c5f7d90b40e76e11806fa64b6734",
+      "frequency": "daily"
     }
   },
   "native_resolutions": {
@@ -2012,6 +2157,24 @@
       "loss": 0.3588321175577669,
       "baseline_loss": 0.25,
       "resolution_hash": "b2f1e70f1efe8b1d49988b774f359d34cdd30cb484839781fd2b37024c917b17"
+    },
+    "Coinbase Exchange:btc:2026-12-29": {
+      "status": "scored",
+      "outcome": 0,
+      "actual": 48029.25,
+      "observed_at": "2026-12-30T07:22:16Z",
+      "loss": 0.30280093440587724,
+      "baseline_loss": 0.25,
+      "resolution_hash": "48536bbeb4dd233c2ea8f34f1656c54aceac0ddb6d543780936ec970ec5e971d"
+    },
+    "USGS:quakes:2026-12-29": {
+      "status": "scored",
+      "outcome": 0,
+      "actual": 8.0,
+      "observed_at": "2026-12-30T07:22:16Z",
+      "loss": 0.19497385731151964,
+      "baseline_loss": 0.25,
+      "resolution_hash": "7ede0863e0a9f6a80465b82868e26b50a6c0c5f7d90b40e76e11806fa64b6734"
     }
   }
 }

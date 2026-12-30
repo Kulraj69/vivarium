@@ -1,0 +1,549 @@
+{
+  "schema": 1,
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T07:22:16Z",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52702194969",
+  "identity": "52702194969-1",
+  "source_count": 12,
+  "operational": 8,
+  "sources": [
+    {
+      "provider": "Coinbase Exchange",
+      "status": "ok",
+      "retrieved_at": "2026-12-30T07:21:48Z",
+      "reason": null,
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+      "metrics": [
+        {
+          "name": "BTC-USD daily close",
+          "unit": "USD",
+          "value": 48029.25,
+          "as_of": "2026-12-29",
+          "kind": "observed",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "provider": "Copernicus Sentinel-1",
+      "status": "ok",
+      "retrieved_at": "2026-12-30T07:21:49Z",
+      "reason": null,
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+ContentDate%2FStart+gt+2026-12-23T07%3A21%3A47Z&%24orderby=ContentDate%2FStart+desc&%24top=40&%24select=Id%2CName%2CContentDate",
+      "metrics": [
+        {
+          "name": "Sentinel-1 catalogue (latest bounded page)",
+          "unit": "products in page",
+          "value": 40,
+          "as_of": "2026-12-30T06:39:16.056280Z",
+          "kind": "acquisition metadata only",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "provider": "EIA",
+      "status": "ok",
+      "retrieved_at": "2026-12-30T07:21:48Z",
+      "reason": null,
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls",
+      "metrics": [
+        {
+          "name": "US commercial crude stocks",
+          "unit": "thousand barrels",
+          "value": 423309.0,
+          "as_of": "2026-12-18",
+          "kind": "observed",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "provider": "FRED",
+      "status": "ok",
+      "retrieved_at": "2026-12-30T07:21:48Z",
+      "reason": null,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "metrics": [
+        {
+          "name": "Fed target upper bound",
+          "unit": "%",
+          "value": 4.25,
+          "as_of": "2026-12-29",
+          "kind": "observed",
+          "status": "ok"
+        },
+        {
+          "name": "US initial jobless claims",
+          "unit": "claims",
+          "value": 181000.0,
+          "as_of": "2026-12-19",
+          "kind": "observed",
+          "status": "ok"
+        },
+        {
+          "name": "US CPI index (SA)",
+          "unit": "index",
+          "value": 337.196,
+          "as_of": "2026-11-01",
+          "kind": "observed",
+          "status": "ok"
+        },
+        {
+          "name": "WTI spot price (EIA via FRED)",
+          "unit": "USD/bbl",
+          "value": 86.64,
+          "as_of": "2026-12-22",
+          "kind": "observed",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "provider": "GDELT",
+      "status": "unavailable",
+      "retrieved_at": null,
+      "reason": "HTTP 429",
+      "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22supply+chain+disruption%22+OR+%22trade+tariffs%22%29&mode=timelinevol&format=json&timespan=30d",
+      "metrics": []
+    },
+    {
+      "provider": "IMF",
+      "status": "ok",
+      "retrieved_at": "2026-12-30T07:21:48Z",
+      "reason": null,
+      "url": "https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH/USA/CHN/IND/WEOWORLD",
+      "metrics": [
+        {
+          "name": "USA IMF real GDP growth",
+          "unit": "% annual",
+          "value": 2.3,
+          "as_of": "Retrieved 2026-12-30",
+          "kind": "IMF estimate/projection",
+          "status": "ok"
+        },
+        {
+          "name": "CHN IMF real GDP growth",
+          "unit": "% annual",
+          "value": 4.5,
+          "as_of": "Retrieved 2026-12-30",
+          "kind": "IMF estimate/projection",
+          "status": "ok"
+        },
+        {
+          "name": "IND IMF real GDP growth",
+          "unit": "% annual",
+          "value": 7.0,
+          "as_of": "Retrieved 2026-12-30",
+          "kind": "IMF estimate/projection",
+          "status": "ok"
+        },
+        {
+          "name": "WEOWORLD IMF real GDP growth",
+          "unit": "% annual",
+          "value": 3.1,
+          "as_of": "Retrieved 2026-12-30",
+          "kind": "IMF estimate/projection",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "provider": "Metaculus",
+      "status": "permission_required",
+      "retrieved_at": null,
+      "reason": "API authentication and written model-development permission required; no data retrieved.",
+      "url": "https://www.metaculus.com/api/",
+      "metrics": []
+    },
+    {
+      "provider": "NASA FIRMS",
+      "status": "configuration_required",
+      "retrieved_at": null,
+      "reason": "FIRMS_MAP_KEY secret required",
+      "url": "https://firms.modaps.eosdis.nasa.gov/api/area",
+      "metrics": []
+    },
+    {
+      "provider": "SEC EDGAR",
+      "status": "configuration_required",
+      "retrieved_at": null,
+      "reason": "SEC_USER_AGENT secret with approved project contact required",
+      "url": "https://www.sec.gov/about/webmaster-frequently-asked-questions",
+      "metrics": []
+    },
+    {
+      "provider": "Statistics Canada",
+      "status": "ok",
+      "retrieved_at": "2026-12-30T07:21:48Z",
+      "reason": null,
+      "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690973%22&startRefPeriod=2010-01-01&endReferencePeriod=2026-12-30",
+      "metrics": [
+        {
+          "name": "Canada all-items CPI (not seasonally adjusted)",
+          "unit": "index",
+          "value": 169.3,
+          "as_of": "2026-11-01",
+          "kind": "observed",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "provider": "USGS",
+      "status": "ok",
+      "retrieved_at": "2026-12-30T07:21:48Z",
+      "reason": null,
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
+      "metrics": [
+        {
+          "name": "Global M4.5+ earthquakes",
+          "unit": "events/day",
+          "value": 8.0,
+          "as_of": "2026-12-29",
+          "kind": "observed",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "provider": "World Bank",
+      "status": "ok",
+      "retrieved_at": "2026-12-30T07:22:08Z",
+      "reason": null,
+      "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100&date=2010:2026",
+      "metrics": [
+        {
+          "name": "USA real GDP growth",
+          "unit": "% annual",
+          "value": 2.16138195623856,
+          "as_of": "2025-12-31",
+          "kind": "observed",
+          "status": "ok"
+        },
+        {
+          "name": "CHN real GDP growth",
+          "unit": "% annual",
+          "value": 4.95994886238805,
+          "as_of": "2025-12-31",
+          "kind": "observed",
+          "status": "ok"
+        },
+        {
+          "name": "IND real GDP growth",
+          "unit": "% annual",
+          "value": 7.81882437165595,
+          "as_of": "2025-12-31",
+          "kind": "observed",
+          "status": "ok"
+        },
+        {
+          "name": "WLD real GDP growth",
+          "unit": "% annual",
+          "value": 2.94930181793272,
+          "as_of": "2025-12-31",
+          "kind": "observed",
+          "status": "ok"
+        }
+      ]
+    }
+  ],
+  "market_count": 72,
+  "market_moves": [
+    {
+      "id": "Kalshi:KXUSADATACENTERS-26DEC31-T5350",
+      "title": "Will the United States have at least 5,350 data centers listed in 2026?",
+      "provider": "Kalshi",
+      "probability": 0.965,
+      "change_pp": 22.5,
+      "elapsed_hours": 10.87,
+      "observed_at": "2026-12-30T07:21:45Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXUSADATACENTERS-26DEC31-T5350"
+    },
+    {
+      "id": "Polymarket:8100751",
+      "title": "Will US crude oil reserves fall to 245M by January 29, 2027?",
+      "provider": "Polymarket",
+      "probability": 0.67,
+      "change_pp": -10.0,
+      "elapsed_hours": 10.87,
+      "observed_at": "2026-12-30T07:21:41Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100751"
+    }
+  ],
+  "markets_compared": 23,
+  "market_gaps": [
+    {
+      "id": "Polymarket:8100748",
+      "title": "Will US crude oil reserves fall to 255M by January 29, 2027?",
+      "domain": "Energy",
+      "p": 0.256674,
+      "market_p": 0.973,
+      "gap_pp": -71.633,
+      "issued_at": "2026-12-30T07:22:16Z",
+      "market_observed_at": "2026-12-30T07:21:42Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100748"
+    },
+    {
+      "id": "Polymarket:2657590",
+      "title": "Will 2 Fed rate hikes happen in 2026?",
+      "domain": "Economy",
+      "p": 0.305699,
+      "market_p": 0.998,
+      "gap_pp": -69.23,
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:28Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/2657590"
+    },
+    {
+      "id": "Polymarket:8100750",
+      "title": "Will US crude oil reserves fall to 250M by January 29, 2027?",
+      "domain": "Energy",
+      "p": 0.254377,
+      "market_p": 0.945,
+      "gap_pp": -69.062,
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:29Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100750"
+    },
+    {
+      "id": "Polymarket:8100751",
+      "title": "Will US crude oil reserves fall to 245M by January 29, 2027?",
+      "domain": "Energy",
+      "p": 0.254377,
+      "market_p": 0.77,
+      "gap_pp": -51.562,
+      "issued_at": "2026-12-29T20:29:53Z",
+      "market_observed_at": "2026-12-29T20:29:29Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100751"
+    },
+    {
+      "id": "Polymarket:2431413",
+      "title": "Will Anthropic have the best AI model at the end of December 2026?",
+      "domain": "Technology",
+      "p": 0.515625,
+      "market_p": 0.009,
+      "gap_pp": 50.663,
+      "issued_at": "2026-12-29T07:42:37Z",
+      "market_observed_at": "2026-12-29T07:42:13Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/2431413"
+    }
+  ],
+  "specialists": [
+    {
+      "id": "specialists-v1:FRED:ICSA:2027-01-02",
+      "stream": "FRED:ICSA",
+      "title": "US initial jobless claims",
+      "domain": "Economy",
+      "family": "claims_ar",
+      "version": "specialists-v1",
+      "frequency": "weekly",
+      "target_date": "2027-01-02",
+      "threshold": 181000.0,
+      "threshold_date": "2026-12-19",
+      "unit": "claims",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "source_hash": "14fcd881f3c8f428de02d030afe765d95dd4e9e49474b94006485d008c06c8d9",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "p": 0.7786885245901639,
+      "baseline_p": 0.43340857787810383,
+      "point": 188405.92175039498,
+      "low": 177343.91115007843,
+      "high": 201105.48519412102,
+      "support": 120,
+      "baseline_support": 884,
+      "method": "Shrunk autoregressive level with rolling-origin residuals",
+      "lag": 2
+    },
+    {
+      "id": "specialists-v1:FRED:CPIAUCSL:2027-01-01",
+      "stream": "FRED:CPIAUCSL",
+      "title": "US consumer price index (seasonally adjusted)",
+      "domain": "Economy",
+      "family": "inflation_drift",
+      "version": "specialists-v1",
+      "frequency": "monthly",
+      "target_date": "2027-01-01",
+      "threshold": 337.196,
+      "threshold_date": "2026-11-01",
+      "unit": "index",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "source_hash": "14fcd881f3c8f428de02d030afe765d95dd4e9e49474b94006485d008c06c8d9",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "p": 0.9344262295081968,
+      "baseline_p": 0.8606965174129353,
+      "point": 339.4006024492306,
+      "low": 337.91356144169214,
+      "high": 341.3517758313372,
+      "support": 120,
+      "baseline_support": 199,
+      "method": "Robust monthly log-drift plus rolling-origin forecast residuals",
+      "lag": 2
+    },
+    {
+      "id": "specialists-v1:EIA:stocks:2027-01-01",
+      "stream": "EIA:stocks",
+      "title": "US commercial crude stocks",
+      "domain": "Energy",
+      "family": "inventory_seasonal",
+      "version": "specialists-v1",
+      "frequency": "weekly",
+      "target_date": "2027-01-01",
+      "threshold": 423309.0,
+      "threshold_date": "2026-12-18",
+      "unit": "thousand barrels",
+      "issued_at": "2026-12-27T21:57:54Z",
+      "source_hash": "2e06460eb7c2c02779823645cbf09e6dcdfb38006b553b9f6d87fa25660a5a5d",
+      "source_url": "https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls",
+      "p": 0.3181818181818182,
+      "baseline_p": 0.48214285714285715,
+      "point": 421061.0,
+      "low": 415047.2,
+      "high": 428316.8,
+      "support": 42,
+      "baseline_support": 278,
+      "method": "Horizon-matched seasonal inventory deltas (±4 calendar weeks)",
+      "lag": 2
+    },
+    {
+      "id": "specialists-v1:FRED:DCOILWTICO:2026-12-31",
+      "stream": "FRED:DCOILWTICO",
+      "title": "WTI Cushing spot price",
+      "domain": "Energy",
+      "family": "volatility_analog",
+      "version": "specialists-v1",
+      "frequency": "weekday",
+      "target_date": "2026-12-31",
+      "threshold": 86.64,
+      "threshold_date": "2026-12-22",
+      "unit": "USD/bbl",
+      "issued_at": "2026-12-30T07:22:16Z",
+      "source_hash": "628fa512fdc1e9250a40c4c417d8716c453e3c268022901dfb6c5c8cdc8a7cb8",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "p": 0.4843304843304843,
+      "baseline_p": 0.5299479166666666,
+      "point": 86.42442109436955,
+      "low": 82.66893957150232,
+      "high": 90.54205315497532,
+      "support": 700,
+      "baseline_support": 2302,
+      "method": "Volatility-regime-scaled historical horizon moves",
+      "lag": 9
+    },
+    {
+      "id": "specialists-v1:Coinbase Exchange:btc:2026-12-31",
+      "stream": "Coinbase Exchange:btc",
+      "title": "BTC-USD daily close",
+      "domain": "Financial",
+      "family": "volatility_analog",
+      "version": "specialists-v1",
+      "frequency": "daily",
+      "target_date": "2026-12-31",
+      "threshold": 48029.25,
+      "threshold_date": "2026-12-29",
+      "unit": "USD",
+      "issued_at": "2026-12-30T07:22:16Z",
+      "source_hash": "48536bbeb4dd233c2ea8f34f1656c54aceac0ddb6d543780936ec970ec5e971d",
+      "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+      "p": 0.47648902821316613,
+      "baseline_p": 0.46131805157593125,
+      "point": 47852.64611050963,
+      "low": 44988.97076632172,
+      "high": 50546.42506860764,
+      "support": 317,
+      "baseline_support": 347,
+      "method": "Volatility-regime-scaled historical horizon moves",
+      "lag": 2
+    },
+    {
+      "id": "specialists-v1:USGS:quakes:2026-12-31",
+      "stream": "USGS:quakes",
+      "title": "Global M4.5+ earthquake count",
+      "domain": "Earth",
+      "family": "count_predictive",
+      "version": "specialists-v1",
+      "frequency": "daily",
+      "target_date": "2026-12-31",
+      "threshold": 8.0,
+      "threshold_date": "2026-12-29",
+      "unit": "events/day",
+      "issued_at": "2026-12-30T07:22:16Z",
+      "source_hash": "7ede0863e0a9f6a80465b82868e26b50a6c0c5f7d90b40e76e11806fa64b6734",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
+      "p": 0.9181636726546906,
+      "baseline_p": 0.4642857142857143,
+      "point": 14.0,
+      "low": 9.0,
+      "high": 20.0,
+      "support": 21,
+      "baseline_support": 26,
+      "method": "Overdispersed Gamma-Poisson predictive count model (21-day window)",
+      "lag": 2
+    }
+  ],
+  "specialist_market": [],
+  "specialist_skipped": [
+    {
+      "stream": "GDELT:coverage",
+      "reason": "Source unavailable or stale"
+    }
+  ],
+  "performance": {
+    "paired_reference_class": {
+      "locked": 57,
+      "metrics": {
+        "n": 0,
+        "brier": null,
+        "benchmark_brier": null,
+        "brier_difference": null,
+        "brier_skill": null,
+        "log_loss": null,
+        "benchmark_log_loss": null,
+        "interval_coverage": null,
+        "interval_n": 0
+      }
+    },
+    "native_reference_class": {
+      "locked": 11,
+      "metrics": {
+        "n": 4,
+        "brier": 0.296645173349951,
+        "benchmark_brier": 0.25,
+        "brier_difference": 0.046645173349951,
+        "brier_skill": -0.186580693399804,
+        "log_loss": 0.7874783853246952,
+        "benchmark_log_loss": 0.6931471805599453,
+        "interval_coverage": null,
+        "interval_n": 0
+      }
+    },
+    "native_specialists": {
+      "locked": 15,
+      "metrics": {
+        "n": 4,
+        "brier": 0.1277283583547719,
+        "benchmark_brier": 0.24647415693028224,
+        "brier_difference": -0.11874579857551035,
+        "brier_skill": 0.4817778872009645,
+        "log_loss": 0.4116490512037145,
+        "benchmark_log_loss": 0.6868033947873307,
+        "interval_coverage": 0.75,
+        "interval_n": 4
+      }
+    },
+    "market_specialists": {
+      "locked": 2,
+      "metrics": {
+        "n": 0,
+        "brier": null,
+        "benchmark_brier": null,
+        "brier_difference": null,
+        "brier_skill": null,
+        "log_loss": null,
+        "benchmark_log_loss": null,
+        "interval_coverage": null,
+        "interval_n": 0
+      }
+    }
+  }
+}
