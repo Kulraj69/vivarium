@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "research-observatory-v1",
-  "published_at": "2026-12-30T07:22:16Z",
-  "identity": "52702194969-1",
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52702194969",
+  "published_at": "2026-12-30T19:56:05Z",
+  "identity": "52828158675-1",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52828158675",
   "daily": {
     "schema": 1,
     "date": "2026-12-30",
@@ -743,7 +743,7 @@
       }
     ],
     "locked": 15,
-    "settled": 4
+    "settled": 6
   },
   "market_specialists": {
     "active": [],
@@ -753,8 +753,8 @@
   },
   "performance": {
     "paired_reference_class": {
-      "locked": 57,
-      "pending": 57,
+      "locked": 61,
+      "pending": 61,
       "excluded": 0,
       "metrics": {
         "n": 0,
@@ -769,7 +769,7 @@
       },
       "groups": {
         "Economy": {
-          "locked": 26,
+          "locked": 29,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,
@@ -781,7 +781,7 @@
           "interval_n": 0
         },
         "Energy": {
-          "locked": 15,
+          "locked": 16,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,
@@ -1140,18 +1140,18 @@
     },
     "native_specialists": {
       "locked": 15,
-      "pending": 11,
+      "pending": 9,
       "excluded": 0,
       "metrics": {
-        "n": 4,
-        "brier": 0.1277283583547719,
-        "benchmark_brier": 0.24647415693028224,
-        "brier_difference": -0.11874579857551035,
-        "brier_skill": 0.4817778872009645,
-        "log_loss": 0.4116490512037145,
-        "benchmark_log_loss": 0.6868033947873307,
-        "interval_coverage": 0.75,
-        "interval_n": 4
+        "n": 6,
+        "brier": 0.17136163114296288,
+        "benchmark_brier": 0.25408987781552345,
+        "brier_difference": -0.08272824667256057,
+        "brier_skill": 0.3255865498610049,
+        "log_loss": 0.5112346309589468,
+        "benchmark_log_loss": 0.7018051659683464,
+        "interval_coverage": 0.5,
+        "interval_n": 6
       },
       "groups": {
         "Coinbase Exchange:btc": {
@@ -1192,15 +1192,15 @@
         },
         "FRED:DCOILWTICO": {
           "locked": 4,
-          "n": 0,
-          "brier": null,
-          "benchmark_brier": null,
-          "brier_difference": null,
-          "brier_skill": null,
-          "log_loss": null,
-          "benchmark_log_loss": null,
-          "interval_coverage": null,
-          "interval_n": 0
+          "n": 2,
+          "brier": 0.25862817671934485,
+          "benchmark_brier": 0.2693213195860058,
+          "brier_difference": -0.010693142866660954,
+          "brier_skill": 0.0397040341369862,
+          "log_loss": 0.7104057904694117,
+          "benchmark_log_loss": 0.7318087083303779,
+          "interval_coverage": 0.0,
+          "interval_n": 2
         },
         "FRED:ICSA": {
           "locked": 1,
@@ -1246,8 +1246,8 @@
           {
             "lower": 0.4,
             "upper": 0.6,
-            "n": 2,
-            "mean_probability": 0.48119122257053293,
+            "n": 4,
+            "mean_probability": 0.4948691155587708,
             "observed_rate": 0.0
           },
           {
@@ -1283,8 +1283,8 @@
           {
             "lower": 0.4,
             "upper": 0.6,
-            "n": 3,
-            "mean_probability": 0.4532678400873243,
+            "n": 5,
+            "mean_probability": 0.47954498570996834,
             "observed_rate": 0.0
           },
           {
@@ -1327,9 +1327,51 @@
           "observed_at": "2026-12-30T07:22:16Z",
           "brier": 0.1277283583547719,
           "benchmark_brier": 0.24647415693028224
+        },
+        {
+          "n": 5,
+          "observed_at": "2026-12-30T19:56:05Z",
+          "brier": 0.1544878627781674,
+          "benchmark_brier": 0.2512620111811827
+        },
+        {
+          "n": 6,
+          "observed_at": "2026-12-30T19:56:05Z",
+          "brier": 0.17136163114296288,
+          "benchmark_brier": 0.25408987781552345
         }
       ],
       "recent": [
+        {
+          "id": "specialists-v1:FRED:DCOILWTICO:2026-12-29",
+          "title": "WTI Cushing spot price",
+          "group": "FRED:DCOILWTICO",
+          "issued_at": "2026-12-28T07:28:23Z",
+          "observed_at": "2026-12-30T19:56:05Z",
+          "p": 0.5056980056980057,
+          "benchmark": 0.5179084967320261,
+          "outcome": 0,
+          "model_loss": 0.25573047296694024,
+          "benchmark_loss": 0.2682292109872271,
+          "model_log": 0.704608624078952,
+          "benchmark_log": 0.729621342144097,
+          "interval_hit": false
+        },
+        {
+          "id": "specialists-v1:FRED:DCOILWTICO:2026-12-28",
+          "title": "WTI Cushing spot price",
+          "group": "FRED:DCOILWTICO",
+          "issued_at": "2026-12-27T21:57:54Z",
+          "observed_at": "2026-12-30T19:56:05Z",
+          "p": 0.5113960113960114,
+          "benchmark": 0.5200129115558425,
+          "outcome": 0,
+          "model_loss": 0.26152588047174946,
+          "benchmark_loss": 0.2704134281847845,
+          "model_log": 0.7162029568598712,
+          "benchmark_log": 0.7339960745166589,
+          "interval_hit": false
+        },
         {
           "id": "specialists-v1:USGS:quakes:2026-12-29",
           "title": "Global M4.5+ earthquake count",

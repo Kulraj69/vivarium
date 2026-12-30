@@ -1881,6 +1881,138 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/2431423",
       "gap_pp": 46.6
+    },
+    "Polymarket:1353325": {
+      "id": "Polymarket:1353325",
+      "title": "Will Mexico’s 2026 Annual Inflation be between 4.00% and 4.49%?",
+      "domain": "Economy",
+      "close_at": "2027-01-09T04:59:00Z",
+      "terms_hash": "6640c5b3c1bde4c46abf79f9fdf82770878747f2c28d2e02c86948f6e01d3382",
+      "p": 0.292144,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.2979683491098845,
+        "lexical": 0.23988538745492172
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 39,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-30T19:56:05Z",
+      "market_observed_at": "2026-12-30T19:55:36Z",
+      "market_p": 0.0785,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1353325",
+      "gap_pp": 21.364
+    },
+    "Polymarket:1123358": {
+      "id": "Polymarket:1123358",
+      "title": "Will the UK’s 2026 inflation be between 3.0% and 3.4%?",
+      "domain": "Economy",
+      "close_at": "2027-01-21T04:59:00Z",
+      "terms_hash": "5fd93961b302c2fae39bd5952f5e3a4ca077948137f793318ec422486a866ee0",
+      "p": 0.311505,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.2979683491098845,
+        "lexical": 0.2979683491098845
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 39,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-30T19:56:05Z",
+      "market_observed_at": "2026-12-30T19:55:36Z",
+      "market_p": 0.69,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1123358",
+      "gap_pp": -37.849
+    },
+    "Polymarket:1237029": {
+      "id": "Polymarket:1237029",
+      "title": "Will the UK’s 2026 inflation be between 4.0% and 4.4%?",
+      "domain": "Economy",
+      "close_at": "2027-01-21T04:59:00Z",
+      "terms_hash": "9cec17679f6e877d818cd5b9c83b49d0cd3363b350980daeaee2acee6f0d3d0a",
+      "p": 0.311505,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.2979683491098845,
+        "lexical": 0.2979683491098845
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 39,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-30T19:56:05Z",
+      "market_observed_at": "2026-12-30T19:55:37Z",
+      "market_p": 0.006,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1237029",
+      "gap_pp": 30.55
+    },
+    "Polymarket:8031342": {
+      "id": "Polymarket:8031342",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "cb432d706ea77badad7405065a01a9946348db0fcbb543ba8ba93a0f3e229c36",
+      "p": 0.211102,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.1684153541993002,
+        "lexical": 0.12631151564947515
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-30T19:56:05Z",
+      "market_observed_at": "2026-12-30T19:55:37Z",
+      "market_p": 0.315,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031342",
+      "gap_pp": -10.39
     }
   },
   "resolutions": {},

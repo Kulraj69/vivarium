@@ -405,6 +405,20 @@
       "actual": 8.0,
       "observed_at": "2026-12-30T07:22:16Z",
       "resolution_hash": "7ede0863e0a9f6a80465b82868e26b50a6c0c5f7d90b40e76e11806fa64b6734"
+    },
+    "specialists-v1:FRED:DCOILWTICO:2026-12-28": {
+      "status": "scored",
+      "outcome": 0,
+      "actual": 82.42,
+      "observed_at": "2026-12-30T19:56:05Z",
+      "resolution_hash": "39f01adee84829fc36ef21711d9c5bd764d458010fcdd25e14c2323ca096543f"
+    },
+    "specialists-v1:FRED:DCOILWTICO:2026-12-29": {
+      "status": "scored",
+      "outcome": 0,
+      "actual": 80.9,
+      "observed_at": "2026-12-30T19:56:05Z",
+      "resolution_hash": "39f01adee84829fc36ef21711d9c5bd764d458010fcdd25e14c2323ca096543f"
     }
   },
   "market_locks": {
