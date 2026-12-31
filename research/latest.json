@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "research-observatory-v1",
-  "published_at": "2026-12-31T07:26:48Z",
-  "identity": "52923324646-1",
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52923324646",
+  "published_at": "2026-12-31T20:16:26Z",
+  "identity": "53031691156-1",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/53031691156",
   "daily": {
     "schema": 1,
     "date": "2026-12-31",
@@ -718,15 +718,35 @@
         "baseline_support": 26,
         "method": "Overdispersed Gamma-Poisson predictive count model (21-day window)",
         "lag": 2
-      }
-    ],
-    "skipped": [
+      },
       {
+        "id": "specialists-v1:GDELT:coverage:2027-01-01",
         "stream": "GDELT:coverage",
-        "reason": "Source unavailable or stale"
+        "title": "Trade disruption news coverage",
+        "domain": "Trade",
+        "family": "coverage_ar",
+        "version": "specialists-v1",
+        "frequency": "daily",
+        "target_date": "2027-01-01",
+        "threshold": 0.0283,
+        "threshold_date": "2026-12-30",
+        "unit": "% of indexed global news",
+        "issued_at": "2026-12-31T20:16:26Z",
+        "source_hash": "4dbc9dd73b7db663c5aaf7392af65ee4e16f07e4f7b7d079797ca576a32552f6",
+        "source_url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22supply+chain+disruption%22+OR+%22trade+tariffs%22%29&mode=timelinevol&format=json&timespan=30d",
+        "p": 0.2,
+        "baseline_p": 0.4,
+        "point": 0.006627292324120256,
+        "low": 8.227787342564333e-05,
+        "high": 0.030620048250812118,
+        "support": 13,
+        "baseline_support": 23,
+        "method": "Shrunk autoregressive level with rolling-origin residuals",
+        "lag": 2
       }
     ],
-    "locked": 18,
+    "skipped": [],
+    "locked": 19,
     "settled": 8
   },
   "market_specialists": {
@@ -737,8 +757,8 @@
   },
   "performance": {
     "paired_reference_class": {
-      "locked": 66,
-      "pending": 66,
+      "locked": 73,
+      "pending": 73,
       "excluded": 0,
       "metrics": {
         "n": 0,
@@ -753,7 +773,7 @@
       },
       "groups": {
         "Economy": {
-          "locked": 30,
+          "locked": 33,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,
@@ -765,7 +785,7 @@
           "interval_n": 0
         },
         "Energy": {
-          "locked": 20,
+          "locked": 22,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,
@@ -777,7 +797,7 @@
           "interval_n": 0
         },
         "Technology": {
-          "locked": 11,
+          "locked": 13,
           "n": 0,
           "brier": null,
           "benchmark_brier": null,
@@ -881,8 +901,8 @@
       "recent": []
     },
     "native_reference_class": {
-      "locked": 13,
-      "pending": 7,
+      "locked": 14,
+      "pending": 8,
       "excluded": 0,
       "metrics": {
         "n": 6,
@@ -933,6 +953,18 @@
           "interval_n": 0
         },
         "FRED:ICSA": {
+          "locked": 1,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "GDELT:coverage": {
           "locked": 1,
           "n": 0,
           "brier": null,
@@ -1165,8 +1197,8 @@
       ]
     },
     "native_specialists": {
-      "locked": 18,
-      "pending": 10,
+      "locked": 19,
+      "pending": 11,
       "excluded": 0,
       "metrics": {
         "n": 8,
@@ -1229,6 +1261,18 @@
           "interval_n": 2
         },
         "FRED:ICSA": {
+          "locked": 1,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "GDELT:coverage": {
           "locked": 1,
           "n": 0,
           "brier": null,

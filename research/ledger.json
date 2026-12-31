@@ -450,6 +450,31 @@
       "baseline_support": 26,
       "method": "Overdispersed Gamma-Poisson predictive count model (21-day window)",
       "lag": 2
+    },
+    "specialists-v1:GDELT:coverage:2027-01-01": {
+      "id": "specialists-v1:GDELT:coverage:2027-01-01",
+      "stream": "GDELT:coverage",
+      "title": "Trade disruption news coverage",
+      "domain": "Trade",
+      "family": "coverage_ar",
+      "version": "specialists-v1",
+      "frequency": "daily",
+      "target_date": "2027-01-01",
+      "threshold": 0.0283,
+      "threshold_date": "2026-12-30",
+      "unit": "% of indexed global news",
+      "issued_at": "2026-12-31T20:16:26Z",
+      "source_hash": "4dbc9dd73b7db663c5aaf7392af65ee4e16f07e4f7b7d079797ca576a32552f6",
+      "source_url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22supply+chain+disruption%22+OR+%22trade+tariffs%22%29&mode=timelinevol&format=json&timespan=30d",
+      "p": 0.2,
+      "baseline_p": 0.4,
+      "point": 0.006627292324120256,
+      "low": 8.227787342564333e-05,
+      "high": 0.030620048250812118,
+      "support": 13,
+      "baseline_support": 23,
+      "method": "Shrunk autoregressive level with rolling-origin residuals",
+      "lag": 2
     }
   },
   "resolutions": {

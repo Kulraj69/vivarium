@@ -2177,6 +2177,237 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/8138728",
       "gap_pp": -18.244
+    },
+    "Polymarket:2241741": {
+      "id": "Polymarket:2241741",
+      "title": "Will inflation reach more than 4.5% in 2026?",
+      "domain": "Economy",
+      "close_at": "2027-01-01T04:59:00Z",
+      "terms_hash": "2c35a4d26ac3f9381e2efd1b588f5949bbb60e3d42541a3d092b1087109cd19e",
+      "p": 0.293358,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.29339741531043706,
+        "lexical": 0.2512461390235147
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 41,
+        "lexical": 5
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T20:16:26Z",
+      "market_observed_at": "2026-12-31T20:15:49Z",
+      "market_p": 0.0075,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/2241741",
+      "gap_pp": 28.586
+    },
+    "Polymarket:8096709": {
+      "id": "Polymarket:8096709",
+      "title": "Will no one dissent the April Fed decision?",
+      "domain": "Economy",
+      "close_at": "2027-04-29T03:59:00Z",
+      "terms_hash": "971592da34f62eaa47e32e29398f3011373203fdb2f005f7aa8125a03bb51a14",
+      "p": 0.300312,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.29339741531043706,
+        "lexical": 0.2721083181818954
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 41,
+        "lexical": 4
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T20:16:26Z",
+      "market_observed_at": "2026-12-31T20:15:49Z",
+      "market_p": 0.395,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8096709",
+      "gap_pp": -9.469
+    },
+    "Polymarket:1123359": {
+      "id": "Polymarket:1123359",
+      "title": "Will the UK’s 2026 inflation be between 3.5% and 3.9%?",
+      "domain": "Economy",
+      "close_at": "2027-01-21T04:59:00Z",
+      "terms_hash": "802def911c13d6d6de555c550ab1f30e64314be91a02f3b5e9a411ada7a2e491",
+      "p": 0.307408,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.29339741531043706,
+        "lexical": 0.29339741531043706
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 41,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T20:16:26Z",
+      "market_observed_at": "2026-12-31T20:15:50Z",
+      "market_p": 0.2285,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1123359",
+      "gap_pp": 7.891
+    },
+    "Polymarket:8044512": {
+      "id": "Polymarket:8044512",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $85 Week of December 28 2026?",
+      "domain": "Energy",
+      "close_at": "2026-12-31T22:00:00Z",
+      "terms_hash": "b593230312a27c9a02f565970860b1e61aadfdaab01040d91a49141edf61d9df",
+      "p": 0.229073,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.1673655102907302,
+        "lexical": 0.18442483115041322
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 12,
+        "lexical": 4
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T20:16:26Z",
+      "market_observed_at": "2026-12-31T20:15:51Z",
+      "market_p": 0.014,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8044512",
+      "gap_pp": 21.507
+    },
+    "Polymarket:7519078": {
+      "id": "Polymarket:7519078",
+      "title": "Will the US federal government take a stake in Taiwan Semiconductor Manufacturing Company Limited by December 31, 2027?",
+      "domain": "Technology",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "02d85259c8880355641320e01d0ab5ff2b5acaf88790f7cbf2e96c46026ac000",
+      "p": 0.466501,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.5320361990770714,
+        "lexical": 0.5320361990770714
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 10,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T20:16:26Z",
+      "market_observed_at": "2026-12-31T20:15:53Z",
+      "market_p": 0.095,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7519078",
+      "gap_pp": 37.15
+    },
+    "Polymarket:1323317": {
+      "id": "Polymarket:1323317",
+      "title": "Will the US federal government take a stake in Taiwan Semiconductor Manufacturing Company Limited?",
+      "domain": "Technology",
+      "close_at": "2027-01-01T04:59:00Z",
+      "terms_hash": "34957fe047edf854756eb6a91671bc033c60865d1b6ef6d312b4bcfe5ad0483a",
+      "p": 0.466501,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.5320361990770714,
+        "lexical": 0.5320361990770714
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 10,
+        "lexical": 0
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T20:16:26Z",
+      "market_observed_at": "2026-12-31T20:15:53Z",
+      "market_p": 0.003,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/1323317",
+      "gap_pp": 46.35
+    },
+    "Polymarket:8031338": {
+      "id": "Polymarket:8031338",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $130 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "d89d13fc4b979e34ea66981b28e3d2e9ae098ac42da26c309eeb6b2dfa5f2db3",
+      "p": 0.20944,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.335429864205524,
+        "domain": 0.1673655102907302,
+        "lexical": 0.12552413271804766
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 84,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T20:16:26Z",
+      "market_observed_at": "2026-12-31T20:15:54Z",
+      "market_p": 0.0515,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031338",
+      "gap_pp": 15.794
     }
   },
   "resolutions": {},
@@ -2478,6 +2709,29 @@
       "historical_samples": 26,
       "issued_at": "2026-12-31T07:26:48Z",
       "source_hash": "087582e34fa3f8e869159a5b82cdeb10d1d0496d349cde7c54450bcfa386c6f4",
+      "frequency": "daily"
+    },
+    "GDELT:coverage:2027-01-01": {
+      "id": "GDELT:coverage:2027-01-01",
+      "stream": "GDELT:coverage",
+      "title": "Trade disruption news coverage above the latest recorded value?",
+      "threshold": 0.0283,
+      "threshold_date": "2026-12-30",
+      "unit": "% of indexed global news",
+      "target_date": "2027-01-01",
+      "p": 0.42727272727272725,
+      "experts": {
+        "long": 0.4,
+        "recent": 0.45454545454545453
+      },
+      "weights": {
+        "long": 0.5,
+        "recent": 0.5
+      },
+      "prior_scored": 0,
+      "historical_samples": 23,
+      "issued_at": "2026-12-31T20:16:26Z",
+      "source_hash": "4dbc9dd73b7db663c5aaf7392af65ee4e16f07e4f7b7d079797ca576a32552f6",
       "frequency": "daily"
     }
   },

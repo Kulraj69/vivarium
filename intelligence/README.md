@@ -1,7 +1,7 @@
 # Rehoboam · Independent forecast ledger
 
-Observed 2026-12-31T07:26:48Z · 23 paired active forecasts · 66 locked · 0 scored.
-Historical training: 364 terminal binary labels / 82 event groups.
+Observed 2026-12-31T20:16:26Z · 24 paired active forecasts · 73 locked · 0 scored.
+Historical training: 374 terminal binary labels / 84 event groups.
 
 | Source | Status | Metrics |
 |---|---|---:|
@@ -9,7 +9,7 @@ Historical training: 364 terminal binary labels / 82 event groups.
 | Copernicus Sentinel-1 | ok | 1 |
 | EIA | ok | 1 |
 | FRED | ok | 4 |
-| GDELT | unavailable | 0 |
+| GDELT | ok | 1 |
 | IMF | ok | 4 |
 | Metaculus | permission_required | 0 |
 | NASA FIRMS | configuration_required | 0 |
@@ -18,6 +18,6 @@ Historical training: 364 terminal binary labels / 82 event groups.
 | USGS | ok | 1 |
 | World Bank | unavailable | 0 |
 
-[Live experiment](https://kulraj69.github.io/vivarium/intelligence.html) · [Run](https://github.com/Kulraj69/vivarium/actions/runs/52923324646) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/INDEPENDENT_FORECASTS.md)
+[Live experiment](https://kulraj69.github.io/vivarium/intelligence.html) · [Run](https://github.com/Kulraj69/vivarium/actions/runs/53031691156) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/INDEPENDENT_FORECASTS.md)
 
 Market probabilities are benchmark observations, not inputs. No proven forecasting advantage; scores require prospective settlements.
