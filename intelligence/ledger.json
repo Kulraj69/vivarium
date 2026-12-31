@@ -2013,6 +2013,170 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/8031342",
       "gap_pp": -10.39
+    },
+    "Polymarket:616902": {
+      "id": "Polymarket:616902",
+      "title": "Will no Fed rate cuts happen in 2026?",
+      "domain": "Economy",
+      "close_at": "2027-01-01T04:59:00Z",
+      "terms_hash": "4af504e2aa07081f30844d053a214c5347d23ee65ddaec3b35370b58e28cf87d",
+      "p": 0.822302,
+      "family": "fed_rate_history",
+      "model": "reference-class-v1",
+      "experts": {
+        "history": 0.9090909090909091,
+        "reference": 0.3304970542525882
+      },
+      "weights": {
+        "history": 0.85,
+        "reference": 0.15
+      },
+      "prior_scored": 0,
+      "support": {
+        "historical_years": 9,
+        "global_": 82,
+        "domain": 39,
+        "lexical": 5
+      },
+      "reason": "Historical year-end no-cut frequency conditional on remaining days; FRED target-rate effective-date proxy.",
+      "issued_at": "2026-12-31T07:26:48Z",
+      "market_observed_at": "2026-12-31T07:26:07Z",
+      "market_p": 0.999,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/616902",
+      "gap_pp": -17.67
+    },
+    "Polymarket:8031336": {
+      "id": "Polymarket:8031336",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $150 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "d76488ab2abcc94537b34e4e0a0805893148bbf34be252236e2892dffd4ab438",
+      "p": 0.211102,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.1684153541993002,
+        "lexical": 0.12631151564947515
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T07:26:48Z",
+      "market_observed_at": "2026-12-31T07:26:09Z",
+      "market_p": 0.0175,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031336",
+      "gap_pp": 19.36
+    },
+    "Polymarket:7547625": {
+      "id": "Polymarket:7547625",
+      "title": "Will Crude Oil reach a new all-time high by June 30, 2027?",
+      "domain": "Energy",
+      "close_at": "2027-07-01T03:59:00Z",
+      "terms_hash": "5b568bcc4b88db42ede445e92ef47513a4517fcb59a274f1934f623bb0815b5e",
+      "p": 0.214244,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.1684153541993002,
+        "lexical": 0.13573774816063
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T07:26:48Z",
+      "market_observed_at": "2026-12-31T07:26:09Z",
+      "market_p": 0.105,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7547625",
+      "gap_pp": 10.924
+    },
+    "Polymarket:8031341": {
+      "id": "Polymarket:8031341",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $100 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "7799725eeaf7cc7f4c713b26231f1830848bebc169b9e968562cd56c1dbea10f",
+      "p": 0.211102,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.1684153541993002,
+        "lexical": 0.12631151564947515
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T07:26:48Z",
+      "market_observed_at": "2026-12-31T07:26:10Z",
+      "market_p": 0.1915,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031341",
+      "gap_pp": 1.96
+    },
+    "Polymarket:8138728": {
+      "id": "Polymarket:8138728",
+      "title": "WTI Crude Oil (WTI) closes above $80 on December 31?",
+      "domain": "Energy",
+      "close_at": "2026-12-31T22:00:00Z",
+      "terms_hash": "0ccf456a393fa58e2a74160ef896ce1a840d91440eb3ba5590b2720a07d37a46",
+      "p": 0.238564,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.1684153541993002,
+        "lexical": 0.20869722928319873
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 12,
+        "lexical": 4
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T07:26:48Z",
+      "market_observed_at": "2026-12-31T07:26:12Z",
+      "market_p": 0.421,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8138728",
+      "gap_pp": -18.244
     }
   },
   "resolutions": {},
@@ -2269,6 +2433,52 @@
       "issued_at": "2026-12-30T07:22:16Z",
       "source_hash": "7ede0863e0a9f6a80465b82868e26b50a6c0c5f7d90b40e76e11806fa64b6734",
       "frequency": "daily"
+    },
+    "Coinbase Exchange:btc:2027-01-01": {
+      "id": "Coinbase Exchange:btc:2027-01-01",
+      "stream": "Coinbase Exchange:btc",
+      "title": "BTC-USD daily close above the latest recorded value?",
+      "threshold": 49949.03,
+      "threshold_date": "2026-12-30",
+      "unit": "USD",
+      "target_date": "2027-01-01",
+      "p": 0.5239763578662263,
+      "experts": {
+        "long": 0.46418338108882523,
+        "recent": 0.5909090909090909
+      },
+      "weights": {
+        "long": 0.5281701174749381,
+        "recent": 0.47182988252506197
+      },
+      "prior_scored": 3,
+      "historical_samples": 347,
+      "issued_at": "2026-12-31T07:26:48Z",
+      "source_hash": "90bdbf00bf3a17b43ca61dc3e8349636f99491358884e2789c397f8c84fdec7d",
+      "frequency": "daily"
+    },
+    "USGS:quakes:2027-01-01": {
+      "id": "USGS:quakes:2027-01-01",
+      "stream": "USGS:quakes",
+      "title": "Global M4.5+ earthquake count above the latest recorded value?",
+      "threshold": 11.0,
+      "threshold_date": "2026-12-30",
+      "unit": "events/day",
+      "target_date": "2027-01-01",
+      "p": 0.4594488323327467,
+      "experts": {
+        "long": 0.4642857142857143,
+        "recent": 0.45454545454545453
+      },
+      "weights": {
+        "long": 0.5034134528286628,
+        "recent": 0.4965865471713372
+      },
+      "prior_scored": 3,
+      "historical_samples": 26,
+      "issued_at": "2026-12-31T07:26:48Z",
+      "source_hash": "087582e34fa3f8e869159a5b82cdeb10d1d0496d349cde7c54450bcfa386c6f4",
+      "frequency": "daily"
     }
   },
   "native_resolutions": {
@@ -2307,6 +2517,24 @@
       "loss": 0.19497385731151964,
       "baseline_loss": 0.25,
       "resolution_hash": "7ede0863e0a9f6a80465b82868e26b50a6c0c5f7d90b40e76e11806fa64b6734"
+    },
+    "Coinbase Exchange:btc:2026-12-30": {
+      "status": "scored",
+      "outcome": 1,
+      "actual": 49949.03,
+      "observed_at": "2026-12-31T07:26:48Z",
+      "loss": 0.22730189904406836,
+      "baseline_loss": 0.25,
+      "resolution_hash": "90bdbf00bf3a17b43ca61dc3e8349636f99491358884e2789c397f8c84fdec7d"
+    },
+    "USGS:quakes:2026-12-30": {
+      "status": "scored",
+      "outcome": 0,
+      "actual": 11.0,
+      "observed_at": "2026-12-31T07:26:48Z",
+      "loss": 0.2325220199502524,
+      "baseline_loss": 0.25,
+      "resolution_hash": "087582e34fa3f8e869159a5b82cdeb10d1d0496d349cde7c54450bcfa386c6f4"
     }
   }
 }

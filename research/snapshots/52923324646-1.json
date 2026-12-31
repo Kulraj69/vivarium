@@ -1,0 +1,1614 @@
+{
+  "schema": 1,
+  "version": "research-observatory-v1",
+  "published_at": "2026-12-31T07:26:48Z",
+  "identity": "52923324646-1",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/52923324646",
+  "daily": {
+    "schema": 1,
+    "date": "2026-12-31",
+    "published_at": "2026-12-31T07:26:48Z",
+    "run": "https://github.com/Kulraj69/vivarium/actions/runs/52923324646",
+    "identity": "52923324646-1",
+    "source_count": 12,
+    "operational": 7,
+    "sources": [
+      {
+        "provider": "Coinbase Exchange",
+        "status": "ok",
+        "retrieved_at": "2026-12-31T07:26:20Z",
+        "reason": null,
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+        "metrics": [
+          {
+            "name": "BTC-USD daily close",
+            "unit": "USD",
+            "value": 49949.03,
+            "as_of": "2026-12-30",
+            "kind": "observed",
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "provider": "Copernicus Sentinel-1",
+        "status": "ok",
+        "retrieved_at": "2026-12-31T07:26:21Z",
+        "reason": null,
+        "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+ContentDate%2FStart+gt+2026-12-24T07%3A26%3A19Z&%24orderby=ContentDate%2FStart+desc&%24top=40&%24select=Id%2CName%2CContentDate",
+        "metrics": [
+          {
+            "name": "Sentinel-1 catalogue (latest bounded page)",
+            "unit": "products in page",
+            "value": 40,
+            "as_of": "2026-12-31T06:36:39Z",
+            "kind": "acquisition metadata only",
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "provider": "EIA",
+        "status": "ok",
+        "retrieved_at": "2026-12-31T07:26:19Z",
+        "reason": null,
+        "url": "https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls",
+        "metrics": [
+          {
+            "name": "US commercial crude stocks",
+            "unit": "thousand barrels",
+            "value": 428269.0,
+            "as_of": "2026-12-25",
+            "kind": "observed",
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "provider": "FRED",
+        "status": "ok",
+        "retrieved_at": "2026-12-31T07:26:20Z",
+        "reason": null,
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+        "metrics": [
+          {
+            "name": "Fed target upper bound",
+            "unit": "%",
+            "value": 4.25,
+            "as_of": "2026-12-30",
+            "kind": "observed",
+            "status": "ok"
+          },
+          {
+            "name": "US initial jobless claims",
+            "unit": "claims",
+            "value": 181000.0,
+            "as_of": "2026-12-19",
+            "kind": "observed",
+            "status": "ok"
+          },
+          {
+            "name": "US CPI index (SA)",
+            "unit": "index",
+            "value": 337.196,
+            "as_of": "2026-11-01",
+            "kind": "observed",
+            "status": "ok"
+          },
+          {
+            "name": "WTI spot price (EIA via FRED)",
+            "unit": "USD/bbl",
+            "value": 80.9,
+            "as_of": "2026-12-29",
+            "kind": "observed",
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "provider": "GDELT",
+        "status": "unavailable",
+        "retrieved_at": null,
+        "reason": "HTTP 429",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22supply+chain+disruption%22+OR+%22trade+tariffs%22%29&mode=timelinevol&format=json&timespan=30d",
+        "metrics": []
+      },
+      {
+        "provider": "IMF",
+        "status": "ok",
+        "retrieved_at": "2026-12-31T07:26:19Z",
+        "reason": null,
+        "url": "https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH/USA/CHN/IND/WEOWORLD",
+        "metrics": [
+          {
+            "name": "USA IMF real GDP growth",
+            "unit": "% annual",
+            "value": 2.3,
+            "as_of": "Retrieved 2026-12-31",
+            "kind": "IMF estimate/projection",
+            "status": "ok"
+          },
+          {
+            "name": "CHN IMF real GDP growth",
+            "unit": "% annual",
+            "value": 4.5,
+            "as_of": "Retrieved 2026-12-31",
+            "kind": "IMF estimate/projection",
+            "status": "ok"
+          },
+          {
+            "name": "IND IMF real GDP growth",
+            "unit": "% annual",
+            "value": 7.0,
+            "as_of": "Retrieved 2026-12-31",
+            "kind": "IMF estimate/projection",
+            "status": "ok"
+          },
+          {
+            "name": "WEOWORLD IMF real GDP growth",
+            "unit": "% annual",
+            "value": 3.1,
+            "as_of": "Retrieved 2026-12-31",
+            "kind": "IMF estimate/projection",
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "provider": "Metaculus",
+        "status": "permission_required",
+        "retrieved_at": null,
+        "reason": "API authentication and written model-development permission required; no data retrieved.",
+        "url": "https://www.metaculus.com/api/",
+        "metrics": []
+      },
+      {
+        "provider": "NASA FIRMS",
+        "status": "configuration_required",
+        "retrieved_at": null,
+        "reason": "FIRMS_MAP_KEY secret required",
+        "url": "https://firms.modaps.eosdis.nasa.gov/api/area",
+        "metrics": []
+      },
+      {
+        "provider": "SEC EDGAR",
+        "status": "configuration_required",
+        "retrieved_at": null,
+        "reason": "SEC_USER_AGENT secret with approved project contact required",
+        "url": "https://www.sec.gov/about/webmaster-frequently-asked-questions",
+        "metrics": []
+      },
+      {
+        "provider": "Statistics Canada",
+        "status": "ok",
+        "retrieved_at": "2026-12-31T07:26:19Z",
+        "reason": null,
+        "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690973%22&startRefPeriod=2010-01-01&endReferencePeriod=2026-12-31",
+        "metrics": [
+          {
+            "name": "Canada all-items CPI (not seasonally adjusted)",
+            "unit": "index",
+            "value": 169.3,
+            "as_of": "2026-11-01",
+            "kind": "observed",
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "provider": "USGS",
+        "status": "ok",
+        "retrieved_at": "2026-12-31T07:26:20Z",
+        "reason": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
+        "metrics": [
+          {
+            "name": "Global M4.5+ earthquakes",
+            "unit": "events/day",
+            "value": 11.0,
+            "as_of": "2026-12-30",
+            "kind": "observed",
+            "status": "ok"
+          }
+        ]
+      },
+      {
+        "provider": "World Bank",
+        "status": "unavailable",
+        "retrieved_at": null,
+        "reason": "TimeoutError",
+        "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=100&date=2010:2026",
+        "metrics": []
+      }
+    ],
+    "market_count": 72,
+    "market_moves": [
+      {
+        "id": "Polymarket:7800131",
+        "title": "Will WTI Crude Oil (WTI) hit (LOW) $75 in December?",
+        "provider": "Polymarket",
+        "probability": 0.024,
+        "change_pp": -37.4,
+        "elapsed_hours": 11.51,
+        "observed_at": "2026-12-31T07:26:09Z",
+        "endpoint": "https://gamma-api.polymarket.com/markets/7800131"
+      },
+      {
+        "id": "Polymarket:2431414",
+        "title": "Will OpenAI have the best AI model at the end of December 2026?",
+        "provider": "Polymarket",
+        "probability": 0.9895,
+        "change_pp": 11.75,
+        "elapsed_hours": 11.51,
+        "observed_at": "2026-12-31T07:26:11Z",
+        "endpoint": "https://gamma-api.polymarket.com/markets/2431414"
+      },
+      {
+        "id": "Polymarket:2431412",
+        "title": "Will Google have the best AI model at the end of December 2026?",
+        "provider": "Polymarket",
+        "probability": 0.0105,
+        "change_pp": -10.65,
+        "elapsed_hours": 11.51,
+        "observed_at": "2026-12-31T07:26:11Z",
+        "endpoint": "https://gamma-api.polymarket.com/markets/2431412"
+      }
+    ],
+    "markets_compared": 23,
+    "market_gaps": [
+      {
+        "id": "Polymarket:2431417",
+        "title": "Will xAI have the best AI model at the end of December 2026?",
+        "domain": "Technology",
+        "p": 0.500604,
+        "market_p": 0.0025,
+        "gap_pp": 49.81,
+        "issued_at": "2026-12-28T07:28:23Z",
+        "market_observed_at": "2026-12-28T07:27:56Z",
+        "endpoint": "https://gamma-api.polymarket.com/markets/2431417"
+      },
+      {
+        "id": "Polymarket:653788",
+        "title": "OpenAI announces it has achieved AGI before 2027?",
+        "domain": "Technology",
+        "p": 0.46152,
+        "market_p": 0.017,
+        "gap_pp": 44.452,
+        "issued_at": "2026-12-27T08:39:26Z",
+        "market_observed_at": "2026-12-27T08:39:00Z",
+        "endpoint": "https://gamma-api.polymarket.com/markets/653788"
+      },
+      {
+        "id": "Polymarket:2431414",
+        "title": "Will OpenAI have the best AI model at the end of December 2026?",
+        "domain": "Technology",
+        "p": 0.484819,
+        "market_p": 0.913,
+        "gap_pp": -42.818,
+        "issued_at": "2026-12-27T08:39:26Z",
+        "market_observed_at": "2026-12-27T08:39:00Z",
+        "endpoint": "https://gamma-api.polymarket.com/markets/2431414"
+      },
+      {
+        "id": "Polymarket:2431412",
+        "title": "Will Google have the best AI model at the end of December 2026?",
+        "domain": "Technology",
+        "p": 0.484819,
+        "market_p": 0.0715,
+        "gap_pp": 41.332,
+        "issued_at": "2026-12-27T08:39:26Z",
+        "market_observed_at": "2026-12-27T08:38:59Z",
+        "endpoint": "https://gamma-api.polymarket.com/markets/2431412"
+      },
+      {
+        "id": "Polymarket:7987396",
+        "title": "Will Trump veto the chip export bill?",
+        "domain": "Technology",
+        "p": 0.484527,
+        "market_p": 0.0895,
+        "gap_pp": 39.503,
+        "issued_at": "2026-12-27T21:57:54Z",
+        "market_observed_at": "2026-12-27T21:57:31Z",
+        "endpoint": "https://gamma-api.polymarket.com/markets/7987396"
+      }
+    ],
+    "specialists": [
+      {
+        "id": "specialists-v1:FRED:ICSA:2027-01-02",
+        "stream": "FRED:ICSA",
+        "title": "US initial jobless claims",
+        "domain": "Economy",
+        "family": "claims_ar",
+        "version": "specialists-v1",
+        "frequency": "weekly",
+        "target_date": "2027-01-02",
+        "threshold": 181000.0,
+        "threshold_date": "2026-12-19",
+        "unit": "claims",
+        "issued_at": "2026-12-27T21:57:54Z",
+        "source_hash": "14fcd881f3c8f428de02d030afe765d95dd4e9e49474b94006485d008c06c8d9",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+        "p": 0.7786885245901639,
+        "baseline_p": 0.43340857787810383,
+        "point": 188405.92175039498,
+        "low": 177343.91115007843,
+        "high": 201105.48519412102,
+        "support": 120,
+        "baseline_support": 884,
+        "method": "Shrunk autoregressive level with rolling-origin residuals",
+        "lag": 2
+      },
+      {
+        "id": "specialists-v1:FRED:CPIAUCSL:2027-01-01",
+        "stream": "FRED:CPIAUCSL",
+        "title": "US consumer price index (seasonally adjusted)",
+        "domain": "Economy",
+        "family": "inflation_drift",
+        "version": "specialists-v1",
+        "frequency": "monthly",
+        "target_date": "2027-01-01",
+        "threshold": 337.196,
+        "threshold_date": "2026-11-01",
+        "unit": "index",
+        "issued_at": "2026-12-27T21:57:54Z",
+        "source_hash": "14fcd881f3c8f428de02d030afe765d95dd4e9e49474b94006485d008c06c8d9",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+        "p": 0.9344262295081968,
+        "baseline_p": 0.8606965174129353,
+        "point": 339.4006024492306,
+        "low": 337.91356144169214,
+        "high": 341.3517758313372,
+        "support": 120,
+        "baseline_support": 199,
+        "method": "Robust monthly log-drift plus rolling-origin forecast residuals",
+        "lag": 2
+      },
+      {
+        "id": "specialists-v1:EIA:stocks:2027-01-01",
+        "stream": "EIA:stocks",
+        "title": "US commercial crude stocks",
+        "domain": "Energy",
+        "family": "inventory_seasonal",
+        "version": "specialists-v1",
+        "frequency": "weekly",
+        "target_date": "2027-01-01",
+        "threshold": 423309.0,
+        "threshold_date": "2026-12-18",
+        "unit": "thousand barrels",
+        "issued_at": "2026-12-27T21:57:54Z",
+        "source_hash": "2e06460eb7c2c02779823645cbf09e6dcdfb38006b553b9f6d87fa25660a5a5d",
+        "source_url": "https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls",
+        "p": 0.3181818181818182,
+        "baseline_p": 0.48214285714285715,
+        "point": 421061.0,
+        "low": 415047.2,
+        "high": 428316.8,
+        "support": 42,
+        "baseline_support": 278,
+        "method": "Horizon-matched seasonal inventory deltas (±4 calendar weeks)",
+        "lag": 2
+      },
+      {
+        "id": "specialists-v1:FRED:DCOILWTICO:2027-01-01",
+        "stream": "FRED:DCOILWTICO",
+        "title": "WTI Cushing spot price",
+        "domain": "Energy",
+        "family": "volatility_analog",
+        "version": "specialists-v1",
+        "frequency": "weekday",
+        "target_date": "2027-01-01",
+        "threshold": 80.9,
+        "threshold_date": "2026-12-29",
+        "unit": "USD/bbl",
+        "issued_at": "2026-12-31T07:26:48Z",
+        "source_hash": "39f01adee84829fc36ef21711d9c5bd764d458010fcdd25e14c2323ca096543f",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+        "p": 0.5470085470085471,
+        "baseline_p": 0.5249094202898551,
+        "point": 81.0824895166027,
+        "low": 78.16921170715248,
+        "high": 83.80159703963386,
+        "support": 700,
+        "baseline_support": 2206,
+        "method": "Volatility-regime-scaled historical horizon moves",
+        "lag": 3
+      },
+      {
+        "id": "specialists-v1:Coinbase Exchange:btc:2027-01-01",
+        "stream": "Coinbase Exchange:btc",
+        "title": "BTC-USD daily close",
+        "domain": "Financial",
+        "family": "volatility_analog",
+        "version": "specialists-v1",
+        "frequency": "daily",
+        "target_date": "2027-01-01",
+        "threshold": 49949.03,
+        "threshold_date": "2026-12-30",
+        "unit": "USD",
+        "issued_at": "2026-12-31T07:26:48Z",
+        "source_hash": "90bdbf00bf3a17b43ca61dc3e8349636f99491358884e2789c397f8c84fdec7d",
+        "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+        "p": 0.47962382445141066,
+        "baseline_p": 0.46418338108882523,
+        "point": 49773.662369249985,
+        "low": 46829.94264021821,
+        "high": 52531.45363131661,
+        "support": 317,
+        "baseline_support": 347,
+        "method": "Volatility-regime-scaled historical horizon moves",
+        "lag": 2
+      },
+      {
+        "id": "specialists-v1:USGS:quakes:2027-01-01",
+        "stream": "USGS:quakes",
+        "title": "Global M4.5+ earthquake count",
+        "domain": "Earth",
+        "family": "count_predictive",
+        "version": "specialists-v1",
+        "frequency": "daily",
+        "target_date": "2027-01-01",
+        "threshold": 11.0,
+        "threshold_date": "2026-12-30",
+        "unit": "events/day",
+        "issued_at": "2026-12-31T07:26:48Z",
+        "source_hash": "087582e34fa3f8e869159a5b82cdeb10d1d0496d349cde7c54450bcfa386c6f4",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
+        "p": 0.7085828343313373,
+        "baseline_p": 0.4642857142857143,
+        "point": 14.0,
+        "low": 9.0,
+        "high": 19.0,
+        "support": 21,
+        "baseline_support": 26,
+        "method": "Overdispersed Gamma-Poisson predictive count model (21-day window)",
+        "lag": 2
+      }
+    ],
+    "specialist_market": [],
+    "specialist_skipped": [
+      {
+        "stream": "GDELT:coverage",
+        "reason": "Source unavailable or stale"
+      }
+    ],
+    "performance": {
+      "paired_reference_class": {
+        "locked": 66,
+        "metrics": {
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        }
+      },
+      "native_reference_class": {
+        "locked": 13,
+        "metrics": {
+          "n": 6,
+          "brier": 0.27440076873235414,
+          "benchmark_brier": 0.25,
+          "brier_difference": 0.02440076873235414,
+          "brier_skill": -0.09760307492941656,
+          "log_loss": 0.7426347943094179,
+          "benchmark_log_loss": 0.6931471805599453,
+          "interval_coverage": null,
+          "interval_n": 0
+        }
+      },
+      "native_specialists": {
+        "locked": 18,
+        "metrics": {
+          "n": 8,
+          "brier": 0.2171765086930463,
+          "benchmark_brier": 0.25378484161761095,
+          "brier_difference": -0.03660833292456464,
+          "brier_skill": 0.14424948586852193,
+          "log_loss": 0.6108236465066929,
+          "benchmark_log_loss": 0.7010816077626295,
+          "interval_coverage": 0.625,
+          "interval_n": 8
+        }
+      },
+      "market_specialists": {
+        "locked": 2,
+        "metrics": {
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        }
+      }
+    }
+  },
+  "editions": [
+    {
+      "date": "2026-12-31",
+      "published_at": "2026-12-31T07:26:48Z",
+      "operational": 7,
+      "specialists": 6,
+      "markets_compared": 23
+    },
+    {
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T07:22:16Z",
+      "operational": 8,
+      "specialists": 6,
+      "markets_compared": 23
+    },
+    {
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:17:43Z",
+      "operational": 8,
+      "specialists": 6,
+      "markets_compared": 23
+    },
+    {
+      "date": "2026-12-28",
+      "published_at": "2026-12-28T07:28:23Z",
+      "operational": 8,
+      "specialists": 6,
+      "markets_compared": 22
+    },
+    {
+      "date": "2026-12-27",
+      "published_at": "2026-12-27T21:57:54Z",
+      "operational": 8,
+      "specialists": 6,
+      "markets_compared": 24
+    }
+  ],
+  "specialists": {
+    "active": [
+      {
+        "id": "specialists-v1:FRED:ICSA:2027-01-02",
+        "stream": "FRED:ICSA",
+        "title": "US initial jobless claims",
+        "domain": "Economy",
+        "family": "claims_ar",
+        "version": "specialists-v1",
+        "frequency": "weekly",
+        "target_date": "2027-01-02",
+        "threshold": 181000.0,
+        "threshold_date": "2026-12-19",
+        "unit": "claims",
+        "issued_at": "2026-12-27T21:57:54Z",
+        "source_hash": "14fcd881f3c8f428de02d030afe765d95dd4e9e49474b94006485d008c06c8d9",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+        "p": 0.7786885245901639,
+        "baseline_p": 0.43340857787810383,
+        "point": 188405.92175039498,
+        "low": 177343.91115007843,
+        "high": 201105.48519412102,
+        "support": 120,
+        "baseline_support": 884,
+        "method": "Shrunk autoregressive level with rolling-origin residuals",
+        "lag": 2
+      },
+      {
+        "id": "specialists-v1:FRED:CPIAUCSL:2027-01-01",
+        "stream": "FRED:CPIAUCSL",
+        "title": "US consumer price index (seasonally adjusted)",
+        "domain": "Economy",
+        "family": "inflation_drift",
+        "version": "specialists-v1",
+        "frequency": "monthly",
+        "target_date": "2027-01-01",
+        "threshold": 337.196,
+        "threshold_date": "2026-11-01",
+        "unit": "index",
+        "issued_at": "2026-12-27T21:57:54Z",
+        "source_hash": "14fcd881f3c8f428de02d030afe765d95dd4e9e49474b94006485d008c06c8d9",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+        "p": 0.9344262295081968,
+        "baseline_p": 0.8606965174129353,
+        "point": 339.4006024492306,
+        "low": 337.91356144169214,
+        "high": 341.3517758313372,
+        "support": 120,
+        "baseline_support": 199,
+        "method": "Robust monthly log-drift plus rolling-origin forecast residuals",
+        "lag": 2
+      },
+      {
+        "id": "specialists-v1:EIA:stocks:2027-01-01",
+        "stream": "EIA:stocks",
+        "title": "US commercial crude stocks",
+        "domain": "Energy",
+        "family": "inventory_seasonal",
+        "version": "specialists-v1",
+        "frequency": "weekly",
+        "target_date": "2027-01-01",
+        "threshold": 423309.0,
+        "threshold_date": "2026-12-18",
+        "unit": "thousand barrels",
+        "issued_at": "2026-12-27T21:57:54Z",
+        "source_hash": "2e06460eb7c2c02779823645cbf09e6dcdfb38006b553b9f6d87fa25660a5a5d",
+        "source_url": "https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls",
+        "p": 0.3181818181818182,
+        "baseline_p": 0.48214285714285715,
+        "point": 421061.0,
+        "low": 415047.2,
+        "high": 428316.8,
+        "support": 42,
+        "baseline_support": 278,
+        "method": "Horizon-matched seasonal inventory deltas (±4 calendar weeks)",
+        "lag": 2
+      },
+      {
+        "id": "specialists-v1:FRED:DCOILWTICO:2027-01-01",
+        "stream": "FRED:DCOILWTICO",
+        "title": "WTI Cushing spot price",
+        "domain": "Energy",
+        "family": "volatility_analog",
+        "version": "specialists-v1",
+        "frequency": "weekday",
+        "target_date": "2027-01-01",
+        "threshold": 80.9,
+        "threshold_date": "2026-12-29",
+        "unit": "USD/bbl",
+        "issued_at": "2026-12-31T07:26:48Z",
+        "source_hash": "39f01adee84829fc36ef21711d9c5bd764d458010fcdd25e14c2323ca096543f",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+        "p": 0.5470085470085471,
+        "baseline_p": 0.5249094202898551,
+        "point": 81.0824895166027,
+        "low": 78.16921170715248,
+        "high": 83.80159703963386,
+        "support": 700,
+        "baseline_support": 2206,
+        "method": "Volatility-regime-scaled historical horizon moves",
+        "lag": 3
+      },
+      {
+        "id": "specialists-v1:Coinbase Exchange:btc:2027-01-01",
+        "stream": "Coinbase Exchange:btc",
+        "title": "BTC-USD daily close",
+        "domain": "Financial",
+        "family": "volatility_analog",
+        "version": "specialists-v1",
+        "frequency": "daily",
+        "target_date": "2027-01-01",
+        "threshold": 49949.03,
+        "threshold_date": "2026-12-30",
+        "unit": "USD",
+        "issued_at": "2026-12-31T07:26:48Z",
+        "source_hash": "90bdbf00bf3a17b43ca61dc3e8349636f99491358884e2789c397f8c84fdec7d",
+        "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400",
+        "p": 0.47962382445141066,
+        "baseline_p": 0.46418338108882523,
+        "point": 49773.662369249985,
+        "low": 46829.94264021821,
+        "high": 52531.45363131661,
+        "support": 317,
+        "baseline_support": 347,
+        "method": "Volatility-regime-scaled historical horizon moves",
+        "lag": 2
+      },
+      {
+        "id": "specialists-v1:USGS:quakes:2027-01-01",
+        "stream": "USGS:quakes",
+        "title": "Global M4.5+ earthquake count",
+        "domain": "Earth",
+        "family": "count_predictive",
+        "version": "specialists-v1",
+        "frequency": "daily",
+        "target_date": "2027-01-01",
+        "threshold": 11.0,
+        "threshold_date": "2026-12-30",
+        "unit": "events/day",
+        "issued_at": "2026-12-31T07:26:48Z",
+        "source_hash": "087582e34fa3f8e869159a5b82cdeb10d1d0496d349cde7c54450bcfa386c6f4",
+        "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson",
+        "p": 0.7085828343313373,
+        "baseline_p": 0.4642857142857143,
+        "point": 14.0,
+        "low": 9.0,
+        "high": 19.0,
+        "support": 21,
+        "baseline_support": 26,
+        "method": "Overdispersed Gamma-Poisson predictive count model (21-day window)",
+        "lag": 2
+      }
+    ],
+    "skipped": [
+      {
+        "stream": "GDELT:coverage",
+        "reason": "Source unavailable or stale"
+      }
+    ],
+    "locked": 18,
+    "settled": 8
+  },
+  "market_specialists": {
+    "active": [],
+    "skipped": [],
+    "locked": 2,
+    "settled": 0
+  },
+  "performance": {
+    "paired_reference_class": {
+      "locked": 66,
+      "pending": 66,
+      "excluded": 0,
+      "metrics": {
+        "n": 0,
+        "brier": null,
+        "benchmark_brier": null,
+        "brier_difference": null,
+        "brier_skill": null,
+        "log_loss": null,
+        "benchmark_log_loss": null,
+        "interval_coverage": null,
+        "interval_n": 0
+      },
+      "groups": {
+        "Economy": {
+          "locked": 30,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "Energy": {
+          "locked": 20,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "Technology": {
+          "locked": 11,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "Trade": {
+          "locked": 5,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        }
+      },
+      "calibration": {
+        "model": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          }
+        ],
+        "benchmark": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          }
+        ]
+      },
+      "cumulative": [],
+      "recent": []
+    },
+    "native_reference_class": {
+      "locked": 13,
+      "pending": 7,
+      "excluded": 0,
+      "metrics": {
+        "n": 6,
+        "brier": 0.27440076873235414,
+        "benchmark_brier": 0.25,
+        "brier_difference": 0.02440076873235414,
+        "brier_skill": -0.09760307492941656,
+        "log_loss": 0.7426347943094179,
+        "benchmark_log_loss": 0.6931471805599453,
+        "interval_coverage": null,
+        "interval_n": 0
+      },
+      "groups": {
+        "Coinbase Exchange:btc": {
+          "locked": 5,
+          "n": 3,
+          "brier": 0.28669220585819527,
+          "benchmark_brier": 0.25,
+          "brier_difference": 0.03669220585819527,
+          "brier_skill": -0.14676882343278108,
+          "log_loss": 0.7670560826944085,
+          "benchmark_log_loss": 0.6931471805599453,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "EIA:stocks": {
+          "locked": 1,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "FRED:CPIAUCSL": {
+          "locked": 1,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "FRED:ICSA": {
+          "locked": 1,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "USGS:quakes": {
+          "locked": 5,
+          "n": 3,
+          "brier": 0.262109331606513,
+          "benchmark_brier": 0.25,
+          "brier_difference": 0.012109331606513007,
+          "brier_skill": -0.04843732642605203,
+          "log_loss": 0.7182135059244272,
+          "benchmark_log_loss": 0.6931471805599453,
+          "interval_coverage": null,
+          "interval_n": 0
+        }
+      },
+      "calibration": {
+        "model": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 6,
+            "mean_probability": 0.49544715072490614,
+            "observed_rate": 0.3333333333333333
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          }
+        ],
+        "benchmark": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 6,
+            "mean_probability": 0.5,
+            "observed_rate": 0.3333333333333333
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          }
+        ]
+      },
+      "cumulative": [
+        {
+          "n": 1,
+          "observed_at": "2026-12-29T00:17:43Z",
+          "brier": 0.3299737841246401,
+          "benchmark_brier": 0.25
+        },
+        {
+          "n": 2,
+          "observed_at": "2026-12-29T00:17:43Z",
+          "brier": 0.34440295084120354,
+          "benchmark_brier": 0.25
+        },
+        {
+          "n": 3,
+          "observed_at": "2026-12-30T07:22:16Z",
+          "brier": 0.3305356120294281,
+          "benchmark_brier": 0.25
+        },
+        {
+          "n": 4,
+          "observed_at": "2026-12-30T07:22:16Z",
+          "brier": 0.296645173349951,
+          "benchmark_brier": 0.25
+        },
+        {
+          "n": 5,
+          "observed_at": "2026-12-31T07:26:48Z",
+          "brier": 0.28277651848877444,
+          "benchmark_brier": 0.25
+        },
+        {
+          "n": 6,
+          "observed_at": "2026-12-31T07:26:48Z",
+          "brier": 0.27440076873235414,
+          "benchmark_brier": 0.25
+        }
+      ],
+      "recent": [
+        {
+          "id": "USGS:quakes:2026-12-30",
+          "title": "Global M4.5+ earthquake count above the latest recorded value?",
+          "group": "USGS:quakes",
+          "issued_at": "2026-12-29T00:17:43Z",
+          "observed_at": "2026-12-31T07:26:48Z",
+          "p": 0.4822053711337654,
+          "benchmark": 0.5,
+          "outcome": 0,
+          "model_loss": 0.2325220199502524,
+          "benchmark_loss": 0.25,
+          "model_log": 0.6581765847076178,
+          "benchmark_log": 0.6931471805599453,
+          "interval_hit": null
+        },
+        {
+          "id": "Coinbase Exchange:btc:2026-12-30",
+          "title": "BTC-USD daily close above the latest recorded value?",
+          "group": "Coinbase Exchange:btc",
+          "issued_at": "2026-12-29T00:17:43Z",
+          "observed_at": "2026-12-31T07:26:48Z",
+          "p": 0.5232381107470225,
+          "benchmark": 0.5,
+          "outcome": 1,
+          "model_loss": 0.22730189904406836,
+          "benchmark_loss": 0.25,
+          "model_log": 0.647718639850109,
+          "benchmark_log": 0.6931471805599453,
+          "interval_hit": null
+        },
+        {
+          "id": "USGS:quakes:2026-12-29",
+          "title": "Global M4.5+ earthquake count above the latest recorded value?",
+          "group": "USGS:quakes",
+          "issued_at": "2026-12-28T07:28:23Z",
+          "observed_at": "2026-12-30T07:22:16Z",
+          "p": 0.44155844155844154,
+          "benchmark": 0.5,
+          "outcome": 0,
+          "model_loss": 0.19497385731151964,
+          "benchmark_loss": 0.25,
+          "model_log": 0.5826053061601213,
+          "benchmark_log": 0.6931471805599453,
+          "interval_hit": null
+        },
+        {
+          "id": "Coinbase Exchange:btc:2026-12-29",
+          "title": "BTC-USD daily close above the latest recorded value?",
+          "group": "Coinbase Exchange:btc",
+          "issued_at": "2026-12-28T07:28:23Z",
+          "observed_at": "2026-12-30T07:22:16Z",
+          "p": 0.5502735087262308,
+          "benchmark": 0.5,
+          "outcome": 0,
+          "model_loss": 0.30280093440587724,
+          "benchmark_loss": 0.25,
+          "model_log": 0.7991156781707508,
+          "benchmark_log": 0.6931471805599453,
+          "interval_hit": null
+        },
+        {
+          "id": "USGS:quakes:2026-12-28",
+          "title": "Global M4.5+ earthquake count above the latest recorded value?",
+          "group": "USGS:quakes",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2026-12-29T00:17:43Z",
+          "p": 0.400974025974026,
+          "benchmark": 0.5,
+          "outcome": 1,
+          "model_loss": 0.3588321175577669,
+          "benchmark_loss": 0.25,
+          "model_log": 0.9138586269055425,
+          "benchmark_log": 0.6931471805599453,
+          "interval_hit": null
+        },
+        {
+          "id": "Coinbase Exchange:btc:2026-12-28",
+          "title": "BTC-USD daily close above the latest recorded value?",
+          "group": "Coinbase Exchange:btc",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2026-12-29T00:17:43Z",
+          "p": 0.5744334462099505,
+          "benchmark": 0.5,
+          "outcome": 0,
+          "model_loss": 0.3299737841246401,
+          "benchmark_loss": 0.25,
+          "model_log": 0.854333930062366,
+          "benchmark_log": 0.6931471805599453,
+          "interval_hit": null
+        }
+      ]
+    },
+    "native_specialists": {
+      "locked": 18,
+      "pending": 10,
+      "excluded": 0,
+      "metrics": {
+        "n": 8,
+        "brier": 0.2171765086930463,
+        "benchmark_brier": 0.25378484161761095,
+        "brier_difference": -0.03660833292456464,
+        "brier_skill": 0.14424948586852193,
+        "log_loss": 0.6108236465066929,
+        "benchmark_log_loss": 0.7010816077626295,
+        "interval_coverage": 0.625,
+        "interval_n": 8
+      },
+      "groups": {
+        "Coinbase Exchange:btc": {
+          "locked": 5,
+          "n": 3,
+          "brier": 0.2457195454709237,
+          "benchmark_brier": 0.24125965030391106,
+          "brier_difference": 0.004459895167012645,
+          "brier_skill": -0.01848587263305146,
+          "log_loss": 0.6845865084170445,
+          "benchmark_log_loss": 0.6756520370183434,
+          "interval_coverage": 1.0,
+          "interval_n": 3
+        },
+        "EIA:stocks": {
+          "locked": 1,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "FRED:CPIAUCSL": {
+          "locked": 1,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "FRED:DCOILWTICO": {
+          "locked": 5,
+          "n": 2,
+          "brier": 0.25862817671934485,
+          "benchmark_brier": 0.2693213195860058,
+          "brier_difference": -0.010693142866660954,
+          "brier_skill": 0.0397040341369862,
+          "log_loss": 0.7104057904694117,
+          "benchmark_log_loss": 0.7318087083303779,
+          "interval_coverage": 0.0,
+          "interval_n": 2
+        },
+        "FRED:ICSA": {
+          "locked": 1,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        },
+        "USGS:quakes": {
+          "locked": 5,
+          "n": 3,
+          "brier": 0.1609990265643032,
+          "benchmark_brier": 0.255952380952381,
+          "brier_difference": -0.09495335438807778,
+          "brier_skill": 0.37098054737667596,
+          "log_loss": 0.4706726886211953,
+          "benchmark_log_loss": 0.7060264447950834,
+          "interval_coverage": 0.6666666666666666,
+          "interval_n": 3
+        }
+      },
+      "calibration": {
+        "model": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 1,
+            "mean_probability": 0.13672654690618763,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 5,
+            "mean_probability": 0.49119309808964984,
+            "observed_rate": 0.2
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 1,
+            "mean_probability": 0.6596806387225549,
+            "observed_rate": 0.0
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 1,
+            "mean_probability": 0.8293413173652695,
+            "observed_rate": 1.0
+          }
+        ],
+        "benchmark": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 1,
+            "mean_probability": 0.39285714285714285,
+            "observed_rate": 1.0
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 7,
+            "mean_probability": 0.47476124205878384,
+            "observed_rate": 0.14285714285714285
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          }
+        ]
+      },
+      "cumulative": [
+        {
+          "n": 1,
+          "observed_at": "2026-12-29T00:17:43Z",
+          "brier": 0.2330558858501784,
+          "benchmark_brier": 0.21813449807472846
+        },
+        {
+          "n": 2,
+          "observed_at": "2026-12-29T00:17:43Z",
+          "brier": 0.13109013590440002,
+          "benchmark_brier": 0.2933784735271602
+        },
+        {
+          "n": 3,
+          "observed_at": "2026-12-30T07:22:16Z",
+          "brier": 0.16407309493006586,
+          "benchmark_brier": 0.26740771944445796
+        },
+        {
+          "n": 4,
+          "observed_at": "2026-12-30T07:22:16Z",
+          "brier": 0.1277283583547719,
+          "benchmark_brier": 0.24647415693028224
+        },
+        {
+          "n": 5,
+          "observed_at": "2026-12-30T19:56:05Z",
+          "brier": 0.1544878627781674,
+          "benchmark_brier": 0.2512620111811827
+        },
+        {
+          "n": 6,
+          "observed_at": "2026-12-30T19:56:05Z",
+          "brier": 0.17136163114296288,
+          "benchmark_brier": 0.25408987781552345
+        },
+        {
+          "n": 7,
+          "observed_at": "2026-12-31T07:26:48Z",
+          "brier": 0.18603336063413892,
+          "benchmark_brier": 0.259245358350156
+        },
+        {
+          "n": 8,
+          "observed_at": "2026-12-31T07:26:48Z",
+          "brier": 0.2171765086930463,
+          "benchmark_brier": 0.25378484161761095
+        }
+      ],
+      "recent": [
+        {
+          "id": "specialists-v1:USGS:quakes:2026-12-30",
+          "title": "Global M4.5+ earthquake count",
+          "group": "USGS:quakes",
+          "issued_at": "2026-12-29T00:17:43Z",
+          "observed_at": "2026-12-31T07:26:48Z",
+          "p": 0.6596806387225549,
+          "benchmark": 0.4642857142857143,
+          "outcome": 0,
+          "model_loss": 0.435178545105398,
+          "benchmark_loss": 0.21556122448979592,
+          "model_log": 1.0778708043612932,
+          "benchmark_log": 0.6241543090729939,
+          "interval_hit": true
+        },
+        {
+          "id": "specialists-v1:Coinbase Exchange:btc:2026-12-30",
+          "title": "BTC-USD daily close",
+          "group": "Coinbase Exchange:btc",
+          "issued_at": "2026-12-29T00:17:43Z",
+          "observed_at": "2026-12-31T07:26:48Z",
+          "p": 0.47648902821316613,
+          "benchmark": 0.46131805157593125,
+          "outcome": 1,
+          "model_loss": 0.2740637375811951,
+          "benchmark_loss": 0.29017824155795113,
+          "model_log": 0.7413105819385682,
+          "benchmark_log": 0.7736675572179641,
+          "interval_hit": true
+        },
+        {
+          "id": "specialists-v1:FRED:DCOILWTICO:2026-12-29",
+          "title": "WTI Cushing spot price",
+          "group": "FRED:DCOILWTICO",
+          "issued_at": "2026-12-28T07:28:23Z",
+          "observed_at": "2026-12-30T19:56:05Z",
+          "p": 0.5056980056980057,
+          "benchmark": 0.5179084967320261,
+          "outcome": 0,
+          "model_loss": 0.25573047296694024,
+          "benchmark_loss": 0.2682292109872271,
+          "model_log": 0.704608624078952,
+          "benchmark_log": 0.729621342144097,
+          "interval_hit": false
+        },
+        {
+          "id": "specialists-v1:FRED:DCOILWTICO:2026-12-28",
+          "title": "WTI Cushing spot price",
+          "group": "FRED:DCOILWTICO",
+          "issued_at": "2026-12-27T21:57:54Z",
+          "observed_at": "2026-12-30T19:56:05Z",
+          "p": 0.5113960113960114,
+          "benchmark": 0.5200129115558425,
+          "outcome": 0,
+          "model_loss": 0.26152588047174946,
+          "benchmark_loss": 0.2704134281847845,
+          "model_log": 0.7162029568598712,
+          "benchmark_log": 0.7339960745166589,
+          "interval_hit": false
+        },
+        {
+          "id": "specialists-v1:USGS:quakes:2026-12-29",
+          "title": "Global M4.5+ earthquake count",
+          "group": "USGS:quakes",
+          "issued_at": "2026-12-28T07:28:23Z",
+          "observed_at": "2026-12-30T07:22:16Z",
+          "p": 0.13672654690618763,
+          "benchmark": 0.42857142857142855,
+          "outcome": 0,
+          "model_loss": 0.018694148628889927,
+          "benchmark_loss": 0.18367346938775508,
+          "model_log": 0.14702377471293074,
+          "benchmark_log": 0.5596157879354228,
+          "interval_hit": false
+        },
+        {
+          "id": "specialists-v1:Coinbase Exchange:btc:2026-12-29",
+          "title": "BTC-USD daily close",
+          "group": "Coinbase Exchange:btc",
+          "issued_at": "2026-12-28T07:28:23Z",
+          "observed_at": "2026-12-30T07:22:16Z",
+          "p": 0.47962382445141066,
+          "benchmark": 0.46418338108882523,
+          "outcome": 0,
+          "model_loss": 0.2300390129813976,
+          "benchmark_loss": 0.21546621127905355,
+          "model_log": 0.6532033144283013,
+          "benchmark_log": 0.6239633053478405,
+          "interval_hit": true
+        },
+        {
+          "id": "specialists-v1:USGS:quakes:2026-12-28",
+          "title": "Global M4.5+ earthquake count",
+          "group": "USGS:quakes",
+          "issued_at": "2026-12-27T21:57:54Z",
+          "observed_at": "2026-12-29T00:17:43Z",
+          "p": 0.8293413173652695,
+          "benchmark": 0.39285714285714285,
+          "outcome": 1,
+          "model_loss": 0.029124385958621664,
+          "benchmark_loss": 0.3686224489795919,
+          "model_log": 0.18712348678936186,
+          "benchmark_log": 0.9343092373768334,
+          "interval_hit": true
+        },
+        {
+          "id": "specialists-v1:Coinbase Exchange:btc:2026-12-28",
+          "title": "BTC-USD daily close",
+          "group": "Coinbase Exchange:btc",
+          "issued_at": "2026-12-27T21:57:54Z",
+          "observed_at": "2026-12-29T00:17:43Z",
+          "p": 0.4827586206896552,
+          "benchmark": 0.4670487106017192,
+          "outcome": 0,
+          "model_loss": 0.2330558858501784,
+          "benchmark_loss": 0.21813449807472846,
+          "model_log": 0.6592456288842641,
+          "benchmark_log": 0.6293252484892259,
+          "interval_hit": true
+        }
+      ]
+    },
+    "market_specialists": {
+      "locked": 2,
+      "pending": 2,
+      "excluded": 0,
+      "metrics": {
+        "n": 0,
+        "brier": null,
+        "benchmark_brier": null,
+        "brier_difference": null,
+        "brier_skill": null,
+        "log_loss": null,
+        "benchmark_log_loss": null,
+        "interval_coverage": null,
+        "interval_n": 0
+      },
+      "groups": {
+        "Economy": {
+          "locked": 2,
+          "n": 0,
+          "brier": null,
+          "benchmark_brier": null,
+          "brier_difference": null,
+          "brier_skill": null,
+          "log_loss": null,
+          "benchmark_log_loss": null,
+          "interval_coverage": null,
+          "interval_n": 0
+        }
+      },
+      "calibration": {
+        "model": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          }
+        ],
+        "benchmark": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_probability": null,
+            "observed_rate": null
+          }
+        ]
+      },
+      "cumulative": [],
+      "recent": []
+    }
+  }
+}
