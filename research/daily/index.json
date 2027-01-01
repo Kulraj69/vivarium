@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-01",
+    "published_at": "2027-01-01T07:41:25Z",
+    "operational": 8,
+    "specialists": 6,
+    "markets_compared": 24
+  },
+  {
     "date": "2026-12-31",
     "published_at": "2026-12-31T07:26:48Z",
     "operational": 7,
