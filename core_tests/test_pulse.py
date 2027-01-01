@@ -228,9 +228,21 @@ class CatalogTests(unittest.TestCase):
     def test_keys_unique_and_docs_in_sync(self):
         keys = [f.key for f in catalog.registry()]
         self.assertEqual(len(keys), len(set(keys)))
-        self.assertEqual(len([f for f in catalog.registry() if f.engine == "pulse"]), 36)
+        self.assertGreaterEqual(len([f for f in catalog.registry() if f.engine == "pulse"]), 36)  # new sources welcome
         self.assertTrue(all(f.url.startswith("https://") for f in catalog.registry()))
-        self.assertEqual((ROOT / "docs" / "SOURCES.md").read_text(), catalog.markdown())
+        self.assertEqual((ROOT / "docs" / "SOURCES.md").read_text(), catalog.markdown(),
+                         "docs/SOURCES.md is out of date: run python -m rehoboam.catalog > docs/SOURCES.md")
+
+
+class BadgeTest(unittest.TestCase):
+    def test_badge_counts_fresh_feeds(self):
+        from rehoboam import pulse as p
+        feeds = {f"f{i}": {"status": "ok"} for i in range(9)}
+        self.assertEqual(p.badge(dict(feeds=feeds)), dict(schemaVersion=1, label="live sources", message="9/9 fresh",
+                                                         color="brightgreen", cacheSeconds=3600))
+        feeds["late"] = {"status": "late"}
+        self.assertEqual(p.badge(dict(feeds=feeds))["color"], "yellow")
+        self.assertEqual(p.badge(dict(feeds={}))["color"], "red")
 
 
 if __name__ == "__main__":

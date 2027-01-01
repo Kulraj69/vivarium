@@ -1,5 +1,7 @@
 # Rehoboam · The Forecast Atlas
 
+[![World mood](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FKulraj69%2Fvivarium%2Fprediction-data%2Fmood%2Fbadge.json)](https://kulraj69.github.io/vivarium/mood.html) [![Live sources](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FKulraj69%2Fvivarium%2Fforecast-data%2Fpulse-badge.json)](https://kulraj69.github.io/vivarium/#source-health) [![Open in GitHub Codespaces](https://img.shields.io/badge/Codespaces-open-24292f?logo=github)](https://codespaces.new/Kulraj69/vivarium) [![MIT licence](https://img.shields.io/badge/licence-MIT-0c6b57)](LICENSE)
+
 **What did the model predict before the data came out?** Rehoboam publishes dated forecasts for oil, jobs, geopolitical news coverage and supply chains. Each estimate stays on the record when the outcome arrives.
 
 [Open the Atlas](https://kulraj69.github.io/vivarium/) · [Explore regional trends](https://kulraj69.github.io/vivarium/trends.html) · [Follow new forecasts and results](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/atlas.atom) · [Check the ledger](https://github.com/Kulraj69/vivarium/tree/forecast-data) · [Architecture](docs/ARCHITECTURE.md) · [Methods](docs/CRISIS.md) · [Roadmap](docs/ROADMAP.md)
@@ -15,6 +17,23 @@ I built this as a side project after watching *Westworld*. I kept coming back to
 3. Choose **Follow forecasts** and paste the Atom link into your reader. The next forecast and the eventual outcome are separate entries. Polls without changes stay quiet.
 
 If you write a weekly briefing, [tell me what you would need to cite one forecast](https://github.com/Kulraj69/vivarium/issues/new?template=atlas-feedback.md). If you work on forecasting, [challenge the baseline](docs/CRISIS.md). You can also star the repo to find it again.
+
+## Use the data in one line
+
+Every number here is an open file with no key, updated by scheduled jobs: world mood by country and source, 36 live signals with full revision history, trending searches in 12 countries, and every forecast with its outcome. [Endpoints and formats](docs/API.md).
+
+```sh
+pip install "git+https://github.com/Kulraj69/vivarium#subdirectory=clients/python"
+rehoboam-data summary                      # the state of the world in three lines
+rehoboam-data rows hormuz --csv > hormuz.csv
+```
+
+```js
+import * as rd from "https://cdn.jsdelivr.net/gh/Kulraj69/vivarium@main/clients/js/rehoboam-data.mjs";
+const { overall } = await rd.mood();
+```
+
+You can put a [live card](docs/API.md#embeds) on your site with one iframe, or a [live badge](docs/API.md#live-badges) in your README. To add a feed, [add a live source](docs/ADD_A_SOURCE.md); it usually takes one line. [Show what you built](https://github.com/Kulraj69/vivarium/issues/new?template=built-with.yml) and it can be listed here. See [CONTRIBUTING](CONTRIBUTING.md) for other ways to help.
 
 ## What the Atlas measures
 

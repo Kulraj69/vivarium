@@ -1,0 +1,14 @@
+{
+  "name": "Rehoboam",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+  "postCreateCommand": "pip install --quiet -r requirements-mesa.txt -r requirements-evaluation.txt -e ./clients/python && python -m unittest discover -s core_tests",
+  "customizations": {
+    "codespaces": { "openFiles": ["docs/ADD_A_SOURCE.md", "rehoboam/catalog.py"] },
+    "vscode": { "extensions": ["ms-python.python"] }
+  },
+  "forwardPorts": [8790],
+  "portsAttributes": { "8790": { "label": "Rehoboam service" } }
+}

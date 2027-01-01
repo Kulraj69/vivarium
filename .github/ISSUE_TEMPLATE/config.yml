@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open data API
+    url: https://github.com/Kulraj69/vivarium/blob/main/docs/API.md
+    about: Endpoints, formats, client libraries, badges and embeds

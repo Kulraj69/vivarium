@@ -555,8 +555,23 @@ def shifts(report, history):
                 pending=pending, items=items[:12])
 
 
+BADGE_COLORS = dict(joy="d39a1c", sadness="3d6fb4", anger="c4402f", fear="6c4ca3", disgust="55813a",
+                    surprise="de7a33", neutral="8a8f98")  # same as demo/mood.css
+
+
+def badge(report):
+    """A shields.io endpoint badge: https://img.shields.io/endpoint?url=<raw URL of mood/badge.json>."""
+    o = report["overall"]
+    if not o.get("n"):
+        return dict(schemaVersion=1, label="world mood", message="no data this run", color="lightgrey")
+    top = o["dominant"]
+    head = "mostly neutral" if o["shares"]["neutral"] >= 0.5 else "mostly " + top
+    return dict(schemaVersion=1, label="world mood", message=f"{head} · {top} {o['shares'][top]:.0%}",
+                color=BADGE_COLORS.get(top, "8a8f98"), cacheSeconds=3600)
+
+
 def publish(root, report):
-    """Write mood/latest.json and append one line to mood/history.jsonl."""
+    """Write mood/latest.json and mood/badge.json, and append one line to mood/history.jsonl."""
     folder = Path(root) / "mood"
     folder.mkdir(parents=True, exist_ok=True)
     line = dict(t=stamp(report["checked"]), overall=report["overall"].get("shares"),
@@ -581,6 +596,7 @@ def publish(root, report):
     history = [json.loads(l) for l in history_path.read_text().splitlines() if l] if history_path.exists() else []
     report = dict(report, history=history[-HISTORY:])
     (folder / "latest.json").write_text(json.dumps(report, indent=1, sort_keys=True, allow_nan=False) + "\n")
+    (folder / "badge.json").write_text(json.dumps(badge(report), sort_keys=True) + "\n")
     return report
 
 

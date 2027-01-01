@@ -1,0 +1,27 @@
+name: Built with Rehoboam data
+description: Share a notebook, dashboard, bot, article or app that uses the open data
+title: "[Built with] "
+labels: ["built with"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does and which endpoints it uses
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: What data or format would make it better?
+  - type: checkboxes
+    id: list
+    attributes:
+      label: Showcase
+      options:
+        - label: OK to list this in the README

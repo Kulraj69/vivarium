@@ -3,7 +3,7 @@
 Each feed names its provider, parser, cadence and freshness budget. The pulse
 engine collects the feeds it owns; the stress, Earth signals and oil engines keep
 collecting theirs and are listed here so one catalog and one health view cover
-everything. `python -m rehoboam.catalog` regenerates docs/SOURCES.md.
+everything. `python -m rehoboam.catalog > docs/SOURCES.md` regenerates the source list.
 """
 from dataclasses import dataclass, field
 from urllib.parse import quote

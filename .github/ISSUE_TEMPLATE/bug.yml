@@ -1,0 +1,22 @@
+name: Something is wrong
+description: A broken page, a stale or wrong number, or a failing command
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Page, endpoint or command
+      placeholder: "https://kulraj69.github.io/vivarium/mood.html, or rehoboam-data summary"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you saw and what you expected
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When (UTC) and browser or Python version
