@@ -1,37 +1,37 @@
 {
   "schema": 1,
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/53108240204",
-  "published_at": "2027-01-01T07:41:08Z",
-  "identity": "53108240204-1",
-  "snapshots": 18,
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/53195491647",
+  "published_at": "2027-01-01T20:32:08Z",
+  "identity": "53195491647-1",
+  "snapshots": 19,
   "sources": [
     {
       "provider": "Polymarket",
       "status": "ok",
-      "retrieved_at": "2027-01-01T07:41:00Z",
+      "retrieved_at": "2027-01-01T20:32:00Z",
       "successful_queries": 13,
-      "raw_candidates": 1278,
-      "eligible": 191,
+      "raw_candidates": 1268,
+      "eligible": 200,
       "retained": 24,
       "errors": []
     },
     {
       "provider": "Kalshi",
       "status": "ok",
-      "retrieved_at": "2027-01-01T07:41:05Z",
+      "retrieved_at": "2027-01-01T20:32:04Z",
       "successful_queries": 22,
-      "raw_candidates": 666,
-      "eligible": 86,
+      "raw_candidates": 651,
+      "eligible": 83,
       "retained": 24,
       "errors": []
     },
     {
       "provider": "Manifold",
       "status": "ok",
-      "retrieved_at": "2027-01-01T07:40:58Z",
+      "retrieved_at": "2027-01-01T20:32:00Z",
       "successful_queries": 12,
-      "raw_candidates": 253,
-      "eligible": 78,
+      "raw_candidates": 251,
+      "eligible": 75,
       "retained": 24,
       "errors": []
     }
@@ -43,20 +43,20 @@
       "source_id": "609655",
       "title": "US recession by end of 2026?",
       "domain": "Economy",
-      "probability": 0.0075,
+      "probability": 0.0045,
       "basis": "Gamma YES outcome price",
-      "bid": 0.006,
-      "ask": 0.009,
-      "spread": 0.003,
-      "volume_24h": 46668.256333,
-      "liquidity": 107557.65287,
+      "bid": 0.004,
+      "ask": 0.005,
+      "spread": 0.001,
+      "volume_24h": 6634.523167,
+      "liquidity": 103987.471484,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:55Z",
+      "observed_at": "2027-01-01T20:31:55Z",
       "close_at": "2027-01-31T00:00:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/609655",
       "terms_hash": "e4c6bf7669cef4faf530689aae056864b193e40cf686631c2f552ca06d00b773",
-      "change_pp": 0.3,
-      "elapsed_hours": 11.42,
+      "change_pp": -0.3,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -130,86 +130,126 @@
         {
           "at": "2027-01-01T07:40:55Z",
           "p": 0.0075
+        },
+        {
+          "at": "2027-01-01T20:31:55Z",
+          "p": 0.0045
         }
       ]
     },
     {
-      "id": "Polymarket:8030092",
+      "id": "Polymarket:3407418",
       "provider": "Polymarket",
-      "source_id": "8030092",
-      "title": "Will China's monthly inflation increase by 0.0% in December?",
+      "source_id": "3407418",
+      "title": "US recession by end of 2027?",
       "domain": "Economy",
-      "probability": 0.295,
+      "probability": 0.265,
       "basis": "Gamma YES outcome price",
-      "bid": 0.28,
-      "ask": 0.31,
-      "spread": 0.03,
-      "volume_24h": 3926.806078,
-      "liquidity": 3050.5403,
+      "bid": 0.26,
+      "ask": 0.27,
+      "spread": 0.01,
+      "volume_24h": 4247.618262,
+      "liquidity": 27433.86689394,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:55Z",
-      "close_at": "2027-01-08T01:30:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8030092",
-      "terms_hash": "7443f6584cf2a2923838d7f7af4d3542b50f039c5da2a0f64708767560e450ce",
-      "change_pp": 2.0,
-      "elapsed_hours": 11.42,
+      "observed_at": "2027-01-01T20:31:55Z",
+      "close_at": "2027-12-31T23:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/3407418",
+      "terms_hash": "4315f8530c83891546a7145a67dc63675f043e08cf568f4fb087cf55bbcb108b",
+      "change_pp": null,
+      "elapsed_hours": null,
       "alert": false,
       "history": [
         {
-          "at": "2026-12-28T07:27:52Z",
-          "p": 0.28
-        },
-        {
-          "at": "2026-12-28T23:00:52Z",
-          "p": 0.315
-        },
-        {
-          "at": "2026-12-29T00:17:13Z",
-          "p": 0.32
-        },
-        {
-          "at": "2026-12-29T07:42:10Z",
-          "p": 0.325
-        },
-        {
-          "at": "2026-12-31T20:15:49Z",
-          "p": 0.275
-        },
-        {
-          "at": "2027-01-01T07:40:55Z",
-          "p": 0.295
+          "at": "2027-01-01T20:31:55Z",
+          "p": 0.265
         }
       ]
     },
     {
-      "id": "Polymarket:1123359",
+      "id": "Polymarket:7737802",
       "provider": "Polymarket",
-      "source_id": "1123359",
-      "title": "Will the UK’s 2026 inflation be between 3.5% and 3.9%?",
+      "source_id": "7737802",
+      "title": "Will 7 Fed rate hikes happen in 2027?",
       "domain": "Economy",
-      "probability": 0.222,
+      "probability": 0.0055,
       "basis": "Gamma YES outcome price",
-      "bid": 0.198,
-      "ask": 0.246,
-      "spread": 0.048,
-      "volume_24h": 2151.812905,
-      "liquidity": 5564.92357,
+      "bid": 0.002,
+      "ask": 0.009,
+      "spread": 0.007,
+      "volume_24h": 2231.359,
+      "liquidity": 51530.07603,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:55Z",
-      "close_at": "2027-01-21T04:59:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/1123359",
-      "terms_hash": "802def911c13d6d6de555c550ab1f30e64314be91a02f3b5e9a411ada7a2e491",
-      "change_pp": -0.65,
-      "elapsed_hours": 11.42,
+      "observed_at": "2027-01-01T20:31:55Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737802",
+      "terms_hash": "f3c18f58c51f3c7a13c49c8346c3ada96477789fa52e8a5c6353c33f0bb573d5",
+      "change_pp": null,
+      "elapsed_hours": null,
       "alert": false,
       "history": [
         {
-          "at": "2026-12-31T20:15:50Z",
-          "p": 0.2285
+          "at": "2027-01-01T20:31:55Z",
+          "p": 0.0055
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:7737798",
+      "provider": "Polymarket",
+      "source_id": "7737798",
+      "title": "Will 3 Fed rate hikes happen in 2027?",
+      "domain": "Economy",
+      "probability": 0.215,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.21,
+      "ask": 0.22,
+      "spread": 0.01,
+      "volume_24h": 1694.339029,
+      "liquidity": 117828.17844203,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:56Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737798",
+      "terms_hash": "aa74360369dfb2457643b92482ec84883f8966378d17fc2fea96cb185f463637",
+      "change_pp": 0.5,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2027-01-01T07:40:56Z",
+          "p": 0.21
         },
         {
-          "at": "2027-01-01T07:40:55Z",
-          "p": 0.222
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.215
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:7737803",
+      "provider": "Polymarket",
+      "source_id": "7737803",
+      "title": "Will 8 or more Fed rate hikes happen in 2027?",
+      "domain": "Economy",
+      "probability": 0.0025,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.002,
+      "ask": 0.003,
+      "spread": 0.001,
+      "volume_24h": 1345.005,
+      "liquidity": 28050.92983,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:56Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737803",
+      "terms_hash": "909d416fae62323f1d0e4b48938843dd8074f37bd11fda316633961981db7bbf",
+      "change_pp": null,
+      "elapsed_hours": null,
+      "alert": false,
+      "history": [
+        {
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.0025
         }
       ]
     },
@@ -224,76 +264,56 @@
       "bid": 0.17,
       "ask": 0.21,
       "spread": 0.04,
-      "volume_24h": 1304.41,
-      "liquidity": 3683.0366,
+      "volume_24h": 1237.1,
+      "liquidity": 5541.2251,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:55Z",
+      "observed_at": "2027-01-01T20:31:56Z",
       "close_at": "2027-04-29T03:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/8096710",
       "terms_hash": "1b8917bf5be0356be165fcf89976e1da1c15ab35d490af015e255095525426a5",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
           "at": "2027-01-01T07:40:55Z",
           "p": 0.19
+        },
+        {
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.19
         }
       ]
     },
     {
-      "id": "Polymarket:7737799",
+      "id": "Polymarket:8031339",
       "provider": "Polymarket",
-      "source_id": "7737799",
-      "title": "Will 4 Fed rate hikes happen in 2027?",
-      "domain": "Economy",
-      "probability": 0.059,
+      "source_id": "8031339",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $120 in January?",
+      "domain": "Energy",
+      "probability": 0.083,
       "basis": "Gamma YES outcome price",
-      "bid": 0.039,
-      "ask": 0.079,
-      "spread": 0.04,
-      "volume_24h": 1297.151235,
-      "liquidity": 50372.13844,
+      "bid": 0.042,
+      "ask": 0.124,
+      "spread": 0.082,
+      "volume_24h": 29686.981119,
+      "liquidity": 15346.763386012,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:55Z",
-      "close_at": "2028-01-01T04:59:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/7737799",
-      "terms_hash": "d6660442ad2945c47c987696e745ca606738aa7ad8815bd6cb9f9d2097141c1f",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "observed_at": "2027-01-01T20:31:56Z",
+      "close_at": "2027-01-29T22:00:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031339",
+      "terms_hash": "9c713ab2d823ed57b51e1608b9ae21f4a86d6481e63136a3a01ec4b8ced06f4c",
+      "change_pp": 5.55,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
-          "at": "2027-01-01T07:40:55Z",
-          "p": 0.059
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:7737798",
-      "provider": "Polymarket",
-      "source_id": "7737798",
-      "title": "Will 3 Fed rate hikes happen in 2027?",
-      "domain": "Economy",
-      "probability": 0.21,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.2,
-      "ask": 0.22,
-      "spread": 0.02,
-      "volume_24h": 1238.76736,
-      "liquidity": 69514.5213451,
-      "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:56Z",
-      "close_at": "2028-01-01T04:59:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/7737798",
-      "terms_hash": "aa74360369dfb2457643b92482ec84883f8966378d17fc2fea96cb185f463637",
-      "change_pp": null,
-      "elapsed_hours": null,
-      "alert": false,
-      "history": [
+          "at": "2027-01-01T07:40:58Z",
+          "p": 0.0275
+        },
         {
-          "at": "2027-01-01T07:40:56Z",
-          "p": 0.21
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.083
         }
       ]
     },
@@ -303,20 +323,20 @@
       "source_id": "5426238",
       "title": "Will Crude Oil reach a new all-time high by March 31, 2027?",
       "domain": "Energy",
-      "probability": 0.07,
+      "probability": 0.055,
       "basis": "Gamma YES outcome price",
-      "bid": 0.06,
-      "ask": 0.08,
-      "spread": 0.02,
-      "volume_24h": 39009.50751,
-      "liquidity": 85715.68186568,
+      "bid": 0.05,
+      "ask": 0.06,
+      "spread": 0.01,
+      "volume_24h": 27115.825896,
+      "liquidity": 127321.26436568,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:56Z",
+      "observed_at": "2027-01-01T20:31:56Z",
       "close_at": "2027-04-01T03:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/5426238",
       "terms_hash": "e4bc8cdbc7973578b5bb5e85e2b7586291766dcbab878176b9c0c5207ea5abf7",
-      "change_pp": 0.5,
-      "elapsed_hours": 11.42,
+      "change_pp": -1.5,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -362,6 +382,74 @@
         {
           "at": "2027-01-01T07:40:56Z",
           "p": 0.07
+        },
+        {
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.055
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:8031338",
+      "provider": "Polymarket",
+      "source_id": "8031338",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $130 in January?",
+      "domain": "Energy",
+      "probability": 0.034,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.022,
+      "ask": 0.046,
+      "spread": 0.024,
+      "volume_24h": 13202.525516,
+      "liquidity": 14826.03772,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:57Z",
+      "close_at": "2027-01-29T22:00:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031338",
+      "terms_hash": "d89d13fc4b979e34ea66981b28e3d2e9ae098ac42da26c309eeb6b2dfa5f2db3",
+      "change_pp": 1.1,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-31T20:15:54Z",
+          "p": 0.0515
+        },
+        {
+          "at": "2027-01-01T07:40:56Z",
+          "p": 0.023
+        },
+        {
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.034
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:8039582",
+      "provider": "Polymarket",
+      "source_id": "8039582",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in January?",
+      "domain": "Energy",
+      "probability": 0.72,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.71,
+      "ask": 0.73,
+      "spread": 0.02,
+      "volume_24h": 7878.029765,
+      "liquidity": 15729.45385854,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:57Z",
+      "close_at": "2027-01-29T22:00:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8039582",
+      "terms_hash": "0bd8394c99f8dcd7312e846c729adab237682636ae3a19598aaa84b8aabd9d27",
+      "change_pp": null,
+      "elapsed_hours": null,
+      "alert": false,
+      "history": [
+        {
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.72
         }
       ]
     },
@@ -371,20 +459,20 @@
       "source_id": "7547625",
       "title": "Will Crude Oil reach a new all-time high by June 30, 2027?",
       "domain": "Energy",
-      "probability": 0.12,
+      "probability": 0.115,
       "basis": "Gamma YES outcome price",
-      "bid": 0.11,
+      "bid": 0.1,
       "ask": 0.13,
-      "spread": 0.02,
-      "volume_24h": 13031.195192,
-      "liquidity": 40194.6782,
+      "spread": 0.03,
+      "volume_24h": 9124.302117,
+      "liquidity": 64951.3815,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:56Z",
+      "observed_at": "2027-01-01T20:31:57Z",
       "close_at": "2027-07-01T03:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7547625",
       "terms_hash": "5b568bcc4b88db42ede445e92ef47513a4517fcb59a274f1934f623bb0815b5e",
-      "change_pp": 3.0,
-      "elapsed_hours": 11.42,
+      "change_pp": -0.5,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -398,38 +486,10 @@
         {
           "at": "2027-01-01T07:40:56Z",
           "p": 0.12
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:8031338",
-      "provider": "Polymarket",
-      "source_id": "8031338",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $130 in January?",
-      "domain": "Energy",
-      "probability": 0.023,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.013,
-      "ask": 0.033,
-      "spread": 0.02,
-      "volume_24h": 7367.722723,
-      "liquidity": 13426.971486016,
-      "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:56Z",
-      "close_at": "2027-01-29T22:00:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8031338",
-      "terms_hash": "d89d13fc4b979e34ea66981b28e3d2e9ae098ac42da26c309eeb6b2dfa5f2db3",
-      "change_pp": -2.85,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-31T20:15:54Z",
-          "p": 0.0515
         },
         {
-          "at": "2027-01-01T07:40:56Z",
-          "p": 0.023
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.115
         }
       ]
     },
@@ -439,20 +499,20 @@
       "source_id": "7547642",
       "title": "Will Crude Oil reach a new all-time high by December 31, 2027?",
       "domain": "Energy",
-      "probability": 0.24,
+      "probability": 0.22,
       "basis": "Gamma YES outcome price",
-      "bid": 0.19,
-      "ask": 0.29,
-      "spread": 0.1,
-      "volume_24h": 6186.117035,
-      "liquidity": 53787.89042349,
+      "bid": 0.21,
+      "ask": 0.23,
+      "spread": 0.02,
+      "volume_24h": 6701.542476,
+      "liquidity": 81269.48252349,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:57Z",
+      "observed_at": "2027-01-01T20:31:57Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7547642",
       "terms_hash": "ee6355500b5c95b0bfd8e1b538b9e189de9ae6b91c54d2cdd03951178b1f9019",
-      "change_pp": null,
-      "elapsed_hours": 59.19,
+      "change_pp": -2.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -506,70 +566,10 @@
         {
           "at": "2027-01-01T07:40:57Z",
           "p": 0.24
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:8031336",
-      "provider": "Polymarket",
-      "source_id": "8031336",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $150 in January?",
-      "domain": "Energy",
-      "probability": 0.014,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.01,
-      "ask": 0.018,
-      "spread": 0.008,
-      "volume_24h": 5230.668527,
-      "liquidity": 22127.94419017,
-      "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:57Z",
-      "close_at": "2027-01-29T22:00:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8031336",
-      "terms_hash": "d76488ab2abcc94537b34e4e0a0805893148bbf34be252236e2892dffd4ab438",
-      "change_pp": -0.45,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-31T07:26:09Z",
-          "p": 0.0175
         },
         {
-          "at": "2026-12-31T20:15:50Z",
-          "p": 0.0185
-        },
-        {
-          "at": "2027-01-01T07:40:57Z",
-          "p": 0.014
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:8039589",
-      "provider": "Polymarket",
-      "source_id": "8039589",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in January?",
-      "domain": "Energy",
-      "probability": 0.11,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.081,
-      "ask": 0.139,
-      "spread": 0.058,
-      "volume_24h": 4501.216325,
-      "liquidity": 10599.68452704,
-      "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:57Z",
-      "close_at": "2027-01-29T22:00:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8039589",
-      "terms_hash": "c222ef2ada5c75a6b114e5fdb617477c76bc07e675f03896f579173d7f0ef5d1",
-      "change_pp": null,
-      "elapsed_hours": null,
-      "alert": false,
-      "history": [
-        {
-          "at": "2027-01-01T07:40:57Z",
-          "p": 0.11
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.22
         }
       ]
     },
@@ -579,20 +579,20 @@
       "source_id": "7126246",
       "title": "US-Canada deal to cut Section 338 tariffs by December 30, 2027?",
       "domain": "Trade",
-      "probability": 0.755,
+      "probability": 0.745,
       "basis": "Gamma YES outcome price",
-      "bid": 0.75,
-      "ask": 0.76,
+      "bid": 0.74,
+      "ask": 0.75,
       "spread": 0.01,
       "volume_24h": null,
-      "liquidity": 18643.787,
+      "liquidity": 12510.2012,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:57Z",
+      "observed_at": "2027-01-01T20:31:58Z",
       "close_at": "2027-12-31T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7126246",
       "terms_hash": "bbbe24e16e4f23e9aab0ab5c93fddffea721ed9fdf54b65856321281bf60c745",
-      "change_pp": 2.5,
-      "elapsed_hours": 11.42,
+      "change_pp": -1.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -666,6 +666,10 @@
         {
           "at": "2027-01-01T07:40:57Z",
           "p": 0.755
+        },
+        {
+          "at": "2027-01-01T20:31:58Z",
+          "p": 0.745
         }
       ]
     },
@@ -675,20 +679,20 @@
       "source_id": "7987396",
       "title": "Will Trump veto the chip export bill?",
       "domain": "Technology",
-      "probability": 0.0435,
+      "probability": 0.023,
       "basis": "Gamma YES outcome price",
-      "bid": 0.043,
-      "ask": 0.044,
-      "spread": 0.001,
-      "volume_24h": 50965.79656,
-      "liquidity": 44046.74576953,
+      "bid": 0.02,
+      "ask": 0.026,
+      "spread": 0.006,
+      "volume_24h": 81644.622579,
+      "liquidity": 72105.186251074,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:57Z",
+      "observed_at": "2027-01-01T20:31:58Z",
       "close_at": "2027-04-01T03:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7987396",
       "terms_hash": "3e50251d7ed6f85f7b13784dd053adee3ae2ca056ee9113c6ca63cb44ecb5104",
-      "change_pp": -2.65,
-      "elapsed_hours": 24.25,
+      "change_pp": -2.05,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -738,6 +742,78 @@
         {
           "at": "2027-01-01T07:40:57Z",
           "p": 0.0435
+        },
+        {
+          "at": "2027-01-01T20:31:58Z",
+          "p": 0.023
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:7360584",
+      "provider": "Polymarket",
+      "source_id": "7360584",
+      "title": "Google announces it has achieved AGI before 2028?",
+      "domain": "Technology",
+      "probability": 0.325,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.32,
+      "ask": 0.33,
+      "spread": 0.01,
+      "volume_24h": 588.86,
+      "liquidity": 15380.4681,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:58Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7360584",
+      "terms_hash": "2f32667438b582cf2114c3c43f0e99889a1472642c4c30057e6efcd7287de996",
+      "change_pp": -2.0,
+      "elapsed_hours": 24.27,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-26T21:56:44Z",
+          "p": 0.335
+        },
+        {
+          "at": "2026-12-26T21:58:49Z",
+          "p": 0.335
+        },
+        {
+          "at": "2026-12-27T08:39:00Z",
+          "p": 0.355
+        },
+        {
+          "at": "2026-12-27T08:41:00Z",
+          "p": 0.355
+        },
+        {
+          "at": "2026-12-27T14:00:36Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-27T21:57:32Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-27T22:40:53Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-28T07:27:56Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-30T19:55:40Z",
+          "p": 0.345
+        },
+        {
+          "at": "2026-12-31T20:15:53Z",
+          "p": 0.345
+        },
+        {
+          "at": "2027-01-01T20:31:58Z",
+          "p": 0.325
         }
       ]
     },
@@ -747,20 +823,20 @@
       "source_id": "7360583",
       "title": "Anthropic announces it has achieved AGI before 2028?",
       "domain": "Technology",
-      "probability": 0.355,
+      "probability": 0.39,
       "basis": "Gamma YES outcome price",
-      "bid": 0.35,
-      "ask": 0.36,
-      "spread": 0.01,
-      "volume_24h": 100.402399,
-      "liquidity": 20362.90856205,
+      "bid": 0.37,
+      "ask": 0.41,
+      "spread": 0.04,
+      "volume_24h": 552.282243,
+      "liquidity": 17364.74533849,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:58Z",
+      "observed_at": "2027-01-01T20:31:58Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7360583",
       "terms_hash": "68975e34d1e6a987718156c9ddad9c176979899e352083def8f2c369d8973008",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "change_pp": 3.5,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -794,6 +870,10 @@
         {
           "at": "2027-01-01T07:40:58Z",
           "p": 0.355
+        },
+        {
+          "at": "2027-01-01T20:31:58Z",
+          "p": 0.39
         }
       ]
     },
@@ -803,20 +883,20 @@
       "source_id": "7360579",
       "title": "OpenAI announces it has achieved AGI before 2028?",
       "domain": "Technology",
-      "probability": 0.415,
+      "probability": 0.405,
       "basis": "Gamma YES outcome price",
-      "bid": 0.41,
-      "ask": 0.42,
+      "bid": 0.4,
+      "ask": 0.41,
       "spread": 0.01,
-      "volume_24h": 1.666667,
-      "liquidity": 22214.5777332,
+      "volume_24h": 121.173505,
+      "liquidity": 19104.716,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:58Z",
+      "observed_at": "2027-01-01T20:31:58Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7360579",
       "terms_hash": "d9a8d8356cd99eeeb16170c9164d8610b08cbdaca783037ee7a9a793ab2539e9",
-      "change_pp": 1.0,
-      "elapsed_hours": 11.42,
+      "change_pp": -1.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -850,6 +930,10 @@
         {
           "at": "2027-01-01T07:40:58Z",
           "p": 0.415
+        },
+        {
+          "at": "2027-01-01T20:31:58Z",
+          "p": 0.405
         }
       ]
     },
@@ -865,14 +949,14 @@
       "ask": 0.1,
       "spread": 0.01,
       "volume_24h": null,
-      "liquidity": 25693.8563,
+      "liquidity": 8606.36,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:58Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7519078",
       "terms_hash": "02d85259c8880355641320e01d0ab5ff2b5acaf88790f7cbf2e96c46026ac000",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -882,34 +966,42 @@
         {
           "at": "2027-01-01T07:40:58Z",
           "p": 0.095
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.095
         }
       ]
     },
     {
-      "id": "Polymarket:8031339",
+      "id": "Polymarket:8031340",
       "provider": "Polymarket",
-      "source_id": "8031339",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $120 in January?",
+      "source_id": "8031340",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $110 in January?",
       "domain": "Energy",
-      "probability": 0.0275,
+      "probability": 0.115,
       "basis": "Gamma YES outcome price",
-      "bid": 0.016,
-      "ask": 0.039,
-      "spread": 0.023,
-      "volume_24h": 4126.804168,
-      "liquidity": 11407.268016012,
+      "bid": 0.09,
+      "ask": 0.14,
+      "spread": 0.05,
+      "volume_24h": 5989.408499,
+      "liquidity": 13775.021166,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:58Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-01-29T22:00:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8031339",
-      "terms_hash": "9c713ab2d823ed57b51e1608b9ae21f4a86d6481e63136a3a01ec4b8ced06f4c",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031340",
+      "terms_hash": "1eb3231d47bda073d1702dd859071cf2e32c1b5a181666095117deb58cb1b347",
+      "change_pp": 4.55,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
-          "at": "2027-01-01T07:40:58Z",
-          "p": 0.0275
+          "at": "2027-01-01T07:40:59Z",
+          "p": 0.0695
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.115
         }
       ]
     },
@@ -919,20 +1011,20 @@
       "source_id": "7547832",
       "title": "Will Crude Oil reach a new all-time high by September 30, 2027?",
       "domain": "Energy",
-      "probability": 0.2,
+      "probability": 0.175,
       "basis": "Gamma YES outcome price",
       "bid": 0.16,
-      "ask": 0.24,
-      "spread": 0.08,
-      "volume_24h": 3443.929916,
-      "liquidity": 47966.35919278,
+      "ask": 0.19,
+      "spread": 0.03,
+      "volume_24h": 5642.499977,
+      "liquidity": 88690.54189278,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:59Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-10-01T03:59:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/7547832",
       "terms_hash": "68e2b5c46ae57c977a83082653af57a3027382248a12b8a852287fa5597f64e5",
-      "change_pp": null,
-      "elapsed_hours": 59.19,
+      "change_pp": -2.5,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -962,6 +1054,118 @@
         {
           "at": "2027-01-01T07:40:59Z",
           "p": 0.2
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.175
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:8031336",
+      "provider": "Polymarket",
+      "source_id": "8031336",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $150 in January?",
+      "domain": "Energy",
+      "probability": 0.01,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.003,
+      "ask": 0.017,
+      "spread": 0.014,
+      "volume_24h": 5304.06431,
+      "liquidity": 26280.417485005,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:59Z",
+      "close_at": "2027-01-29T22:00:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031336",
+      "terms_hash": "d76488ab2abcc94537b34e4e0a0805893148bbf34be252236e2892dffd4ab438",
+      "change_pp": -0.4,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-31T07:26:09Z",
+          "p": 0.0175
+        },
+        {
+          "at": "2026-12-31T20:15:50Z",
+          "p": 0.0185
+        },
+        {
+          "at": "2027-01-01T07:40:57Z",
+          "p": 0.014
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.01
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:8031341",
+      "provider": "Polymarket",
+      "source_id": "8031341",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $100 in January?",
+      "domain": "Energy",
+      "probability": 0.2365,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.2,
+      "ask": 0.273,
+      "spread": 0.073,
+      "volume_24h": 3842.060088,
+      "liquidity": 7777.713233198,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:32:00Z",
+      "close_at": "2027-01-29T22:00:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031341",
+      "terms_hash": "7799725eeaf7cc7f4c713b26231f1830848bebc169b9e968562cd56c1dbea10f",
+      "change_pp": 8.85,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-31T07:26:10Z",
+          "p": 0.1915
+        },
+        {
+          "at": "2027-01-01T07:40:59Z",
+          "p": 0.148
+        },
+        {
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.2365
+        }
+      ]
+    },
+    {
+      "id": "Polymarket:8039589",
+      "provider": "Polymarket",
+      "source_id": "8039589",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in January?",
+      "domain": "Energy",
+      "probability": 0.1515,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.114,
+      "ask": 0.189,
+      "spread": 0.075,
+      "volume_24h": 3657.152665,
+      "liquidity": 13048.11862604,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:32:00Z",
+      "close_at": "2027-01-29T22:00:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8039589",
+      "terms_hash": "c222ef2ada5c75a6b114e5fdb617477c76bc07e675f03896f579173d7f0ef5d1",
+      "change_pp": 4.15,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2027-01-01T07:40:57Z",
+          "p": 0.11
+        },
+        {
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.1515
         }
       ]
     },
@@ -971,21 +1175,21 @@
       "source_id": "8039585",
       "title": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in January?",
       "domain": "Energy",
-      "probability": 0.205,
+      "probability": 0.33,
       "basis": "Gamma YES outcome price",
-      "bid": 0.16,
-      "ask": 0.25,
-      "spread": 0.09,
-      "volume_24h": 2736.521888,
-      "liquidity": 10157.2819,
+      "bid": 0.28,
+      "ask": 0.38,
+      "spread": 0.1,
+      "volume_24h": 3477.267691,
+      "liquidity": 17021.2352841,
       "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:59Z",
+      "observed_at": "2027-01-01T20:32:00Z",
       "close_at": "2027-01-29T22:00:00Z",
       "endpoint": "https://gamma-api.polymarket.com/markets/8039585",
       "terms_hash": "cfc0eb72bc747e4be43735b412f4396fc9f5ad075c56ab08e20802afecb90297",
-      "change_pp": 2.0,
-      "elapsed_hours": 35.76,
-      "alert": false,
+      "change_pp": 12.5,
+      "elapsed_hours": 12.85,
+      "alert": true,
       "history": [
         {
           "at": "2026-12-29T20:29:29Z",
@@ -998,122 +1202,10 @@
         {
           "at": "2027-01-01T07:40:59Z",
           "p": 0.205
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:8031341",
-      "provider": "Polymarket",
-      "source_id": "8031341",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $100 in January?",
-      "domain": "Energy",
-      "probability": 0.148,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.121,
-      "ask": 0.175,
-      "spread": 0.054,
-      "volume_24h": 2707.737824,
-      "liquidity": 11096.034010878,
-      "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:59Z",
-      "close_at": "2027-01-29T22:00:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8031341",
-      "terms_hash": "7799725eeaf7cc7f4c713b26231f1830848bebc169b9e968562cd56c1dbea10f",
-      "change_pp": -4.35,
-      "elapsed_hours": 24.25,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-31T07:26:10Z",
-          "p": 0.1915
         },
         {
-          "at": "2027-01-01T07:40:59Z",
-          "p": 0.148
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:8031340",
-      "provider": "Polymarket",
-      "source_id": "8031340",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $110 in January?",
-      "domain": "Energy",
-      "probability": 0.0695,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.052,
-      "ask": 0.087,
-      "spread": 0.035,
-      "volume_24h": 1351.947679,
-      "liquidity": 9739.590336,
-      "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:59Z",
-      "close_at": "2027-01-29T22:00:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8031340",
-      "terms_hash": "1eb3231d47bda073d1702dd859071cf2e32c1b5a181666095117deb58cb1b347",
-      "change_pp": null,
-      "elapsed_hours": null,
-      "alert": false,
-      "history": [
-        {
-          "at": "2027-01-01T07:40:59Z",
-          "p": 0.0695
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:8039590",
-      "provider": "Polymarket",
-      "source_id": "8039590",
-      "title": "Will WTI Crude Oil (WTI) hit (LOW) $55 in January?",
-      "domain": "Energy",
-      "probability": 0.03,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.02,
-      "ask": 0.04,
-      "spread": 0.02,
-      "volume_24h": 1194.0,
-      "liquidity": 8990.3185,
-      "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:40:59Z",
-      "close_at": "2027-01-29T22:00:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8039590",
-      "terms_hash": "319927df91282011cefae52c472d65dcd5fb2a14b08e910e5d23eb31bab702aa",
-      "change_pp": null,
-      "elapsed_hours": null,
-      "alert": false,
-      "history": [
-        {
-          "at": "2027-01-01T07:40:59Z",
-          "p": 0.03
-        }
-      ]
-    },
-    {
-      "id": "Polymarket:8096712",
-      "provider": "Polymarket",
-      "source_id": "8096712",
-      "title": "Will three people dissent the April Fed decision?",
-      "domain": "Economy",
-      "probability": 0.14,
-      "basis": "Gamma YES outcome price",
-      "bid": 0.13,
-      "ask": 0.15,
-      "spread": 0.02,
-      "volume_24h": 1176.512841,
-      "liquidity": 3319.4562,
-      "units": "USD (provider reported)",
-      "observed_at": "2027-01-01T07:41:00Z",
-      "close_at": "2027-04-29T03:59:00Z",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8096712",
-      "terms_hash": "5637881571513209d84bab2f41612bf0ce86d6589c8a56bb76bd2bb8d021e859",
-      "change_pp": null,
-      "elapsed_hours": null,
-      "alert": false,
-      "history": [
-        {
-          "at": "2027-01-01T07:41:00Z",
-          "p": 0.14
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.33
         }
       ]
     },
@@ -1123,20 +1215,20 @@
       "source_id": "KXFEDDECISION-27JAN-H25",
       "title": "Will the Federal Reserve Hike rates by 25bps at their January 2027 meeting? — Hike 25bps",
       "domain": "Economy",
-      "probability": 0.895,
+      "probability": 0.905,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.89,
-      "ask": 0.9,
+      "bid": 0.9,
+      "ask": 0.91,
       "spread": 0.01,
-      "volume_24h": 271746.34,
+      "volume_24h": 263790.24,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:00Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-01-27T18:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H25",
       "terms_hash": "360694aead2cf2c6060c7e28de0da72286f476eff8adfa90d4cfd91b5b807c4f",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "change_pp": 1.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1206,6 +1298,10 @@
         {
           "at": "2027-01-01T07:41:00Z",
           "p": 0.895
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.905
         }
       ]
     },
@@ -1220,15 +1316,15 @@
       "bid": 0.08,
       "ask": 0.09,
       "spread": 0.01,
-      "volume_24h": 125676.93,
+      "volume_24h": 167069.16,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:00Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-01-27T18:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H0",
       "terms_hash": "cc7828fd437ff1876bd84095ce0bda1903ec5a6081c851bbceb08dd8e9c7c972",
-      "change_pp": -1.0,
-      "elapsed_hours": 11.42,
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1298,6 +1394,10 @@
         {
           "at": "2027-01-01T07:41:00Z",
           "p": 0.085
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.085
         }
       ]
     },
@@ -1312,15 +1412,15 @@
       "bid": 0.01,
       "ask": 0.02,
       "spread": 0.01,
-      "volume_24h": 77628.37,
+      "volume_24h": 46526.55,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:00Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-01-27T18:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JAN-H26",
       "terms_hash": "a22a6aeab46765f2aaca49b63cda055be6179331dfe15f88735482e50776b83b",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1390,45 +1490,9 @@
         {
           "at": "2027-01-01T07:41:00Z",
           "p": 0.015
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXFEDDECISION-27MAR-H26",
-      "provider": "Kalshi",
-      "source_id": "KXFEDDECISION-27MAR-H26",
-      "title": "Will the Federal Reserve Hike rates by >25bps at their March 2027 meeting? — Hike >25bps",
-      "domain": "Economy",
-      "probability": 0.015,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.01,
-      "ask": 0.02,
-      "spread": 0.01,
-      "volume_24h": 9130.11,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:00Z",
-      "close_at": "2027-03-17T17:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-H26",
-      "terms_hash": "cddf845790748866b4e6000609235c4106246e318ad2ecd0c2ae2783a9c2157a",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-30T07:21:46Z",
-          "p": 0.015
         },
         {
-          "at": "2026-12-31T07:26:18Z",
-          "p": 0.015
-        },
-        {
-          "at": "2026-12-31T20:15:53Z",
-          "p": 0.015
-        },
-        {
-          "at": "2027-01-01T07:41:00Z",
+          "at": "2027-01-01T20:31:59Z",
           "p": 0.015
         }
       ]
@@ -1439,20 +1503,20 @@
       "source_id": "KXFEDDECISION-27MAR-H25",
       "title": "Will the Federal Reserve Hike rates by 25bps at their March 2027 meeting? — Hike 25bps",
       "domain": "Economy",
-      "probability": 0.745,
+      "probability": 0.725,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.74,
-      "ask": 0.75,
+      "bid": 0.72,
+      "ask": 0.73,
       "spread": 0.01,
-      "volume_24h": 7692.07,
+      "volume_24h": 8236.79,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:00Z",
+      "observed_at": "2027-01-01T20:32:00Z",
       "close_at": "2027-03-17T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-H25",
       "terms_hash": "80a1920857d96a9ae2186a5f0ec8bbea65ef5c760b7816990de745b1700e0f81",
-      "change_pp": 6.0,
-      "elapsed_hours": 11.42,
+      "change_pp": -2.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1518,6 +1582,10 @@
         {
           "at": "2027-01-01T07:41:00Z",
           "p": 0.745
+        },
+        {
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.725
         }
       ]
     },
@@ -1527,20 +1595,20 @@
       "source_id": "KXFEDDECISION-27MAR-H0",
       "title": "Will the Federal Reserve Hike rates by 0bps at their March 2027 meeting? — Fed maintains rate",
       "domain": "Economy",
-      "probability": 0.25,
+      "probability": 0.26,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.24,
-      "ask": 0.26,
+      "bid": 0.25,
+      "ask": 0.27,
       "spread": 0.02,
-      "volume_24h": 7606.48,
+      "volume_24h": 4310.7,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:01Z",
+      "observed_at": "2027-01-01T20:32:00Z",
       "close_at": "2027-03-17T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-H0",
       "terms_hash": "da43513ec65343318a3ac55c11a3de361a7faa3171f069d0fe12234d5178d72f",
-      "change_pp": -2.5,
-      "elapsed_hours": 11.42,
+      "change_pp": 1.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1610,6 +1678,54 @@
         {
           "at": "2027-01-01T07:41:01Z",
           "p": 0.25
+        },
+        {
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.26
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXFEDDECISION-27MAR-H26",
+      "provider": "Kalshi",
+      "source_id": "KXFEDDECISION-27MAR-H26",
+      "title": "Will the Federal Reserve Hike rates by >25bps at their March 2027 meeting? — Hike >25bps",
+      "domain": "Economy",
+      "probability": 0.015,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.01,
+      "ask": 0.02,
+      "spread": 0.01,
+      "volume_24h": 2156.57,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:00Z",
+      "close_at": "2027-03-17T17:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-H26",
+      "terms_hash": "cddf845790748866b4e6000609235c4106246e318ad2ecd0c2ae2783a9c2157a",
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-30T07:21:46Z",
+          "p": 0.015
+        },
+        {
+          "at": "2026-12-31T07:26:18Z",
+          "p": 0.015
+        },
+        {
+          "at": "2026-12-31T20:15:53Z",
+          "p": 0.015
+        },
+        {
+          "at": "2027-01-01T07:41:00Z",
+          "p": 0.015
+        },
+        {
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.015
         }
       ]
     },
@@ -1627,12 +1743,12 @@
       "volume_24h": 46.79,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:01Z",
+      "observed_at": "2027-01-01T20:32:00Z",
       "close_at": "2027-01-28T13:29:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXTARIFFREVENUE-26DEC31-T350",
       "terms_hash": "ac19697ac4b873a869e1235419b26f398bc0692b27dcc47844181246c0e4724b",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1706,6 +1822,10 @@
         {
           "at": "2027-01-01T07:41:01Z",
           "p": 0.015
+        },
+        {
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.015
         }
       ]
     },
@@ -1715,20 +1835,20 @@
       "source_id": "KXTARIFFREVENUE-26DEC31-T300",
       "title": "Will US tariff revenue for 2026 be above $300‎ billion?",
       "domain": "Trade",
-      "probability": 0.785,
+      "probability": 0.795,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.76,
+      "bid": 0.78,
       "ask": 0.81,
-      "spread": 0.05,
+      "spread": 0.03,
       "volume_24h": 0.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:01Z",
+      "observed_at": "2027-01-01T20:32:01Z",
       "close_at": "2027-01-28T13:29:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXTARIFFREVENUE-26DEC31-T300",
       "terms_hash": "bf306278cbd3f2a43c912e0d13004dba5f8288478d346c45ee90272a75f1b761",
-      "change_pp": -0.5,
-      "elapsed_hours": 11.42,
+      "change_pp": 1.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1802,6 +1922,10 @@
         {
           "at": "2027-01-01T07:41:01Z",
           "p": 0.785
+        },
+        {
+          "at": "2027-01-01T20:32:01Z",
+          "p": 0.795
         }
       ]
     },
@@ -1819,12 +1943,12 @@
       "volume_24h": 0.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:01Z",
+      "observed_at": "2027-01-01T20:32:01Z",
       "close_at": "2027-12-31T06:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXSCFI-27DEC31-T5500",
       "terms_hash": "284c92dca0f7d2d9adf93aa0580cfdd189db771c09d5c86dc888a9f5ac5d738d",
-      "change_pp": -0.5,
-      "elapsed_hours": 11.42,
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1850,6 +1974,10 @@
         {
           "at": "2027-01-01T07:41:01Z",
           "p": 0.02
+        },
+        {
+          "at": "2027-01-01T20:32:01Z",
+          "p": 0.02
         }
       ]
     },
@@ -1867,12 +1995,12 @@
       "volume_24h": 0.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:02Z",
+      "observed_at": "2027-01-01T20:32:01Z",
       "close_at": "2027-12-31T06:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXSCFI-27DEC31-T1500",
       "terms_hash": "bb55c033b7fa4049f795a6794443264e03d3ecdfc775cc1a39139edc4ec35a15",
-      "change_pp": null,
-      "elapsed_hours": 59.19,
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -1882,278 +2010,10 @@
         {
           "at": "2027-01-01T07:41:02Z",
           "p": 0.19
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXAGICO-COMP-27Q3",
-      "provider": "Kalshi",
-      "source_id": "KXAGICO-COMP-27Q3",
-      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Oct 1, 2027?",
-      "domain": "Technology",
-      "probability": 0.495,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.49,
-      "ask": 0.5,
-      "spread": 0.01,
-      "volume_24h": 3370.33,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:02Z",
-      "close_at": "2027-10-01T03:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q3",
-      "terms_hash": "7b4e5bc596035d166e19ce9d7b99efd027cdee8b4fe7f1017408e9a1e5cbff96",
-      "change_pp": -1.0,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-26T21:56:46Z",
-          "p": 0.365
         },
         {
-          "at": "2026-12-26T21:58:51Z",
-          "p": 0.365
-        },
-        {
-          "at": "2026-12-28T07:27:57Z",
-          "p": 0.415
-        },
-        {
-          "at": "2026-12-28T23:00:58Z",
-          "p": 0.415
-        },
-        {
-          "at": "2026-12-29T00:17:18Z",
-          "p": 0.415
-        },
-        {
-          "at": "2026-12-29T20:29:35Z",
-          "p": 0.445
-        },
-        {
-          "at": "2026-12-30T07:21:45Z",
-          "p": 0.455
-        },
-        {
-          "at": "2026-12-30T19:55:44Z",
-          "p": 0.475
-        },
-        {
-          "at": "2026-12-31T07:26:16Z",
-          "p": 0.485
-        },
-        {
-          "at": "2026-12-31T20:15:55Z",
-          "p": 0.505
-        },
-        {
-          "at": "2027-01-01T07:41:02Z",
-          "p": 0.495
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXAGICO-COMP-27Q2",
-      "provider": "Kalshi",
-      "source_id": "KXAGICO-COMP-27Q2",
-      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Jul 1, 2027?",
-      "domain": "Technology",
-      "probability": 0.305,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.3,
-      "ask": 0.31,
-      "spread": 0.01,
-      "volume_24h": 3274.3,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:02Z",
-      "close_at": "2027-07-01T03:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q2",
-      "terms_hash": "182dbe68b14544a00201ee47435442801e45378a8d7352f66a4a7c02b3d4a63d",
-      "change_pp": -5.0,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-26T21:56:46Z",
-          "p": 0.275
-        },
-        {
-          "at": "2026-12-27T08:39:02Z",
-          "p": 0.275
-        },
-        {
-          "at": "2026-12-27T08:41:00Z",
-          "p": 0.275
-        },
-        {
-          "at": "2026-12-27T14:00:38Z",
-          "p": 0.275
-        },
-        {
-          "at": "2026-12-27T21:57:36Z",
-          "p": 0.275
-        },
-        {
-          "at": "2026-12-27T22:40:55Z",
-          "p": 0.275
-        },
-        {
-          "at": "2026-12-28T07:27:58Z",
-          "p": 0.285
-        },
-        {
-          "at": "2026-12-28T23:00:59Z",
-          "p": 0.285
-        },
-        {
-          "at": "2026-12-29T00:17:19Z",
-          "p": 0.285
-        },
-        {
-          "at": "2026-12-29T07:42:16Z",
-          "p": 0.29
-        },
-        {
-          "at": "2026-12-29T20:29:35Z",
-          "p": 0.295
-        },
-        {
-          "at": "2026-12-30T07:21:46Z",
-          "p": 0.295
-        },
-        {
-          "at": "2026-12-30T19:55:44Z",
-          "p": 0.295
-        },
-        {
-          "at": "2026-12-31T07:26:16Z",
-          "p": 0.335
-        },
-        {
-          "at": "2026-12-31T20:15:56Z",
-          "p": 0.355
-        },
-        {
-          "at": "2027-01-01T07:41:02Z",
-          "p": 0.305
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXAGICO-COMP-27Q4",
-      "provider": "Kalshi",
-      "source_id": "KXAGICO-COMP-27Q4",
-      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Jan 1, 2028?",
-      "domain": "Technology",
-      "probability": 0.58,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.57,
-      "ask": 0.59,
-      "spread": 0.02,
-      "volume_24h": 2715.29,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:02Z",
-      "close_at": "2028-01-01T04:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q4",
-      "terms_hash": "80af34f00985f69d839008c1fabf89852d9230109897ddb8b052501b09a4cb88",
-      "change_pp": -6.5,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-26T21:56:46Z",
-          "p": 0.49
-        },
-        {
-          "at": "2026-12-27T06:38:08Z",
-          "p": 0.505
-        },
-        {
-          "at": "2026-12-27T08:39:01Z",
-          "p": 0.505
-        },
-        {
-          "at": "2026-12-27T08:41:00Z",
-          "p": 0.505
-        },
-        {
-          "at": "2026-12-27T14:00:38Z",
-          "p": 0.51
-        },
-        {
-          "at": "2026-12-27T21:57:35Z",
-          "p": 0.51
-        },
-        {
-          "at": "2026-12-27T22:40:55Z",
-          "p": 0.51
-        },
-        {
-          "at": "2026-12-28T07:27:58Z",
-          "p": 0.595
-        },
-        {
-          "at": "2026-12-28T23:00:59Z",
-          "p": 0.57
-        },
-        {
-          "at": "2026-12-29T00:17:19Z",
-          "p": 0.565
-        },
-        {
-          "at": "2026-12-29T07:42:16Z",
-          "p": 0.565
-        },
-        {
-          "at": "2026-12-29T20:29:36Z",
-          "p": 0.575
-        },
-        {
-          "at": "2026-12-30T07:21:46Z",
-          "p": 0.575
-        },
-        {
-          "at": "2026-12-31T20:15:57Z",
-          "p": 0.645
-        },
-        {
-          "at": "2027-01-01T07:41:02Z",
-          "p": 0.58
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXAGICO-COMP-28Q1",
-      "provider": "Kalshi",
-      "source_id": "KXAGICO-COMP-28Q1",
-      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Apr 1, 2028?",
-      "domain": "Technology",
-      "probability": 0.63,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.62,
-      "ask": 0.64,
-      "spread": 0.02,
-      "volume_24h": 2584.46,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:02Z",
-      "close_at": "2028-04-01T03:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-28Q1",
-      "terms_hash": "576ee82039e19f5be03f44b5d744914f99bb51ba364e60305d900812fcaf28e7",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-31T20:15:56Z",
-          "p": 0.63
-        },
-        {
-          "at": "2027-01-01T07:41:02Z",
-          "p": 0.63
+          "at": "2027-01-01T20:32:01Z",
+          "p": 0.19
         }
       ]
     },
@@ -2163,20 +2023,20 @@
       "source_id": "KXAGICO-COMP-27Q1",
       "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Apr 1, 2027?",
       "domain": "Technology",
-      "probability": 0.185,
+      "probability": 0.155,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.18,
-      "ask": 0.19,
+      "bid": 0.15,
+      "ask": 0.16,
       "spread": 0.01,
-      "volume_24h": 1492.01,
+      "volume_24h": 4336.69,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:03Z",
+      "observed_at": "2027-01-01T20:32:01Z",
       "close_at": "2027-04-01T03:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q1",
       "terms_hash": "fdc1552c21925046f8d4b8102f10ba081ca5c7243cef17a5bfc7027921a3783a",
-      "change_pp": -1.0,
-      "elapsed_hours": 11.42,
+      "change_pp": -3.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -2250,6 +2110,262 @@
         {
           "at": "2027-01-01T07:41:03Z",
           "p": 0.185
+        },
+        {
+          "at": "2027-01-01T20:32:01Z",
+          "p": 0.155
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXAGICO-COMP-27Q2",
+      "provider": "Kalshi",
+      "source_id": "KXAGICO-COMP-27Q2",
+      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Jul 1, 2027?",
+      "domain": "Technology",
+      "probability": 0.295,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.29,
+      "ask": 0.3,
+      "spread": 0.01,
+      "volume_24h": 3424.67,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:01Z",
+      "close_at": "2027-07-01T03:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q2",
+      "terms_hash": "182dbe68b14544a00201ee47435442801e45378a8d7352f66a4a7c02b3d4a63d",
+      "change_pp": -1.0,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-26T21:56:46Z",
+          "p": 0.275
+        },
+        {
+          "at": "2026-12-27T08:39:02Z",
+          "p": 0.275
+        },
+        {
+          "at": "2026-12-27T08:41:00Z",
+          "p": 0.275
+        },
+        {
+          "at": "2026-12-27T14:00:38Z",
+          "p": 0.275
+        },
+        {
+          "at": "2026-12-27T21:57:36Z",
+          "p": 0.275
+        },
+        {
+          "at": "2026-12-27T22:40:55Z",
+          "p": 0.275
+        },
+        {
+          "at": "2026-12-28T07:27:58Z",
+          "p": 0.285
+        },
+        {
+          "at": "2026-12-28T23:00:59Z",
+          "p": 0.285
+        },
+        {
+          "at": "2026-12-29T00:17:19Z",
+          "p": 0.285
+        },
+        {
+          "at": "2026-12-29T07:42:16Z",
+          "p": 0.29
+        },
+        {
+          "at": "2026-12-29T20:29:35Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-30T07:21:46Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-30T19:55:44Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-31T07:26:16Z",
+          "p": 0.335
+        },
+        {
+          "at": "2026-12-31T20:15:56Z",
+          "p": 0.355
+        },
+        {
+          "at": "2027-01-01T07:41:02Z",
+          "p": 0.305
+        },
+        {
+          "at": "2027-01-01T20:32:01Z",
+          "p": 0.295
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXAGICO-COMP-27Q3",
+      "provider": "Kalshi",
+      "source_id": "KXAGICO-COMP-27Q3",
+      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Oct 1, 2027?",
+      "domain": "Technology",
+      "probability": 0.465,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.46,
+      "ask": 0.47,
+      "spread": 0.01,
+      "volume_24h": 2532.08,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:02Z",
+      "close_at": "2027-10-01T03:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q3",
+      "terms_hash": "7b4e5bc596035d166e19ce9d7b99efd027cdee8b4fe7f1017408e9a1e5cbff96",
+      "change_pp": -3.0,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-26T21:56:46Z",
+          "p": 0.365
+        },
+        {
+          "at": "2026-12-26T21:58:51Z",
+          "p": 0.365
+        },
+        {
+          "at": "2026-12-28T07:27:57Z",
+          "p": 0.415
+        },
+        {
+          "at": "2026-12-28T23:00:58Z",
+          "p": 0.415
+        },
+        {
+          "at": "2026-12-29T00:17:18Z",
+          "p": 0.415
+        },
+        {
+          "at": "2026-12-29T20:29:35Z",
+          "p": 0.445
+        },
+        {
+          "at": "2026-12-30T07:21:45Z",
+          "p": 0.455
+        },
+        {
+          "at": "2026-12-30T19:55:44Z",
+          "p": 0.475
+        },
+        {
+          "at": "2026-12-31T07:26:16Z",
+          "p": 0.485
+        },
+        {
+          "at": "2026-12-31T20:15:55Z",
+          "p": 0.505
+        },
+        {
+          "at": "2027-01-01T07:41:02Z",
+          "p": 0.495
+        },
+        {
+          "at": "2027-01-01T20:32:02Z",
+          "p": 0.465
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXAGICO-COMP-27Q4",
+      "provider": "Kalshi",
+      "source_id": "KXAGICO-COMP-27Q4",
+      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Jan 1, 2028?",
+      "domain": "Technology",
+      "probability": 0.565,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.56,
+      "ask": 0.57,
+      "spread": 0.01,
+      "volume_24h": 2325.63,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:02Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q4",
+      "terms_hash": "80af34f00985f69d839008c1fabf89852d9230109897ddb8b052501b09a4cb88",
+      "change_pp": -1.5,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-26T21:56:46Z",
+          "p": 0.49
+        },
+        {
+          "at": "2026-12-27T06:38:08Z",
+          "p": 0.505
+        },
+        {
+          "at": "2026-12-27T08:39:01Z",
+          "p": 0.505
+        },
+        {
+          "at": "2026-12-27T08:41:00Z",
+          "p": 0.505
+        },
+        {
+          "at": "2026-12-27T14:00:38Z",
+          "p": 0.51
+        },
+        {
+          "at": "2026-12-27T21:57:35Z",
+          "p": 0.51
+        },
+        {
+          "at": "2026-12-27T22:40:55Z",
+          "p": 0.51
+        },
+        {
+          "at": "2026-12-28T07:27:58Z",
+          "p": 0.595
+        },
+        {
+          "at": "2026-12-28T23:00:59Z",
+          "p": 0.57
+        },
+        {
+          "at": "2026-12-29T00:17:19Z",
+          "p": 0.565
+        },
+        {
+          "at": "2026-12-29T07:42:16Z",
+          "p": 0.565
+        },
+        {
+          "at": "2026-12-29T20:29:36Z",
+          "p": 0.575
+        },
+        {
+          "at": "2026-12-30T07:21:46Z",
+          "p": 0.575
+        },
+        {
+          "at": "2026-12-31T20:15:57Z",
+          "p": 0.645
+        },
+        {
+          "at": "2027-01-01T07:41:02Z",
+          "p": 0.58
+        },
+        {
+          "at": "2027-01-01T20:32:02Z",
+          "p": 0.565
         }
       ]
     },
@@ -2259,20 +2375,20 @@
       "source_id": "OAIAGI-27",
       "title": "Will OpenAI announce the creation of AGI? — Before 2028",
       "domain": "Technology",
-      "probability": 0.3725,
+      "probability": 0.371,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.37,
-      "ask": 0.375,
-      "spread": 0.005,
-      "volume_24h": 382.03,
+      "bid": 0.369,
+      "ask": 0.373,
+      "spread": 0.004,
+      "volume_24h": 1213.8,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:03Z",
+      "observed_at": "2027-01-01T20:32:02Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/OAIAGI-27",
       "terms_hash": "b9647604a54b67d6728000841fe41c4db2cf77a12543b69c4276c11d009a5666",
-      "change_pp": -0.05,
-      "elapsed_hours": 11.42,
+      "change_pp": -0.15,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -2318,38 +2434,58 @@
         {
           "at": "2027-01-01T07:41:03Z",
           "p": 0.3725
+        },
+        {
+          "at": "2027-01-01T20:32:02Z",
+          "p": 0.371
         }
       ]
     },
     {
-      "id": "Kalshi:KXFEDDECISION-27JUN-H0",
+      "id": "Kalshi:KXAGICO-COMP-28Q2",
       "provider": "Kalshi",
-      "source_id": "KXFEDDECISION-27JUN-H0",
-      "title": "Will the Federal Reserve Hike rates by 0bps at their June 2027 meeting? — Fed maintains rate",
-      "domain": "Economy",
-      "probability": 0.46,
+      "source_id": "KXAGICO-COMP-28Q2",
+      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Jul 1, 2028?",
+      "domain": "Technology",
+      "probability": 0.695,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.45,
-      "ask": 0.47,
-      "spread": 0.02,
-      "volume_24h": 2211.4,
+      "bid": 0.68,
+      "ask": 0.71,
+      "spread": 0.03,
+      "volume_24h": 130.0,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:03Z",
-      "close_at": "2027-06-09T17:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JUN-H0",
-      "terms_hash": "c7baeb53ddc7fa815c01349054c0b7dc7c4a2dbbdcb4b52413939c1c8ccd4984",
-      "change_pp": -2.5,
-      "elapsed_hours": 11.42,
+      "observed_at": "2027-01-01T20:32:02Z",
+      "close_at": "2028-07-01T03:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-28Q2",
+      "terms_hash": "b15643b0f0c3b2aa857eea0b177feb608f4cbc6a77aaefeafd41cbd878c2f527",
+      "change_pp": -1.5,
+      "elapsed_hours": 24.27,
       "alert": false,
       "history": [
         {
-          "at": "2026-12-31T20:15:54Z",
-          "p": 0.485
+          "at": "2026-12-28T07:27:58Z",
+          "p": 0.655
         },
         {
-          "at": "2027-01-01T07:41:03Z",
-          "p": 0.46
+          "at": "2026-12-28T23:00:59Z",
+          "p": 0.65
+        },
+        {
+          "at": "2026-12-29T00:17:19Z",
+          "p": 0.65
+        },
+        {
+          "at": "2026-12-31T07:26:18Z",
+          "p": 0.695
+        },
+        {
+          "at": "2026-12-31T20:15:58Z",
+          "p": 0.71
+        },
+        {
+          "at": "2027-01-01T20:32:02Z",
+          "p": 0.695
         }
       ]
     },
@@ -2364,15 +2500,15 @@
       "bid": 0.02,
       "ask": 0.03,
       "spread": 0.01,
-      "volume_24h": 2020.25,
+      "volume_24h": 1870.37,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:03Z",
+      "observed_at": "2027-01-01T20:32:03Z",
       "close_at": "2027-03-17T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27MAR-C25",
       "terms_hash": "6dd49f0e4361a2eeb2371340523096c11139044ceb322bf404c02f0566fd7193",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -2438,62 +2574,294 @@
         {
           "at": "2027-01-01T07:41:03Z",
           "p": 0.025
+        },
+        {
+          "at": "2027-01-01T20:32:03Z",
+          "p": 0.025
         }
       ]
     },
     {
-      "id": "Kalshi:KXFEDDECISION-27JUN-C25",
+      "id": "Kalshi:KXFEDDECISION-27APR-H26",
       "provider": "Kalshi",
-      "source_id": "KXFEDDECISION-27JUN-C25",
-      "title": "Will the Federal Reserve Cut rates by 25bps at their June 2027 meeting? — Cut 25bps",
+      "source_id": "KXFEDDECISION-27APR-H26",
+      "title": "Will the Federal Reserve Hike rates by >25bps at their April 2027 meeting? — Hike >25bps",
       "domain": "Economy",
-      "probability": 0.065,
+      "probability": 0.03,
       "basis": "YES bid/ask midpoint",
-      "bid": 0.06,
-      "ask": 0.07,
-      "spread": 0.01,
-      "volume_24h": 1333.37,
+      "bid": 0.02,
+      "ask": 0.04,
+      "spread": 0.02,
+      "volume_24h": 736.67,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:04Z",
-      "close_at": "2027-06-09T17:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JUN-C25",
-      "terms_hash": "ef42c693a707c82e992d9896e5e0c889e0c5a33df759ff2dc6418f1bfe921457",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "observed_at": "2027-01-01T20:32:03Z",
+      "close_at": "2027-04-28T17:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27APR-H26",
+      "terms_hash": "c133b80afa22a5245a216c687143d1edc815b29e2208da717328af1e0a2143a7",
+      "change_pp": null,
+      "elapsed_hours": null,
       "alert": false,
       "history": [
         {
-          "at": "2026-12-28T23:01:01Z",
-          "p": 0.055
+          "at": "2027-01-01T20:32:03Z",
+          "p": 0.03
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXFEDDECISION-27JUL-C25",
+      "provider": "Kalshi",
+      "source_id": "KXFEDDECISION-27JUL-C25",
+      "title": "Will the Federal Reserve Cut rates by 25bps at their July 2027 meeting? — Cut 25bps",
+      "domain": "Economy",
+      "probability": 0.145,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.13,
+      "ask": 0.16,
+      "spread": 0.03,
+      "volume_24h": 558.86,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:03Z",
+      "close_at": "2027-07-28T17:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JUL-C25",
+      "terms_hash": "5945f91d3e4b6c670b289f78c4ca84a6fc708c70845e203d02004ea6f3a75b14",
+      "change_pp": 0.5,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-27T06:38:06Z",
+          "p": 0.125
         },
         {
-          "at": "2026-12-29T00:17:21Z",
-          "p": 0.055
+          "at": "2026-12-27T08:39:03Z",
+          "p": 0.13
+        },
+        {
+          "at": "2026-12-27T08:41:01Z",
+          "p": 0.13
+        },
+        {
+          "at": "2026-12-27T14:00:39Z",
+          "p": 0.16
+        },
+        {
+          "at": "2026-12-27T21:57:36Z",
+          "p": 0.155
+        },
+        {
+          "at": "2026-12-27T22:40:56Z",
+          "p": 0.155
+        },
+        {
+          "at": "2026-12-28T07:27:59Z",
+          "p": 0.16
+        },
+        {
+          "at": "2026-12-29T07:42:18Z",
+          "p": 0.17
         },
         {
           "at": "2026-12-29T20:29:37Z",
-          "p": 0.07
-        },
-        {
-          "at": "2026-12-30T07:21:47Z",
-          "p": 0.07
-        },
-        {
-          "at": "2026-12-30T19:55:45Z",
-          "p": 0.095
-        },
-        {
-          "at": "2026-12-31T07:26:17Z",
-          "p": 0.105
-        },
-        {
-          "at": "2026-12-31T20:15:57Z",
-          "p": 0.065
+          "p": 0.155
         },
         {
           "at": "2027-01-01T07:41:04Z",
-          "p": 0.065
+          "p": 0.14
+        },
+        {
+          "at": "2027-01-01T20:32:03Z",
+          "p": 0.145
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXFEDDECISION-27SEP-C25",
+      "provider": "Kalshi",
+      "source_id": "KXFEDDECISION-27SEP-C25",
+      "title": "Will the Federal Reserve Cut rates by 25bps at their September 2027 meeting? — Cut 25bps",
+      "domain": "Economy",
+      "probability": 0.155,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.14,
+      "ask": 0.17,
+      "spread": 0.03,
+      "volume_24h": 499.7,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:03Z",
+      "close_at": "2027-09-15T17:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27SEP-C25",
+      "terms_hash": "804447d25b919304809f4d343ec4d29fcd7a5dfb0f782edf2894abf2a09d09f0",
+      "change_pp": -0.5,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-27T14:00:40Z",
+          "p": 0.14
+        },
+        {
+          "at": "2027-01-01T07:41:04Z",
+          "p": 0.16
+        },
+        {
+          "at": "2027-01-01T20:32:03Z",
+          "p": 0.155
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXFEDDECISION-27JUN-H0",
+      "provider": "Kalshi",
+      "source_id": "KXFEDDECISION-27JUN-H0",
+      "title": "Will the Federal Reserve Hike rates by 0bps at their June 2027 meeting? — Fed maintains rate",
+      "domain": "Economy",
+      "probability": 0.48,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.47,
+      "ask": 0.49,
+      "spread": 0.02,
+      "volume_24h": 433.0,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:03Z",
+      "close_at": "2027-06-09T17:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JUN-H0",
+      "terms_hash": "c7baeb53ddc7fa815c01349054c0b7dc7c4a2dbbdcb4b52413939c1c8ccd4984",
+      "change_pp": 2.0,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-31T20:15:54Z",
+          "p": 0.485
+        },
+        {
+          "at": "2027-01-01T07:41:03Z",
+          "p": 0.46
+        },
+        {
+          "at": "2027-01-01T20:32:03Z",
+          "p": 0.48
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXFEDDECISION-27OCT-C25",
+      "provider": "Kalshi",
+      "source_id": "KXFEDDECISION-27OCT-C25",
+      "title": "Will the Federal Reserve Cut rates by 25bps at their October 2027 meeting? — Cut 25bps",
+      "domain": "Economy",
+      "probability": 0.045,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.04,
+      "ask": 0.05,
+      "spread": 0.01,
+      "volume_24h": 280.98,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:04Z",
+      "close_at": "2027-10-27T17:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27OCT-C25",
+      "terms_hash": "e81b3b776e7d88cd4b4b8e9771cfdaec6a6c5a080d7b10da2c27fa42491ce410",
+      "change_pp": null,
+      "elapsed_hours": 109.07,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-27T21:57:37Z",
+          "p": 0.085
+        },
+        {
+          "at": "2026-12-27T22:40:57Z",
+          "p": 0.085
+        },
+        {
+          "at": "2026-12-28T07:28:00Z",
+          "p": 0.085
+        },
+        {
+          "at": "2027-01-01T20:32:04Z",
+          "p": 0.045
+        }
+      ]
+    },
+    {
+      "id": "Kalshi:KXFEDDECISION-27APR-H25",
+      "provider": "Kalshi",
+      "source_id": "KXFEDDECISION-27APR-H25",
+      "title": "Will the Federal Reserve Hike rates by 25bps at their April 2027 meeting? — Hike 25bps",
+      "domain": "Economy",
+      "probability": 0.4,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.39,
+      "ask": 0.41,
+      "spread": 0.02,
+      "volume_24h": 253.03,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:04Z",
+      "close_at": "2027-04-28T17:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27APR-H25",
+      "terms_hash": "27d0f67314fcceeb067ba610fdf4e7c5248fcfdf70ce06a24fea48ccccfc7ea7",
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-26T21:58:52Z",
+          "p": 0.235
+        },
+        {
+          "at": "2026-12-27T06:38:09Z",
+          "p": 0.235
+        },
+        {
+          "at": "2026-12-27T08:39:03Z",
+          "p": 0.235
+        },
+        {
+          "at": "2026-12-27T08:41:01Z",
+          "p": 0.235
+        },
+        {
+          "at": "2026-12-27T14:00:39Z",
+          "p": 0.235
+        },
+        {
+          "at": "2026-12-28T23:01:00Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-29T00:17:20Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-29T07:42:18Z",
+          "p": 0.295
+        },
+        {
+          "at": "2026-12-29T20:29:36Z",
+          "p": 0.36
+        },
+        {
+          "at": "2026-12-30T07:21:43Z",
+          "p": 0.35
+        },
+        {
+          "at": "2026-12-30T19:55:46Z",
+          "p": 0.355
+        },
+        {
+          "at": "2027-01-01T07:41:04Z",
+          "p": 0.4
+        },
+        {
+          "at": "2027-01-01T20:32:04Z",
+          "p": 0.4
         }
       ]
     },
@@ -2508,15 +2876,15 @@
       "bid": 0.48,
       "ask": 0.49,
       "spread": 0.01,
-      "volume_24h": 825.69,
+      "volume_24h": 181.09,
       "liquidity": null,
       "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:04Z",
+      "observed_at": "2027-01-01T20:32:04Z",
       "close_at": "2027-04-28T17:59:00Z",
       "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27APR-H0",
       "terms_hash": "71cfc1e0980ed3f233fd1536ca7368fbddcc544810dd2089ea3c1625d99c4ab1",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -2574,222 +2942,10 @@
         {
           "at": "2027-01-01T07:41:04Z",
           "p": 0.485
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXFEDDECISION-27JUL-C25",
-      "provider": "Kalshi",
-      "source_id": "KXFEDDECISION-27JUL-C25",
-      "title": "Will the Federal Reserve Cut rates by 25bps at their July 2027 meeting? — Cut 25bps",
-      "domain": "Economy",
-      "probability": 0.14,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.12,
-      "ask": 0.16,
-      "spread": 0.04,
-      "volume_24h": 500.0,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:04Z",
-      "close_at": "2027-07-28T17:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27JUL-C25",
-      "terms_hash": "5945f91d3e4b6c670b289f78c4ca84a6fc708c70845e203d02004ea6f3a75b14",
-      "change_pp": null,
-      "elapsed_hours": 59.19,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-27T06:38:06Z",
-          "p": 0.125
         },
         {
-          "at": "2026-12-27T08:39:03Z",
-          "p": 0.13
-        },
-        {
-          "at": "2026-12-27T08:41:01Z",
-          "p": 0.13
-        },
-        {
-          "at": "2026-12-27T14:00:39Z",
-          "p": 0.16
-        },
-        {
-          "at": "2026-12-27T21:57:36Z",
-          "p": 0.155
-        },
-        {
-          "at": "2026-12-27T22:40:56Z",
-          "p": 0.155
-        },
-        {
-          "at": "2026-12-28T07:27:59Z",
-          "p": 0.16
-        },
-        {
-          "at": "2026-12-29T07:42:18Z",
-          "p": 0.17
-        },
-        {
-          "at": "2026-12-29T20:29:37Z",
-          "p": 0.155
-        },
-        {
-          "at": "2027-01-01T07:41:04Z",
-          "p": 0.14
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXFEDDECISION-27SEP-C25",
-      "provider": "Kalshi",
-      "source_id": "KXFEDDECISION-27SEP-C25",
-      "title": "Will the Federal Reserve Cut rates by 25bps at their September 2027 meeting? — Cut 25bps",
-      "domain": "Economy",
-      "probability": 0.16,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.14,
-      "ask": 0.18,
-      "spread": 0.04,
-      "volume_24h": 499.7,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:04Z",
-      "close_at": "2027-09-15T17:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27SEP-C25",
-      "terms_hash": "804447d25b919304809f4d343ec4d29fcd7a5dfb0f782edf2894abf2a09d09f0",
-      "change_pp": null,
-      "elapsed_hours": 113.67,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-27T14:00:40Z",
-          "p": 0.14
-        },
-        {
-          "at": "2027-01-01T07:41:04Z",
-          "p": 0.16
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXFEDDECISION-27APR-H25",
-      "provider": "Kalshi",
-      "source_id": "KXFEDDECISION-27APR-H25",
-      "title": "Will the Federal Reserve Hike rates by 25bps at their April 2027 meeting? — Hike 25bps",
-      "domain": "Economy",
-      "probability": 0.4,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.39,
-      "ask": 0.41,
-      "spread": 0.02,
-      "volume_24h": 417.93,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:04Z",
-      "close_at": "2027-04-28T17:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27APR-H25",
-      "terms_hash": "27d0f67314fcceeb067ba610fdf4e7c5248fcfdf70ce06a24fea48ccccfc7ea7",
-      "change_pp": 4.5,
-      "elapsed_hours": 35.76,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-26T21:58:52Z",
-          "p": 0.235
-        },
-        {
-          "at": "2026-12-27T06:38:09Z",
-          "p": 0.235
-        },
-        {
-          "at": "2026-12-27T08:39:03Z",
-          "p": 0.235
-        },
-        {
-          "at": "2026-12-27T08:41:01Z",
-          "p": 0.235
-        },
-        {
-          "at": "2026-12-27T14:00:39Z",
-          "p": 0.235
-        },
-        {
-          "at": "2026-12-28T23:01:00Z",
-          "p": 0.295
-        },
-        {
-          "at": "2026-12-29T00:17:20Z",
-          "p": 0.295
-        },
-        {
-          "at": "2026-12-29T07:42:18Z",
-          "p": 0.295
-        },
-        {
-          "at": "2026-12-29T20:29:36Z",
-          "p": 0.36
-        },
-        {
-          "at": "2026-12-30T07:21:43Z",
-          "p": 0.35
-        },
-        {
-          "at": "2026-12-30T19:55:46Z",
-          "p": 0.355
-        },
-        {
-          "at": "2027-01-01T07:41:04Z",
-          "p": 0.4
-        }
-      ]
-    },
-    {
-      "id": "Kalshi:KXAGICO-COMP-28Q3",
-      "provider": "Kalshi",
-      "source_id": "KXAGICO-COMP-28Q3",
-      "title": "Will any company announce that it has achieved Artificial General Intelligence (AGI) before Oct 1, 2028?",
-      "domain": "Technology",
-      "probability": 0.735,
-      "basis": "YES bid/ask midpoint",
-      "bid": 0.71,
-      "ask": 0.76,
-      "spread": 0.05,
-      "volume_24h": 355.84,
-      "liquidity": null,
-      "units": "contracts (24h volume)",
-      "observed_at": "2027-01-01T07:41:05Z",
-      "close_at": "2028-10-01T03:59:00Z",
-      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-28Q3",
-      "terms_hash": "bd4c108bd41da96449dd2b2388a3b14c60736528fa2fbe5df42db672d87ac8a2",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-28T07:27:59Z",
-          "p": 0.66
-        },
-        {
-          "at": "2026-12-28T23:00:59Z",
-          "p": 0.665
-        },
-        {
-          "at": "2026-12-29T00:17:19Z",
-          "p": 0.665
-        },
-        {
-          "at": "2026-12-31T07:26:16Z",
-          "p": 0.695
-        },
-        {
-          "at": "2026-12-31T20:15:56Z",
-          "p": 0.735
-        },
-        {
-          "at": "2027-01-01T07:41:05Z",
-          "p": 0.735
+          "at": "2027-01-01T20:32:04Z",
+          "p": 0.485
         }
       ]
     },
@@ -2799,20 +2955,20 @@
       "source_id": "QpEIX5tQfN5ZODbMztoB",
       "title": "If Trump wins, will the US enter a recession [WARNING: as measured by Sahm rule] before 2027?",
       "domain": "Economy",
-      "probability": 0.022985,
+      "probability": 0.02,
       "basis": "Community probability",
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 20013.879380698847,
+      "volume_24h": 8013.879380698848,
       "liquidity": 6953.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:53Z",
+      "observed_at": "2027-01-01T20:31:54Z",
       "close_at": "2027-02-02T07:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/QpEIX5tQfN5ZODbMztoB",
       "terms_hash": "816449b8f7d88e75f5e1cb5212c1ed27d8c06e830b880bc4472807d71b411ba8",
-      "change_pp": -0.037,
-      "elapsed_hours": 11.42,
+      "change_pp": -0.298,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -2846,6 +3002,10 @@
         {
           "at": "2027-01-01T07:40:53Z",
           "p": 0.022985
+        },
+        {
+          "at": "2027-01-01T20:31:54Z",
+          "p": 0.02
         }
       ]
     },
@@ -2855,20 +3015,20 @@
       "source_id": "AcSn2zLOLL",
       "title": "Will US inflation be 3% or more in 2026?",
       "domain": "Economy",
-      "probability": 0.983186,
+      "probability": 0.987887,
       "basis": "Community probability",
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 3750.0,
+      "volume_24h": 5366.931375701884,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:53Z",
+      "observed_at": "2027-01-01T20:31:55Z",
       "close_at": "2027-01-12T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/AcSn2zLOLL",
       "terms_hash": "a349a8bd0e6b757f6d8e482827c5eae7784a8b6b164728d73f1c3c1d0649a2ea",
-      "change_pp": null,
-      "elapsed_hours": 96.22,
+      "change_pp": 0.47,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -2902,38 +3062,10 @@
         {
           "at": "2027-01-01T07:40:53Z",
           "p": 0.983186
-        }
-      ]
-    },
-    {
-      "id": "Manifold:c50R56syhZ",
-      "provider": "Manifold",
-      "source_id": "c50R56syhZ",
-      "title": "Will the US enter a recession in 2026?",
-      "domain": "Economy",
-      "probability": 0.007018,
-      "basis": "Community probability",
-      "bid": null,
-      "ask": null,
-      "spread": null,
-      "volume_24h": 453.8579564751605,
-      "liquidity": 100.0,
-      "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:53Z",
-      "close_at": "2027-04-01T03:59:00Z",
-      "endpoint": "https://api.manifold.markets/v0/market/c50R56syhZ",
-      "terms_hash": "ff3f89d2a5f2c7d1435c998385d6639c7ede2e958ec44c3da8f1d203fca76da2",
-      "change_pp": -0.326,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-31T20:15:47Z",
-          "p": 0.010282
         },
         {
-          "at": "2027-01-01T07:40:53Z",
-          "p": 0.007018
+          "at": "2027-01-01T20:31:55Z",
+          "p": 0.987887
         }
       ]
     },
@@ -2943,25 +3075,29 @@
       "source_id": "O92zs0lth9",
       "title": "Will the UK enter a technical recession in 2026?",
       "domain": "Economy",
-      "probability": 0.056678,
+      "probability": 0.056001,
       "basis": "Community probability",
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 232.28,
+      "volume_24h": 246.28,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:54Z",
+      "observed_at": "2027-01-01T20:31:55Z",
       "close_at": "2027-01-16T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/O92zs0lth9",
       "terms_hash": "73b4c92e764e9a4f0b556c1d2e33caf6fd617b3594f298f6896a8a92524a0397",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": -0.068,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
           "at": "2027-01-01T07:40:54Z",
           "p": 0.056678
+        },
+        {
+          "at": "2027-01-01T20:31:55Z",
+          "p": 0.056001
         }
       ]
     },
@@ -2979,16 +3115,20 @@
       "volume_24h": 215.66600687932765,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:54Z",
+      "observed_at": "2027-01-01T20:31:55Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/gqOP0upcRI",
       "terms_hash": "1b8f2eda7fbe0c2a1ebb453e8abc1dbbcafab02655ed23b18f35dcaca2040729",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
           "at": "2027-01-01T07:40:54Z",
+          "p": 0.483224
+        },
+        {
+          "at": "2027-01-01T20:31:55Z",
           "p": 0.483224
         }
       ]
@@ -2999,20 +3139,20 @@
       "source_id": "0tz5cpps6I",
       "title": "US Recession in 2027?",
       "domain": "Economy",
-      "probability": 0.279273,
+      "probability": 0.26,
       "basis": "Community probability",
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 112.20002905152738,
+      "volume_24h": 160.59506653931203,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:54Z",
+      "observed_at": "2027-01-01T20:31:56Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/0tz5cpps6I",
       "terms_hash": "34f8afb0a4b12c544c152bf2c2f2bb1d2971d2539a393fed5cfc47fc11be3a61",
-      "change_pp": 0.927,
-      "elapsed_hours": 24.25,
+      "change_pp": -1.927,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3054,6 +3194,58 @@
         {
           "at": "2027-01-01T07:40:54Z",
           "p": 0.279273
+        },
+        {
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.26
+        }
+      ]
+    },
+    {
+      "id": "Manifold:P8ZLn0n6Sz",
+      "provider": "Manifold",
+      "source_id": "P8ZLn0n6Sz",
+      "title": "Will the Fed raise the federal funds target range at its January 26–27, 2027 FOMC meeting?",
+      "domain": "Economy",
+      "probability": 0.91,
+      "basis": "Community probability",
+      "bid": null,
+      "ask": null,
+      "spread": null,
+      "volume_24h": 8.100161335060331,
+      "liquidity": 100.0,
+      "units": "provider units (not USD comparable)",
+      "observed_at": "2027-01-01T20:31:56Z",
+      "close_at": "2027-01-27T18:00:00Z",
+      "endpoint": "https://api.manifold.markets/v0/market/P8ZLn0n6Sz",
+      "terms_hash": "25501d965e3bb52eb4b0f2d6b6989ed7d503156ccff1bf413fa9fc4f4e3b45a9",
+      "change_pp": null,
+      "elapsed_hours": 61.17,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-28T23:01:02Z",
+          "p": 0.75
+        },
+        {
+          "at": "2026-12-29T00:17:15Z",
+          "p": 0.87
+        },
+        {
+          "at": "2026-12-29T07:42:15Z",
+          "p": 0.87
+        },
+        {
+          "at": "2026-12-29T20:29:26Z",
+          "p": 0.87
+        },
+        {
+          "at": "2026-12-30T07:21:36Z",
+          "p": 0.87
+        },
+        {
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.91
         }
       ]
     },
@@ -3071,17 +3263,53 @@
       "volume_24h": 131.12,
       "liquidity": 90.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:54Z",
+      "observed_at": "2027-01-01T20:31:56Z",
       "close_at": "2027-03-21T03:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/yiLKeUhv9JQbIPN9NQDd",
       "terms_hash": "b10d964f437064f1950c1c0d30062ab245542667370894e0990a80345bbf4497",
-      "change_pp": null,
-      "elapsed_hours": null,
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
           "at": "2027-01-01T07:40:54Z",
           "p": 0.81003
+        },
+        {
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.81003
+        }
+      ]
+    },
+    {
+      "id": "Manifold:qsCILhQUnz",
+      "provider": "Manifold",
+      "source_id": "qsCILhQUnz",
+      "title": "Sweet & Sour Showdown: Will Michigan Sweet be priced higher than Wyoming Sour crude oil on Blue Monday 2027?",
+      "domain": "Energy",
+      "probability": 0.574583,
+      "basis": "Community probability",
+      "bid": null,
+      "ask": null,
+      "spread": null,
+      "volume_24h": 1.0,
+      "liquidity": 100.0,
+      "units": "provider units (not USD comparable)",
+      "observed_at": "2027-01-01T20:31:56Z",
+      "close_at": "2027-01-22T23:59:00Z",
+      "endpoint": "https://api.manifold.markets/v0/market/qsCILhQUnz",
+      "terms_hash": "089398d635cddb80763dd617b3ffb60328124de6885e8d34c06b67415cae1946",
+      "change_pp": null,
+      "elapsed_hours": 142.59,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-26T21:56:41Z",
+          "p": 0.570352
+        },
+        {
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.574583
         }
       ]
     },
@@ -3099,12 +3327,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:55Z",
+      "observed_at": "2027-01-01T20:31:56Z",
       "close_at": "2027-02-28T14:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/yI2OQn0s8y",
       "terms_hash": "f7b9d294fd7448b2ccc988d65a3034e1e32219abfd62b121e69b2c7c43374ffb",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3174,6 +3402,10 @@
         {
           "at": "2027-01-01T07:40:55Z",
           "p": 0.386421
+        },
+        {
+          "at": "2027-01-01T20:31:56Z",
+          "p": 0.386421
         }
       ]
     },
@@ -3191,12 +3423,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:55Z",
+      "observed_at": "2027-01-01T20:31:57Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/sE5pSL0Isd",
       "terms_hash": "ce02a6f04ff03760d7feaec1287bebc5f8ba2940a6d30191e3823394c2a390b0",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3270,6 +3502,10 @@
         {
           "at": "2027-01-01T07:40:55Z",
           "p": 0.97
+        },
+        {
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.97
         }
       ]
     },
@@ -3287,12 +3523,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:55Z",
+      "observed_at": "2027-01-01T20:31:57Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/gOIpc56qQO",
       "terms_hash": "1428fbc5d7eda899c2e8bc69c7b786df9adc1fbac2704509a32ec8698d9f700d",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3366,6 +3602,10 @@
         {
           "at": "2027-01-01T07:40:55Z",
           "p": 0.148368
+        },
+        {
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.148368
         }
       ]
     },
@@ -3383,12 +3623,12 @@
       "volume_24h": 0.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:55Z",
+      "observed_at": "2027-01-01T20:31:57Z",
       "close_at": "2028-01-01T04:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/UVFi6fMsr4YnW2deT4Ck",
       "terms_hash": "92f53bd51d547d3e89b9efa9d17ecaa316c91c367aa0de8754ce36c76eff9a1c",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3462,102 +3702,10 @@
         {
           "at": "2027-01-01T07:40:55Z",
           "p": 0.179504
-        }
-      ]
-    },
-    {
-      "id": "Manifold:JNyDnmdd47ACk7yeH1p1",
-      "provider": "Manifold",
-      "source_id": "JNyDnmdd47ACk7yeH1p1",
-      "title": "Will global peak oil production occur before 2026?",
-      "domain": "Energy",
-      "probability": 0.147563,
-      "basis": "Community probability",
-      "bid": null,
-      "ask": null,
-      "spread": null,
-      "volume_24h": 0.0,
-      "liquidity": 1000.0,
-      "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:55Z",
-      "close_at": "2028-01-02T04:59:00Z",
-      "endpoint": "https://api.manifold.markets/v0/market/JNyDnmdd47ACk7yeH1p1",
-      "terms_hash": "319b705ac53267c8a4d204b345831946f471a345c1f604d6fe730dc92cc9e816",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-26T21:56:41Z",
-          "p": 0.147563
         },
         {
-          "at": "2026-12-26T21:58:44Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-27T06:38:02Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-27T08:38:54Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-27T08:40:54Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-27T14:00:33Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-27T21:57:32Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-27T22:40:49Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-28T07:27:53Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-28T23:01:06Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-29T00:17:17Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-29T07:42:17Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-29T20:29:28Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-30T07:21:38Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-30T19:55:43Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-31T07:26:09Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2026-12-31T20:15:49Z",
-          "p": 0.147563
-        },
-        {
-          "at": "2027-01-01T07:40:55Z",
-          "p": 0.147563
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.179504
         }
       ]
     },
@@ -3567,21 +3715,21 @@
       "source_id": "22Pp9P8zps",
       "title": "Will the US Section 232 tariff rate on imported refined copper cathode exceed 9.5% on December 31, 2027?",
       "domain": "Trade",
-      "probability": 0.776657,
+      "probability": 0.776984,
       "basis": "Community probability",
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 198874.07149988614,
+      "volume_24h": 152126.9984541673,
       "liquidity": 100000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:56Z",
+      "observed_at": "2027-01-01T20:31:57Z",
       "close_at": "2027-12-31T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/22Pp9P8zps",
       "terms_hash": "1c65aaf6c2a0546d4948c370423e23ec0b3e1e0d52fe2f8bb51ef37fe2dfc49a",
-      "change_pp": 11.484,
-      "elapsed_hours": 11.42,
-      "alert": true,
+      "change_pp": 0.033,
+      "elapsed_hours": 12.85,
+      "alert": false,
       "history": [
         {
           "at": "2026-12-26T21:56:41Z",
@@ -3654,42 +3802,10 @@
         {
           "at": "2027-01-01T07:40:56Z",
           "p": 0.776657
-        }
-      ]
-    },
-    {
-      "id": "Manifold:ZcQQp0zLt2",
-      "provider": "Manifold",
-      "source_id": "ZcQQp0zLt2",
-      "title": "Will the US Section 232 tariff rate on imported refined copper cathode exceed 1.14% on March 31, 2027?",
-      "domain": "Trade",
-      "probability": 0.92,
-      "basis": "Community probability",
-      "bid": null,
-      "ask": null,
-      "spread": null,
-      "volume_24h": 3393.948687593155,
-      "liquidity": 1000.0,
-      "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:56Z",
-      "close_at": "2027-03-31T00:00:00Z",
-      "endpoint": "https://api.manifold.markets/v0/market/ZcQQp0zLt2",
-      "terms_hash": "cb3e1b78713702502852f1fa3a1af28f27bd9ae4e9c91d9ee0ef1ad112b45197",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-31T07:26:09Z",
-          "p": 0.32671
         },
         {
-          "at": "2026-12-31T20:15:49Z",
-          "p": 0.92
-        },
-        {
-          "at": "2027-01-01T07:40:56Z",
-          "p": 0.92
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.776984
         }
       ]
     },
@@ -3699,20 +3815,20 @@
       "source_id": "A8sshCNSNy",
       "title": "Will the US Section 232 tariff rate on imported refined copper cathode exceed 1.74% on June 30, 2027?",
       "domain": "Trade",
-      "probability": 0.88,
+      "probability": 0.88461,
       "basis": "Community probability",
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 1959.401441165214,
+      "volume_24h": 320.972406712448,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:56Z",
+      "observed_at": "2027-01-01T20:31:57Z",
       "close_at": "2027-06-30T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/A8sshCNSNy",
       "terms_hash": "1554c945bbb308ae0e517962b613ef5fe3c38fc52518aeebb19d274f377f356d",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "change_pp": 0.461,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3726,6 +3842,122 @@
         {
           "at": "2027-01-01T07:40:56Z",
           "p": 0.88
+        },
+        {
+          "at": "2027-01-01T20:31:57Z",
+          "p": 0.88461
+        }
+      ]
+    },
+    {
+      "id": "Manifold:gqgP6gEhnt",
+      "provider": "Manifold",
+      "source_id": "gqgP6gEhnt",
+      "title": "Will the US Section 232 tariff rate on refined copper cathode from Chile exceed 9.5% on December 31, 2027?",
+      "domain": "Trade",
+      "probability": 0.61,
+      "basis": "Community probability",
+      "bid": null,
+      "ask": null,
+      "spread": null,
+      "volume_24h": 300.0,
+      "liquidity": 1000.0,
+      "units": "provider units (not USD comparable)",
+      "observed_at": "2027-01-01T20:31:58Z",
+      "close_at": "2027-12-31T00:00:00Z",
+      "endpoint": "https://api.manifold.markets/v0/market/gqgP6gEhnt",
+      "terms_hash": "da90cd9ca584b094763eb580a514d98098a170955c4b4c814110e0ce70ba8d7b",
+      "change_pp": 0.0,
+      "elapsed_hours": 12.85,
+      "alert": false,
+      "history": [
+        {
+          "at": "2027-01-01T07:40:57Z",
+          "p": 0.61
+        },
+        {
+          "at": "2027-01-01T20:31:58Z",
+          "p": 0.61
+        }
+      ]
+    },
+    {
+      "id": "Manifold:q2q5AzNpnn",
+      "provider": "Manifold",
+      "source_id": "q2q5AzNpnn",
+      "title": "Will the US Section 232 tariff rate on Canadian primary aluminum exceed 49.5% on March 31, 2027?",
+      "domain": "Trade",
+      "probability": 0.694582,
+      "basis": "Community probability",
+      "bid": null,
+      "ask": null,
+      "spread": null,
+      "volume_24h": 255.0,
+      "liquidity": 1000.0,
+      "units": "provider units (not USD comparable)",
+      "observed_at": "2027-01-01T20:31:58Z",
+      "close_at": "2027-03-31T00:00:00Z",
+      "endpoint": "https://api.manifold.markets/v0/market/q2q5AzNpnn",
+      "terms_hash": "95bbd43dba12563f07cd4b5e4a2e403bcfb5beb2a6689794608b79674eb5cbf6",
+      "change_pp": null,
+      "elapsed_hours": 72.04,
+      "alert": false,
+      "history": [
+        {
+          "at": "2026-12-26T21:56:42Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-26T21:58:47Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-27T06:38:03Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-27T08:38:56Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-27T08:40:55Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-27T14:00:36Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-27T21:57:33Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-27T22:40:50Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-28T07:27:55Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-28T23:01:07Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-29T00:17:22Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-29T07:42:18Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2026-12-29T20:29:30Z",
+          "p": 0.596024
+        },
+        {
+          "at": "2027-01-01T20:31:58Z",
+          "p": 0.694582
         }
       ]
     },
@@ -3740,15 +3972,15 @@
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 1815.2866532595433,
+      "volume_24h": 153.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:56Z",
+      "observed_at": "2027-01-01T20:31:58Z",
       "close_at": "2027-09-30T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/5E5zgESCNL",
       "terms_hash": "fdfbdeb3eacb59f117489a55be9fbef2641502259760b909738216c19391246c",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3757,6 +3989,10 @@
         },
         {
           "at": "2027-01-01T07:40:56Z",
+          "p": 0.69
+        },
+        {
+          "at": "2027-01-01T20:31:58Z",
           "p": 0.69
         }
       ]
@@ -3772,15 +4008,15 @@
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 1694.6835662851029,
+      "volume_24h": 68.8,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:57Z",
+      "observed_at": "2027-01-01T20:31:58Z",
       "close_at": "2027-09-30T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/lnlA88cqOn",
       "terms_hash": "d15a38816eba98456813e9744adee7287ceb7316a6fd7a7eb2633816b9d8b8cd",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3794,74 +4030,10 @@
         {
           "at": "2027-01-01T07:40:57Z",
           "p": 0.84
-        }
-      ]
-    },
-    {
-      "id": "Manifold:gqgP6gEhnt",
-      "provider": "Manifold",
-      "source_id": "gqgP6gEhnt",
-      "title": "Will the US Section 232 tariff rate on refined copper cathode from Chile exceed 9.5% on December 31, 2027?",
-      "domain": "Trade",
-      "probability": 0.61,
-      "basis": "Community probability",
-      "bid": null,
-      "ask": null,
-      "spread": null,
-      "volume_24h": 1378.112728487061,
-      "liquidity": 1000.0,
-      "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:57Z",
-      "close_at": "2027-12-31T00:00:00Z",
-      "endpoint": "https://api.manifold.markets/v0/market/gqgP6gEhnt",
-      "terms_hash": "da90cd9ca584b094763eb580a514d98098a170955c4b4c814110e0ce70ba8d7b",
-      "change_pp": null,
-      "elapsed_hours": null,
-      "alert": false,
-      "history": [
-        {
-          "at": "2027-01-01T07:40:57Z",
-          "p": 0.61
-        }
-      ]
-    },
-    {
-      "id": "Manifold:2y6tdQ6C5R",
-      "provider": "Manifold",
-      "source_id": "2y6tdQ6C5R",
-      "title": "Will China pass its comprehensive Artificial Intelligence Law in 2027?",
-      "domain": "Technology",
-      "probability": 0.910373,
-      "basis": "Community probability",
-      "bid": null,
-      "ask": null,
-      "spread": null,
-      "volume_24h": 193.70547845739466,
-      "liquidity": 100.0,
-      "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:57Z",
-      "close_at": "2027-12-31T15:59:00Z",
-      "endpoint": "https://api.manifold.markets/v0/market/2y6tdQ6C5R",
-      "terms_hash": "83a6aa90985d5dbec1589f39f6d6b899eacabc182433e8ffe71e3e7c947276ce",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
-      "alert": false,
-      "history": [
-        {
-          "at": "2026-12-29T07:42:19Z",
-          "p": 0.609756
         },
         {
-          "at": "2026-12-29T20:29:30Z",
-          "p": 0.609756
-        },
-        {
-          "at": "2026-12-31T20:15:51Z",
-          "p": 0.910373
-        },
-        {
-          "at": "2027-01-01T07:40:57Z",
-          "p": 0.910373
+          "at": "2027-01-01T20:31:58Z",
+          "p": 0.84
         }
       ]
     },
@@ -3871,20 +4043,20 @@
       "source_id": "QzOzsuRNN6",
       "title": "2027 Time Person of the Year is related to Artificial Intelligence?",
       "domain": "Technology",
-      "probability": 0.46102,
+      "probability": 0.454821,
       "basis": "Community probability",
       "bid": null,
       "ask": null,
       "spread": null,
-      "volume_24h": 11.7,
+      "volume_24h": 13.0,
       "liquidity": 1000.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:57Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-12-31T23:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/QzOzsuRNN6",
       "terms_hash": "cc802c046409d3938911e37a8c7b16794e2c87ac17ac0461b6e34812bf5d8dfe",
-      "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "change_pp": -0.62,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -3958,6 +4130,10 @@
         {
           "at": "2027-01-01T07:40:57Z",
           "p": 0.46102
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.454821
         }
       ]
     },
@@ -3975,12 +4151,12 @@
       "volume_24h": 0.0,
       "liquidity": 1050.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:57Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-10-17T06:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/AY7BD3sKiqU1kGrcCxIk",
       "terms_hash": "f12b65037fca9f59e4f2e5f731824da11143a8de092aee9b28acff2fd4865088",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -4054,6 +4230,10 @@
         {
           "at": "2027-01-01T07:40:57Z",
           "p": 0.689425
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.689425
         }
       ]
     },
@@ -4071,12 +4251,12 @@
       "volume_24h": 0.0,
       "liquidity": 120.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:58Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-09-03T22:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/Nuh3eM8uxkXDnXqMRP0k",
       "terms_hash": "f4643f537753093d2f85f3056b782746515e86372c69b5a68bdcfd361c6046e8",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -4150,6 +4330,10 @@
         {
           "at": "2027-01-01T07:40:58Z",
           "p": 0.476332
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.476332
         }
       ]
     },
@@ -4167,12 +4351,12 @@
       "volume_24h": 0.0,
       "liquidity": 110.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:58Z",
+      "observed_at": "2027-01-01T20:31:59Z",
       "close_at": "2027-12-31T15:59:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/o1n5m7Yt9lYPzbBF43Zb",
       "terms_hash": "4c75901c0bc00646308af09e69ca96a742d8eef9890550c28c3cc636c53ed625",
       "change_pp": 0.0,
-      "elapsed_hours": 11.42,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -4238,6 +4422,10 @@
         {
           "at": "2027-01-01T07:40:58Z",
           "p": 0.116439
+        },
+        {
+          "at": "2027-01-01T20:31:59Z",
+          "p": 0.116439
         }
       ]
     },
@@ -4255,12 +4443,12 @@
       "volume_24h": 0.0,
       "liquidity": 100.0,
       "units": "provider units (not USD comparable)",
-      "observed_at": "2027-01-01T07:40:58Z",
+      "observed_at": "2027-01-01T20:32:00Z",
       "close_at": "2028-06-30T04:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/nsU60QCytQ",
       "terms_hash": "b320edfef4e3e16ffc15010cdec5ff7cc9da47a2be085df254502bb62dcda12c",
       "change_pp": 0.0,
-      "elapsed_hours": 24.25,
+      "elapsed_hours": 12.85,
       "alert": false,
       "history": [
         {
@@ -4270,6 +4458,38 @@
         {
           "at": "2027-01-01T07:40:58Z",
           "p": 0.350957
+        },
+        {
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.350957
+        }
+      ]
+    },
+    {
+      "id": "Manifold:n6OEzAStnd",
+      "provider": "Manifold",
+      "source_id": "n6OEzAStnd",
+      "title": "Will global SiC power semiconductor revenue for 2027 exceed 6 USD billion?",
+      "domain": "Technology",
+      "probability": 0.652716,
+      "basis": "Community probability",
+      "bid": null,
+      "ask": null,
+      "spread": null,
+      "volume_24h": 0.0,
+      "liquidity": 100.0,
+      "units": "provider units (not USD comparable)",
+      "observed_at": "2027-01-01T20:32:00Z",
+      "close_at": "2028-06-30T04:00:00Z",
+      "endpoint": "https://api.manifold.markets/v0/market/n6OEzAStnd",
+      "terms_hash": "fe0286c49ad9950f25d7975b408831b15750c9eb6d9a7d44def8c096a96c2347",
+      "change_pp": null,
+      "elapsed_hours": null,
+      "alert": false,
+      "history": [
+        {
+          "at": "2027-01-01T20:32:00Z",
+          "p": 0.652716
         }
       ]
     }
@@ -4277,29 +4497,29 @@
   "pairs": [],
   "calibration": {
     "Polymarket": {
-      "locked": 84,
-      "resolved": 1,
+      "locked": 88,
+      "resolved": 15,
       "void_or_changed": 0,
-      "brier": 4.0000000000000074e-06,
+      "brier": 0.016781599999999997,
       "baseline": 0.25
     },
     "Kalshi": {
-      "locked": 57,
+      "locked": 58,
       "resolved": 2,
       "void_or_changed": 0,
       "brier": 0.000167625,
       "baseline": 0.25
     },
     "Manifold": {
-      "locked": 59,
+      "locked": 60,
       "resolved": 3,
-      "void_or_changed": 1,
+      "void_or_changed": 2,
       "brier": 0.114729997234,
       "baseline": 0.25
     }
   },
-  "locked": 200,
-  "resolved": 6,
+  "locked": 206,
+  "resolved": 20,
   "resolution_checks": 18,
   "lock_capacity": 5000,
   "alerts": 1

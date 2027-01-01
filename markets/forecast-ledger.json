@@ -3800,6 +3800,120 @@
       "close_at": "2027-12-31T00:00:00Z",
       "endpoint": "https://api.manifold.markets/v0/market/gqgP6gEhnt",
       "terms_hash": "da90cd9ca584b094763eb580a514d98098a170955c4b4c814110e0ce70ba8d7b"
+    },
+    "Polymarket:3407418": {
+      "id": "Polymarket:3407418",
+      "provider": "Polymarket",
+      "source_id": "3407418",
+      "title": "US recession by end of 2027?",
+      "domain": "Economy",
+      "probability": 0.265,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.26,
+      "ask": 0.27,
+      "spread": 0.01,
+      "volume_24h": 4247.618262,
+      "liquidity": 27433.86689394,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:55Z",
+      "close_at": "2027-12-31T23:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/3407418",
+      "terms_hash": "4315f8530c83891546a7145a67dc63675f043e08cf568f4fb087cf55bbcb108b"
+    },
+    "Polymarket:7737802": {
+      "id": "Polymarket:7737802",
+      "provider": "Polymarket",
+      "source_id": "7737802",
+      "title": "Will 7 Fed rate hikes happen in 2027?",
+      "domain": "Economy",
+      "probability": 0.0055,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.002,
+      "ask": 0.009,
+      "spread": 0.007,
+      "volume_24h": 2231.359,
+      "liquidity": 51530.07603,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:55Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737802",
+      "terms_hash": "f3c18f58c51f3c7a13c49c8346c3ada96477789fa52e8a5c6353c33f0bb573d5"
+    },
+    "Polymarket:7737803": {
+      "id": "Polymarket:7737803",
+      "provider": "Polymarket",
+      "source_id": "7737803",
+      "title": "Will 8 or more Fed rate hikes happen in 2027?",
+      "domain": "Economy",
+      "probability": 0.0025,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.002,
+      "ask": 0.003,
+      "spread": 0.001,
+      "volume_24h": 1345.005,
+      "liquidity": 28050.92983,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:56Z",
+      "close_at": "2028-01-01T04:59:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737803",
+      "terms_hash": "909d416fae62323f1d0e4b48938843dd8074f37bd11fda316633961981db7bbf"
+    },
+    "Polymarket:8039582": {
+      "id": "Polymarket:8039582",
+      "provider": "Polymarket",
+      "source_id": "8039582",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in January?",
+      "domain": "Energy",
+      "probability": 0.72,
+      "basis": "Gamma YES outcome price",
+      "bid": 0.71,
+      "ask": 0.73,
+      "spread": 0.02,
+      "volume_24h": 7878.029765,
+      "liquidity": 15729.45385854,
+      "units": "USD (provider reported)",
+      "observed_at": "2027-01-01T20:31:57Z",
+      "close_at": "2027-01-29T22:00:00Z",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8039582",
+      "terms_hash": "0bd8394c99f8dcd7312e846c729adab237682636ae3a19598aaa84b8aabd9d27"
+    },
+    "Kalshi:KXFEDDECISION-27APR-H26": {
+      "id": "Kalshi:KXFEDDECISION-27APR-H26",
+      "provider": "Kalshi",
+      "source_id": "KXFEDDECISION-27APR-H26",
+      "title": "Will the Federal Reserve Hike rates by >25bps at their April 2027 meeting? — Hike >25bps",
+      "domain": "Economy",
+      "probability": 0.03,
+      "basis": "YES bid/ask midpoint",
+      "bid": 0.02,
+      "ask": 0.04,
+      "spread": 0.02,
+      "volume_24h": 736.67,
+      "liquidity": null,
+      "units": "contracts (24h volume)",
+      "observed_at": "2027-01-01T20:32:03Z",
+      "close_at": "2027-04-28T17:59:00Z",
+      "endpoint": "https://external-api.kalshi.com/trade-api/v2/markets/KXFEDDECISION-27APR-H26",
+      "terms_hash": "c133b80afa22a5245a216c687143d1edc815b29e2208da717328af1e0a2143a7"
+    },
+    "Manifold:n6OEzAStnd": {
+      "id": "Manifold:n6OEzAStnd",
+      "provider": "Manifold",
+      "source_id": "n6OEzAStnd",
+      "title": "Will global SiC power semiconductor revenue for 2027 exceed 6 USD billion?",
+      "domain": "Technology",
+      "probability": 0.652716,
+      "basis": "Community probability",
+      "bid": null,
+      "ask": null,
+      "spread": null,
+      "volume_24h": 0.0,
+      "liquidity": 100.0,
+      "units": "provider units (not USD comparable)",
+      "observed_at": "2027-01-01T20:32:00Z",
+      "close_at": "2028-06-30T04:00:00Z",
+      "endpoint": "https://api.manifold.markets/v0/market/n6OEzAStnd",
+      "terms_hash": "fe0286c49ad9950f25d7975b408831b15750c9eb6d9a7d44def8c096a96c2347"
     }
   },
   "resolutions": {
@@ -3843,6 +3957,95 @@
       "status": "terms_changed",
       "observed_at": "2027-01-01T07:41:08Z",
       "terminal_hash": "cdd1cd76a1345811e291418922af39b44d796b54276a5159bbade9d39ce52849"
+    },
+    "Manifold:yNn0NAzyAU": {
+      "status": "terms_changed",
+      "observed_at": "2027-01-01T20:32:05Z",
+      "terminal_hash": "acfbbcc4cecdfa3de573be768c20564e3e697da1a95ef7fea28c869cfc238e7a"
+    },
+    "Polymarket:1323317": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:05Z",
+      "brier": 9e-06
+    },
+    "Polymarket:1348500": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:05Z",
+      "brier": 0.059049
+    },
+    "Polymarket:1348501": {
+      "status": "scored",
+      "outcome": 1,
+      "observed_at": "2027-01-01T20:32:05Z",
+      "brier": 0.16281224999999996
+    },
+    "Polymarket:1426260": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:05Z",
+      "brier": 0.015129
+    },
+    "Polymarket:2126461": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:06Z",
+      "brier": 4e-06
+    },
+    "Polymarket:2431412": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:06Z",
+      "brier": 0.004422250000000001
+    },
+    "Polymarket:2431413": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:06Z",
+      "brier": 8.099999999999999e-05
+    },
+    "Polymarket:2431414": {
+      "status": "scored",
+      "outcome": 1,
+      "observed_at": "2027-01-01T20:32:06Z",
+      "brier": 0.008372250000000005
+    },
+    "Polymarket:2431417": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:07Z",
+      "brier": 6.25e-06
+    },
+    "Polymarket:2431423": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:07Z",
+      "brier": 2.5e-07
+    },
+    "Polymarket:2734380": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:07Z",
+      "brier": 0.0009
+    },
+    "Polymarket:3840852": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:08Z",
+      "brier": 0.00093025
+    },
+    "Polymarket:616902": {
+      "status": "scored",
+      "outcome": 1,
+      "observed_at": "2027-01-01T20:32:08Z",
+      "brier": 2.2499999999998374e-06
+    },
+    "Polymarket:616912": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:08Z",
+      "brier": 2.25e-06
     }
   },
   "last_check": {
@@ -3866,6 +4069,24 @@
     "Manifold:RKuaxMbBKk7EYnSdG1ZN": "2027-01-01T07:41:05Z",
     "Kalshi:KXAGICO-COMP-26Q4": "2027-01-01T07:41:05Z",
     "Kalshi:OAIAGI-26": "2027-01-01T07:41:05Z",
-    "Manifold:P95P2nOP5Z": "2027-01-01T07:41:05Z"
+    "Manifold:P95P2nOP5Z": "2027-01-01T07:41:05Z",
+    "Manifold:ZnUzg5ylEp": "2027-01-01T20:32:04Z",
+    "Manifold:yNn0NAzyAU": "2027-01-01T20:32:04Z",
+    "Polymarket:1323317": "2027-01-01T20:32:04Z",
+    "Polymarket:1348500": "2027-01-01T20:32:04Z",
+    "Polymarket:1348501": "2027-01-01T20:32:04Z",
+    "Polymarket:1426260": "2027-01-01T20:32:04Z",
+    "Polymarket:2126461": "2027-01-01T20:32:04Z",
+    "Polymarket:2241741": "2027-01-01T20:32:04Z",
+    "Polymarket:2431412": "2027-01-01T20:32:04Z",
+    "Polymarket:2431413": "2027-01-01T20:32:04Z",
+    "Polymarket:2431414": "2027-01-01T20:32:04Z",
+    "Polymarket:2431417": "2027-01-01T20:32:04Z",
+    "Polymarket:2431423": "2027-01-01T20:32:04Z",
+    "Polymarket:2734380": "2027-01-01T20:32:04Z",
+    "Polymarket:3029903": "2027-01-01T20:32:04Z",
+    "Polymarket:3840852": "2027-01-01T20:32:04Z",
+    "Polymarket:616902": "2027-01-01T20:32:04Z",
+    "Polymarket:616912": "2027-01-01T20:32:04Z"
   }
 }

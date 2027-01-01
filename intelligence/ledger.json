@@ -2672,6 +2672,138 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/8096712",
       "gap_pp": 17.102
+    },
+    "Polymarket:3407418": {
+      "id": "Polymarket:3407418",
+      "title": "US recession by end of 2027?",
+      "domain": "Economy",
+      "close_at": "2027-12-31T23:59:00Z",
+      "terms_hash": "4315f8530c83891546a7145a67dc63675f043e08cf568f4fb087cf55bbcb108b",
+      "p": 0.320702,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3395163824052488,
+        "domain": 0.3227387271181406,
+        "lexical": 0.29930976211545196
+      },
+      "weights": {
+        "global_": 0.33809217302110695,
+        "domain": 0.3328564458423064,
+        "lexical": 0.32905138113658666
+      },
+      "prior_scored": 4,
+      "support": {
+        "global_": 106,
+        "domain": 43,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-01T20:32:32Z",
+      "market_observed_at": "2027-01-01T20:31:55Z",
+      "market_p": 0.265,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/3407418",
+      "gap_pp": 5.57
+    },
+    "Polymarket:7737802": {
+      "id": "Polymarket:7737802",
+      "title": "Will 7 Fed rate hikes happen in 2027?",
+      "domain": "Economy",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "f3c18f58c51f3c7a13c49c8346c3ada96477789fa52e8a5c6353c33f0bb573d5",
+      "p": 0.330868,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3395163824052488,
+        "domain": 0.3227387271181406,
+        "lexical": 0.33020462324412053
+      },
+      "weights": {
+        "global_": 0.33809217302110695,
+        "domain": 0.3328564458423064,
+        "lexical": 0.32905138113658666
+      },
+      "prior_scored": 4,
+      "support": {
+        "global_": 106,
+        "domain": 43,
+        "lexical": 1
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-01T20:32:32Z",
+      "market_observed_at": "2027-01-01T20:31:55Z",
+      "market_p": 0.0055,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737802",
+      "gap_pp": 32.537
+    },
+    "Polymarket:7737803": {
+      "id": "Polymarket:7737803",
+      "title": "Will 8 or more Fed rate hikes happen in 2027?",
+      "domain": "Economy",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "909d416fae62323f1d0e4b48938843dd8074f37bd11fda316633961981db7bbf",
+      "p": 0.330868,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3395163824052488,
+        "domain": 0.3227387271181406,
+        "lexical": 0.33020462324412053
+      },
+      "weights": {
+        "global_": 0.33809217302110695,
+        "domain": 0.3328564458423064,
+        "lexical": 0.32905138113658666
+      },
+      "prior_scored": 4,
+      "support": {
+        "global_": 106,
+        "domain": 43,
+        "lexical": 1
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-01T20:32:32Z",
+      "market_observed_at": "2027-01-01T20:31:56Z",
+      "market_p": 0.0025,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737803",
+      "gap_pp": 32.837
+    },
+    "Polymarket:8039582": {
+      "id": "Polymarket:8039582",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "0bd8394c99f8dcd7312e846c729adab237682636ae3a19598aaa84b8aabd9d27",
+      "p": 0.273225,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3395163824052488,
+        "domain": 0.212596548889804,
+        "lexical": 0.2684749584306179
+      },
+      "weights": {
+        "global_": 0.3312238213826938,
+        "domain": 0.3360904619014537,
+        "lexical": 0.33268571671585256
+      },
+      "prior_scored": 1,
+      "support": {
+        "global_": 106,
+        "domain": 31,
+        "lexical": 8
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-01T20:32:32Z",
+      "market_observed_at": "2027-01-01T20:31:57Z",
+      "market_p": 0.72,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8039582",
+      "gap_pp": -44.677
     }
   },
   "resolutions": {
@@ -2683,6 +2815,132 @@
       "market_loss": 4.0000000000000074e-06,
       "model_log_loss": 1.185154321271595,
       "market_log_loss": 0.0020020026706730793
+    },
+    "Polymarket:1348501": {
+      "status": "scored",
+      "outcome": 1,
+      "observed_at": "2027-01-01T20:32:05Z",
+      "model_loss": 0.5470865604090001,
+      "market_loss": 0.18705625,
+      "model_log_loss": 1.345739922389494,
+      "market_log_loss": 0.5665145296265793
+    },
+    "Polymarket:1348500": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:05Z",
+      "model_loss": 0.067780560409,
+      "market_loss": 0.13068225,
+      "model_log_loss": 0.30157412167969827,
+      "market_log_loss": 0.44863360350954296
+    },
+    "Polymarket:2126461": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:06Z",
+      "model_loss": 0.082398276601,
+      "market_loss": 2.25e-06,
+      "model_log_loss": 0.33834538987789736,
+      "market_log_loss": 0.0015011261262670914
+    },
+    "Polymarket:3840852": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:08Z",
+      "model_loss": 0.13947834702400003,
+      "market_loss": 0.00148225,
+      "model_log_loss": 0.4675554285362149,
+      "market_log_loss": 0.039260713953302606
+    },
+    "Polymarket:2734380": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:07Z",
+      "model_loss": 0.135345995236,
+      "market_loss": 0.0009,
+      "model_log_loss": 0.45869817737997365,
+      "market_log_loss": 0.030459207484708574
+    },
+    "Polymarket:2431412": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:06Z",
+      "model_loss": 0.235049462761,
+      "market_loss": 0.005112249999999999,
+      "model_log_loss": 0.6632369837540235,
+      "market_log_loss": 0.07418489818937658
+    },
+    "Polymarket:1426260": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:05Z",
+      "model_loss": 0.235049462761,
+      "market_loss": 0.009604000000000001,
+      "model_log_loss": 0.6632369837540235,
+      "market_log_loss": 0.10314075891951337
+    },
+    "Polymarket:2431414": {
+      "status": "scored",
+      "outcome": 1,
+      "observed_at": "2027-01-01T20:32:06Z",
+      "model_loss": 0.265411462761,
+      "market_loss": 0.007568999999999994,
+      "model_log_loss": 0.723979653575854,
+      "market_log_loss": 0.09101939838716855
+    },
+    "Polymarket:616912": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:08Z",
+      "model_loss": 0.10072942964100001,
+      "market_loss": 2.25e-06,
+      "model_log_loss": 0.3818154782596374,
+      "market_log_loss": 0.0015011261262670914
+    },
+    "Polymarket:2431417": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:07Z",
+      "model_loss": 0.25060436481600007,
+      "market_loss": 6.25e-06,
+      "model_log_loss": 0.6943559107800753,
+      "market_log_loss": 0.002503130218118477
+    },
+    "Polymarket:2431413": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:06Z",
+      "model_loss": 0.265869140625,
+      "market_loss": 8.099999999999999e-05,
+      "model_log_loss": 0.7248958788745256,
+      "market_log_loss": 0.00904074465214907
+    },
+    "Polymarket:2431423": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:07Z",
+      "model_loss": 0.217623183001,
+      "market_loss": 2.5e-07,
+      "model_log_loss": 0.6282980826563314,
+      "market_log_loss": 0.0005001250416822429
+    },
+    "Polymarket:616902": {
+      "status": "scored",
+      "outcome": 1,
+      "observed_at": "2027-01-01T20:32:08Z",
+      "model_loss": 0.031576579204000005,
+      "market_loss": 1.0000000000000019e-06,
+      "model_log_loss": 0.19564755480588583,
+      "market_log_loss": 0.0010005003335835344
+    },
+    "Polymarket:1323317": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-01T20:32:05Z",
+      "model_loss": 0.217623183001,
+      "market_loss": 9e-06,
+      "model_log_loss": 0.6282980826563314,
+      "market_log_loss": 0.0030045090202987243
     }
   },
   "native_locks": {

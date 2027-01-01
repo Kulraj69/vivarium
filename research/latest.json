@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "research-observatory-v1",
-  "published_at": "2027-01-01T07:41:25Z",
-  "identity": "53108240204-1",
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/53108240204",
+  "published_at": "2027-01-01T20:32:32Z",
+  "identity": "53195491647-1",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/53195491647",
   "daily": {
     "schema": 1,
     "date": "2027-01-01",
@@ -757,66 +757,66 @@
   },
   "performance": {
     "paired_reference_class": {
-      "locked": 81,
-      "pending": 80,
+      "locked": 85,
+      "pending": 70,
       "excluded": 0,
       "metrics": {
-        "n": 1,
-        "brier": 0.4820538786010001,
-        "benchmark_brier": 4.0000000000000074e-06,
-        "brier_difference": 0.48204987860100007,
-        "brier_skill": -120512.4696502498,
-        "log_loss": 1.185154321271595,
-        "benchmark_log_loss": 0.0020020026706730793,
+        "n": 15,
+        "brier": 0.21824532579006667,
+        "benchmark_brier": 0.022834133333333333,
+        "brier_difference": 0.19541119245673333,
+        "brier_skill": -8.557854576922853,
+        "log_loss": 0.626722131350104,
+        "benchmark_log_loss": 0.09161775828394876,
         "interval_coverage": null,
         "interval_n": 0
       },
       "groups": {
         "Economy": {
-          "locked": 37,
-          "n": 1,
-          "brier": 0.4820538786010001,
-          "benchmark_brier": 4.0000000000000074e-06,
-          "brier_difference": 0.48204987860100007,
-          "brier_skill": -120512.4696502498,
-          "log_loss": 1.185154321271595,
-          "benchmark_log_loss": 0.0020020026706730793,
+          "locked": 40,
+          "n": 5,
+          "brier": 0.24584540165280006,
+          "benchmark_brier": 0.06354915,
+          "brier_difference": 0.18229625165280006,
+          "brier_skill": -2.8685867812992,
+          "log_loss": 0.6819862796812621,
+          "benchmark_log_loss": 0.2039303524533292,
           "interval_coverage": null,
           "interval_n": 0
         },
         "Energy": {
-          "locked": 26,
-          "n": 0,
-          "brier": null,
-          "benchmark_brier": null,
-          "brier_difference": null,
-          "brier_skill": null,
-          "log_loss": null,
-          "benchmark_log_loss": null,
+          "locked": 27,
+          "n": 1,
+          "brier": 0.082398276601,
+          "benchmark_brier": 2.25e-06,
+          "brier_difference": 0.08239602660100001,
+          "brier_skill": -36620.45626711111,
+          "log_loss": 0.33834538987789736,
+          "benchmark_log_loss": 0.0015011261262670914,
           "interval_coverage": null,
           "interval_n": 0
         },
         "Technology": {
           "locked": 13,
-          "n": 0,
-          "brier": null,
-          "benchmark_brier": null,
-          "brier_difference": null,
-          "brier_skill": null,
-          "log_loss": null,
-          "benchmark_log_loss": null,
+          "n": 7,
+          "brier": 0.24103289424657143,
+          "benchmark_brier": 0.0031973928571428565,
+          "brier_difference": 0.23783550138942858,
+          "brier_skill": -74.38419738072315,
+          "log_loss": 0.6751859394358807,
+          "benchmark_log_loss": 0.04048479491832957,
           "interval_coverage": null,
           "interval_n": 0
         },
         "Trade": {
           "locked": 5,
-          "n": 0,
-          "brier": null,
-          "benchmark_brier": null,
-          "brier_difference": null,
-          "brier_skill": null,
-          "log_loss": null,
-          "benchmark_log_loss": null,
+          "n": 2,
+          "brier": 0.13741217113,
+          "benchmark_brier": 0.001191125,
+          "brier_difference": 0.13622104613000002,
+          "brier_skill": -114.36335072305596,
+          "log_loss": 0.4631268029580943,
+          "benchmark_log_loss": 0.03485996071900559,
           "interval_coverage": null,
           "interval_n": 0
         }
@@ -833,16 +833,16 @@
           {
             "lower": 0.2,
             "upper": 0.4,
-            "n": 1,
-            "mean_probability": 0.305699,
-            "observed_rate": 1.0
+            "n": 7,
+            "mean_probability": 0.3103121428571428,
+            "observed_rate": 0.2857142857142857
           },
           {
             "lower": 0.4,
             "upper": 0.6,
-            "n": 0,
-            "mean_probability": null,
-            "observed_rate": null
+            "n": 7,
+            "mean_probability": 0.4862411428571428,
+            "observed_rate": 0.14285714285714285
           },
           {
             "lower": 0.6,
@@ -854,32 +854,32 @@
           {
             "lower": 0.8,
             "upper": 1.0,
-            "n": 0,
-            "mean_probability": null,
-            "observed_rate": null
+            "n": 1,
+            "mean_probability": 0.822302,
+            "observed_rate": 1.0
           }
         ],
         "benchmark": [
           {
             "lower": 0.0,
             "upper": 0.2,
-            "n": 0,
-            "mean_probability": null,
-            "observed_rate": null
+            "n": 10,
+            "mean_probability": 0.0256,
+            "observed_rate": 0.0
           },
           {
             "lower": 0.2,
             "upper": 0.4,
-            "n": 0,
-            "mean_probability": null,
-            "observed_rate": null
+            "n": 1,
+            "mean_probability": 0.3615,
+            "observed_rate": 0.0
           },
           {
             "lower": 0.4,
             "upper": 0.6,
-            "n": 0,
-            "mean_probability": null,
-            "observed_rate": null
+            "n": 1,
+            "mean_probability": 0.5675,
+            "observed_rate": 1.0
           },
           {
             "lower": 0.6,
@@ -891,8 +891,8 @@
           {
             "lower": 0.8,
             "upper": 1.0,
-            "n": 1,
-            "mean_probability": 0.998,
+            "n": 3,
+            "mean_probability": 0.9700000000000001,
             "observed_rate": 1.0
           }
         ]
@@ -903,9 +903,303 @@
           "observed_at": "2027-01-01T07:41:07Z",
           "brier": 0.4820538786010001,
           "benchmark_brier": 4.0000000000000074e-06
+        },
+        {
+          "n": 2,
+          "observed_at": "2027-01-01T20:32:05Z",
+          "brier": 0.349838530801,
+          "benchmark_brier": 6.500000000000004e-06
+        },
+        {
+          "n": 3,
+          "observed_at": "2027-01-01T20:32:05Z",
+          "brier": 0.25581920733700003,
+          "benchmark_brier": 0.04356508333333334
+        },
+        {
+          "n": 4,
+          "observed_at": "2027-01-01T20:32:05Z",
+          "brier": 0.32863604560500004,
+          "benchmark_brier": 0.079437875
+        },
+        {
+          "n": 5,
+          "observed_at": "2027-01-01T20:32:05Z",
+          "brier": 0.30991872903620005,
+          "benchmark_brier": 0.0654711
+        },
+        {
+          "n": 6,
+          "observed_at": "2027-01-01T20:32:06Z",
+          "brier": 0.2719986536303334,
+          "benchmark_brier": 0.054559625
+        },
+        {
+          "n": 7,
+          "observed_at": "2027-01-01T20:32:06Z",
+          "brier": 0.2667201977918572,
+          "benchmark_brier": 0.04749571428571429
+        },
+        {
+          "n": 8,
+          "observed_at": "2027-01-01T20:32:06Z",
+          "brier": 0.26661381564600006,
+          "benchmark_brier": 0.041568875
+        },
+        {
+          "n": 9,
+          "observed_at": "2027-01-01T20:32:06Z",
+          "brier": 0.26648022088100004,
+          "benchmark_brier": 0.03779111111111111
+        },
+        {
+          "n": 10,
+          "observed_at": "2027-01-01T20:32:07Z",
+          "brier": 0.2648926352745001,
+          "benchmark_brier": 0.034012625
+        },
+        {
+          "n": 11,
+          "observed_at": "2027-01-01T20:32:07Z",
+          "brier": 0.2605954123405455,
+          "benchmark_brier": 0.030920590909090905
+        },
+        {
+          "n": 12,
+          "observed_at": "2027-01-01T20:32:07Z",
+          "brier": 0.2501579609151667,
+          "benchmark_brier": 0.028418874999999996
+        },
+        {
+          "n": 13,
+          "observed_at": "2027-01-01T20:32:08Z",
+          "brier": 0.24164414446200005,
+          "benchmark_brier": 0.02634682692307692
+        },
+        {
+          "n": 14,
+          "observed_at": "2027-01-01T20:32:08Z",
+          "brier": 0.2266393183721429,
+          "benchmark_brier": 0.02446498214285714
+        },
+        {
+          "n": 15,
+          "observed_at": "2027-01-01T20:32:08Z",
+          "brier": 0.2182453257900667,
+          "benchmark_brier": 0.02283413333333333
         }
       ],
       "recent": [
+        {
+          "id": "Polymarket:616912",
+          "title": "Will 10 Fed rate cuts happen in 2026?",
+          "group": "Economy",
+          "issued_at": "2026-12-28T07:28:23Z",
+          "observed_at": "2027-01-01T20:32:08Z",
+          "p": 0.317379,
+          "benchmark": 0.0015,
+          "outcome": 0,
+          "model_loss": 0.10072942964100001,
+          "benchmark_loss": 2.25e-06,
+          "model_log": 0.3818154782596374,
+          "benchmark_log": 0.0015011261262670914,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:616902",
+          "title": "Will no Fed rate cuts happen in 2026?",
+          "group": "Economy",
+          "issued_at": "2026-12-31T07:26:48Z",
+          "observed_at": "2027-01-01T20:32:08Z",
+          "p": 0.822302,
+          "benchmark": 0.999,
+          "outcome": 1,
+          "model_loss": 0.031576579204000005,
+          "benchmark_loss": 1.0000000000000019e-06,
+          "model_log": 0.19564755480588583,
+          "benchmark_log": 0.0010005003335835344,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:3840852",
+          "title": "US-Canada diplomatic agreement to lower tariffs by December 31?",
+          "group": "Trade",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2027-01-01T20:32:08Z",
+          "p": 0.373468,
+          "benchmark": 0.0385,
+          "outcome": 0,
+          "model_loss": 0.13947834702400003,
+          "benchmark_loss": 0.00148225,
+          "model_log": 0.4675554285362149,
+          "benchmark_log": 0.039260713953302606,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:2734380",
+          "title": "Jones Act domestic shipping requirements removed by December 31?",
+          "group": "Trade",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2027-01-01T20:32:07Z",
+          "p": 0.367894,
+          "benchmark": 0.03,
+          "outcome": 0,
+          "model_loss": 0.135345995236,
+          "benchmark_loss": 0.0009,
+          "model_log": 0.45869817737997365,
+          "benchmark_log": 0.030459207484708574,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:2431423",
+          "title": "Will Meta have the best AI model at the end of December 2026?",
+          "group": "Technology",
+          "issued_at": "2026-12-30T07:22:16Z",
+          "observed_at": "2027-01-01T20:32:07Z",
+          "p": 0.466501,
+          "benchmark": 0.0005,
+          "outcome": 0,
+          "model_loss": 0.217623183001,
+          "benchmark_loss": 2.5e-07,
+          "model_log": 0.6282980826563314,
+          "benchmark_log": 0.0005001250416822429,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:2431417",
+          "title": "Will xAI have the best AI model at the end of December 2026?",
+          "group": "Technology",
+          "issued_at": "2026-12-28T07:28:23Z",
+          "observed_at": "2027-01-01T20:32:07Z",
+          "p": 0.500604,
+          "benchmark": 0.0025,
+          "outcome": 0,
+          "model_loss": 0.25060436481600007,
+          "benchmark_loss": 6.25e-06,
+          "model_log": 0.6943559107800753,
+          "benchmark_log": 0.002503130218118477,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:2431414",
+          "title": "Will OpenAI have the best AI model at the end of December 2026?",
+          "group": "Technology",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2027-01-01T20:32:06Z",
+          "p": 0.484819,
+          "benchmark": 0.913,
+          "outcome": 1,
+          "model_loss": 0.265411462761,
+          "benchmark_loss": 0.007568999999999994,
+          "model_log": 0.723979653575854,
+          "benchmark_log": 0.09101939838716855,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:2431413",
+          "title": "Will Anthropic have the best AI model at the end of December 2026?",
+          "group": "Technology",
+          "issued_at": "2026-12-29T07:42:37Z",
+          "observed_at": "2027-01-01T20:32:06Z",
+          "p": 0.515625,
+          "benchmark": 0.009,
+          "outcome": 0,
+          "model_loss": 0.265869140625,
+          "benchmark_loss": 8.099999999999999e-05,
+          "model_log": 0.7248958788745256,
+          "benchmark_log": 0.00904074465214907,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:2431412",
+          "title": "Will Google have the best AI model at the end of December 2026?",
+          "group": "Technology",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2027-01-01T20:32:06Z",
+          "p": 0.484819,
+          "benchmark": 0.0715,
+          "outcome": 0,
+          "model_loss": 0.235049462761,
+          "benchmark_loss": 0.005112249999999999,
+          "model_log": 0.6632369837540235,
+          "benchmark_log": 0.07418489818937658,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:2126461",
+          "title": "Will Crude Oil reach a new all-time high by December 31?",
+          "group": "Energy",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2027-01-01T20:32:06Z",
+          "p": 0.287051,
+          "benchmark": 0.0015,
+          "outcome": 0,
+          "model_loss": 0.082398276601,
+          "benchmark_loss": 2.25e-06,
+          "model_log": 0.33834538987789736,
+          "benchmark_log": 0.0015011261262670914,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:1426260",
+          "title": "Will AI-chip export licensing become law this year?",
+          "group": "Technology",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2027-01-01T20:32:05Z",
+          "p": 0.484819,
+          "benchmark": 0.098,
+          "outcome": 0,
+          "model_loss": 0.235049462761,
+          "benchmark_loss": 0.009604000000000001,
+          "model_log": 0.6632369837540235,
+          "benchmark_log": 0.10314075891951337,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:1348501",
+          "title": "Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?",
+          "group": "Economy",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2027-01-01T20:32:05Z",
+          "p": 0.260347,
+          "benchmark": 0.5675,
+          "outcome": 1,
+          "model_loss": 0.5470865604090001,
+          "benchmark_loss": 0.18705625,
+          "model_log": 1.345739922389494,
+          "benchmark_log": 0.5665145296265793,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:1348500",
+          "title": "Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%?",
+          "group": "Economy",
+          "issued_at": "2026-12-27T08:39:26Z",
+          "observed_at": "2027-01-01T20:32:05Z",
+          "p": 0.260347,
+          "benchmark": 0.3615,
+          "outcome": 0,
+          "model_loss": 0.067780560409,
+          "benchmark_loss": 0.13068225,
+          "model_log": 0.30157412167969827,
+          "benchmark_log": 0.44863360350954296,
+          "interval_hit": null
+        },
+        {
+          "id": "Polymarket:1323317",
+          "title": "Will the US federal government take a stake in Taiwan Semiconductor Manufacturing Company Limited?",
+          "group": "Technology",
+          "issued_at": "2026-12-31T20:16:26Z",
+          "observed_at": "2027-01-01T20:32:05Z",
+          "p": 0.466501,
+          "benchmark": 0.003,
+          "outcome": 0,
+          "model_loss": 0.217623183001,
+          "benchmark_loss": 9e-06,
+          "model_log": 0.6282980826563314,
+          "benchmark_log": 0.0030045090202987243,
+          "interval_hit": null
+        },
         {
           "id": "Polymarket:2657590",
           "title": "Will 2 Fed rate hikes happen in 2026?",

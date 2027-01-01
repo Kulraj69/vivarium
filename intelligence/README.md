@@ -1,7 +1,7 @@
 # Rehoboam · Independent forecast ledger
 
-Observed 2027-01-01T07:41:25Z · 24 paired active forecasts · 81 locked · 1 scored.
-Historical training: 394 terminal binary labels / 88 event groups.
+Observed 2027-01-01T20:32:32Z · 24 paired active forecasts · 85 locked · 15 scored.
+Historical training: 778 terminal binary labels / 106 event groups.
 
 | Source | Status | Metrics |
 |---|---|---:|
@@ -18,6 +18,6 @@ Historical training: 394 terminal binary labels / 88 event groups.
 | USGS | ok | 1 |
 | World Bank | ok | 4 |
 
-[Live experiment](https://kulraj69.github.io/vivarium/intelligence.html) · [Run](https://github.com/Kulraj69/vivarium/actions/runs/53108240204) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/INDEPENDENT_FORECASTS.md)
+[Live experiment](https://kulraj69.github.io/vivarium/intelligence.html) · [Run](https://github.com/Kulraj69/vivarium/actions/runs/53195491647) · [Methods](https://github.com/Kulraj69/vivarium/blob/main/docs/INDEPENDENT_FORECASTS.md)
 
 Market probabilities are benchmark observations, not inputs. No proven forecasting advantage; scores require prospective settlements.
