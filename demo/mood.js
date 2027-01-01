@@ -102,7 +102,7 @@ function renderPsych(){
  const chart=$('psychChart');chart.replaceChildren();
  const max=Math.max(0.01,Math.ceil(Math.max(0,...rows.map(r=>r.range[1]))*100)/100);
  const axis=el('div','psy-line');
- axis.append(el('span','','0'),el('span','','Mean  •  Range after one omission'),el('span','',String(Math.round(max*100))));
+ axis.append(el('span','','0'),el('span','','Mean and range with one text removed'),el('span','',String(Math.round(max*100))));
  if(rows.length)chart.append(axis);
  for(const r of rows){
   const row=el('div','psy-row'),head=el('div','psy-row-top'),bar=el('div','psy-track');
@@ -135,10 +135,10 @@ function renderPsych(){
  if(rows.length>=2){
   const [a,b]=rows,delta=a.value-b.value;
   const stable=a.range[0]>Math.max(...rows.slice(1).map(r=>r.range[1]));
-  const title=delta<0.0001?'The top two scores are nearly identical.':a.name+' scored '+score(delta)+' points above '+b.name+'.';
+  const title=delta<0.0001?'The top two scores are nearly identical.':a.name+' led '+b.name+' by '+score(delta)+' points.';
   box.append(el('strong','',title),el('span','',stable?
-   'The same sample stays first after removing any one text from each group.':
-   'The ranges overlap. Removing one text from each sample could change the order.'));
+   'The lead holds when any one text is removed from each group.':
+   'Removing one text per group could erase the lead.'));
  }else box.textContent='At least two samples of five distinct texts are needed for a comparison.';
  renderPsychTopics();
 }
