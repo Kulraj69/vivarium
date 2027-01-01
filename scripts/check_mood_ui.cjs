@@ -101,6 +101,10 @@ const server = http.createServer((req, res) => {
     assert.match(await shifted.innerText('.shift.rise'), /Fear unusually high[\s\S]*India · top stories[\s\S]*12% now · usually 4%/);
     assert.match(await shifted.innerText('.shift.fall'), /Joy unusually low[\s\S]*Bluesky posts/);
     await shifted.locator('#shifts').screenshot({ path: '/tmp/mood-shifts.png' });
+    await shifted.route(DATA, r => r.fulfill({ json: { ...fresh, shifts: { status: 'ok', runs: 9, needed: 8, checked: 14, pending: ['source:bluesky', 'source:lemmy'], items: [] } } }));
+    await shifted.reload();
+    await shifted.waitForFunction(() => /groups with enough/.test(document.getElementById('shifts').textContent));
+    assert.match(await shifted.innerText('#shifts'), /No unusual shifts among the 14 groups with enough history \(up to 9 runs\)\. 2 groups are still collecting/);
     await shifted.close();
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(base);

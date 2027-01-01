@@ -322,13 +322,16 @@ function renderShifts(){
  if(!s){box.replaceChildren(el('p','empty','Shift detection starts with the next scheduled run.'));return}
  if(s.status==='collecting'){
   box.replaceChildren(el('p','empty','Collecting history: '+s.runs+' of '+s.needed+' runs so far. Each run compares every source and country with its own recent range.'));return}
- if(!s.items.length){box.replaceChildren(el('p','empty','Nothing unusual. Every emotion is within its usual range over the last '+s.runs+' runs.'));return}
+ const waiting=s.pending?.length?' '+s.pending.length+(s.pending.length===1?' group is':' groups are')+' still collecting enough history to compare.':'';
+ if(!s.items.length){
+  box.replaceChildren(el('p','empty',(s.checked===0?'No group has enough history to compare yet.':'No unusual shifts among the '+s.checked+' groups with enough history (up to '+s.runs+' runs).')+waiting));return}
  box.replaceChildren(...s.items.map(i=>{
   const d=el('div','shift '+(i.z>0?'rise':'fall'));
   const head=el('div','shiftHead');head.append(swatch(i.emotion),el('b','',cap(i.emotion)+(i.z>0?' unusually high':' unusually low')));
   d.append(head,el('span','',scopeName(i)),el('small','',pct(i.now)+' now · usually '+pct(i.usual)+' · '+Math.abs(i.z).toFixed(1)+' robust SDs over '+i.runs+' runs'));
   return d;
  }));
+ if(waiting)box.append(el('p','empty',waiting.trim()));
 }
 function renderBluesky(){
  const b=data.bluesky_trends;

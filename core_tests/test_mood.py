@@ -239,8 +239,11 @@ class MoodTests(unittest.TestCase):
         top = found["items"][0]
         self.assertEqual((top["scope"], top["key"], top["emotion"]), ("overall", "overall", "fear"))
         self.assertGreater(top["z"], mood.SHIFT_Z)
-        steady = dict(report, overall=dict(n=3, shares=mix(0.06)))
-        self.assertEqual(mood.shifts(steady, history)["items"], [])
+        steady = dict(report, overall=dict(n=3, shares=mix(0.06)),
+                      sources={"bluesky": dict(n=30, shares=mix(0.06))})
+        quiet = mood.shifts(steady, history)
+        self.assertEqual(quiet["items"], [])
+        self.assertEqual((quiet["checked"], quiet["pending"]), (1, ["source:bluesky"]))  # no Bluesky history yet
 
     def test_wikipedia_falls_back_a_day_when_yesterday_is_not_published(self):
         base = network()

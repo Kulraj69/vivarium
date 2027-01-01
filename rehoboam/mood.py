@@ -528,14 +528,16 @@ def shifts(report, history):
     for k, st in report.get("stories", {}).items():
         if st.get("n", 0) >= MIN_TEXTS:
             scopes.append(("stories", k, st["shares"], lambda h, k=k: (h.get("stories") or {}).get(k)))
-    items = []
+    items, checked, pending = [], 0, []
     for scope, key, now_shares, pick in scopes:
         if not now_shares:
             continue
         rows = [pick(h) for h in past]
         rows = [r for r in rows if r]
         if len(rows) < SHIFT_MIN_RUNS:
+            pending.append(f"{scope}:{key}")
             continue
+        checked += 1
         for e in EMOTIONS:
             if e == "neutral":
                 continue
@@ -549,7 +551,8 @@ def shifts(report, history):
                 items.append(dict(scope=scope, key=key, emotion=e, now=round(now_shares[e], 4),
                                   usual=round(med, 4), z=round(z, 1), runs=len(values)))
     items.sort(key=lambda i: -abs(i["z"]))
-    return dict(status="ok", runs=len(past), needed=SHIFT_MIN_RUNS, threshold=SHIFT_Z, items=items[:12])
+    return dict(status="ok", runs=len(past), needed=SHIFT_MIN_RUNS, threshold=SHIFT_Z, checked=checked,
+                pending=pending, items=items[:12])
 
 
 def publish(root, report):
