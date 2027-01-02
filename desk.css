@@ -250,3 +250,93 @@ main .mast #status.warn,main .mast #status.status-bad{color:var(--red)}
   .ms-world{width:min(83%,330px)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* The shared workspace also lives inside two portable reports with legacy control styles. */
+#rh-tools,#rh-welcome,.rh-actions,#rh-switch,#rh-modes,#rh-bar,#rh-list>div{display:flex;align-items:center;gap:8px}
+#rh-tools{flex:none}
+#rh-tools button,#rh-welcome button,#rh-dialog button,#rh-dialog select,#rh-dialog .rh-alt{
+  appearance:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:auto;min-width:0;
+  min-height:40px;white-space:nowrap;text-decoration:none;letter-spacing:normal;text-transform:none;box-shadow:none;
+  font:600 14px/1.3 var(--sans)!important;margin:0;padding:10px 13px!important;background:#fff!important;
+  color:var(--ink)!important;border:1px solid #cbdcd5!important;border-radius:8px!important;
+}
+#rh-tools button{background:none!important;border-color:transparent!important;color:#eefbf5!important;padding:8px!important}
+#rh-tools button:last-child{border-color:#658881!important;padding-inline:14px!important}
+#rh-tools button:hover,#rh-tools button:focus-visible{background:#234a44!important}
+#rh-welcome{background:linear-gradient(110deg,#e4f3ea,#f4faf7);border:1px solid #c9e3d7;border-radius:12px;padding:13px 16px;margin:0 0 20px;gap:10px;flex-wrap:wrap}
+#rh-welcome div{margin-right:auto;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+#rh-welcome b{font:400 22px/1.15 var(--serif);letter-spacing:-.5px}
+#rh-welcome span{font:14px var(--sans);color:#49615d}
+#rh-welcome a,#rh-welcome button{color:var(--green)!important;font:600 14px/1.3 var(--sans)!important;text-decoration:none;padding:10px!important}
+#rh-welcome a:hover,#rh-dialog a:hover{text-decoration:underline}
+#rh-dialog{width:min(580px,94vw);max-width:none;max-height:92dvh;overflow:auto;margin:auto;padding:0;background:white;color:var(--ink);border:0;border-radius:18px;box-shadow:0 22px 80px #061c1d4d;font:16px/1.5 var(--sans);text-align:left;box-sizing:border-box}
+#rh-dialog *{box-sizing:border-box}
+#rh-dialog::backdrop{background:#061b1cb0;backdrop-filter:blur(3px)}
+#rh-bar{padding:10px 18px 10px 26px;justify-content:space-between;background:#102b29;color:#fff}
+#rh-bar b{font:25px var(--serif);letter-spacing:-.9px}
+#rh-dialog #rh-close,#rh-welcome #rh-dismiss{color:inherit!important;font:24px/1 var(--sans)!important;padding:0!important;min-width:40px;background:transparent!important;border:0!important}
+#rh-dialog #rh-close:hover{background:#214942!important}
+#rh-switch{background:#f3f7f5;padding:9px 24px;gap:5px}
+#rh-dialog #rh-switch button,#rh-dialog #rh-modes button{background:transparent!important;color:#435f57!important;border-color:transparent!important;flex:1}
+#rh-dialog #rh-switch [aria-pressed=true],#rh-dialog #rh-modes [aria-pressed=true]{color:#00553f!important;background:#fff!important;border-color:#cbdcd5!important}
+#rh-content{padding:24px 26px 28px}
+#rh-dialog h2{font:400 clamp(28px,4vw,37px)/1.08 var(--serif);letter-spacing:-.04em;margin:0;color:var(--ink);text-wrap:balance}
+#rh-dialog h3{font:600 16px var(--sans);margin:23px 0 9px;color:var(--ink)}
+#rh-dialog p{font:16px/1.45 var(--sans);color:var(--muted);margin:10px 0 18px}
+#rh-dialog :is(a,summary){color:var(--green);font:600 15px/1.45 var(--sans);text-decoration:none;cursor:pointer}
+#rh-dialog .rh-route{display:block;border-top:1px solid var(--line);padding:13px 0}
+#rh-dialog .rh-route:hover{background:#f4faf7;text-decoration:none}
+#rh-dialog .rh-route b{display:block;font-size:16px;margin-bottom:2px}
+#rh-dialog .rh-route span{display:block;font:15px/1.4 var(--sans);color:var(--muted)}
+#rh-dialog .rh-main{background:var(--green)!important;color:white!important;border-color:var(--green)!important}
+#rh-dialog button:hover,#rh-dialog .rh-alt:hover,#rh-welcome button:hover{filter:brightness(.94)}
+#rh-dialog button:disabled{cursor:default;opacity:.65}
+#rh-dialog #rh-guide .rh-main{margin:8px 5px 0 0}
+#rh-dialog label{display:block;font:600 14px/1.5 var(--sans);color:var(--ink)}
+#rh-dialog select{display:block;width:100%;background:linear-gradient(45deg,transparent 50%,#046952 50%) right 19px center/6px 6px no-repeat,linear-gradient(135deg,#046952 50%,transparent 50%) right 13px center/6px 6px no-repeat,#f7faf8!important;margin:6px 0;padding-right:34px!important}
+#rh-dialog #rh-description,#rh-dialog [role=status]{font-size:14px;margin:9px 0 16px;overflow-wrap:anywhere}
+#rh-dialog #rh-modes{background:#f2f6f4;border-radius:9px;padding:4px;gap:0}
+#rh-dialog #rh-code{background:#102b29;color:#d7f9e6;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;padding:17px;border:0;border-radius:10px;font:14px/1.6 ui-monospace,monospace;margin:12px 0 16px;max-height:240px;overflow:auto}
+#rh-dialog .rh-actions{flex-wrap:wrap}
+#rh-dialog #rh-raw{margin-left:auto}
+#rh-dialog .rh-current{padding:16px;background:#edf6f1;border:1px solid #d1e5da;border-radius:12px;overflow-wrap:anywhere}
+#rh-dialog .rh-current b{display:block;margin-bottom:12px}
+#rh-list{color:var(--muted);font:15px/1.45 var(--sans)}
+#rh-list>div{justify-content:space-between;border-top:1px solid var(--line);padding:8px 0}
+#rh-list a{min-width:0;overflow-wrap:anywhere}
+#rh-dialog #rh-list button{flex:none}
+#rh-dialog #rh-privacy{margin-top:22px;padding:14px 0 0;border:0;border-top:1px solid var(--line);background:white}
+#rh-dialog #rh-share{accent-color:var(--green);width:18px;height:18px;vertical-align:middle;margin:0 6px 0 0}
+@media(max-width:1180px){
+ .desk-inner{gap:8px;flex-wrap:wrap;padding-top:12px}
+ .desk nav{order:3;flex:0 0 100%;height:44px;gap:18px}
+}
+@media(max-width:900px){
+ #rh-welcome{position:relative;gap:5px}
+ #rh-welcome div{width:100%;padding:4px 34px 8px 0}
+ #rh-welcome #rh-dismiss{position:absolute;right:7px;top:7px}
+}
+@media(max-width:640px){
+ .desk nav{height:auto;gap:2px}
+ #rh-tools{gap:1px}
+ #rh-tools button{font-size:13px!important;padding:7px!important}
+ #rh-tools button:last-child{padding-inline:9px!important}
+ #rh-tools button:nth-child(2){display:none}
+ #rh-welcome{padding:10px;display:grid;grid-template-columns:1fr 1fr;text-align:center}
+ #rh-welcome div{grid-column:1/-1;padding:6px;text-align:left}
+ #rh-welcome span{display:none}
+ #rh-welcome a{padding:9px 2px!important;font-size:13px!important}
+ #rh-welcome button[data-rh]{grid-column:1/-1}
+ #rh-content{padding:20px 16px}
+ #rh-switch{padding:7px 8px}
+ #rh-dialog #rh-switch button,#rh-dialog #rh-modes button{padding:8px 3px!important;font-size:13px!important}
+ #rh-dialog #rh-modes button{flex:auto}
+ #rh-dialog #rh-raw{margin-left:0}
+ #rh-dialog .rh-actions>*{flex:1;text-align:center}
+ #rh-dialog .rh-current{padding:12px}
+}
+@media(max-width:366px){
+ .desk .identity{font-size:22px;gap:6px}.desk .sun{display:none}
+ #rh-dialog #rh-guide .rh-main{padding:9px 8px!important}
+}
+@media print{#rh-welcome,#rh-dialog{display:none}}
