@@ -35,7 +35,7 @@ def render_watch(offline):
                "calibration": summary(), "offline": offline}
     raw = json.dumps(payload, separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
     template = (ROOT / "watch.html").read_text(encoding="utf-8")
-    for module in ("monitor", "oil", "pulse"):
+    for module in ("monitor", "oil", "pulse", "freight"):
         for ext in ("css", "html", "js"):
             part = (ROOT / f"{module}.{ext}").read_text(encoding="utf-8")
             template = template.replace(f"__{module.upper()}_{ext.upper()}__", part)

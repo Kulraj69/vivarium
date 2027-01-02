@@ -44,15 +44,17 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-
 #live details{border-top:1px solid var(--line);padding:18px 0}#live summary{font-size:16px}#live .block{padding:24px 0 14px}
 #models .row{padding:9px 0;border-bottom:1px solid var(--line)}#models p{max-width:85ch}
 @media(max-width:820px){.signals{grid-template-columns:1fr}.right{text-align:left}.mast{padding-top:24px}.signal{padding:18px}.reading{margin:18px 0}nav{gap:10px 16px}.signal .window{font-size:13px}}
+__FREIGHT_CSS__
 __MONITOR_CSS__
 __OIL_CSS__
 __PULSE_CSS__
 </style>__DESK_HEAD__</head><body data-view="atlas">
 __DESK_HEADER__
 <div class="atlas-bar"><nav aria-label="Atlas sections" id="atlasSections">
-<a href="#monitor">Overview</a><a href="#oil">Oil research</a><a href="#live">Earth signals</a><a href="#source-health">Source health</a><a href="#architecture">Architecture</a><a href="#watch">Scenario lab</a><a href="#learning">Calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a>
+<a href="#monitor">Overview</a><a href="#fuel">Diesel budget</a><a href="#oil">Oil research</a><a href="#live">Earth signals</a><a href="#source-health">Source health</a><a href="#architecture">Architecture</a><a href="#watch">Scenario lab</a><a href="#learning">Calibration</a><a href="#guide">Field guide</a><a id="futures" href="/futures" hidden>Futures</a>
 <button id="export" hidden>Export JSON</button></nav></div>
 <main>
+__FREIGHT_HTML__
 __MONITOR_HTML__
 __OIL_HTML__
 <section id="live" hidden>
@@ -140,7 +142,7 @@ function el(tag,text){const n=document.createElement(tag);n.textContent=text;ret
 function median(values){const x=values.slice().sort((a,b)=>a-b),n=x.length;return (x[Math.floor(n/2)]+x[Math.floor((n-1)/2)])/2}
 function route(){
  const key=location.hash.slice(1).split('/')[0]||'monitor';
- const pages=['monitor','oil','live','architecture','watch','learning','guide'];
+ const pages=['monitor','fuel','oil','live','architecture','watch','learning','guide'];
  const panel=key==='evidence'?'watch':pages.includes(key)?key:'architecture';
  $('export').hidden=panel!=='watch';
  for(const id of pages)$(id).hidden=id!==panel;
@@ -376,6 +378,7 @@ if(location.protocol!=='file:'){
 }
 
 window.addEventListener('hashchange',route);show(saved);route();
+__FREIGHT_JS__
 __MONITOR_JS__
 __OIL_JS__
 __PULSE_JS__

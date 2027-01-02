@@ -2,7 +2,7 @@ name: Rehoboam interface
 on:
   push:
     branches: [main]
-    paths: ['vivarium_core/watch.html', 'vivarium_core/interface.py', 'scripts/sync_interface.py', 'scripts/handbook.py', 'demo/desk.*', 'vivarium_core/monitor.*', 'vivarium_core/oil.*', 'vivarium_core/pulse.*', 'vivarium_core/projection_ui.py', 'scripts/check_ui.cjs', 'demo/Rehoboam.html', 'demo/handbook.html', '.github/workflows/interface.yml']
+    paths: ['vivarium_core/watch.html', 'vivarium_core/interface.py', 'scripts/sync_interface.py', 'scripts/handbook.py', 'demo/desk.*', 'vivarium_core/monitor.*', 'vivarium_core/oil.*', 'vivarium_core/freight.*', 'scripts/check_freight.cjs', 'vivarium_core/pulse.*', 'vivarium_core/projection_ui.py', 'scripts/check_ui.cjs', 'demo/Rehoboam.html', 'demo/handbook.html', '.github/workflows/interface.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,11 +28,22 @@ jobs:
           trap 'kill "$service"' EXIT
           curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8790/ -o /dev/null
           node scripts/check_ui.cjs
+      - uses: actions/checkout@v4
+        if: github.repository == 'Kulraj69/vivarium'
+        with:
+          ref: forecast-data
+          path: observations
+          persist-credentials: false
+      - name: Check weekly freight plan with EIA data
+        if: github.repository == 'Kulraj69/vivarium'
+        run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_freight.cjs
       - name: Archive the desktop and mobile views
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: forecast-atlas-screens
           path: |
+            /tmp/freight-*.png
             /tmp/oil.png
             /tmp/oil-mobile.png
             /tmp/watchsmall.png

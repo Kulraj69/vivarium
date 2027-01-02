@@ -1,0 +1,45 @@
+<section id="fuel" hidden>
+ <div class="ft-top"><div><h1>Diesel budget</h1><p>Plan a week of US fleet fuel costs against the next EIA retail price.</p></div>
+ <div><div class="ms-label">Weekly outlook · USD</div><span id="ftStamp" role="status">Checking EIA releases…</span></div></div>
+ <div id="ftUnavailable" hidden>Weekly data unavailable. No estimate is shown. <button id="ftRetry">Try again</button></div>
+ <div id="ftData" hidden>
+  <div class="ft-grid">
+   <div class="ft-input ft-box">
+    <h2>Fleet assumptions</h2>
+    <label for="ftRegion">Fuel region</label><select id="ftRegion"></select>
+    <label for="ftQty">Weekly US gallons</label><input type="number" id="ftQty" min="1" max="100000000" step="1" value="10000">
+    <label for="ftLimit">Weekly fuel budget ($)</label><input type="number" id="ftLimit" min="0" max="10000000000" value="48000" step="0.01">
+    <p>Example inputs. Change either amount to match your fleet. Both stay in this browser.</p>
+    <button id="ftExport" class="primary">Download weekly plan</button>
+   </div>
+   <div class="ft-main ft-box">
+    <div class="ms-label" id="ftFor"></div>
+    <div id="ftTotal"></div><div id="ftChange"></div>
+    <div id="ftAction" role="status"></div>
+    <div class="ft-split"><div>Latest EIA price<b id="ftBase"></b></div><div>Next estimate<b id="ftPrice"></b></div><div>Planning range<b id="ftRange"></b></div></div>
+    <p id="ftNote"></p>
+   </div>
+  </div>
+  <div class="ft-grid ft-reverse">
+   <div class="ft-box"><div class="ft-between"><h2>Weekly price history</h2><span>USD / US gal</span></div>
+    <div class="ft-keys"><span>EIA actual</span><span>Historical estimate</span></div>
+    <div id="ftPlot"></div>
+    <div id="ftDates" class="ft-between"></div>
+    <p id="ftRule"></p>
+   </div>
+   <div class="ft-box"><h2>Forecast error</h2><p>104-week historical replay · lower is better</p>
+    <div id="ftScores"></div><p id="ftCompare"></p>
+   </div>
+  </div>
+  <div class="ft-box"><div class="ft-between"><h2>Published forecasts</h2><a id="ftJson">Source JSON</a></div>
+   <p id="ftLive"></p>
+   <div class="scroll"><table><thead><tr><th>Issued (UTC)</th><th>Target Monday</th><th>Forecast</th><th>Last price</th><th>Reported</th><th>Absolute error</th></tr></thead><tbody id="ftRows"></tbody></table></div>
+   <details><summary>Data, method and limits</summary>
+    <p>Each region uses its own EIA on-highway diesel series. The weekly observation is a retail benchmark. Your supplier terms, fuel mix, taxes and actual routes can differ. The calculator assumes the same per-gallon price all week.</p>
+    <p>Each Monday’s estimate uses whichever rule had lower average absolute error over the prior 52 observations. The two options are the latest price and the latest price plus half its most recent change. Ties use the latest price. The planning range adds and subtracts the 42nd smallest of the last 52 forecast errors by magnitude. Historical coverage can fall well below 80%.</p>
+    <p>Historical estimates use the current data vintage, with later weeks hidden at each step. The table above records only estimates issued before the target date. First observed results stay fixed through revisions.</p>
+    <a id="ftSource">Download EIA workbook</a> · <a href="https://www.eia.gov/petroleum/gasdiesel/diesel_proc-methods.php">Survey method</a> · <a href="https://github.com/Kulraj69/vivarium/blob/main/docs/FREIGHT.md">Model and tests</a>
+   </details>
+  </div>
+ </div>
+</section>
