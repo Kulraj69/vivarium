@@ -4,26 +4,26 @@
   "native": {
     "active": [
       {
-        "id": "Coinbase Exchange:btc:2027-01-02",
+        "id": "Coinbase Exchange:btc:2027-01-03",
         "stream": "Coinbase Exchange:btc",
         "title": "BTC-USD daily close above the latest recorded value?",
-        "threshold": 49315.76,
-        "threshold_date": "2026-12-31",
+        "threshold": 47320.01,
+        "threshold_date": "2027-01-01",
         "unit": "USD",
-        "target_date": "2027-01-02",
-        "p": 0.5482061896551357,
+        "target_date": "2027-01-03",
+        "p": 0.5249333577540631,
         "experts": {
           "long": 0.4670487106017192,
-          "recent": 0.6363636363636364
+          "recent": 0.5909090909090909
         },
         "weights": {
-          "long": 0.5206714429445137,
-          "recent": 0.4793285570554862
+          "long": 0.5326621232011606,
+          "recent": 0.4673378767988395
         },
-        "prior_scored": 4,
+        "prior_scored": 5,
         "historical_samples": 347,
-        "issued_at": "2027-01-01T07:41:25Z",
-        "source_hash": "5e6aa2e540f28411f1e40f3000c275960a9267babd41d83f9809bc405fb9bbd1",
+        "issued_at": "2027-01-02T07:13:42Z",
+        "source_hash": "9e8592cd4952db723ec97ed8ea641fcd4d4d5f3e0fa71662d81e1ca1a8354044",
         "frequency": "daily"
       },
       {
@@ -50,16 +50,16 @@
         "frequency": "weekly"
       },
       {
-        "id": "FRED:ICSA:2027-01-02",
+        "id": "FRED:ICSA:2027-01-09",
         "stream": "FRED:ICSA",
         "title": "US initial jobless claims above the latest recorded value?",
-        "threshold": 181000.0,
-        "threshold_date": "2026-12-19",
+        "threshold": 188000.0,
+        "threshold_date": "2026-12-26",
         "unit": "claims",
-        "target_date": "2027-01-02",
-        "p": 0.4212497434845065,
+        "target_date": "2027-01-09",
+        "p": 0.4215691298554884,
         "experts": {
-          "long": 0.43340857787810383,
+          "long": 0.43404735062006766,
           "recent": 0.4090909090909091
         },
         "weights": {
@@ -67,9 +67,9 @@
           "recent": 0.5
         },
         "prior_scored": 0,
-        "historical_samples": 884,
-        "issued_at": "2026-12-27T08:41:24Z",
-        "source_hash": "14ece6a352c466386ecbb406df2479ee8cf17e5c4a905b7bcb3838875b1e4dfd",
+        "historical_samples": 885,
+        "issued_at": "2027-01-02T07:13:42Z",
+        "source_hash": "35c6a9644aaa01398c8406e56f318799925f27fecb6a469b753d8a9d17d6f658",
         "frequency": "weekly"
       },
       {
@@ -96,37 +96,37 @@
         "frequency": "monthly"
       },
       {
-        "id": "USGS:quakes:2027-01-02",
+        "id": "USGS:quakes:2027-01-03",
         "stream": "USGS:quakes",
         "title": "Global M4.5+ earthquake count above the latest recorded value?",
-        "threshold": 8.0,
-        "threshold_date": "2026-12-31",
+        "threshold": 12.0,
+        "threshold_date": "2027-01-01",
         "unit": "events/day",
-        "target_date": "2027-01-02",
-        "p": 0.41888197441981706,
+        "target_date": "2027-01-03",
+        "p": 0.4594502183761424,
         "experts": {
-          "long": 0.42857142857142855,
-          "recent": 0.4090909090909091
+          "long": 0.4642857142857143,
+          "recent": 0.45454545454545453
         },
         "weights": {
-          "long": 0.5026080202172752,
-          "recent": 0.49739197978272476
+          "long": 0.5035557532839487,
+          "recent": 0.49644424671605136
         },
-        "prior_scored": 4,
+        "prior_scored": 5,
         "historical_samples": 26,
-        "issued_at": "2027-01-01T07:41:25Z",
-        "source_hash": "c87fd035f2d242a8b6edbfa01f1c39dd7bed1a9b954963d6f71a847da39ff07f",
+        "issued_at": "2027-01-02T07:13:42Z",
+        "source_hash": "4570e9ab375b91171a8c2f668032b32c6b976ca089e92487a860c06d42b51768",
         "frequency": "daily"
       }
     ],
-    "locked": 18,
-    "settled": 8,
-    "brier": 0.26342234296569433,
+    "locked": 21,
+    "settled": 10,
+    "brier": 0.26741255321947416,
     "baseline": 0.25
   },
-  "run": "https://github.com/Kulraj69/vivarium/actions/runs/53195491647",
-  "identity": "53195491647-1",
-  "published_at": "2027-01-01T20:32:32Z",
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/53264716861",
+  "identity": "53264716861-1",
+  "published_at": "2027-01-02T07:13:42Z",
   "source_status": [
     {
       "provider": "Coinbase Exchange",
@@ -138,13 +138,9 @@
           "unit": "USD",
           "kind": "observed",
           "status": "ok",
-          "as_of": "2026-12-31",
-          "value": 49315.76,
+          "as_of": "2027-01-01",
+          "value": 47320.01,
           "series": [
-            [
-              "2026-01-17",
-              95109.99
-            ],
             [
               "2026-01-18",
               93633.53
@@ -1536,16 +1532,20 @@
             [
               "2026-12-31",
               49315.76
+            ],
+            [
+              "2027-01-01",
+              47320.01
             ]
           ]
         }
       },
-      "retrieved_at": "2027-01-01T20:32:09Z",
-      "sha256": "509cbd8ce70864335052d808d19cd83000a5e63c290ae25270b24d52138543b9"
+      "retrieved_at": "2027-01-02T07:13:26Z",
+      "sha256": "9e8592cd4952db723ec97ed8ea641fcd4d4d5f3e0fa71662d81e1ca1a8354044"
     },
     {
       "provider": "Copernicus Sentinel-1",
-      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+ContentDate%2FStart+gt+2026-12-25T20%3A32%3A08Z&%24orderby=ContentDate%2FStart+desc&%24top=40&%24select=Id%2CName%2CContentDate",
+      "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-1%27+and+ContentDate%2FStart+gt+2026-12-26T07%3A13%3A26Z&%24orderby=ContentDate%2FStart+desc&%24top=40&%24select=Id%2CName%2CContentDate",
       "status": "ok",
       "metrics": {
         "catalogue": {
@@ -1554,53 +1554,53 @@
           "kind": "acquisition metadata only",
           "status": "ok",
           "value": 40,
-          "as_of": "2027-01-01T19:49:05.366483Z",
+          "as_of": "2027-01-02T06:20:12Z",
           "product_ids": [
-            "01a4ccab-f05e-4b12-be38-5d7ac314879f",
-            "059cb8fb-caf6-41ca-af32-2c42744a84b2",
-            "0d6a08cc-a081-433a-8794-cf232d4a9690",
-            "11d6fab1-e129-41df-8f9b-003ae4b5cdb9",
-            "25ff181c-49ea-4108-93db-50095cd6b593",
-            "260bb26e-67ce-476c-bbf7-b4fd92088059",
-            "3833caea-98d1-4cad-8303-ce8d8666eef4",
-            "3e518634-853b-4f9d-8990-51f4e096fed4",
-            "41d18e5c-777b-4fc1-939d-9b97fb46ac59",
-            "4cbf3918-8bee-4a22-961d-c1f46fe6e214",
-            "52d18643-fbde-45a2-8fee-ec7ba3eb9d11",
-            "54b591f7-912e-43e0-a7ab-2e70ecc69c76",
-            "642f67df-6ae1-4da8-b3a0-0e45e287a59b",
-            "6452d207-0635-4507-aae1-2f202861c571",
-            "69bae7ab-284f-4e0c-8a41-f9ec8f3f6cee",
-            "6c3a88ad-6842-40a2-b125-f9df74265d7a",
-            "745dd001-e5ad-420e-a54f-751945d7bfda",
-            "7a08ac68-4385-4c4d-8fc1-b1829a38f48e",
-            "7bb1e73a-6b4f-48e3-b101-ef73367d1023",
-            "80cc7b34-ad6f-4b8a-9c7c-353f6dedfbb4",
-            "83610bcc-7a68-4e0b-b791-60900326a73e",
-            "8b0b6db1-e5a6-46ba-b727-3e5c289b7827",
-            "a0a5c45f-62fa-401d-98be-bbb8ae12b3b1",
-            "a2f06676-718a-43db-809f-bdf234260442",
-            "a5e4f2e9-4cd4-4863-b7b5-15b4591e063b",
-            "a7ecf247-c7b1-48bc-b805-bf709b6194ef",
-            "a87d2170-1633-4a22-904b-299e350018d1",
-            "ad6e631b-f745-4632-af9d-382d9927567d",
-            "ae81463f-3940-45cd-b843-5d0e1ce96db1",
-            "aedf55db-8474-4e80-bd3f-85794fc1e066",
-            "b53c02b4-79b3-4493-a082-3e49baea6783",
-            "c7d7a42f-bead-4211-90c2-9f2fdeac34b1",
-            "c8963564-c948-4a45-975c-e34b7a3bd5e9",
-            "dc589a88-d92d-4f62-b4f2-a9276fe51e73",
-            "de7268d7-5533-40eb-bdcc-cd2327931341",
-            "e030cee0-3a1e-4bef-abe1-5250d5d1778e",
-            "e32d3cd2-0804-4ea7-81c7-3330448dde16",
-            "e9d2e5f4-3b2a-497b-9648-64784919e4f6",
-            "eead38be-c6a2-4ffe-8758-8c422c455036",
-            "f9ab069d-7e2d-40bb-a71e-374a559e0afb"
+            "0298069c-bf41-4bbe-a25d-31c5180f7a2b",
+            "0917f64b-855c-4548-8b75-446c0c70cf4e",
+            "0cdc7615-ca5a-4f08-89d8-5df1abfac08d",
+            "0e479bc2-02ff-4065-8c22-be09371663ef",
+            "122d3ef7-6b91-4fe3-b72f-f4df4bb0bc94",
+            "140909ab-6ac6-4684-adad-fd9c48f45602",
+            "171f080c-db8e-4567-8f99-28370a6e6675",
+            "1a1cc32b-ea70-43fe-9471-a27f3c7a0072",
+            "22b9cfd9-07fe-42dd-8636-48c7d67bf798",
+            "2959b29d-f8e1-4012-8d47-46556adb7424",
+            "32b2ed99-17ce-4df7-ab6b-48eb1ab6ca05",
+            "3ef10047-5aed-430c-9a5e-fd868d04ddff",
+            "400b4876-7b78-45bd-b7f1-9494eb7c80e4",
+            "468757f7-891c-4846-aa15-f4bbf5aa8f10",
+            "548ef304-4097-4ec9-bce0-3692bf405a96",
+            "5502bf34-698c-4d6e-bd53-da7d91757536",
+            "5738912d-7a71-4ea7-a3c2-17dbac468d9c",
+            "5aab19c9-eac4-4221-b2c3-cf031614a823",
+            "60969452-b53d-41d7-b071-cb1c81a3f08c",
+            "621e4515-e1bf-464d-9e70-c2a79059e1e1",
+            "784d0a52-5ae2-48d2-9b24-f955b9969714",
+            "7c71ea39-7b98-429b-ba77-0af3c68ad4ee",
+            "835667c4-01c4-4165-a83d-ac216820ea15",
+            "85d225c6-b563-4392-970c-99ca77a7dd48",
+            "8a091a7c-7a58-4be0-89e6-4296505202dd",
+            "8ed33a52-4b1c-41e0-a4a2-5b4e9c5c52ae",
+            "8fdfdbdd-2136-4702-b946-c408cde964e9",
+            "932968a7-3060-48f4-9d50-340871c90635",
+            "9cdc3279-b7d6-4e75-a21f-4eeb6eaeeb2c",
+            "9e592186-afa8-42ff-b021-7b836b42b214",
+            "be1e6787-3bfa-4384-937a-aae3c1fb29f3",
+            "c1eddc0e-faf2-464c-b4c3-109c774a630e",
+            "d717e370-814f-4883-9a76-e7b7195104a9",
+            "df0180a2-7726-4af2-858b-d673224f79bc",
+            "df572083-68ff-4342-a77f-42709306adba",
+            "e1102759-8958-437a-b3a6-25367b51c2cb",
+            "ec58bdc7-a165-4d42-a4f0-7aaab27a8f6a",
+            "f0a9b787-dfb8-4ecd-82ac-059fd25e35c4",
+            "f1ae1cf0-f30a-478d-a6ab-6db788f97c64",
+            "fa0be72b-5c17-457b-b36a-5df8a811b0f6"
           ]
         }
       },
-      "retrieved_at": "2027-01-01T20:32:10Z",
-      "sha256": "aa5fa0e80695c8df00ec05f9c4c18ecf97770962e18a5698346d82e037db16cf"
+      "retrieved_at": "2027-01-02T07:13:27Z",
+      "sha256": "c061467c120b5aafa796ec6753bbeefbaf67c3dc5c5d7380beb80b2090bc2089"
     },
     {
       "provider": "EIA",
@@ -2738,7 +2738,7 @@
           ]
         }
       },
-      "retrieved_at": "2027-01-01T20:32:09Z",
+      "retrieved_at": "2027-01-02T07:13:26Z",
       "sha256": "a5ce3a5a694a11783df14e0cdd943469016e2f55d074a6a972a24bbb1521de35"
     },
     {
@@ -2751,13 +2751,9 @@
           "unit": "%",
           "kind": "observed",
           "status": "ok",
-          "as_of": "2026-12-31",
+          "as_of": "2027-01-01",
           "value": 4.25,
           "series": [
-            [
-              "2016-01-19",
-              0.5
-            ],
             [
               "2016-01-20",
               0.5
@@ -18752,6 +18748,10 @@
             ],
             [
               "2026-12-31",
+              4.25
+            ],
+            [
+              "2027-01-01",
               4.25
             ]
           ]
@@ -39150,7 +39150,7 @@
         "DCOILWTICO": "5ffb51e378380bf7ce422d7622e6aad52d45271023530915aa0dded4857dbf6e"
       },
       "errors": {},
-      "retrieved_at": "2027-01-01T20:32:09Z",
+      "retrieved_at": "2027-01-02T07:13:32Z",
       "sha256": "35c6a9644aaa01398c8406e56f318799925f27fecb6a469b753d8a9d17d6f658"
     },
     {
@@ -39170,7 +39170,7 @@
           "unit": "% annual",
           "kind": "IMF estimate/projection",
           "status": "ok",
-          "as_of": "Retrieved 2027-01-01",
+          "as_of": "Retrieved 2027-01-02",
           "value": 2.3,
           "projections": [
             [
@@ -39200,7 +39200,7 @@
           "unit": "% annual",
           "kind": "IMF estimate/projection",
           "status": "ok",
-          "as_of": "Retrieved 2027-01-01",
+          "as_of": "Retrieved 2027-01-02",
           "value": 4.0,
           "projections": [
             [
@@ -39230,7 +39230,7 @@
           "unit": "% annual",
           "kind": "IMF estimate/projection",
           "status": "ok",
-          "as_of": "Retrieved 2027-01-01",
+          "as_of": "Retrieved 2027-01-02",
           "value": 7.0,
           "projections": [
             [
@@ -39260,7 +39260,7 @@
           "unit": "% annual",
           "kind": "IMF estimate/projection",
           "status": "ok",
-          "as_of": "Retrieved 2027-01-01",
+          "as_of": "Retrieved 2027-01-02",
           "value": 3.4,
           "projections": [
             [
@@ -39286,7 +39286,7 @@
           ]
         }
       },
-      "retrieved_at": "2027-01-01T20:32:09Z",
+      "retrieved_at": "2027-01-02T07:13:26Z",
       "sha256": "428f3e58534ac017d58e43bbda87d613f94c673171c102d5b64ee97f86f3cc61"
     },
     {
@@ -39312,7 +39312,7 @@
     },
     {
       "provider": "Statistics Canada",
-      "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690973%22&startRefPeriod=2010-01-01&endReferencePeriod=2027-01-01",
+      "url": "https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorByReferencePeriodRange?vectorIds=%2241690973%22&startRefPeriod=2010-01-01&endReferencePeriod=2027-01-02",
       "status": "ok",
       "metrics": {
         "cpi_nsa": {
@@ -40138,7 +40138,7 @@
           ]
         }
       },
-      "retrieved_at": "2027-01-01T20:32:09Z",
+      "retrieved_at": "2027-01-02T07:13:26Z",
       "sha256": "0a75c7688ce928d2ef6ddcdda73f9b9e0e517d8f09d28b48aeb7da4d01140355"
     },
     {
@@ -40151,13 +40151,9 @@
           "unit": "events/day",
           "kind": "observed",
           "status": "ok",
-          "as_of": "2026-12-31",
-          "value": 8.0,
+          "as_of": "2027-01-01",
+          "value": 12.0,
           "series": [
-            [
-              "2026-12-04",
-              12.0
-            ],
             [
               "2026-12-05",
               19.0
@@ -40265,12 +40261,16 @@
             [
               "2026-12-31",
               8.0
+            ],
+            [
+              "2027-01-01",
+              12.0
             ]
           ]
         }
       },
-      "retrieved_at": "2027-01-01T20:32:09Z",
-      "sha256": "f69fb2d5390e114f55ffa42d9a23ca32a9d65ee6eea78302c5372912ba3df804"
+      "retrieved_at": "2027-01-02T07:13:26Z",
+      "sha256": "4570e9ab375b91171a8c2f668032b32c6b976ca089e92487a860c06d42b51768"
     },
     {
       "provider": "World Bank",
@@ -40574,14 +40574,14 @@
           ]
         }
       },
-      "retrieved_at": "2027-01-01T20:32:12Z",
+      "retrieved_at": "2027-01-02T07:13:26Z",
       "sha256": "8176417ddb2b0341277e6c502742471b0ffa8423e502c664b3bc7a3c1a971609"
     }
   ],
   "history": {
-    "labels": 778,
-    "groups": 106,
-    "digest": "372def0c587fae2304a1e67cc09fe3befbadfad958ebd6c2cff8ce4e0fe6195c",
+    "labels": 1139,
+    "groups": 127,
+    "digest": "7fb020b61f15bedd6ccd227252a1f6222c93a2c7c8d67ae067a38f1884bc97b8",
     "failures": []
   },
   "active": [
@@ -40619,72 +40619,6 @@
       "gap_pp": 26.083
     },
     {
-      "id": "Polymarket:3407418",
-      "title": "US recession by end of 2027?",
-      "domain": "Economy",
-      "close_at": "2027-12-31T23:59:00Z",
-      "terms_hash": "4315f8530c83891546a7145a67dc63675f043e08cf568f4fb087cf55bbcb108b",
-      "p": 0.320702,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.3395163824052488,
-        "domain": 0.3227387271181406,
-        "lexical": 0.29930976211545196
-      },
-      "weights": {
-        "global_": 0.33809217302110695,
-        "domain": 0.3328564458423064,
-        "lexical": 0.32905138113658666
-      },
-      "prior_scored": 4,
-      "support": {
-        "global_": 106,
-        "domain": 43,
-        "lexical": 3
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2027-01-01T20:32:32Z",
-      "market_observed_at": "2027-01-01T20:31:55Z",
-      "market_p": 0.265,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/3407418",
-      "gap_pp": 5.57
-    },
-    {
-      "id": "Polymarket:7737802",
-      "title": "Will 7 Fed rate hikes happen in 2027?",
-      "domain": "Economy",
-      "close_at": "2028-01-01T04:59:00Z",
-      "terms_hash": "f3c18f58c51f3c7a13c49c8346c3ada96477789fa52e8a5c6353c33f0bb573d5",
-      "p": 0.330868,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.3395163824052488,
-        "domain": 0.3227387271181406,
-        "lexical": 0.33020462324412053
-      },
-      "weights": {
-        "global_": 0.33809217302110695,
-        "domain": 0.3328564458423064,
-        "lexical": 0.32905138113658666
-      },
-      "prior_scored": 4,
-      "support": {
-        "global_": 106,
-        "domain": 43,
-        "lexical": 1
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2027-01-01T20:32:32Z",
-      "market_observed_at": "2027-01-01T20:31:55Z",
-      "market_p": 0.0055,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/7737802",
-      "gap_pp": 32.537
-    },
-    {
       "id": "Polymarket:7737798",
       "title": "Will 3 Fed rate hikes happen in 2027?",
       "domain": "Economy",
@@ -40718,51 +40652,18 @@
       "gap_pp": 11.899
     },
     {
-      "id": "Polymarket:7737803",
-      "title": "Will 8 or more Fed rate hikes happen in 2027?",
+      "id": "Polymarket:7737799",
+      "title": "Will 4 Fed rate hikes happen in 2027?",
       "domain": "Economy",
       "close_at": "2028-01-01T04:59:00Z",
-      "terms_hash": "909d416fae62323f1d0e4b48938843dd8074f37bd11fda316633961981db7bbf",
-      "p": 0.330868,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.3395163824052488,
-        "domain": 0.3227387271181406,
-        "lexical": 0.33020462324412053
-      },
-      "weights": {
-        "global_": 0.33809217302110695,
-        "domain": 0.3328564458423064,
-        "lexical": 0.32905138113658666
-      },
-      "prior_scored": 4,
-      "support": {
-        "global_": 106,
-        "domain": 43,
-        "lexical": 1
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2027-01-01T20:32:32Z",
-      "market_observed_at": "2027-01-01T20:31:56Z",
-      "market_p": 0.0025,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/7737803",
-      "gap_pp": 32.837
-    },
-    {
-      "id": "Polymarket:8096710",
-      "title": "Will one person dissent the April Fed decision?",
-      "domain": "Economy",
-      "close_at": "2027-04-29T03:59:00Z",
-      "terms_hash": "1b8917bf5be0356be165fcf89976e1da1c15ab35d490af015e255095525426a5",
-      "p": 0.30953,
+      "terms_hash": "d6660442ad2945c47c987696e745ca606738aa7ad8815bd6cb9f9d2097141c1f",
+      "p": 0.328993,
       "family": "reference_class",
       "model": "reference-class-v1",
       "experts": {
         "global_": 0.34566479764586355,
         "domain": 0.31636120497188064,
-        "lexical": 0.2662359369569275
+        "lexical": 0.3247381756901834
       },
       "weights": {
         "global_": 0.3359642395196895,
@@ -40773,29 +40674,62 @@
       "support": {
         "global_": 88,
         "domain": 45,
-        "lexical": 4
+        "lexical": 1
       },
       "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
       "issued_at": "2027-01-01T07:41:25Z",
       "market_observed_at": "2027-01-01T07:40:55Z",
-      "market_p": 0.19,
+      "market_p": 0.059,
       "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8096710",
-      "gap_pp": 11.953
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737799",
+      "gap_pp": 26.999
     },
     {
-      "id": "Polymarket:8031339",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $120 in January?",
-      "domain": "Energy",
-      "close_at": "2027-01-29T22:00:00Z",
-      "terms_hash": "9c713ab2d823ed57b51e1608b9ae21f4a86d6481e63136a3a01ec4b8ced06f4c",
-      "p": 0.186388,
+      "id": "Polymarket:7737800",
+      "title": "Will 5 Fed rate hikes happen in 2027?",
+      "domain": "Economy",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "5af03dbef2e8958589b5588fac4347a4ffaf3aae5fe0a2f37f7349eb946ee026",
+      "p": 0.310574,
       "family": "reference_class",
       "model": "reference-class-v1",
       "experts": {
-        "global_": 0.34566479764586355,
-        "domain": 0.1219993403455989,
-        "lexical": 0.09149950525919917
+        "global_": 0.30808578590011576,
+        "domain": 0.31584561432849523,
+        "lexical": 0.30779767228483296
+      },
+      "weights": {
+        "global_": 0.33809217302110695,
+        "domain": 0.3328564458423064,
+        "lexical": 0.32905138113658666
+      },
+      "prior_scored": 4,
+      "support": {
+        "global_": 127,
+        "domain": 44,
+        "lexical": 2
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-02T07:13:42Z",
+      "market_observed_at": "2027-01-02T07:13:13Z",
+      "market_p": 0.017,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737800",
+      "gap_pp": 29.357
+    },
+    {
+      "id": "Polymarket:7737796",
+      "title": "Will 1 Fed rate hike happen in 2027?",
+      "domain": "Economy",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "f4d02b349330b04265a9fc142e842bb37c3efe44857fb57ea4e068fac59c4f30",
+      "p": 0.302418,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.33803027341886427,
+        "domain": 0.27765879540552213,
+        "lexical": 0.29156468177616185
       },
       "weights": {
         "global_": 0.3333333333333333,
@@ -40804,17 +40738,50 @@
       },
       "prior_scored": 0,
       "support": {
-        "global_": 88,
-        "domain": 11,
+        "global_": 147,
+        "domain": 43,
+        "lexical": 1
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T22:41:15Z",
+      "market_observed_at": "2026-12-27T22:40:48Z",
+      "market_p": 0.235,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737796",
+      "gap_pp": 6.742
+    },
+    {
+      "id": "Polymarket:3407418",
+      "title": "US recession by end of 2027?",
+      "domain": "Economy",
+      "close_at": "2027-12-31T23:59:00Z",
+      "terms_hash": "4315f8530c83891546a7145a67dc63675f043e08cf568f4fb087cf55bbcb108b",
+      "p": 0.320702,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3395163824052488,
+        "domain": 0.3227387271181406,
+        "lexical": 0.29930976211545196
+      },
+      "weights": {
+        "global_": 0.33809217302110695,
+        "domain": 0.3328564458423064,
+        "lexical": 0.32905138113658666
+      },
+      "prior_scored": 4,
+      "support": {
+        "global_": 106,
+        "domain": 43,
         "lexical": 3
       },
       "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2027-01-01T07:41:25Z",
-      "market_observed_at": "2027-01-01T07:40:58Z",
-      "market_p": 0.0275,
+      "issued_at": "2027-01-01T20:32:32Z",
+      "market_observed_at": "2027-01-01T20:31:55Z",
+      "market_p": 0.265,
       "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8031339",
-      "gap_pp": 15.889
+      "endpoint": "https://gamma-api.polymarket.com/markets/3407418",
+      "gap_pp": 5.57
     },
     {
       "id": "Polymarket:5426238",
@@ -40850,6 +40817,105 @@
       "gap_pp": 23.048
     },
     {
+      "id": "Polymarket:8031337",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $140 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "11684efcf9edf0435c82951975183a032a6074227afc3a205507a59ae97d0668",
+      "p": 0.250857,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.30808578590011576,
+        "domain": 0.19046651377011253,
+        "lexical": 0.2548872199298184
+      },
+      "weights": {
+        "global_": 0.3312238213826938,
+        "domain": 0.3360904619014537,
+        "lexical": 0.33268571671585256
+      },
+      "prior_scored": 1,
+      "support": {
+        "global_": 127,
+        "domain": 51,
+        "lexical": 18
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-02T07:13:42Z",
+      "market_observed_at": "2027-01-02T07:13:13Z",
+      "market_p": 0.0225,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031337",
+      "gap_pp": 22.836
+    },
+    {
+      "id": "Polymarket:8031336",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $150 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "d76488ab2abcc94537b34e4e0a0805893148bbf34be252236e2892dffd4ab438",
+      "p": 0.211102,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3385793959312339,
+        "domain": 0.1684153541993002,
+        "lexical": 0.12631151564947515
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 82,
+        "domain": 12,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-31T07:26:48Z",
+      "market_observed_at": "2026-12-31T07:26:09Z",
+      "market_p": 0.0175,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031336",
+      "gap_pp": 19.36
+    },
+    {
+      "id": "Polymarket:8031339",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $120 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "9c713ab2d823ed57b51e1608b9ae21f4a86d6481e63136a3a01ec4b8ced06f4c",
+      "p": 0.186388,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.34566479764586355,
+        "domain": 0.1219993403455989,
+        "lexical": 0.09149950525919917
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 88,
+        "domain": 11,
+        "lexical": 3
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-01T07:41:25Z",
+      "market_observed_at": "2027-01-01T07:40:58Z",
+      "market_p": 0.0275,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031339",
+      "gap_pp": 15.889
+    },
+    {
       "id": "Polymarket:8031338",
       "title": "Will WTI Crude Oil (WTI) hit (HIGH) $130 in January?",
       "domain": "Energy",
@@ -40883,51 +40949,18 @@
       "gap_pp": 15.794
     },
     {
-      "id": "Polymarket:8039582",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in January?",
+      "id": "Polymarket:7547832",
+      "title": "Will Crude Oil reach a new all-time high by September 30, 2027?",
       "domain": "Energy",
-      "close_at": "2027-01-29T22:00:00Z",
-      "terms_hash": "0bd8394c99f8dcd7312e846c729adab237682636ae3a19598aaa84b8aabd9d27",
-      "p": 0.273225,
+      "close_at": "2027-10-01T03:59:00Z",
+      "terms_hash": "68e2b5c46ae57c977a83082653af57a3027382248a12b8a852287fa5597f64e5",
+      "p": 0.238342,
       "family": "reference_class",
       "model": "reference-class-v1",
       "experts": {
-        "global_": 0.3395163824052488,
-        "domain": 0.212596548889804,
-        "lexical": 0.2684749584306179
-      },
-      "weights": {
-        "global_": 0.3312238213826938,
-        "domain": 0.3360904619014537,
-        "lexical": 0.33268571671585256
-      },
-      "prior_scored": 1,
-      "support": {
-        "global_": 106,
-        "domain": 31,
-        "lexical": 8
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2027-01-01T20:32:32Z",
-      "market_observed_at": "2027-01-01T20:31:57Z",
-      "market_p": 0.72,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8039582",
-      "gap_pp": -44.677
-    },
-    {
-      "id": "Polymarket:7547625",
-      "title": "Will Crude Oil reach a new all-time high by June 30, 2027?",
-      "domain": "Energy",
-      "close_at": "2027-07-01T03:59:00Z",
-      "terms_hash": "5b568bcc4b88db42ede445e92ef47513a4517fcb59a274f1934f623bb0815b5e",
-      "p": 0.214244,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.3385793959312339,
-        "domain": 0.1684153541993002,
-        "lexical": 0.13573774816063
+        "global_": 0.39481187813534663,
+        "domain": 0.17730901414800418,
+        "lexical": 0.1429057725968989
       },
       "weights": {
         "global_": 0.3333333333333333,
@@ -40936,50 +40969,17 @@
       },
       "prior_scored": 0,
       "support": {
-        "global_": 82,
-        "domain": 12,
+        "global_": 105,
+        "domain": 13,
         "lexical": 3
       },
       "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2026-12-31T07:26:48Z",
-      "market_observed_at": "2026-12-31T07:26:09Z",
-      "market_p": 0.105,
+      "issued_at": "2026-12-28T23:01:36Z",
+      "market_observed_at": "2026-12-28T23:00:54Z",
+      "market_p": 0.13,
       "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/7547625",
-      "gap_pp": 10.924
-    },
-    {
-      "id": "Polymarket:7547642",
-      "title": "Will Crude Oil reach a new all-time high by December 31, 2027?",
-      "domain": "Energy",
-      "close_at": "2028-01-01T04:59:00Z",
-      "terms_hash": "ee6355500b5c95b0bfd8e1b538b9e189de9ae6b91c54d2cdd03951178b1f9019",
-      "p": 0.287051,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.33611461313997326,
-        "domain": 0.21943800288836404,
-        "lexical": 0.30559953069365886
-      },
-      "weights": {
-        "global_": 0.3333333333333333,
-        "domain": 0.3333333333333333,
-        "lexical": 0.3333333333333333
-      },
-      "prior_scored": 0,
-      "support": {
-        "global_": 141,
-        "domain": 53,
-        "lexical": 15
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2026-12-27T08:39:26Z",
-      "market_observed_at": "2026-12-27T08:38:58Z",
-      "market_p": 0.205,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/7547642",
-      "gap_pp": 8.205
+      "endpoint": "https://gamma-api.polymarket.com/markets/7547832",
+      "gap_pp": 10.834
     },
     {
       "id": "Polymarket:7126246",
@@ -41180,6 +41180,72 @@
       "gap_pp": 37.15
     },
     {
+      "id": "Polymarket:7547642",
+      "title": "Will Crude Oil reach a new all-time high by December 31, 2027?",
+      "domain": "Energy",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "ee6355500b5c95b0bfd8e1b538b9e189de9ae6b91c54d2cdd03951178b1f9019",
+      "p": 0.287051,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.33611461313997326,
+        "domain": 0.21943800288836404,
+        "lexical": 0.30559953069365886
+      },
+      "weights": {
+        "global_": 0.3333333333333333,
+        "domain": 0.3333333333333333,
+        "lexical": 0.3333333333333333
+      },
+      "prior_scored": 0,
+      "support": {
+        "global_": 141,
+        "domain": 53,
+        "lexical": 15
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2026-12-27T08:39:26Z",
+      "market_observed_at": "2026-12-27T08:38:58Z",
+      "market_p": 0.205,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7547642",
+      "gap_pp": 8.205
+    },
+    {
+      "id": "Polymarket:8039582",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "0bd8394c99f8dcd7312e846c729adab237682636ae3a19598aaa84b8aabd9d27",
+      "p": 0.273225,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.3395163824052488,
+        "domain": 0.212596548889804,
+        "lexical": 0.2684749584306179
+      },
+      "weights": {
+        "global_": 0.3312238213826938,
+        "domain": 0.3360904619014537,
+        "lexical": 0.33268571671585256
+      },
+      "prior_scored": 1,
+      "support": {
+        "global_": 106,
+        "domain": 31,
+        "lexical": 8
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-01T20:32:32Z",
+      "market_observed_at": "2027-01-01T20:31:57Z",
+      "market_p": 0.72,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8039582",
+      "gap_pp": -44.677
+    },
+    {
       "id": "Polymarket:8031340",
       "title": "Will WTI Crude Oil (WTI) hit (HIGH) $110 in January?",
       "domain": "Energy",
@@ -41213,18 +41279,18 @@
       "gap_pp": 11.689
     },
     {
-      "id": "Polymarket:7547832",
-      "title": "Will Crude Oil reach a new all-time high by September 30, 2027?",
+      "id": "Polymarket:8100752",
+      "title": "Will US crude oil reserves fall to 240M by January 29, 2027?",
       "domain": "Energy",
-      "close_at": "2027-10-01T03:59:00Z",
-      "terms_hash": "68e2b5c46ae57c977a83082653af57a3027382248a12b8a852287fa5597f64e5",
-      "p": 0.238342,
+      "close_at": "2027-01-30T04:59:00Z",
+      "terms_hash": "82ca915a01a8b839ad223aef30080f118464e491ace312b809e697d5c22765d4",
+      "p": 0.256674,
       "family": "reference_class",
       "model": "reference-class-v1",
       "experts": {
-        "global_": 0.39481187813534663,
-        "domain": 0.17730901414800418,
-        "lexical": 0.1429057725968989
+        "global_": 0.335429864205524,
+        "domain": 0.1673655102907302,
+        "lexical": 0.2672257415659175
       },
       "weights": {
         "global_": 0.3333333333333333,
@@ -41233,31 +41299,31 @@
       },
       "prior_scored": 0,
       "support": {
-        "global_": 105,
-        "domain": 13,
+        "global_": 84,
+        "domain": 12,
         "lexical": 3
       },
       "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2026-12-28T23:01:36Z",
-      "market_observed_at": "2026-12-28T23:00:54Z",
-      "market_p": 0.13,
+      "issued_at": "2026-12-30T07:22:16Z",
+      "market_observed_at": "2026-12-30T07:21:41Z",
+      "market_p": 0.06,
       "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/7547832",
-      "gap_pp": 10.834
+      "endpoint": "https://gamma-api.polymarket.com/markets/8100752",
+      "gap_pp": 19.667
     },
     {
-      "id": "Polymarket:8031336",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $150 in January?",
+      "id": "Polymarket:7547625",
+      "title": "Will Crude Oil reach a new all-time high by June 30, 2027?",
       "domain": "Energy",
-      "close_at": "2027-01-29T22:00:00Z",
-      "terms_hash": "d76488ab2abcc94537b34e4e0a0805893148bbf34be252236e2892dffd4ab438",
-      "p": 0.211102,
+      "close_at": "2027-07-01T03:59:00Z",
+      "terms_hash": "5b568bcc4b88db42ede445e92ef47513a4517fcb59a274f1934f623bb0815b5e",
+      "p": 0.214244,
       "family": "reference_class",
       "model": "reference-class-v1",
       "experts": {
         "global_": 0.3385793959312339,
         "domain": 0.1684153541993002,
-        "lexical": 0.12631151564947515
+        "lexical": 0.13573774816063
       },
       "weights": {
         "global_": 0.3333333333333333,
@@ -41273,10 +41339,10 @@
       "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
       "issued_at": "2026-12-31T07:26:48Z",
       "market_observed_at": "2026-12-31T07:26:09Z",
-      "market_p": 0.0175,
+      "market_p": 0.105,
       "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8031336",
-      "gap_pp": 19.36
+      "endpoint": "https://gamma-api.polymarket.com/markets/7547625",
+      "gap_pp": 10.924
     },
     {
       "id": "Polymarket:8031341",
@@ -41310,85 +41376,19 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/8031341",
       "gap_pp": 1.96
-    },
-    {
-      "id": "Polymarket:8039589",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in January?",
-      "domain": "Energy",
-      "close_at": "2027-01-29T22:00:00Z",
-      "terms_hash": "c222ef2ada5c75a6b114e5fdb617477c76bc07e675f03896f579173d7f0ef5d1",
-      "p": 0.186388,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.34566479764586355,
-        "domain": 0.1219993403455989,
-        "lexical": 0.09149950525919917
-      },
-      "weights": {
-        "global_": 0.3333333333333333,
-        "domain": 0.3333333333333333,
-        "lexical": 0.3333333333333333
-      },
-      "prior_scored": 0,
-      "support": {
-        "global_": 88,
-        "domain": 11,
-        "lexical": 3
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2027-01-01T07:41:25Z",
-      "market_observed_at": "2027-01-01T07:40:57Z",
-      "market_p": 0.11,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8039589",
-      "gap_pp": 7.639
-    },
-    {
-      "id": "Polymarket:8039585",
-      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in January?",
-      "domain": "Energy",
-      "close_at": "2027-01-29T22:00:00Z",
-      "terms_hash": "cfc0eb72bc747e4be43735b412f4396fc9f5ad075c56ab08e20802afecb90297",
-      "p": 0.207167,
-      "family": "reference_class",
-      "model": "reference-class-v1",
-      "experts": {
-        "global_": 0.3311240153713272,
-        "domain": 0.16593022734599794,
-        "lexical": 0.12444767050949845
-      },
-      "weights": {
-        "global_": 0.3333333333333333,
-        "domain": 0.3333333333333333,
-        "lexical": 0.3333333333333333
-      },
-      "prior_scored": 0,
-      "support": {
-        "global_": 86,
-        "domain": 12,
-        "lexical": 3
-      },
-      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
-      "issued_at": "2026-12-29T20:29:53Z",
-      "market_observed_at": "2026-12-29T20:29:29Z",
-      "market_p": 0.57,
-      "market_basis": "Gamma YES outcome price",
-      "endpoint": "https://gamma-api.polymarket.com/markets/8039585",
-      "gap_pp": -36.283
     }
   ],
   "skipped": [],
-  "locked": 85,
-  "settled": 15,
+  "locked": 87,
+  "settled": 16,
   "scores": {
     "All": {
-      "n": 15,
-      "model_brier": 0.21824532579006667,
-      "market_brier": 0.022834133333333333,
-      "model_log_loss": 0.626722131350104,
-      "market_log_loss": 0.09161775828394876,
-      "mean_model_minus_market_brier": 0.19541119245673333
+      "n": 16,
+      "model_brier": 0.21791753732818753,
+      "market_brier": 0.0214250625,
+      "model_log_loss": 0.6262398058457025,
+      "market_log_loss": 0.08696328331838761,
+      "mean_model_minus_market_brier": 0.19649247482818752
     },
     "Economy": {
       "n": 5,
@@ -41415,15 +41415,28 @@
       "mean_model_minus_market_brier": 0.13622104613000002
     },
     "Technology": {
-      "n": 7,
-      "model_brier": 0.24103289424657143,
-      "market_brier": 0.0031973928571428565,
-      "model_log_loss": 0.6751859394358807,
-      "market_log_loss": 0.04048479491832957,
-      "mean_model_minus_market_brier": 0.23783550138942858
+      "n": 8,
+      "model_brier": 0.23752887126575,
+      "market_brier": 0.002833843749999999,
+      "model_log_loss": 0.6681633124163555,
+      "market_log_loss": 0.03756746540790969,
+      "mean_model_minus_market_brier": 0.23469502751575
     }
   },
   "recent_outcomes": [
+    {
+      "id": "Polymarket:653788",
+      "title": "OpenAI announces it has achieved AGI before 2027?",
+      "p": 0.46152,
+      "market_p": 0.017,
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-02T07:13:22Z",
+      "model_loss": 0.2130007104,
+      "market_loss": 0.00028900000000000003,
+      "model_log_loss": 0.6190049232796793,
+      "market_log_loss": 0.017146158834970514
+    },
     {
       "id": "Polymarket:3840852",
       "title": "US-Canada diplomatic agreement to lower tariffs by December 31?",

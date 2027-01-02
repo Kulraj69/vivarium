@@ -2804,6 +2804,72 @@
       "market_basis": "Gamma YES outcome price",
       "endpoint": "https://gamma-api.polymarket.com/markets/8039582",
       "gap_pp": -44.677
+    },
+    "Polymarket:7737800": {
+      "id": "Polymarket:7737800",
+      "title": "Will 5 Fed rate hikes happen in 2027?",
+      "domain": "Economy",
+      "close_at": "2028-01-01T04:59:00Z",
+      "terms_hash": "5af03dbef2e8958589b5588fac4347a4ffaf3aae5fe0a2f37f7349eb946ee026",
+      "p": 0.310574,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.30808578590011576,
+        "domain": 0.31584561432849523,
+        "lexical": 0.30779767228483296
+      },
+      "weights": {
+        "global_": 0.33809217302110695,
+        "domain": 0.3328564458423064,
+        "lexical": 0.32905138113658666
+      },
+      "prior_scored": 4,
+      "support": {
+        "global_": 127,
+        "domain": 44,
+        "lexical": 2
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-02T07:13:42Z",
+      "market_observed_at": "2027-01-02T07:13:13Z",
+      "market_p": 0.017,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/7737800",
+      "gap_pp": 29.357
+    },
+    "Polymarket:8031337": {
+      "id": "Polymarket:8031337",
+      "title": "Will WTI Crude Oil (WTI) hit (HIGH) $140 in January?",
+      "domain": "Energy",
+      "close_at": "2027-01-29T22:00:00Z",
+      "terms_hash": "11684efcf9edf0435c82951975183a032a6074227afc3a205507a59ae97d0668",
+      "p": 0.250857,
+      "family": "reference_class",
+      "model": "reference-class-v1",
+      "experts": {
+        "global_": 0.30808578590011576,
+        "domain": 0.19046651377011253,
+        "lexical": 0.2548872199298184
+      },
+      "weights": {
+        "global_": 0.3312238213826938,
+        "domain": 0.3360904619014537,
+        "lexical": 0.33268571671585256
+      },
+      "prior_scored": 1,
+      "support": {
+        "global_": 127,
+        "domain": 51,
+        "lexical": 18
+      },
+      "reason": "Smoothed historical resolved-label frequencies, domain priors and title similarity. No current prices or market liquidity in the model.",
+      "issued_at": "2027-01-02T07:13:42Z",
+      "market_observed_at": "2027-01-02T07:13:13Z",
+      "market_p": 0.0225,
+      "market_basis": "Gamma YES outcome price",
+      "endpoint": "https://gamma-api.polymarket.com/markets/8031337",
+      "gap_pp": 22.836
     }
   },
   "resolutions": {
@@ -2941,6 +3007,15 @@
       "market_loss": 9e-06,
       "model_log_loss": 0.6282980826563314,
       "market_log_loss": 0.0030045090202987243
+    },
+    "Polymarket:653788": {
+      "status": "scored",
+      "outcome": 0,
+      "observed_at": "2027-01-02T07:13:22Z",
+      "model_loss": 0.2130007104,
+      "market_loss": 0.00028900000000000003,
+      "model_log_loss": 0.6190049232796793,
+      "market_log_loss": 0.017146158834970514
     }
   },
   "native_locks": {
@@ -3357,6 +3432,75 @@
       "issued_at": "2027-01-01T07:41:25Z",
       "source_hash": "c87fd035f2d242a8b6edbfa01f1c39dd7bed1a9b954963d6f71a847da39ff07f",
       "frequency": "daily"
+    },
+    "Coinbase Exchange:btc:2027-01-03": {
+      "id": "Coinbase Exchange:btc:2027-01-03",
+      "stream": "Coinbase Exchange:btc",
+      "title": "BTC-USD daily close above the latest recorded value?",
+      "threshold": 47320.01,
+      "threshold_date": "2027-01-01",
+      "unit": "USD",
+      "target_date": "2027-01-03",
+      "p": 0.5249333577540631,
+      "experts": {
+        "long": 0.4670487106017192,
+        "recent": 0.5909090909090909
+      },
+      "weights": {
+        "long": 0.5326621232011606,
+        "recent": 0.4673378767988395
+      },
+      "prior_scored": 5,
+      "historical_samples": 347,
+      "issued_at": "2027-01-02T07:13:42Z",
+      "source_hash": "9e8592cd4952db723ec97ed8ea641fcd4d4d5f3e0fa71662d81e1ca1a8354044",
+      "frequency": "daily"
+    },
+    "FRED:ICSA:2027-01-09": {
+      "id": "FRED:ICSA:2027-01-09",
+      "stream": "FRED:ICSA",
+      "title": "US initial jobless claims above the latest recorded value?",
+      "threshold": 188000.0,
+      "threshold_date": "2026-12-26",
+      "unit": "claims",
+      "target_date": "2027-01-09",
+      "p": 0.4215691298554884,
+      "experts": {
+        "long": 0.43404735062006766,
+        "recent": 0.4090909090909091
+      },
+      "weights": {
+        "long": 0.5,
+        "recent": 0.5
+      },
+      "prior_scored": 0,
+      "historical_samples": 885,
+      "issued_at": "2027-01-02T07:13:42Z",
+      "source_hash": "35c6a9644aaa01398c8406e56f318799925f27fecb6a469b753d8a9d17d6f658",
+      "frequency": "weekly"
+    },
+    "USGS:quakes:2027-01-03": {
+      "id": "USGS:quakes:2027-01-03",
+      "stream": "USGS:quakes",
+      "title": "Global M4.5+ earthquake count above the latest recorded value?",
+      "threshold": 12.0,
+      "threshold_date": "2027-01-01",
+      "unit": "events/day",
+      "target_date": "2027-01-03",
+      "p": 0.4594502183761424,
+      "experts": {
+        "long": 0.4642857142857143,
+        "recent": 0.45454545454545453
+      },
+      "weights": {
+        "long": 0.5035557532839487,
+        "recent": 0.49644424671605136
+      },
+      "prior_scored": 5,
+      "historical_samples": 26,
+      "issued_at": "2027-01-02T07:13:42Z",
+      "source_hash": "4570e9ab375b91171a8c2f668032b32c6b976ca089e92487a860c06d42b51768",
+      "frequency": "daily"
     }
   },
   "native_resolutions": {
@@ -3431,6 +3575,24 @@
       "loss": 0.2110654896593451,
       "baseline_loss": 0.25,
       "resolution_hash": "c87fd035f2d242a8b6edbfa01f1c39dd7bed1a9b954963d6f71a847da39ff07f"
+    },
+    "Coinbase Exchange:btc:2027-01-01": {
+      "status": "scored",
+      "outcome": 0,
+      "actual": 47320.01,
+      "observed_at": "2027-01-02T07:13:42Z",
+      "loss": 0.2745512236027557,
+      "baseline_loss": 0.25,
+      "resolution_hash": "9e8592cd4952db723ec97ed8ea641fcd4d4d5f3e0fa71662d81e1ca1a8354044"
+    },
+    "USGS:quakes:2027-01-01": {
+      "status": "scored",
+      "outcome": 1,
+      "actual": 12.0,
+      "observed_at": "2027-01-02T07:13:42Z",
+      "loss": 0.292195564866431,
+      "baseline_loss": 0.25,
+      "resolution_hash": "4570e9ab375b91171a8c2f668032b32c6b976ca089e92487a860c06d42b51768"
     }
   }
 }
