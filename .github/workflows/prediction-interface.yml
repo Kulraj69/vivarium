@@ -2,7 +2,7 @@ name: Prediction observatory interface
 on:
   push:
     branches: [main]
-    paths: ['demo/desk.*','demo/Rehoboam.html','demo/handbook.html','vivarium_core/interface.py','scripts/sync_interface.py','scripts/check_desk_ui.cjs','demo/trends.*','demo/mood.*','scripts/check_mood_ui.cjs','scripts/check_trends_ui.cjs','demo/markets.html','demo/intelligence.html','demo/brief.html','scripts/check_research_ui.cjs','scripts/check_intelligence_ui.cjs','scripts/check_prediction_ui.cjs','.github/workflows/prediction-interface.yml']
+    paths: ['demo/desk.*','demo/Rehoboam.html','demo/handbook.html','vivarium_core/interface.py','scripts/sync_interface.py','scripts/check_desk_ui.cjs','scripts/check_workspace_ui.cjs','demo/trends.*','demo/mood.*','scripts/check_mood_ui.cjs','scripts/check_trends_ui.cjs','demo/markets.html','demo/intelligence.html','demo/brief.html','scripts/check_research_ui.cjs','scripts/check_intelligence_ui.cjs','scripts/check_prediction_ui.cjs','.github/workflows/prediction-interface.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,6 +26,7 @@ jobs:
       - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_trends_ui.cjs actual-observations/attention/latest.json
       - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_mood_ui.cjs
       - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_desk_ui.cjs
+      - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_workspace_ui.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -36,6 +37,7 @@ jobs:
             /tmp/research-*.png
             /tmp/trends-*.png
             /tmp/desk-*.png
+            /tmp/workspace-*.png
             /tmp/mood-psychology.png
             /tmp/mood-phone.png
           retention-days: 7
