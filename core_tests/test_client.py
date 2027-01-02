@@ -71,7 +71,7 @@ class ClientTest(unittest.TestCase):
         text = rd.summary(fake)
         self.assertIn("Mood: mostly neutral, strongest feeling joy (11%), 581 texts scored", text)
         self.assertIn("Live sources: 1 of 3 fresh", text)
-        self.assertIn("Unusual: Secured overnight funding rate at 4.2 % (+7.4 robust SDs, as of 2026-12-30)", text)
+        self.assertIn("Unusual: Secured overnight funding rate at 4.2% (+7.4 robust SDs, as of 2026-12-30)", text)
 
 
 if __name__ == "__main__":

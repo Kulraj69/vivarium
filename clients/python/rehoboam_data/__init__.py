@@ -155,7 +155,9 @@ def summary(fetch=_fetch):
              f"Live sources: {healthy} of {len(p['feeds'])} fresh"]
     flagged = [f for f in feeds if f.get("unusual") and f.get("status") == "ok"]
     for f in flagged[:5]:
-        lines.append(f"Unusual: {f['name']} at {f.get('value')} {f.get('unit', '')} "
+        unit = f.get("unit") or ""
+        unit = unit if unit == "%" else f" {unit}" if unit else ""
+        lines.append(f"Unusual: {f['name']} at {f.get('value')}{unit} "
                      f"({f.get('z', 0):+.1f} robust SDs, as of {f.get('asof')})")
     return "\n".join(lines)
 
