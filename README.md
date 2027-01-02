@@ -6,6 +6,13 @@
 
 [![Rehoboam Forecast Atlas with an engraved globe, indicator histories and a dated Brent forecast](docs/atlas.jpg)](https://kulraj69.github.io/vivarium/)
 
+## Get started, integrate and save
+
+- [Start here](https://kulraj69.github.io/vivarium/?panel=guide) opens a short guide to forecasts, attention and performance. Browse without signing in.
+- [Connect a feed](https://kulraj69.github.io/vivarium/?panel=data) offers six JSON snapshots and two Atom feeds. Copy a URL, cURL command, Python example or browser JavaScript. Test feed checks reachability and basic shape. Always check the issue date separately.
+- [My desk](https://kulraj69.github.io/vivarium/?panel=account) saves a link to your current view. Choose **Save on device** for this browser or **Save to account** to name it and sync it through [ChatGPT sign-in](https://rehoboam-my-desk.kulraj-1343.chatgpt.site/). Removing a local save leaves account copies untouched. Live topics and markets can expire. Saved views link to data and do not archive it.
+- Under **My desk**, expand **Usage analytics** to opt in or out. [Account architecture, analytics and deployment](services/desk/README.md) covers the privacy boundary and how to run the tests.
+
 ## Try one forecast in a minute
 
 I built this as a side project after watching *Westworld*. I kept coming back to one question. Would a forecasting computer admit where it got things wrong?

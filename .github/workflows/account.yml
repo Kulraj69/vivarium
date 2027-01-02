@@ -1,0 +1,41 @@
+name: Rehoboam accounts
+on:
+  push:
+    branches: [main]
+    paths: ['services/desk/**', '.github/workflows/account.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  isolation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: node services/desk/test.mjs
+  public:
+    if: github.repository == 'Kulraj69/vivarium'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Check the public sign-in page and report boundary
+        run: |
+          set -euo pipefail
+          host=https://rehoboam-my-desk.kulraj-1343.chatgpt.site
+          curl --retry 2 --max-time 25 -fsS "$host/?view=trends.html" -o "$RUNNER_TEMP/login.html"
+          grep -q '/signin-with-chatgpt?' "$RUNNER_TEMP/login.html"
+          status=$(curl --max-time 20 -sS -o /dev/null -w "%{http_code}" "$host/report")
+          echo "Signed-out report status $status"
+          test "$status" = 403
+      - name: Check the published Pages build
+        run: |
+          for i in {1..8}; do
+            if curl --max-time 15 -fsS "https://kulraj69.github.io/vivarium/?build=$GITHUB_SHA" -o "$RUNNER_TEMP/atlas.html" && grep -q 'rh-welcome' "$RUNNER_TEMP/atlas.html"; then exit 0; fi
+            sleep 10
+          done
+          exit 1
