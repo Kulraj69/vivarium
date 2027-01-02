@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rehoboam-data"
+version = "0.1.0"
+description = "Read Rehoboam's open forecasting, live-source and mood data in one line. No key, no dependencies."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+
+[project.scripts]
+rehoboam-data = "rehoboam_data:main"
+
+[project.urls]
+Homepage = "https://kulraj69.github.io/vivarium/"
+Source = "https://github.com/Kulraj69/vivarium"
+Data = "https://github.com/Kulraj69/vivarium/blob/main/docs/API.md"

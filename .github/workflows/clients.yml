@@ -1,0 +1,49 @@
+name: Data clients and embeds
+on:
+  push:
+    paths: ['clients/**', 'demo/embed.*', 'scripts/check_client_js.mjs', 'scripts/check_embed_ui.cjs', 'core_tests/test_client.py', '.github/workflows/clients.yml']
+  pull_request:
+    paths: ['clients/**', 'demo/embed.*', 'scripts/check_client_js.mjs', 'scripts/check_embed_ui.cjs', 'core_tests/test_client.py', '.github/workflows/clients.yml']
+  schedule:
+    - cron: '23 5 * * *'   # daily: every documented endpoint still answers
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  clients:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m unittest core_tests.test_client -v
+      - run: node scripts/check_client_js.mjs
+      - name: Install the Python client as a user would
+        run: |
+          python -m venv /tmp/client && /tmp/client/bin/pip install --quiet ./clients/python
+          /tmp/client/bin/rehoboam-data list
+      - name: Every documented endpoint answers
+        run: |
+          /tmp/client/bin/python - <<'PY'
+          import json, urllib.request, rehoboam_data as rd
+          bad = []
+          for name in rd.ENDPOINTS:
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(rd.url(name), method="HEAD"), timeout=30) as r:
+                      print(f"{r.status} {name}")
+              except Exception as exc:
+                  bad.append(f"{name}: {exc}")
+          keys = rd.series_keys()
+          print(len(keys), "archived series; first rows of", keys[0], rd.series(keys[0])[:2])
+          print(rd.summary())
+          assert not bad, bad
+          PY
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: CHROMIUM_PATH="$(command -v google-chrome)" node scripts/check_embed_ui.cjs

@@ -254,6 +254,17 @@ class MoodTests(unittest.TestCase):
         report = mood.collect(attention(), fake_classifier, now=NOW, get=get, wait=lambda s: None)
         self.assertEqual((report["curiosity"]["status"], report["curiosity"]["day"]), ("ok", "2026-12-26"))
 
+    def test_publish_writes_a_shields_badge(self):
+        report = mood.collect(attention(), fake_classifier, now=NOW, get=network(), wait=lambda s: None)
+        with tempfile.TemporaryDirectory() as tmp:
+            mood.publish(tmp, report)
+            b = json.loads((Path(tmp) / "mood" / "badge.json").read_text())
+        self.assertEqual((b["schemaVersion"], b["label"]), (1, "world mood"))
+        top = report["overall"]["dominant"]
+        self.assertIn(top, b["message"])
+        self.assertEqual(b["color"], mood.BADGE_COLORS[top])
+        self.assertEqual(mood.badge(dict(overall=dict(n=0)))["message"], "no data this run")
+
     def test_bad_model_outputs_are_not_published(self):
         for bad in ([], [0.1], [float("nan")] * 28, [-1] * 28, [1.1] * 28):
             with self.assertRaises(mood.SourceError):

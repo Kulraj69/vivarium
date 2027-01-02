@@ -1,0 +1,46 @@
+name: Suggest or add a live source
+description: A free, public data feed Rehoboam should watch
+title: "[Source] "
+labels: ["new source"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Most sources take one line to add. See [Add a live source](https://github.com/Kulraj69/vivarium/blob/main/docs/ADD_A_SOURCE.md).
+  - type: input
+    id: name
+    attributes:
+      label: Source and what it measures
+      placeholder: "FRED UNRATE: US unemployment rate"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Data URL (no key or sign-up)
+      placeholder: "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE"
+    validations:
+      required: true
+  - type: dropdown
+    id: cadence
+    attributes:
+      label: How often it updates
+      options: [Minutes, Hourly, Daily, Weekly, Monthly, Each run (a snapshot)]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What would an unusual reading tell someone?
+  - type: input
+    id: terms
+    attributes:
+      label: Licence or terms of reuse
+      placeholder: "Public domain (US government)"
+  - type: checkboxes
+    id: doing
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to add it myself

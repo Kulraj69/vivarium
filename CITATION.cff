@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Rehoboam's data or code, please cite it as below."
+title: "Rehoboam: an open ledger of forecasts, live world signals and public mood"
+authors:
+  - alias: Kulraj69
+repository-code: "https://github.com/Kulraj69/vivarium"
+url: "https://kulraj69.github.io/vivarium/"
+license: MIT
+type: software
+keywords: [forecasting, open data, sentiment analysis, emotion, time series, geopolitics, nowcasting]

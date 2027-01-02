@@ -2,6 +2,7 @@
 
     python -m rehoboam.pulse DIR        collect, append to DIR/archive/*.jsonl, write DIR/pulse.json
     python -m rehoboam.pulse --inspect  collect without writing and print what each feed returned
+    python -m rehoboam.pulse --inspect --only KEY [KEY ...]   check just these feeds (new sources)
 
 A failed feed keeps its archived history and is reported with its error, never
 filled in. A reading is flagged unusual when it sits more than 3.5 robust
@@ -176,17 +177,37 @@ def collect(root, now=None, fetch=download, feeds=PULSE, write=True, wait=time.s
     report["engines"] = engine_health(root)
     if write:
         save(root / "pulse.json", report)
+        save(root / "pulse-badge.json", badge(report))
     return report
+
+
+def badge(report):
+    """A shields.io endpoint badge for how many live sources are fresh."""
+    feeds = report["feeds"].values()
+    fresh, total = sum(1 for f in feeds if f.get("status") == "ok"), len(report["feeds"])
+    share = fresh / total if total else 0
+    color = "brightgreen" if share == 1 else "yellow" if share >= 0.9 else "orange" if share >= 0.7 else "red"
+    return dict(schemaVersion=1, label="live sources", message=f"{fresh}/{total} fresh", color=color, cacheSeconds=3600)
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("directory", nargs="?", type=Path)
     parser.add_argument("--inspect", action="store_true", help="fetch and parse without writing")
+    parser.add_argument("--only", nargs="+", metavar="KEY", help="with --inspect, check only these feed keys")
     args = parser.parse_args()
+    if args.only and not args.inspect:
+        parser.error("--only works with --inspect, so a partial run never overwrites pulse.json")
+    feeds = PULSE
+    if args.only:
+        known = {f.key for f in PULSE}
+        missing = sorted(set(args.only) - known)
+        if missing:
+            parser.error(f"unknown feed key(s): {', '.join(missing)}; keys are listed in docs/SOURCES.md")
+        feeds = [f for f in PULSE if f.key in args.only]
     if args.inspect:
         with tempfile.TemporaryDirectory() as tmp:
-            report = collect(tmp, write=False)
+            report = collect(tmp, write=False, feeds=feeds)
     else:
         if args.directory is None:
             parser.error("give a directory or --inspect")
@@ -198,7 +219,7 @@ def main():
         print(f"{key:20} {f['status']:28} asof={f.get('asof')} value={f.get('value')} "
               f"n={f.get('n')} z={f.get('z')}")
     print(f"PULSE {ok}/{len(report['feeds'])} feeds current")
-    if args.inspect:
+    if args.inspect and not args.only:
         print("REPORT " + json.dumps(report, separators=(",", ":"), allow_nan=False))
     if ok == 0:
         raise SystemExit("No pulse feed available")
