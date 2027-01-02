@@ -49,7 +49,7 @@ const server = http.createServer((req, res) => {
     page = await open('?card=sources&theme=dark', [[PULSE, pulse]]);
     const feeds = Object.values(pulse.feeds);
     assert.equal(await page.textContent('h1'), `${feeds.filter(f => f.status === 'ok').length} of ${feeds.length} sources fresh`);
-    const unusual = feeds.filter(f => f.unusual && typeof f.z === 'number').length;
+    const unusual = feeds.filter(f => f.status === 'ok' && f.unusual && typeof f.z === 'number').length;
     assert.equal(await page.locator('.rows li').count(), Math.max(1, Math.min(4, unusual)));
     assert.ok(await page.evaluate(() => document.documentElement.classList.contains('dark')));
     await page.locator('#card').screenshot({ path: '/tmp/embed-sources.png' });

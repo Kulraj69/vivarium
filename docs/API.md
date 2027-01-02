@@ -9,11 +9,11 @@ curl -s https://raw.githubusercontent.com/Kulraj69/vivarium/prediction-data/mood
 ```
 
 ```python
-# pip install "git+https://github.com/Kulraj69/vivarium#subdirectory=clients/python"
+# pip install "rehoboam-data[pandas] @ git+https://github.com/Kulraj69/vivarium#subdirectory=clients/python"
 import rehoboam_data as rd
 print(rd.summary())
 rd.series("hormuz")            # daily ship transits, latest revision per day
-rd.frame("mood_history")       # pandas DataFrame of every mood run
+rd.frame("mood_history")       # pandas DataFrame of every mood run (needs the [pandas] extra)
 ```
 
 ```js
@@ -43,7 +43,11 @@ Base URL: `https://raw.githubusercontent.com/Kulraj69/vivarium/<branch>/<path>`.
 | `earth` / `earth_ledger` | `forecast-data/live.json`, `ledger.json` | Six-hour geomagnetic and earthquake forecasts and outcomes | Every 30 min |
 | `feed` | `forecast-data/atlas.atom` | Atom feed of new forecasts and results | Same as stress |
 
-GitHub skips some scheduled runs under load, so treat the times as targets. Every file carries its own timestamp (`checked` or `published_at`, in Unix seconds or ISO 8601) and a format marker (`version` or `schema`). Check both before trusting a value.
+GitHub skips some scheduled runs under load, so treat the times as targets. Check freshness before trusting a value:
+
+- **JSON snapshots** carry a timestamp (`checked` in Unix seconds, or `published_at` in ISO 8601) and a format marker (`version` or `schema`).
+- **JSONL lines** carry their own time: `t` (ISO 8601) in mood history; `t` (the observed period), `seen` (Unix seconds when fetched) and `rev` in the archive.
+- **The Atom feed** uses the standard `<updated>` element on the feed and on each entry.
 
 ## Formats worth knowing
 

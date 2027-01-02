@@ -11,10 +11,11 @@ Use [GitHub Codespaces](https://codespaces.new/Kulraj69/vivarium) for a ready en
 ```sh
 git clone https://github.com/Kulraj69/vivarium && cd vivarium
 python -m venv .venv && . .venv/bin/activate
+python -m pip install -r requirements-mesa.txt -r requirements-evaluation.txt   # test dependencies, as CI uses
 python -m unittest discover -s core_tests   # should print OK
 ```
 
-The pulse engine needs only the Python standard library.
+The pulse engine itself needs only the Python standard library; the test suite also covers other engines, hence the install.
 
 ## Recipe 1: a FRED series (one line)
 

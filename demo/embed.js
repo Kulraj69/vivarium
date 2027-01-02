@@ -39,14 +39,14 @@ function sourcesCard(d){
  const fresh=feeds.filter(f=>f.status==='ok').length;
  $('kicker').textContent='Live world signals';
  $('headline').textContent=fresh+' of '+feeds.length+' sources fresh';
- const unusual=feeds.filter(f=>f.unusual&&typeof f.z==='number').sort((a,b)=>Math.abs(b.z)-Math.abs(a.z)).slice(0,4);
+ const unusual=feeds.filter(f=>f.status==='ok'&&f.unusual&&typeof f.z==='number').sort((a,b)=>Math.abs(b.z)-Math.abs(a.z)).slice(0,4);
  const list=el('ul','rows');
  if(!unusual.length)list.append(el('li','err','Nothing unusual in the latest readings.'));
  for(const f of unusual){
   const li=el('li');const b=el('b','',f.name);
   const unit=!f.unit?'':f.unit==='%'?'%':' '+f.unit;
   li.append(b,el('span','',f.value+unit+' · '+(f.z>0?'+':'')+f.z.toFixed(1)+' SD'));list.append(li)}
- $('body').replaceChildren(el('p','legend','Most unusual readings against their own history'),list);
+ $('body').replaceChildren(el('p','legend','Most unusual fresh readings against their own history'),list);
  $('when').textContent=ago(d.checked);
  $('more').href=SITE+'#source-health';
 }

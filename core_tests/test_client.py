@@ -11,8 +11,9 @@ MOOD = {"overall": {"dominant": "joy", "n": 3, "texts": 581, "polarity": 0.02,
         "topics": [{"id": "t1", "topic": "snow", "geo": "US", "n": 3, "dominant": "joy", "polarity": 0.1,
                     "shares": {"joy": 0.2, "neutral": 0.8}, "signals": {"curiosity": 1.0}}]}
 PULSE = {"feeds": {"sofr": {"name": "Secured overnight funding rate", "status": "ok", "value": 4.2, "unit": "%",
-                            "unusual": True, "z": 7.42, "asof": "2026-12-30", "spark": [1, 2]},
-                   "hormuz": {"name": "Hormuz transits", "status": "late", "value": 3, "unit": "ships/day"}}}
+                            "unusual": True, "z": 7.42, "asof": "2026-12-30", "spark": [1, 2], "n": 403},
+                   "hormuz": {"name": "Hormuz transits", "status": "late", "value": 3, "unit": "ships/day", "n": 120},
+                   "brand_new": {"name": "First fetch failed", "status": "HTTPError"}}}
 ARCHIVE = "\n".join(json.dumps(r) for r in [
     {"t": "2026-12-01", "v": 5.0, "rev": 1}, {"t": "2026-12-02", "v": 4.0, "rev": 1},
     {"t": "2026-12-01", "v": 6.0, "rev": 2}]) + "\n"
@@ -50,7 +51,7 @@ class ClientTest(unittest.TestCase):
 
     def test_series_keeps_latest_revision_and_rejects_odd_keys(self):
         self.assertEqual(rd.series("hormuz", fake), [dict(t="2026-12-01", v=6.0, rev=2), dict(t="2026-12-02", v=4.0, rev=1)])
-        self.assertEqual(rd.series_keys(fake), ["hormuz", "sofr"])
+        self.assertEqual(rd.series_keys(fake), ["hormuz", "sofr"])  # no archive yet for brand_new
         for bad in ("../secrets", "a/b", ""):
             with self.assertRaises(ValueError):
                 rd.url("archive", bad)
@@ -69,7 +70,7 @@ class ClientTest(unittest.TestCase):
     def test_summary_reads_like_a_sentence(self):
         text = rd.summary(fake)
         self.assertIn("Mood: mostly neutral, strongest feeling joy (11%), 581 texts scored", text)
-        self.assertIn("Live sources: 1 of 2 fresh", text)
+        self.assertIn("Live sources: 1 of 3 fresh", text)
         self.assertIn("Unusual: Secured overnight funding rate at 4.2 % (+7.4 robust SDs, as of 2026-12-30)", text)
 
 

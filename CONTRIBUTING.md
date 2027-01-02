@@ -8,7 +8,7 @@ Thanks for looking. There are three ways in, from quickest to deepest. Each one 
 | An idea for the data | Build something with the [open data API](docs/API.md) (a notebook, bot, dashboard or badge) and [share it](https://github.com/Kulraj69/vivarium/issues/new?template=built-with.yml) | An evening |
 | A forecasting instinct | [Give Rehoboam a case it gets wrong](#give-rehoboam-a-case-it-gets-wrong) | A few hours |
 
-**Set up:** open [Codespaces](https://codespaces.new/Kulraj69/vivarium), which installs everything and runs the tests, or clone and run `python -m unittest discover -s core_tests`. Issues labelled [`good first issue`](https://github.com/Kulraj69/vivarium/issues?q=is%3Aopen+label%3A%22good+first+issue%22) are scoped to one file and say how to check the result.
+**Set up:** open [Codespaces](https://codespaces.new/Kulraj69/vivarium), which installs everything and runs the tests, or clone, install the test dependencies with `python -m pip install -r requirements-mesa.txt -r requirements-evaluation.txt` and run `python -m unittest discover -s core_tests`. Issues labelled [`good first issue`](https://github.com/Kulraj69/vivarium/issues?q=is%3Aopen+label%3A%22good+first+issue%22) are scoped to one file and say how to check the result.
 
 **Pull requests:** keep them small and focused, with a test. Say how you checked the change (the [template](.github/pull_request_template.md) asks). For page changes, include a screenshot and run the matching `scripts/check_*_ui.cjs`. Every published number must trace back to a source. A failure shows as a failure, never as a filled-in value. Personal data (post text, names, accounts) is never stored.
 

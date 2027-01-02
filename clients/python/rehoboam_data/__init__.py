@@ -89,8 +89,8 @@ def trends(fetch=_fetch):
 
 
 def series_keys(fetch=_fetch):
-    """Keys of every archived live series, e.g. hormuz, sofr, vix, solar_wind."""
-    return sorted(pulse(fetch)["feeds"])
+    """Keys of every live series with archived observations, e.g. hormuz, sofr, vix, solar_wind."""
+    return sorted(k for k, f in pulse(fetch)["feeds"].items() if (f.get("n") or 0) > 0)
 
 
 def series(key, fetch=_fetch):
@@ -127,7 +127,7 @@ def rows(name, fetch=_fetch):
 
 
 def frame(name, fetch=_fetch):
-    """Like rows(), as a pandas DataFrame."""
+    """Like rows(), as a pandas DataFrame. Needs pandas: pip install "rehoboam-data[pandas]"."""
     import pandas as pd  # optional dependency
     return pd.DataFrame(rows(name, fetch))
 
@@ -153,7 +153,7 @@ def summary(fetch=_fetch):
              f"strongest feeling {o['dominant']} ({o['shares'][o['dominant']]:.0%}), "
              f"{o.get('texts', o.get('n'))} texts scored",
              f"Live sources: {healthy} of {len(p['feeds'])} fresh"]
-    flagged = [f for f in feeds if f.get("unusual")]
+    flagged = [f for f in feeds if f.get("unusual") and f.get("status") == "ok"]
     for f in flagged[:5]:
         lines.append(f"Unusual: {f['name']} at {f.get('value')} {f.get('unit', '')} "
                      f"({f.get('z', 0):+.1f} robust SDs, as of {f.get('asof')})")
