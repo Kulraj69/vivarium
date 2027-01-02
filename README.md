@@ -6,6 +6,12 @@
 
 [![Rehoboam Forecast Atlas with an engraved globe, indicator histories and a dated Brent forecast](docs/atlas.jpg)](https://kulraj69.github.io/vivarium/)
 
+## Will next week’s fuel budget cover the fleet?
+
+[Open Diesel budget](https://kulraj69.github.io/vivarium/#fuel) · [Architecture and evaluation](docs/FREIGHT.md) · [Weekly JSON](https://raw.githubusercontent.com/Kulraj69/vivarium/forecast-data/freight.json)
+
+Choose a US fuel region and enter gallons and budget. Rehoboam checks next Monday’s estimate against that allowance, shows historical errors and exports a plan. The first 104-week national replay averaged 8.67¢ of error per gallon versus 10.13¢ for the prior price and 8.54¢ for a simple momentum rule. The live ledger scores each published estimate separately after EIA reports.
+
 ## Get started, integrate and save
 
 - [Start here](https://kulraj69.github.io/vivarium/?panel=guide) opens a short guide to forecasts, attention and performance. Browse without signing in.
