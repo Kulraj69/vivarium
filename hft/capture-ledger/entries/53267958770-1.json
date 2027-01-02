@@ -1,0 +1,143 @@
+{
+  "run": "https://github.com/Kulraj69/vivarium/actions/runs/53267958770",
+  "commit": "b8746271c786951de1dab55afdcb3e0b50116a6f",
+  "identity": "53267958770-1",
+  "attempts": [
+    {
+      "status": "sealed",
+      "venue": "kraken",
+      "session": "20270102T074536Z-c415957986b0",
+      "bytes": 407941,
+      "capture": {
+        "kind": "live_capture",
+        "venue": "kraken",
+        "symbol": "BTC/USD",
+        "endpoint": "wss://ws.kraken.com/v2",
+        "capture_start_utc": "2027-01-02T07:45:36.402575+00:00",
+        "duration_seconds": 25.097258549,
+        "frames": 1381,
+        "book_updates": 1353,
+        "depth": 10,
+        "raw_sha256": "fb01276461ade2d640307b267158129e0fbe45080c796a9f34c0a6c8910be77f",
+        "integrity": "all CRC32 checks passed",
+        "timestamp_source": "book event",
+        "wall_minus_source_ms": {
+          "samples": 1353,
+          "negative": 0,
+          "p50": 62.366953,
+          "p95": 120.046865,
+          "p99": 176.267862
+        }
+      },
+      "offline_verification": {
+        "raw_sha256": "fb01276461ade2d640307b267158129e0fbe45080c796a9f34c0a6c8910be77f",
+        "frames": 1381,
+        "book_updates": 1353,
+        "first_book_ns": 591094017,
+        "last_book_ns": 24859183176
+      }
+    },
+    {
+      "status": "sealed",
+      "venue": "kraken",
+      "session": "20270102T074601Z-17ddd8464919",
+      "bytes": 214186,
+      "capture": {
+        "kind": "live_capture",
+        "venue": "kraken",
+        "symbol": "BTC/USD",
+        "endpoint": "wss://ws.kraken.com/v2",
+        "capture_start_utc": "2027-01-02T07:46:01.718925+00:00",
+        "duration_seconds": 25.085499043,
+        "frames": 734,
+        "book_updates": 707,
+        "depth": 10,
+        "raw_sha256": "c694a1c90a30f7392236642ade66ba3f9734ecf3b34e6da881c70c90cd5d4473",
+        "integrity": "all CRC32 checks passed",
+        "timestamp_source": "book event",
+        "wall_minus_source_ms": {
+          "samples": 707,
+          "negative": 0,
+          "p50": 48.620167,
+          "p95": 104.317925,
+          "p99": 143.016542
+        }
+      },
+      "offline_verification": {
+        "raw_sha256": "c694a1c90a30f7392236642ade66ba3f9734ecf3b34e6da881c70c90cd5d4473",
+        "frames": 734,
+        "book_updates": 707,
+        "first_book_ns": 1006311076,
+        "last_book_ns": 24926508980
+      }
+    },
+    {
+      "status": "sealed",
+      "venue": "coinbase",
+      "session": "20270102T074534Z-afa9842c4547",
+      "bytes": 5893337,
+      "capture": {
+        "kind": "live_capture",
+        "venue": "coinbase",
+        "symbol": "BTC-USD",
+        "endpoint": "wss://advanced-trade-ws.coinbase.com",
+        "capture_start_utc": "2027-01-02T07:45:34.892227+00:00",
+        "duration_seconds": 25.005870319,
+        "frames": 469,
+        "book_updates": 467,
+        "depth": 10,
+        "raw_sha256": "fa2eae220ac9c91d0f2fbe05f5a4b47ce5d943475dca4422f0d38716492e9f0c",
+        "integrity": "contiguous sequenced connection envelopes",
+        "timestamp_source": "message envelope",
+        "wall_minus_source_ms": {
+          "samples": 467,
+          "negative": 0,
+          "p50": 3.09917,
+          "p95": 3.483895,
+          "p99": 15.263883
+        }
+      },
+      "offline_verification": {
+        "raw_sha256": "fa2eae220ac9c91d0f2fbe05f5a4b47ce5d943475dca4422f0d38716492e9f0c",
+        "frames": 469,
+        "book_updates": 467,
+        "first_book_ns": 122678652,
+        "last_book_ns": 24979899345
+      }
+    },
+    {
+      "status": "sealed",
+      "venue": "coinbase",
+      "session": "20270102T074601Z-e19918a5279a",
+      "bytes": 5634698,
+      "capture": {
+        "kind": "live_capture",
+        "venue": "coinbase",
+        "symbol": "BTC-USD",
+        "endpoint": "wss://advanced-trade-ws.coinbase.com",
+        "capture_start_utc": "2027-01-02T07:46:01.422585+00:00",
+        "duration_seconds": 25.006037488,
+        "frames": 459,
+        "book_updates": 457,
+        "depth": 10,
+        "raw_sha256": "6bf10857ddc37fbcdb86e73a873c2ba640bec9c25098aea135e1ab271be17c6c",
+        "integrity": "contiguous sequenced connection envelopes",
+        "timestamp_source": "message envelope",
+        "wall_minus_source_ms": {
+          "samples": 457,
+          "negative": 0,
+          "p50": 3.396715,
+          "p95": 3.756507,
+          "p99": 5.991748
+        }
+      },
+      "offline_verification": {
+        "raw_sha256": "6bf10857ddc37fbcdb86e73a873c2ba640bec9c25098aea135e1ab271be17c6c",
+        "frames": 459,
+        "book_updates": 457,
+        "first_book_ns": 114734154,
+        "last_book_ns": 24951210226
+      }
+    }
+  ]
+}
